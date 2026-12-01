@@ -6,7 +6,7 @@
   <title>CMS_Frontend_v5</title>
   <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/tailwind.css" />
-  <link rel="stylesheet" href="../../event/shared/css/mall-products.css?v=20261201-art1" />
+  <link rel="stylesheet" href="../../event/shared/css/mall-products.css?v=20261201-four-events" />
 </head>
 <body>
   <header class="relative bg-header-bg site-header">
@@ -53,7 +53,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <div class="rounded-lg bg-bg-panel border border-line shadow-card overflow-hidden flex flex-col transition-[transform,border-color] duration-200 hover:-translate-y-1">
             <div class="h-32 flex items-center justify-center relative bg-[image:linear-gradient(135deg,var(--panel-tint)_0%,var(--bg-panel)_70%)] mall-promo-art">
-              <img class="mall-promo-image" src="../../event/20261118_card_pack/assets/images/mall/card_pack_IMG025_mall-single.webp" width="768" height="512" loading="lazy" decoding="async" alt="" />
+              <img class="mall-promo-image" data-mall-tier="single" width="768" height="512" loading="lazy" decoding="async" alt="" />
               <span class="absolute top-2.5 left-2.5 rounded-full bg-bg/80 border border-line text-text text-[11px] font-bold px-2.5 py-1" data-i18n="mall.badge.single">Single</span>
             </div>
             <div class="p-3.5 flex flex-col gap-2.5 flex-1">
@@ -69,7 +69,7 @@
           </div>
           <div class="rounded-lg bg-bg-panel border border-line shadow-card overflow-hidden flex flex-col transition-[transform,border-color] duration-200 hover:-translate-y-1">
             <div class="h-32 flex items-center justify-center relative bg-[image:linear-gradient(135deg,var(--panel-tint)_0%,var(--bg-panel)_70%)] mall-promo-art">
-              <img class="mall-promo-image" src="../../event/20261118_card_pack/assets/images/mall/card_pack_IMG026_mall-ten.webp" width="768" height="512" loading="lazy" decoding="async" alt="" />
+              <img class="mall-promo-image" data-mall-tier="ten" width="768" height="512" loading="lazy" decoding="async" alt="" />
               <span class="absolute top-2.5 left-2.5 rounded-full bg-bg/80 border border-line text-text text-[11px] font-bold px-2.5 py-1" data-i18n="mall.badge.x10">10-Draw</span>
             </div>
             <div class="p-3.5 flex flex-col gap-2.5 flex-1">
@@ -86,7 +86,7 @@
           </div>
           <div class="rounded-lg bg-bg-panel border border-line shadow-card overflow-hidden flex flex-col transition-[transform,border-color] duration-200 hover:-translate-y-1">
             <div class="h-32 flex items-center justify-center relative bg-[image:linear-gradient(135deg,var(--panel-tint)_0%,var(--bg-panel)_70%)] mall-promo-art">
-              <img class="mall-promo-image" src="../../event/20261118_card_pack/assets/images/mall/card_pack_IMG027_mall-value.webp" width="768" height="512" loading="lazy" decoding="async" alt="" />
+              <img class="mall-promo-image" data-mall-tier="value" width="768" height="512" loading="lazy" decoding="async" alt="" />
               <span class="absolute top-2.5 left-2.5 rounded-full bg-bg/80 border border-line text-text text-[11px] font-bold px-2.5 py-1" data-i18n="mall.badge.x30">Value Pack</span>
             </div>
             <div class="p-3.5 flex flex-col gap-2.5 flex-1">
@@ -103,7 +103,7 @@
           </div>
           <div class="rounded-lg bg-bg-panel border border-line shadow-card overflow-hidden flex flex-col transition-[transform,border-color] duration-200 hover:-translate-y-1">
             <div class="h-32 flex items-center justify-center relative bg-[image:linear-gradient(135deg,var(--panel-tint)_0%,var(--bg-panel)_70%)] mall-promo-art">
-              <img class="mall-promo-image" src="../../event/20261118_card_pack/assets/images/mall/card_pack_IMG028_mall-vip.webp" width="768" height="512" loading="lazy" decoding="async" alt="" />
+              <img class="mall-promo-image" data-mall-tier="vip" width="768" height="512" loading="lazy" decoding="async" alt="" />
               <span class="absolute top-2.5 left-2.5 rounded-full bg-accent text-accent-ink text-[11px] font-bold px-2.5 py-1" data-i18n="mall.badge.vip">VIP Only</span>
             </div>
             <div class="p-3.5 flex flex-col gap-2.5 flex-1">
@@ -159,7 +159,8 @@
 
 
   <script src="assets/js/i18n.js?v=20261201-mall3"></script>
-  <script src="../../event/20261118_blind_box/assets/js/config.js" data-mall-prize-source></script>
+  <script src="../../event/20261118_card_pack/assets/js/config.js?v=20261201-four-events" data-mall-prize-source></script>
   <script src="assets/js/site.js?v=20261201-mall3"></script>
+<script defer src="../../event/shared/mall-products.js?v=20261201-four-events"></script>
 </body>
 </html>

@@ -7,6 +7,12 @@
  * 第 1 個獎項的扇區中心對準正上方指針，其餘順時針排列。
  */
 window.EVENT_CONFIG = {
+  mallProducts: {
+    single: 'assets/images/mall/lucky_wheel_IMG035_mall-single.webp',
+    ten: 'assets/images/mall/lucky_wheel_IMG036_mall-ten.webp',
+    value: 'assets/images/mall/lucky_wheel_IMG037_mall-value.webp',
+    vip: 'assets/images/mall/lucky_wheel_IMG038_mall-vip.webp'
+  },
   spinDurationMs: 5000,
   minFullTurns: 6,
   bulbCount: 24,

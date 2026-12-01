@@ -36,6 +36,10 @@
 | IMG024 | [blind_box_IMG024_ticker-bar.webp](../assets/images/ui/blind_box_IMG024_ticker-bar.webp) | 中獎跑馬燈底圖 | 1000×180 | 保留 alpha · webp | `images.tickerBar` |
 | IMG025 | [blind_box_IMG025_tool-medallion.webp](../assets/images/ui/blind_box_IMG025_tool-medallion.webp) | 工具列金屬底框 | 160×160 | 保留 alpha · webp | `images.toolMedallion` |
 | IMG026 | [blind_box_IMG026_treasure-plinth.webp](../assets/images/ui/blind_box_IMG026_treasure-plinth.webp) | 寶物展示底座 | 900×291 | 保留 alpha · webp | `images.treasurePlinth` |
+| IMG027 | [blind_box_IMG027_mall-single.webp](../assets/images/mall/blind_box_IMG027_mall-single.webp) | 商城活動商品宣傳圖：single；所有 CMS 版本共用 | 768×512 | 不透明 · webp | `mallProducts.single` |
+| IMG028 | [blind_box_IMG028_mall-ten.webp](../assets/images/mall/blind_box_IMG028_mall-ten.webp) | 商城活動商品宣傳圖：ten；所有 CMS 版本共用 | 768×512 | 不透明 · webp | `mallProducts.ten` |
+| IMG029 | [blind_box_IMG029_mall-value.webp](../assets/images/mall/blind_box_IMG029_mall-value.webp) | 商城活動商品宣傳圖：value；所有 CMS 版本共用 | 768×512 | 不透明 · webp | `mallProducts.value` |
+| IMG030 | [blind_box_IMG030_mall-vip.webp](../assets/images/mall/blind_box_IMG030_mall-vip.webp) | 商城活動商品宣傳圖：vip；所有 CMS 版本共用 | 768×512 | 不透明 · webp | `mallProducts.vip` |
 
 ### 背景音樂 — `assets/music/`
 
@@ -98,6 +102,7 @@
 | 圖片 | [source/images/blind_box_SRC005_status-badges.png](../source/images/blind_box_SRC005_status-badges.png) | 可編輯原稿／製作來源：status-badges.png | 1 |
 | 圖片 | [source/images/blind_box_SRC006_title](../source/images/blind_box_SRC006_title) | 可編輯原稿／製作來源：title | 11 |
 | 圖片 | [source/images/blind_box_SRC007_ui](../source/images/blind_box_SRC007_ui) | 可編輯原稿／製作來源：ui | 9 |
+| 圖片 | [source/images/blind_box_SRC008_mall-products.png](../source/images/blind_box_SRC008_mall-products.png) | 四方案商城宣傳圖母稿；2×2 等分，左上／右上／左下／右下為 single／ten／value／vip，影像生成，依現行活動美術製作 | 1 |
 
 ## 製作／替換驗收
 

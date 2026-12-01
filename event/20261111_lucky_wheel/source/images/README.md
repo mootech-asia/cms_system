@@ -9,3 +9,4 @@
 - `lucky_wheel_SRC005_reference`：可編輯原稿／製作來源：reference。
 - `lucky_wheel_SRC006_title-v4`：可編輯原稿／製作來源：title-v4。
 - `lucky_wheel_SRC007_ui-components`：可編輯原稿／製作來源：ui-components。
+- `lucky_wheel_SRC008_mall-products.png`：四方案商城宣傳圖母稿；2×2 等分，左上／右上／左下／右下為 single／ten／value／vip，影像生成，依現行活動美術製作。

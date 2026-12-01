@@ -19,7 +19,7 @@
     <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet" />
     <link rel="stylesheet" href="themes/win100.css" />
     <link rel="stylesheet" href="assets/css/tailwind.css" />
-    <link rel="stylesheet" href="../../event/shared/css/mall-products.css?v=20261201-art1" />
+    <link rel="stylesheet" href="../../event/shared/css/mall-products.css?v=20261201-four-events" />
   </head>
   <body>
     <div class="min-h-screen overflow-x-clip bg-bg">
@@ -111,7 +111,7 @@
             <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
               <div class="group relative overflow-hidden rounded-2xl bg-surface border border-border-soft flex flex-col transition-[transform,border-color] duration-200 hover:-translate-y-1 hover:border-primary">
                 <div class="relative h-36 flex items-center justify-center bg-[linear-gradient(135deg,rgb(var(--c-primary-faint))_0,rgb(var(--c-surface))_60%,rgb(var(--c-bg)))] mall-promo-art">
-                  <img class="mall-promo-image" src="../../event/20261118_card_pack/assets/images/mall/card_pack_IMG025_mall-single.webp" width="768" height="512" loading="lazy" decoding="async" alt="" />
+                  <img class="mall-promo-image" data-mall-tier="single" width="768" height="512" loading="lazy" decoding="async" alt="" />
                   <span class="absolute top-3 left-3 rounded-full bg-bg/70 text-text px-3 py-1 text-xs font-bold backdrop-blur-sm">單抽</span>
                 </div>
                 <div class="flex flex-col gap-3 p-4 flex-1">
@@ -127,7 +127,7 @@
               </div>
               <div class="group relative overflow-hidden rounded-2xl bg-surface border border-border-soft flex flex-col transition-[transform,border-color] duration-200 hover:-translate-y-1 hover:border-primary">
                 <div class="relative h-36 flex items-center justify-center bg-[linear-gradient(135deg,rgb(var(--c-primary-faint))_0,rgb(var(--c-surface))_60%,rgb(var(--c-bg)))] mall-promo-art">
-                  <img class="mall-promo-image" src="../../event/20261118_card_pack/assets/images/mall/card_pack_IMG026_mall-ten.webp" width="768" height="512" loading="lazy" decoding="async" alt="" />
+                  <img class="mall-promo-image" data-mall-tier="ten" width="768" height="512" loading="lazy" decoding="async" alt="" />
                   <span class="absolute top-3 left-3 rounded-full bg-bg/70 text-text px-3 py-1 text-xs font-bold backdrop-blur-sm">十連抽</span>
                 </div>
                 <div class="flex flex-col gap-3 p-4 flex-1">
@@ -147,7 +147,7 @@
               </div>
               <div class="group relative overflow-hidden rounded-2xl bg-surface border border-border-soft flex flex-col transition-[transform,border-color] duration-200 hover:-translate-y-1 hover:border-primary">
                 <div class="relative h-36 flex items-center justify-center bg-[linear-gradient(135deg,rgb(var(--c-primary-faint))_0,rgb(var(--c-surface))_60%,rgb(var(--c-bg)))] mall-promo-art">
-                  <img class="mall-promo-image" src="../../event/20261118_card_pack/assets/images/mall/card_pack_IMG027_mall-value.webp" width="768" height="512" loading="lazy" decoding="async" alt="" />
+                  <img class="mall-promo-image" data-mall-tier="value" width="768" height="512" loading="lazy" decoding="async" alt="" />
                   <span class="absolute top-3 left-3 rounded-full bg-bg/70 text-text px-3 py-1 text-xs font-bold backdrop-blur-sm">超值包</span>
                 </div>
                 <div class="flex flex-col gap-3 p-4 flex-1">
@@ -167,7 +167,7 @@
               </div>
               <div class="group relative overflow-hidden rounded-2xl bg-surface border border-border-soft flex flex-col transition-[transform,border-color] duration-200 hover:-translate-y-1 hover:border-primary">
                 <div class="relative h-36 flex items-center justify-center bg-[linear-gradient(135deg,rgb(var(--c-primary-faint))_0,rgb(var(--c-surface))_60%,rgb(var(--c-bg)))] mall-promo-art">
-                  <img class="mall-promo-image" src="../../event/20261118_card_pack/assets/images/mall/card_pack_IMG028_mall-vip.webp" width="768" height="512" loading="lazy" decoding="async" alt="" />
+                  <img class="mall-promo-image" data-mall-tier="vip" width="768" height="512" loading="lazy" decoding="async" alt="" />
                   <span class="absolute top-3 left-3 rounded-full bg-[image:var(--g-primary)] text-on-primary px-3 py-1 text-xs font-bold">VIP 限定</span>
                 </div>
                 <div class="flex flex-col gap-3 p-4 flex-1">
@@ -223,7 +223,8 @@
       >
     </div>
     <script src="assets/js/data.js?v=20261201-mall3"></script>
-    <script src="../../event/20261118_blind_box/assets/js/config.js" data-mall-prize-source></script>
+    <script src="../../event/20261118_card_pack/assets/js/config.js?v=20261201-four-events" data-mall-prize-source></script>
     <script src="assets/js/site.js?v=20261201-mall3"></script>
-  </body>
+  <script defer src="../../event/shared/mall-products.js?v=20261201-four-events"></script>
+</body>
 </html>

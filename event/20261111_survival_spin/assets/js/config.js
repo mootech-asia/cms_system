@@ -7,6 +7,12 @@
  * 第 1 個獎項的扇區中心對準正上方指針，其餘順時針排列。
  */
 window.EVENT_CONFIG = {
+  mallProducts: {
+    single: 'assets/images/mall/survival_spin_IMG033_mall-single.webp',
+    ten: 'assets/images/mall/survival_spin_IMG034_mall-ten.webp',
+    value: 'assets/images/mall/survival_spin_IMG035_mall-value.webp',
+    vip: 'assets/images/mall/survival_spin_IMG036_mall-vip.webp'
+  },
   spinDurationMs: 5000,
   minFullTurns: 6,
   bulbCount: 24,

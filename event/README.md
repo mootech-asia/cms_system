@@ -71,3 +71,13 @@ Lucky Wheel 的 `survival.html` 和 `skins/survival/img/share-preview.jpg` 是�
 - 次數用完仍可前往商城。本次只有導向入口，不恢復先前已取消的「商城購買次數與 event 次數連動」。
 
 驗證：`CHECK_BASE=http://127.0.0.1:8900 node scripts/verify-event-shop.cjs`；涵蓋獨立頁三語與 320×568／360×640／390×844／1440×900 的操作區順序、音量靠右及無遮擋、八種 CMS 前台 390×640 內嵌的四款活動、零次數、鍵盤、專屬／無效網址及 studio 巢狀預覽。
+
+
+## 四款商城主題商品圖
+
+八個 CMS 商城入口共用 `shared/mall-products.js` 與 `shared/css/mall-products.css`，提供卡包／寶箱／Lucky Wheel／Survival Spin 四個活動選項，各有 single／ten／value／vip 四個商品圖槽。
+
+- 正式圖各自歸於活動 `assets/images/mall/`，母稿歸 `source/images/`；唯一圖片路徑由各 `config.js` 的 `mallProducts` 提供，商城 HTML 僅保留四個 `data-mall-tier` 槽位，避免換圖需逐版改路徑。程式不預載未選活動的圖片，圖片在接近可視區時載入。
+- 預設卡包；`mall.html?event=card_pack|blind_box|lucky_wheel|survival_spin` 可直接指定活動。活動的 Shop 入口會自動帶入自己的 event，明確指定外部 shopUrl 時保留原配置。
+- 切換串行載入並快取活動 config；圖、標題、前往活動連結與獎項清單來源一起更新。載入中停用獎項清單，失敗保留前一個主題，顯示重試提示。選項支援 en／ko／th／zh 並跟隨商城語系。
+- 圖中物件組合為宣傳示意，不代表物理張數；抽數、價格與優惠以原商城方案文字為準。購買入口目前仍是前往活動的原型連結，沒有下單或後端次數串接。

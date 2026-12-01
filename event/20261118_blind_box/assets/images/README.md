@@ -28,3 +28,7 @@
 - `IMG024` — `blind_box_IMG024_ticker-bar.webp`：中獎跑馬燈底圖；1000×180。
 - `IMG025` — `blind_box_IMG025_tool-medallion.webp`：工具列金屬底框；160×160。
 - `IMG026` — `blind_box_IMG026_treasure-plinth.webp`：寶物展示底座；900×291。
+- `IMG027` — `blind_box_IMG027_mall-single.webp`：商城活動商品宣傳圖：single；所有 CMS 版本共用；768×512。
+- `IMG028` — `blind_box_IMG028_mall-ten.webp`：商城活動商品宣傳圖：ten；所有 CMS 版本共用；768×512。
+- `IMG029` — `blind_box_IMG029_mall-value.webp`：商城活動商品宣傳圖：value；所有 CMS 版本共用；768×512。
+- `IMG030` — `blind_box_IMG030_mall-vip.webp`：商城活動商品宣傳圖：vip；所有 CMS 版本共用；768×512。

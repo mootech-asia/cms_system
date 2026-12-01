@@ -69,3 +69,8 @@ Reward vortex: warm volumetric gold sand from the approved dust material, transp
 `alternatives/source/desert-spirit-pre-hd/character-sheet.png`: original youthful muscular turquoise lamp spirit, expressive clean-shaven face, dark swept hair, engraved gold wrist cuffs, emerald vest, swirling smoke lower body. Animated fantasy film material and lighting.
 `*-keyposes.png`: 3×2 full-body keyposes, fixed camera, generous transparent margins, lamp anchored. Three performances: breathing idle, exuberant celebration, playful encouragement.
 `desert-scene.png`: open sand dunes, twilight indigo sky, warm light, sandy foreground, no buildings, columns, curtains or tiled flooring.
+
+
+## 商城四方案宣傳圖（IMG027–IMG030）
+
+母稿 `source/images/blind_box_SRC008_mall-products.png`：1536×1024，2×2 等分；左上／右上／左下／右下依序為單抽、多抽、超值、VIP。輸出 768×512 WebP 到 assets/images/mall，不烘焙數量／價格／語系文字，3:2 全圖展示，左上留方案標籤。商品數量為宣傳構圖，實際抽數由頁面提供。保持現行活動的材質、主色及場景元素；商城由共用 mall-products.js 讀取 config.mallProducts，活動舞台不預載此清單。

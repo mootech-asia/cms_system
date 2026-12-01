@@ -43,6 +43,10 @@
 | IMG031 | [lucky_wheel_IMG031_title-th.webp](../assets/images/title/lucky_wheel_IMG031_title-th.webp) | 泰文活動主標 | 690×240 | 保留 alpha · webp | `images.title.th` |
 | IMG033 | [lucky_wheel_IMG033_wheel-frame.webp](../assets/images/ui/lucky_wheel_IMG033_wheel-frame.webp) | 轉盤外框 | 680×680 | 保留 alpha · webp | `images.wheelFrame` |
 | IMG034 | [lucky_wheel_IMG034_wheel-stand.webp](../assets/images/ui/lucky_wheel_IMG034_wheel-stand.webp) | 轉盤立柱與底座 | 400×600 | 保留 alpha · webp | `images.wheelStand` |
+| IMG035 | [lucky_wheel_IMG035_mall-single.webp](../assets/images/mall/lucky_wheel_IMG035_mall-single.webp) | 商城活動商品宣傳圖：single；所有 CMS 版本共用 | 768×512 | 不透明 · webp | `mallProducts.single` |
+| IMG036 | [lucky_wheel_IMG036_mall-ten.webp](../assets/images/mall/lucky_wheel_IMG036_mall-ten.webp) | 商城活動商品宣傳圖：ten；所有 CMS 版本共用 | 768×512 | 不透明 · webp | `mallProducts.ten` |
+| IMG037 | [lucky_wheel_IMG037_mall-value.webp](../assets/images/mall/lucky_wheel_IMG037_mall-value.webp) | 商城活動商品宣傳圖：value；所有 CMS 版本共用 | 768×512 | 不透明 · webp | `mallProducts.value` |
+| IMG038 | [lucky_wheel_IMG038_mall-vip.webp](../assets/images/mall/lucky_wheel_IMG038_mall-vip.webp) | 商城活動商品宣傳圖：vip；所有 CMS 版本共用 | 768×512 | 不透明 · webp | `mallProducts.vip` |
 
 ### 背景音樂 — `assets/music/`
 
@@ -99,6 +103,7 @@
 | 圖片 | [source/images/lucky_wheel_SRC005_reference](../source/images/lucky_wheel_SRC005_reference) | 可編輯原稿／製作來源：reference | 16 |
 | 圖片 | [source/images/lucky_wheel_SRC006_title-v4](../source/images/lucky_wheel_SRC006_title-v4) | 可編輯原稿／製作來源：title-v4 | 4 |
 | 圖片 | [source/images/lucky_wheel_SRC007_ui-components](../source/images/lucky_wheel_SRC007_ui-components) | 可編輯原稿／製作來源：ui-components | 14 |
+| 圖片 | [source/images/lucky_wheel_SRC008_mall-products.png](../source/images/lucky_wheel_SRC008_mall-products.png) | 四方案商城宣傳圖母稿；2×2 等分，左上／右上／左下／右下為 single／ten／value／vip，影像生成，依現行活動美術製作 | 1 |
 
 ## 製作／替換驗收
 

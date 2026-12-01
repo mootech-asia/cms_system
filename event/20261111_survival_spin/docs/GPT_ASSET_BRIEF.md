@@ -61,3 +61,8 @@ STYLE LOCK — "Survival Spin" mobile event, original artwork:
 - [ ] 尺寸、透明區正確；同檔名 `.svg` 佔位檔已刪
 - [ ] `?skin=survival` 三種狀態截圖、三語主標並排圖已附上
 - [ ] 檢查腳本已打勾的列全部 OK
+
+
+## 商城四方案宣傳圖（IMG033–IMG036）
+
+母稿 `source/images/survival_spin_SRC007_mall-products.png`：1536×1024，2×2 等分；左上／右上／左下／右下依序為單抽、多抽、超值、VIP。輸出 768×512 WebP 到 assets/images/mall，不烘焙數量／價格／語系文字，3:2 全圖展示，左上留方案標籤。商品數量為宣傳構圖，實際抽數由頁面提供。保持現行活動的材質、主色及場景元素；商城由共用 mall-products.js 讀取 config.mallProducts，活動舞台不預載此清單。

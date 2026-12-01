@@ -4,6 +4,12 @@
  * 程式本體在 ../shared/unbox-3d/（與拆卡包共用）；色票在 assets/css/theme.css。
  */
 window.EVENT_CONFIG = {
+  mallProducts: {
+    single: 'assets/images/mall/blind_box_IMG027_mall-single.webp',
+    ten: 'assets/images/mall/blind_box_IMG028_mall-ten.webp',
+    value: 'assets/images/mall/blind_box_IMG029_mall-value.webp',
+    vip: 'assets/images/mall/blind_box_IMG030_mall-vip.webp'
+  },
   type: 'blind-box',
   storageKey: 'event_20261118_blind_box',
   openMs: 1800,

@@ -42,6 +42,10 @@
 | IMG030 | [survival_spin_IMG030_title-th.webp](../assets/images/title/survival_spin_IMG030_title-th.webp) | 泰文活動主標 | 690×240 | 保留 alpha · webp | `skins.survival.images.title.th` |
 | IMG031 | [survival_spin_IMG031_wheel-frame.webp](../assets/images/ui/survival_spin_IMG031_wheel-frame.webp) | 轉盤外框 | 680×680 | 保留 alpha · webp | `skins.survival.images.wheelFrame` |
 | IMG032 | [survival_spin_IMG032_wheel-stand.webp](../assets/images/ui/survival_spin_IMG032_wheel-stand.webp) | 轉盤立柱與底座 | 400×600 | 保留 alpha · webp | `skins.survival.images.wheelStand` |
+| IMG033 | [survival_spin_IMG033_mall-single.webp](../assets/images/mall/survival_spin_IMG033_mall-single.webp) | 商城活動商品宣傳圖：single；所有 CMS 版本共用 | 768×512 | 不透明 · webp | `mallProducts.single` |
+| IMG034 | [survival_spin_IMG034_mall-ten.webp](../assets/images/mall/survival_spin_IMG034_mall-ten.webp) | 商城活動商品宣傳圖：ten；所有 CMS 版本共用 | 768×512 | 不透明 · webp | `mallProducts.ten` |
+| IMG035 | [survival_spin_IMG035_mall-value.webp](../assets/images/mall/survival_spin_IMG035_mall-value.webp) | 商城活動商品宣傳圖：value；所有 CMS 版本共用 | 768×512 | 不透明 · webp | `mallProducts.value` |
+| IMG036 | [survival_spin_IMG036_mall-vip.webp](../assets/images/mall/survival_spin_IMG036_mall-vip.webp) | 商城活動商品宣傳圖：vip；所有 CMS 版本共用 | 768×512 | 不透明 · webp | `mallProducts.vip` |
 
 ### 背景音樂 — `assets/music/`
 
@@ -99,6 +103,7 @@
 | 圖片 | [source/images/survival_spin_SRC004_p0](../source/images/survival_spin_SRC004_p0) | 可編輯原稿／製作來源：p0 | 16 |
 | 圖片 | [source/images/survival_spin_SRC005_social-promo](../source/images/survival_spin_SRC005_social-promo) | 可編輯原稿／製作來源：social-promo | 3 |
 | 圖片 | [source/images/survival_spin_SRC006_ui](../source/images/survival_spin_SRC006_ui) | 可編輯原稿／製作來源：ui | 14 |
+| 圖片 | [source/images/survival_spin_SRC007_mall-products.png](../source/images/survival_spin_SRC007_mall-products.png) | 四方案商城宣傳圖母稿；2×2 等分，左上／右上／左下／右下為 single／ten／value／vip，影像生成，依現行活動美術製作 | 1 |
 
 ## 製作／替換驗收
 

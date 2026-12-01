@@ -34,3 +34,7 @@
 - `IMG030` — `survival_spin_IMG030_title-th.webp`：泰文活動主標；690×240。
 - `IMG031` — `survival_spin_IMG031_wheel-frame.webp`：轉盤外框；680×680。
 - `IMG032` — `survival_spin_IMG032_wheel-stand.webp`：轉盤立柱與底座；400×600。
+- `IMG033` — `survival_spin_IMG033_mall-single.webp`：商城活動商品宣傳圖：single；所有 CMS 版本共用；768×512。
+- `IMG034` — `survival_spin_IMG034_mall-ten.webp`：商城活動商品宣傳圖：ten；所有 CMS 版本共用；768×512。
+- `IMG035` — `survival_spin_IMG035_mall-value.webp`：商城活動商品宣傳圖：value；所有 CMS 版本共用；768×512。
+- `IMG036` — `survival_spin_IMG036_mall-vip.webp`：商城活動商品宣傳圖：vip；所有 CMS 版本共用；768×512。

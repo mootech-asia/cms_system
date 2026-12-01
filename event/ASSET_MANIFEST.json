@@ -3050,6 +3050,198 @@
       "slots": [
         "mallProducts.vip"
       ]
+    },
+    {
+      "event": "20261118_blind_box",
+      "id": "IMG027",
+      "category": "images",
+      "path": "assets/images/mall/blind_box_IMG027_mall-single.webp",
+      "purpose": "商城活動商品宣傳圖：single；所有 CMS 版本共用",
+      "bytes": 120988,
+      "sha256": "943d4def034e44fbf276b4f073e98e52cf9cce21e063979ff867136e65f75ea2",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.single"
+      ]
+    },
+    {
+      "event": "20261118_blind_box",
+      "id": "IMG028",
+      "category": "images",
+      "path": "assets/images/mall/blind_box_IMG028_mall-ten.webp",
+      "purpose": "商城活動商品宣傳圖：ten；所有 CMS 版本共用",
+      "bytes": 127654,
+      "sha256": "ceb15eb932b83e48939f97bbdf42823d325fb49de98ed350d5b1674d314026e4",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.ten"
+      ]
+    },
+    {
+      "event": "20261118_blind_box",
+      "id": "IMG029",
+      "category": "images",
+      "path": "assets/images/mall/blind_box_IMG029_mall-value.webp",
+      "purpose": "商城活動商品宣傳圖：value；所有 CMS 版本共用",
+      "bytes": 150484,
+      "sha256": "b53e0e77fee61f9c0944d1f36dbfb84aea4c4e9e402aca62cda59c4d8f33f14c",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.value"
+      ]
+    },
+    {
+      "event": "20261118_blind_box",
+      "id": "IMG030",
+      "category": "images",
+      "path": "assets/images/mall/blind_box_IMG030_mall-vip.webp",
+      "purpose": "商城活動商品宣傳圖：vip；所有 CMS 版本共用",
+      "bytes": 148518,
+      "sha256": "940171d05658e37268213826d05fd2b36dd5a0c3c659735e435e4652b35779b2",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.vip"
+      ]
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG035",
+      "category": "images",
+      "path": "assets/images/mall/lucky_wheel_IMG035_mall-single.webp",
+      "purpose": "商城活動商品宣傳圖：single；所有 CMS 版本共用",
+      "bytes": 108894,
+      "sha256": "8386e0b9b648924e34b7f97cb5939b05d448cae85abadbe7a61eb4a252a38bab",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.single"
+      ]
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG036",
+      "category": "images",
+      "path": "assets/images/mall/lucky_wheel_IMG036_mall-ten.webp",
+      "purpose": "商城活動商品宣傳圖：ten；所有 CMS 版本共用",
+      "bytes": 120404,
+      "sha256": "c21a4c05711f5c1d2cce76652d80ad95c4fb9f6c396e9c48bd5d5e4610b80c3d",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.ten"
+      ]
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG037",
+      "category": "images",
+      "path": "assets/images/mall/lucky_wheel_IMG037_mall-value.webp",
+      "purpose": "商城活動商品宣傳圖：value；所有 CMS 版本共用",
+      "bytes": 131298,
+      "sha256": "da668f8258d004172485ccc579dd1cd5217086949c5f4ca421924ae90d5d3c6f",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.value"
+      ]
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG038",
+      "category": "images",
+      "path": "assets/images/mall/lucky_wheel_IMG038_mall-vip.webp",
+      "purpose": "商城活動商品宣傳圖：vip；所有 CMS 版本共用",
+      "bytes": 116416,
+      "sha256": "54fb623eb2293261029b9accf6f2e23c1df99a89678f2d8399040bdf10266d23",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.vip"
+      ]
+    },
+    {
+      "event": "20261111_survival_spin",
+      "id": "IMG033",
+      "category": "images",
+      "path": "assets/images/mall/survival_spin_IMG033_mall-single.webp",
+      "purpose": "商城活動商品宣傳圖：single；所有 CMS 版本共用",
+      "bytes": 66048,
+      "sha256": "f6813a4f5bea073fbb6a2da8238dc0fd9a7841307a4e7c57a18edcbdb80af0c2",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.single"
+      ]
+    },
+    {
+      "event": "20261111_survival_spin",
+      "id": "IMG034",
+      "category": "images",
+      "path": "assets/images/mall/survival_spin_IMG034_mall-ten.webp",
+      "purpose": "商城活動商品宣傳圖：ten；所有 CMS 版本共用",
+      "bytes": 70596,
+      "sha256": "6dd238203f89fa3ec7adcc479cba20c36979dd8a86793093a54de51e08cd59b2",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.ten"
+      ]
+    },
+    {
+      "event": "20261111_survival_spin",
+      "id": "IMG035",
+      "category": "images",
+      "path": "assets/images/mall/survival_spin_IMG035_mall-value.webp",
+      "purpose": "商城活動商品宣傳圖：value；所有 CMS 版本共用",
+      "bytes": 70332,
+      "sha256": "47ee12d7c2d14ca64342febed0216cc270d7aa852e3b66bc95044fb9038b5ed9",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.value"
+      ]
+    },
+    {
+      "event": "20261111_survival_spin",
+      "id": "IMG036",
+      "category": "images",
+      "path": "assets/images/mall/survival_spin_IMG036_mall-vip.webp",
+      "purpose": "商城活動商品宣傳圖：vip；所有 CMS 版本共用",
+      "bytes": 61810,
+      "sha256": "2441a7b986e45278ace45ceaf606b2b797e9bc57bb8e8c947365d6d1533fc392",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.vip"
+      ]
     }
   ],
   "sources": [
@@ -3296,6 +3488,27 @@
       "category": "images",
       "path": "source/images/card_pack_SRC004_mall-products.png",
       "purpose": "商城四款商品宣傳圖母稿；2×2 等分，對應 single／ten／value／vip；影像生成，以現行卡包素材為視覺參考",
+      "files": 1
+    },
+    {
+      "event": "20261118_blind_box",
+      "category": "images",
+      "path": "source/images/blind_box_SRC008_mall-products.png",
+      "purpose": "四方案商城宣傳圖母稿；2×2 等分，左上／右上／左下／右下為 single／ten／value／vip，影像生成，依現行活動美術製作",
+      "files": 1
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "category": "images",
+      "path": "source/images/lucky_wheel_SRC008_mall-products.png",
+      "purpose": "四方案商城宣傳圖母稿；2×2 等分，左上／右上／左下／右下為 single／ten／value／vip，影像生成，依現行活動美術製作",
+      "files": 1
+    },
+    {
+      "event": "20261111_survival_spin",
+      "category": "images",
+      "path": "source/images/survival_spin_SRC007_mall-products.png",
+      "purpose": "四方案商城宣傳圖母稿；2×2 等分，左上／右上／左下／右下為 single／ten／value／vip，影像生成，依現行活動美術製作",
       "files": 1
     }
   ],

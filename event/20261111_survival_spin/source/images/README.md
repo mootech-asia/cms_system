@@ -8,3 +8,4 @@
 - `survival_spin_SRC004_p0`：可編輯原稿／製作來源：p0。
 - `survival_spin_SRC005_social-promo`：可編輯原稿／製作來源：social-promo。
 - `survival_spin_SRC006_ui`：可編輯原稿／製作來源：ui。
+- `survival_spin_SRC007_mall-products.png`：四方案商城宣傳圖母稿；2×2 等分，左上／右上／左下／右下為 single／ten／value／vip，影像生成，依現行活動美術製作。
