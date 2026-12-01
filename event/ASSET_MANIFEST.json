@@ -46,7 +46,7 @@
       "category": "images",
       "path": "assets/images/ui/lucky_wheel_IMG002_btn-primary.webp",
       "previousPath": "assets/img/btn-primary.webp",
-      "purpose": "主要操作及領獎按鈕底圖",
+      "purpose": "主要操作、領獎及商城導引按鈕底圖",
       "bytes": 11624,
       "sha256": "7a5c7ec43fae84b860e62084e0819d8227485d844453631db19be372e04f8b3f",
       "width": 400,
@@ -605,7 +605,8 @@
       "frames": 1,
       "transparency": "保留 alpha",
       "slots": [
-        "images.title.en"
+        "images.title.en",
+        "images.title.zh"
       ]
     },
     {
@@ -640,22 +641,6 @@
       "transparency": "保留 alpha",
       "slots": [
         "images.title.th"
-      ]
-    },
-    {
-      "event": "20261111_lucky_wheel",
-      "id": "IMG032",
-      "category": "images",
-      "path": "assets/images/title/lucky_wheel_IMG032_title-zh.svg",
-      "previousPath": "assets/img/title-zh.svg",
-      "purpose": "內部預覽主標",
-      "bytes": 1978,
-      "sha256": "897e6a0c48bb9c9fa14609137a01266ad1f5fa82be650a765fe3ff26cda59d87",
-      "width": 690,
-      "height": 240,
-      "transparency": "保留 SVG 原透明區",
-      "slots": [
-        "images.title.zh"
       ]
     },
     {
@@ -792,7 +777,7 @@
       "category": "images",
       "path": "assets/images/ui/survival_spin_IMG002_btn-primary.webp",
       "previousPath": "assets/img/btn-primary.webp",
-      "purpose": "主要操作及領獎按鈕底圖",
+      "purpose": "主要操作、領獎及商城導引按鈕底圖",
       "bytes": 14216,
       "sha256": "6d2d0c34284a95a4fa36a6f488c9e78436fbb4ba5c1052c4ca08f8245c72f22f",
       "width": 400,
@@ -1915,7 +1900,7 @@
       "category": "images",
       "path": "assets/images/ui/blind_box_IMG017_btn-primary.webp",
       "previousPath": "assets/img/ui/btn-primary.webp",
-      "purpose": "主要操作及領獎按鈕底圖",
+      "purpose": "主要操作、領獎及商城導引按鈕底圖",
       "bytes": 63808,
       "sha256": "c39d3f0face7d3e372d019ed697eb1e2bedbbf1cfa697ec084ff6003f1e8ebf3",
       "width": 900,
@@ -2689,7 +2674,7 @@
       "category": "images",
       "path": "assets/images/ui/card_pack_IMG015_btn-primary.webp",
       "previousPath": "assets/img/ui/btn-primary.webp",
-      "purpose": "主要操作及領獎按鈕底圖",
+      "purpose": "主要操作、領獎及商城導引按鈕底圖",
       "bytes": 59116,
       "sha256": "dcad9bbbc0daf89264233e293b47d0d36cbcd8460b0cf50261d92296b6488a76",
       "width": 900,

@@ -23,7 +23,7 @@
     <link rel="preload" as="image" href="assets/images/ui/blind_box_IMG021_loading-emblem.webp?v=20261118-loading1" fetchpriority="high" />
     <link rel="stylesheet" href="../shared/loading/loading.css?v=20261120-assets-v1" />
     <link rel="stylesheet" href="../shared/css/desktop-scrollbars.css?v=20261120-assets-v1" />
-    <link rel="stylesheet" href="../shared/buttons/buttons.css?v=20261120-assets-v1" />
+    <link rel="stylesheet" href="../shared/buttons/buttons.css?v=20261201-shop" />
       <link rel="stylesheet" href="../shared/records/pager.css?v=20261120-assets-v1" />
   </head>
   <body data-event-controls="desert">
@@ -42,7 +42,7 @@
       <div class="ev-topbar">
         <div class="ev-lang" id="langSwitch"></div>
         <div class="ev-sound-wrap">
-          <button type="button" class="ev-sound" id="btnShare" aria-expanded="false" aria-haspopup="dialog" aria-controls="shareSheet" data-i18n-aria="share.button"><img data-img="share" alt="" hidden /><svg class="ev-tool-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 10.5 16 6.5M9 13.5l7 4"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/></svg></button>
+          <button type="button" class="ev-sound" id="btnShare" aria-expanded="false" aria-haspopup="dialog" aria-controls="shareSheet" data-i18n-aria="share.button" hidden><img data-img="share" alt="" hidden /><svg class="ev-tool-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 10.5 16 6.5M9 13.5l7 4"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/></svg></button>
           <button type="button" class="ev-sound" id="btnSound" aria-pressed="true"><img id="soundIcon" alt="" hidden /><svg class="ev-tool-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4 6 8H3v8h3l5 4z"/><g class="ev-tool-waves"><path d="M15 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14"/></g><path class="ev-tool-muted" d="m16 9 6 6m0-6-6 6"/></svg></button>
           <span class="ev-asset ev-asset--sound" data-asset="share sound" aria-hidden="true"></span>
         </div>
@@ -105,6 +105,9 @@
 
     <section id="eventInfo" class="ev-info" data-i18n-aria="info.aria">
       <div class="ev-info-inner">
+        <div class="ev-shop">
+          <a id="btnShop" class="ev-action ev-shop-link" href="../../v2/site/mall.html" data-img="btnPrimary" data-i18n="navigation.shop">Shop Now</a>
+        </div>
         <article class="ev-card ev-card--rules">
           <span class="ev-asset ev-asset--card" data-asset="folioHeader" aria-hidden="true"></span>
           <header class="ev-section-heading"><div class="ev-section-art" data-img="folioHeader" aria-hidden="true"></div><span class="ev-section-index" aria-hidden="true">01</span><h2 class="ev-card-title" id="rulesTitle"></h2><span class="ev-section-rule" aria-hidden="true"></span></header>
@@ -163,11 +166,11 @@
       <span class="ev-asset ev-asset--rotate" data-asset="rotateHint" aria-hidden="true"></span>
     </div>
 
-    <script defer src="../shared/event-runtime.js?v=20261120-assets-v1"></script>
+    <script defer src="../shared/event-runtime.js?v=20261201-shop"></script>
     <script defer src="../shared/records/pager.js?v=20261120-assets-v1"></script>
     <script defer src="assets/js/config.js?v=20261120-assets-v1"></script>
     <script defer src="../shared/unbox-3d/js/skin.js?v=20261120-assets-v1"></script>
-    <script defer src="../shared/unbox-3d/js/i18n.js?v=20261120-assets-v1"></script>
+    <script defer src="../shared/unbox-3d/js/i18n.js?v=20261201-shop"></script>
     <script defer src="../shared/unbox-3d/js/store.js?v=20261120-assets-v1"></script>
     <script defer src="../shared/unbox-3d/js/sound.js?v=20261120-assets-v1"></script>
     <script defer src="../shared/unbox-3d/js/share.js?v=20261120-assets-v1"></script>

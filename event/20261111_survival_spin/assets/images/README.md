@@ -3,7 +3,7 @@
 完整編號、用途、尺寸與程式引用見 [素材製作清單](../../docs/ASSETS.md)。
 
 - `IMG001` — `survival_spin_IMG001_btn-go.webp`：轉盤中央 SPIN 按鈕；200×200。
-- `IMG002` — `survival_spin_IMG002_btn-primary.webp`：主要操作及領獎按鈕底圖；400×110。
+- `IMG002` — `survival_spin_IMG002_btn-primary.webp`：主要操作、領獎及商城導引按鈕底圖；400×110。
 - `IMG003` — `survival_spin_IMG003_card-frame.webp`：資訊卡外框；120×120。
 - `IMG004` — `survival_spin_IMG004_card-title.webp`：規則／紀錄標題底圖；400×72。
 - `IMG005` — `survival_spin_IMG005_chances-badge.webp`：剩餘次數銘牌；360×88。

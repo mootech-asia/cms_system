@@ -60,3 +60,14 @@ node scripts/check-event-structure.cjs
 Lucky Wheel 的 `survival.html` 和 `skins/survival/img/share-preview.jpg` 是既有公開分享連結，保留作轉址／社群圖相容用途，屬有用資源。
 
 四款活動共用 `shared/buttons/buttons.css`、`shared/loading/loading.css`、`shared/records/`、`shared/event-runtime.js` 與 `shared/css/desktop-scrollbars.css`。分享、音效及導覽按鈕共用一套可換色素材；回到頂部、紀錄分頁與生命週期暫停沿用既有程式。
+
+## 商城購買入口
+
+四款活動在操作舞台下方、規則上方顯示 `#btnShop`，沿用各活動 `btnPrimary` 主題底圖，支援 en／ko／th（zh 僅內部預覽）。由 `shared/event-runtime.js` 統一處理導向。
+
+- CMS 內嵌：導向目前版本的 `mall.html`，使用 `_parent` 更新 CMS 前台；若 CMS 在 studio 預覽 iframe 裡，保留 studio 外層。
+- 獨立頁：若有同源 CMS 來源，沿用其版本；其餘預設 `../../v2/site/mall.html`，不另開分頁。
+- 正式專屬商城：在該活動 `assets/js/config.js` 的 EVENT_CONFIG 物件加入 `shopUrl: 'https://商城網域/購買頁'` 即可覆寫；只接受 HTTP／HTTPS，相對網址以活動頁為基準，無效值回退既有商城。未指定 lang 時帶入目前公開語系，內部 zh 預覽帶 en。
+- 次數用完仍可前往商城。本次只有導向入口，不恢復先前已取消的「商城購買次數與 event 次數連動」。
+
+驗證：`CHECK_BASE=http://127.0.0.1:8900 node scripts/verify-event-shop.cjs`；涵蓋獨立頁三語與 360／390／1440、八種 CMS 前台內嵌的四款活動、零次數、鍵盤、專屬／無效網址及 studio 巢狀預覽。

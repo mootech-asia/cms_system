@@ -11,7 +11,7 @@
 | 編號 | 檔案 | 用途 | 尺寸／時間 | 透明／格式 | 引用槽位 |
 |---|---|---|---|---|---|
 | IMG001 | [survival_spin_IMG001_btn-go.webp](../assets/images/ui/survival_spin_IMG001_btn-go.webp) | 轉盤中央 SPIN 按鈕 | 200×200 | 保留 alpha · webp | `skins.survival.images.btnGo` |
-| IMG002 | [survival_spin_IMG002_btn-primary.webp](../assets/images/ui/survival_spin_IMG002_btn-primary.webp) | 主要操作及領獎按鈕底圖 | 400×110 | 保留 alpha · webp | `skins.survival.images.btnPrimary` |
+| IMG002 | [survival_spin_IMG002_btn-primary.webp](../assets/images/ui/survival_spin_IMG002_btn-primary.webp) | 主要操作、領獎及商城導引按鈕底圖 | 400×110 | 保留 alpha · webp | `skins.survival.images.btnPrimary` |
 | IMG003 | [survival_spin_IMG003_card-frame.webp](../assets/images/ui/survival_spin_IMG003_card-frame.webp) | 資訊卡外框 | 120×120 | 保留 alpha · webp | `skins.survival.images.cardFrame` |
 | IMG004 | [survival_spin_IMG004_card-title.webp](../assets/images/ui/survival_spin_IMG004_card-title.webp) | 規則／紀錄標題底圖 | 400×72 | 保留 alpha · webp | `skins.survival.images.cardTitle` |
 | IMG005 | [survival_spin_IMG005_chances-badge.webp](../assets/images/ui/survival_spin_IMG005_chances-badge.webp) | 剩餘次數銘牌 | 360×88 | 保留 alpha · webp | `skins.survival.images.chancesBadge` |

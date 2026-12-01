@@ -1,6 +1,6 @@
 # cms_system — Codex／Claude 交接
 
-更新日期：2026-11-20（Asia/Taipei）。適用本 repo 與同組專案協作；專案規則以 CLAUDE.md、AGENTS.md 與使用者最新指示為準。
+更新日期：2026-12-01（Asia/Taipei）。適用本 repo 與同組專案協作；專案規則以 CLAUDE.md、AGENTS.md 與使用者最新指示為準。
 
 ## 開始前必讀
 
@@ -120,4 +120,10 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
 - 2026-12-01／Claude：用第十七／十八層對既有頁面做唯讀稽核（未改程式，待使用者決定是否修改）：(1) v4／v5／v6 `deposit.html` 首存加碼 50% 單選框預設 `checked`，選擇處未揭露流水條件，但提款與紀錄頁有「打碼量未達標」限制；v3 兩選項皆未預設、v1.5／v2 未找到此區塊。(2) `event/20261118_card_pack/index.html` 未宣告 `EVENT_CONTENT`，`store.js` 會無聲退回 `config.js` mock，跑馬燈顯示 6 筆假得獎紀錄；接後台時需確保正式環境不顯示 mock 名單。(3) v6 `withdrawal.html` 送出後直接跳「提款成功」，無金額／手續費確認步驟，標題「成功」與內文「申請已送出」不一致。(4) v6 全站未找到限額／自我排除等安全博弈工具，屬業務決策，未自行新增。站台頁尾註明為介面示範、不涉真實投注。
 - 2026-12-01／Claude：四款活動（blind_box、card_pack、lucky_wheel、survival_spin）`assets/js/config.js` 的活動規則改為使用者指定的 3 條（en 原文；第 1 條依玩法改為 open boxes／open card packs／spin the wheel；ko／th／zh 由 Claude 翻譯）。驗證：本機 Playwright 390 寬 en／ko／th 讀取 `#rulesList` 內容正確、console 0 錯誤，目視 card_pack th、survival_spin en 截圖未跑版；zh（預覽語系）、桌機寬度、CMS 嵌入未驗證。
 - 2026-12-01／Claude：v3 商城紀錄。`v3/site/mall.html` 移除「紅利餘額」卡，「我的獎勵／查看紀錄與報表」改為「查看紀錄／查看抽獎紀錄」並連到新頁 `mall-record.html#draw`；新頁「商城紀錄」沿用提款紀錄版面（返回、日期篩選、rec-table），以既有 `cv-tabs` 做「購買紀錄（購買時間到秒／訂單號碼／金額）」「抽獎紀錄（抽獎時間到分／獎項）」兩分頁；v3/site 全部 30 頁側欄在「儲值紀錄」下加「商城紀錄」；studio 頁面清單同步。新 i18n key（mallRecordsLabel、mallViewDrawRecords、Mall/Purchase/Draw Record）四語，未改舊 key，避免影響共用 i18n 的 v3/site-mobile。資料為佔位假資料；日期「確認」鍵與其他紀錄頁一樣未接篩選。v3/site-mobile 未改。
+- 2026-12-01／Claude：四款活動 `index.html` 的分享按鈕 `#btnShare` 加 `hidden`（`2df9ebf`，合併 main 後 `3a87fdd` 推上 main，Deploy GitHub Pages success）。分享 sheet 與 share.js 保留，移除 `hidden` 即可恢復；音效按鈕位置不變（頂 8px、右 16px、36×36）。驗證：正式站 Playwright 四款活動 × 獨立頁／v3 嵌入頁 × 390／1440 寬，`#btnShare` 皆不可見，card_pack 截圖目視確認；其他版本（v1.5／v2／v4–v6）嵌入頁未逐一驗證。使用者曾提出「商城購買次數要跟 event 次數連動」，後已取消，未實作。
+
+- 2026-12-01／Codex：四款 event 新增商城購買導引 `#btnShop`（舞台後、規則前），支援三語、當前 CMS 版本導向及 `EVENT_CONFIG.shopUrl` 正式商城覆寫。共用邏輯在 event/shared/event-runtime.js；保留原舞台、Auto／Skip、音效與已隱藏分享按鈕的位置。詳見 event/README.md「商城購買入口」。
+  - 驗證腳本：`CHECK_BASE=http://127.0.0.1:8900 node scripts/verify-event-shop.cjs`；三語 × 360／390／1440 × 四款獨立頁、v1.5/site、v2/site、v2/site-mobile、v3/site、v3/site-mobile、v4/site、v5/site、v6/site 的四款實際嵌入頁、零次數／鍵盤／不安全網址回退／自訂商城／studio 預覽。
+  - 範圍：僅前往商城，不連動購買與活動次數，保留先前取消決定。必要清理：目前 HEAD 的 lucky_wheel config 已將內部 zh 主標指向英文圖，舊 IMG032 中文 SVG 未被引用且會阻擋資源檢查，移除舊檔與登錄；其他素材編號不重排。
+  - 未驗證：實體手機、正式付款與後端發放次數；導引不代表金流／次數串接完成。發布提交與 workflow 結論以本次 Git／Actions 紀錄為準。
 - 2026-12-01／Claude：v3/site-mobile 同步商城紀錄：mall.html 移除紅利餘額卡、改「查看紀錄／查看抽獎紀錄」連到 `mall-record.html#draw`；新 `site-mobile/mall-record.html`（同 site 版內容）；30 頁側欄在儲值紀錄下加「商城紀錄」。移除已無任何頁面引用的舊 i18n key（mallBonusBal、mallMyRewards、mallViewRecords）。驗證：Playwright site-mobile 360／390、site 1440，四語系點卡片→商城紀錄抽獎分頁、切購買分頁欄位、側欄位置、表格無橫向溢出、console 0 錯誤。

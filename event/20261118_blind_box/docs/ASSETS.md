@@ -26,7 +26,7 @@
 | IMG014 | [blind_box_IMG014_title-ko.webp](../assets/images/title/blind_box_IMG014_title-ko.webp) | 韓文活動主標 | 690×240 | 保留 alpha · webp | `images.title.ko` |
 | IMG015 | [blind_box_IMG015_title-main.webp](../assets/images/title/blind_box_IMG015_title-main.webp) | 主標基底／內部預覽 | 690×240 | 保留 alpha · webp | `images.title.zh` |
 | IMG016 | [blind_box_IMG016_title-th.webp](../assets/images/title/blind_box_IMG016_title-th.webp) | 泰文活動主標 | 690×240 | 保留 alpha · webp | `images.title.th` |
-| IMG017 | [blind_box_IMG017_btn-primary.webp](../assets/images/ui/blind_box_IMG017_btn-primary.webp) | 主要操作及領獎按鈕底圖 | 900×270 | 保留 alpha · webp | `images.btnPrimary` |
+| IMG017 | [blind_box_IMG017_btn-primary.webp](../assets/images/ui/blind_box_IMG017_btn-primary.webp) | 主要操作、領獎及商城導引按鈕底圖 | 900×270 | 保留 alpha · webp | `images.btnPrimary` |
 | IMG018 | [blind_box_IMG018_card-frame.svg](../assets/images/ui/blind_box_IMG018_card-frame.svg) | 資訊卡外框 | 120×120 | 保留 SVG 原透明區 · svg | `images.cardFrame` |
 | IMG019 | [blind_box_IMG019_card-title.svg](../assets/images/ui/blind_box_IMG019_card-title.svg) | 規則／紀錄標題底圖 | 400×72 | 保留 SVG 原透明區 · svg | `images.cardTitle` |
 | IMG020 | [blind_box_IMG020_chances-badge.webp](../assets/images/ui/blind_box_IMG020_chances-badge.webp) | 剩餘次數銘牌 | 630×210 | 保留 alpha · webp | `images.chancesBadge` |
