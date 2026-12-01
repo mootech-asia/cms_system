@@ -26,6 +26,12 @@ window.EVENT_CONFIG = {
   secretEvery: 100,
   secretFixed: true,
   tearSoundMs: 0,
+  mallProducts: {
+    single: 'assets/images/mall/card_pack_IMG025_mall-single.webp',
+    ten: 'assets/images/mall/card_pack_IMG026_mall-ten.webp',
+    value: 'assets/images/mall/card_pack_IMG027_mall-value.webp',
+    vip: 'assets/images/mall/card_pack_IMG028_mall-vip.webp'
+  },
   images: {
     secretPack: 'assets/3d/textures/card_pack_3D008_secret-pack.webp?v=20261118-vortex1',
     secretSide: 'assets/3d/textures/card_pack_3D009_secret-side.webp?v=20261118-vortex1',

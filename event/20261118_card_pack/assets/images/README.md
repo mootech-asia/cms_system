@@ -26,3 +26,7 @@
 - `IMG022` — `card_pack_IMG022_period-badge.webp`：活動期間底牌；900×150。
 - `IMG023` — `card_pack_IMG023_ticker-bar.webp`：中獎跑馬燈底圖；1000×180。
 - `IMG024` — `card_pack_IMG024_tool-medallion.webp`：工具列金屬底框；160×160。
+- `IMG025` — `card_pack_IMG025_mall-single.webp`：商城卡包商品宣傳圖：single；所有版本共用；768×512。
+- `IMG026` — `card_pack_IMG026_mall-ten.webp`：商城卡包商品宣傳圖：ten；所有版本共用；768×512。
+- `IMG027` — `card_pack_IMG027_mall-value.webp`：商城卡包商品宣傳圖：value；所有版本共用；768×512。
+- `IMG028` — `card_pack_IMG028_mall-vip.webp`：商城卡包商品宣傳圖：vip；所有版本共用；768×512。

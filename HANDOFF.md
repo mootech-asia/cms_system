@@ -142,3 +142,7 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
 
 - 2026-12-01／Codex：修正兔腳壓住商城按鈕的前後層級；`.ev-shop` 建立 z-index:2 的操作層，位於角色 z-index:1 前方。只改疊層，不移動／縮放角色或按鈕，不更動 Skip 灰態、音訊或商城導向。共用按鈕樣式版本碼同步四款入口。驗證兩款轉盤的實際截圖與商城點擊、資源檢查；實體裝置未驗證。
 - 2026-12-01／Claude：v3 商城（site／site-mobile 共用 i18n）移除活動名稱「盲盒」：副標、區塊標題「抽獎方案」、四個方案名稱「抽獎 x1（單抽）…VIP 限定抽獎 x50」、獎項清單標題「獎項清單」，四語同步，HTML 內建中文同步；i18n.js 版本參數升為 `?v=20261201-mall3`。獎項清單資料仍讀盲盒活動 config（只是不再顯示活動名稱）。v1.5／v2／v4～v6 的商城未改。驗證：Playwright site 1440、site-mobile 390 四語系頁面與彈窗無「盲盒／Blind Box／블라인드／กล่องสุ่ม」、console 0 錯誤。
+
+- 2026-12-02／Codex（台北時間）：商城商品卡的通用禮物圖示改為宇宙卡包宣傳圖，按單包／多包扇形／成套／VIP 收藏盒區分四方案。此次按「卡包四方案、所有版本同步」製作，未收到改為四款 event 各一張的選擇回覆。v1.5/site、v2/site、v2/site-mobile、v3/site、v3/site-mobile、v4/site、v5/site、v6/site 八個入口直接共用 event/20261118_card_pack/assets/images/mall 的 IMG025–028；3:2 全圖顯示，不拉伸／裁切，原徽章保留。此輪只換商品美術，不變更各版既有方案文字、價格、額外獎勵、購買導向或次數連動。
+  - 母稿 card_pack_SRC004_mall-products.png（1536×1024／2×2）保留於 source/images，正式單圖 768×512 WebP 約 92–114 KiB，四張合計約 420 KiB（母稿約 2.9 MiB）；頁面 lazy/decode async，活動 config 的 mallProducts 僅作素材槽位，不加入舞台圖片預載。可換主題規格及分割順序見 docs/GPT_ASSET_BRIEF.md；登錄與 catalog 同步。
+  - 驗證：八入口各 390／1440 寬，四張解碼成功、3:2 比例、無橫向溢出、無 pageerror，親檢桌面／手機整頁截圖；npm run build、tools/assets.py check、diff --check 通過。Chromium 模擬 390×844、CPU6x、1.6Mbps／150ms、冷快取：v3/site 進站至四張圖捲入並解碼 10.062 秒、TaskDuration 1.967 秒（包含整站載入，不是單獨圖檔耗時）。未驗證實體裝置、所有語系／skin、付款與後端；圖片不含動態文字。
