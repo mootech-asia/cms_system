@@ -116,3 +116,4 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
 - 前一輪有相關手機／桌機與語系操作驗證；本次未重新跑 UI／實機或後端驗收。接手改 runtime 時依上述指令與影響範圍重測，不把舊結果當成新驗收。
 - 2026-11-21／Claude：新增本週 Figma 修改單與交接包 `docs/handover/figma-changes-20261121-week.md`、`figma-handover-20261121-week.zip`（依 main `9d1bd00` 截圖：四款活動 390 寬 en、v3／v6 選單、v6 手機兩張新頁）。純文件，未改 runtime；v1.5／v2／v4／v5 選單入口未截圖。
 - 2026-12-01／Claude：ui-craft 技能新增第十五層（現代 CSS 動效與文字，來源 GoogleChrome/modern-web-guidance）與第十六層（活動頁 UI 美術，來源遊戲 UI 業界資料），新檔 `references/modern-css-motion.md`、`references/game-ui-art.md`。純技能文件，未改 runtime、未跑 UI 驗證。
+- 2026-12-01／Claude：四款活動（blind_box、card_pack、lucky_wheel、survival_spin）`assets/js/config.js` 的活動規則改為使用者指定的 3 條（en 原文；第 1 條依玩法改為 open boxes／open card packs／spin the wheel；ko／th／zh 由 Claude 翻譯）。驗證：本機 Playwright 390 寬 en／ko／th 讀取 `#rulesList` 內容正確、console 0 錯誤，目視 card_pack th、survival_spin en 截圖未跑版；zh（預覽語系）、桌機寬度、CMS 嵌入未驗證。
