@@ -743,14 +743,14 @@
     var src = document.querySelector('script[data-mall-prize-source]');
     var cfg = window.EVENT_CONFIG && window.EVENT_CONFIG.defaultContent;
     var l = loc();
-    var items = ((cfg && cfg.prizes) || []).filter(function (p) { return p && p.type !== 'empty'; }).map(function (p) {
+    var items = ((cfg && cfg.prizes) || []).filter(function (p) { return p && p.type !== 'empty' && !p.isLose; }).map(function (p) {
       var icon = p.icon && src ? new URL(p.icon, new URL('../../', src.src)).href : '';
-      var rk = RARITY[p.rarity] ? p.rarity : 'common';
+      var rk = RARITY[p.rarity] ? p.rarity : ''; // 轉盤類活動沒有稀有度，不顯示標籤
       var name = (p.name && (p.name[l] || p.name.en)) || '';
       return '<li class="grid grid-cols-[40px_1fr_auto] items-center gap-3 rounded-xl border border-border-soft bg-bg px-3 py-2.5 text-left">' +
         '<span class="grid h-10 w-10 place-items-center rounded-lg bg-surface">' + (icon ? '<img class="h-7 w-7 object-contain" src="' + esc(icon) + '" alt="" loading="lazy">' : '') + '</span>' +
         '<span class="min-w-0 text-[13.5px] font-bold text-text [overflow-wrap:anywhere]">' + esc(name) + '</span>' +
-        '<span class="whitespace-nowrap rounded-full border px-2.5 py-1 text-[11px] font-bold ' + RARITY[rk] + '" data-rarity="' + rk + '">' + esc(t('mall.rarity.' + rk, LABEL[rk])) + '</span></li>';
+        (rk ? '<span class="whitespace-nowrap rounded-full border px-2.5 py-1 text-[11px] font-bold ' + RARITY[rk] + '" data-rarity="' + rk + '">' + esc(t('mall.rarity.' + rk, LABEL[rk])) + '</span>' : '') + '</li>';
     }).join('');
     close();
     root = document.createElement('div');

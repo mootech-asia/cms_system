@@ -1993,17 +1993,17 @@
     btn.addEventListener('click', function () {
       var src = document.querySelector('script[data-mall-prize-source]');
       var cfg = window.EVENT_CONFIG && window.EVENT_CONFIG.defaultContent;
-      var prizes = ((cfg && cfg.prizes) || []).filter(function (p) { return p && p.type !== 'empty'; });
+      var prizes = ((cfg && cfg.prizes) || []).filter(function (p) { return p && p.type !== 'empty' && !p.isLose; });
       var rarityKey = { common: 'mallRarityCommon', rare: 'mallRarityRare', epic: 'mallRarityEpic', legendary: 'mallRarityLegendary' };
       var rarityLabel = { common: 'Common', rare: 'Rare', epic: 'Super Rare', legendary: 'Legendary' };
       var pickName = function (n) { return (n && (n[LOCALE] || n.en)) || ''; };
       var items = prizes.map(function (p) {
         var icon = p.icon && src ? new URL(p.icon, new URL('../../', src.src)).href : '';
-        var rk = rarityKey[p.rarity] ? p.rarity : 'common';
+        var rk = rarityKey[p.rarity] ? p.rarity : ''; // 轉盤類活動沒有稀有度，不顯示標籤
         return '<li class="mall-prize-item">' +
           '<span class="mall-prize-icon">' + (icon ? '<img src="' + escapeAttr(icon) + '" alt="" loading="lazy">' : '') + '</span>' +
           '<span class="mall-prize-name">' + escapeHtml(pickName(p.name)) + '</span>' +
-          '<span class="mall-rarity" data-rarity="' + rk + '">' + escapeHtml(tr('t.nav.' + rarityKey[rk], rarityLabel[rk])) + '</span></li>';
+          (rk ? '<span class="mall-rarity" data-rarity="' + rk + '">' + escapeHtml(tr('t.nav.' + rarityKey[rk], rarityLabel[rk])) + '</span>' : '') + '</li>';
       }).join('');
       var body = items ? '<ul class="mall-prize-list">' + items + '</ul>'
         : '<p class="mall-prize-empty">' + escapeHtml(tr('t.nav.mallPrizeEmpty', 'No prizes available')) + '</p>';

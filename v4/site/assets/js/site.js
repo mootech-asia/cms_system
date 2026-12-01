@@ -484,15 +484,15 @@
       var cfg = window.EVENT_CONFIG && window.EVENT_CONFIG.defaultContent;
       var loc = window.CMS_I18N && window.CMS_I18N.getLocale ? window.CMS_I18N.getLocale() : 'en';
       var label = { common: 'Common', rare: 'Rare', epic: 'Super Rare', legendary: 'Legendary' };
-      var prizes = ((cfg && cfg.prizes) || []).filter(function (p) { return p && p.type !== 'empty'; });
+      var prizes = ((cfg && cfg.prizes) || []).filter(function (p) { return p && p.type !== 'empty' && !p.isLose; });
       var items = prizes.map(function (p) {
         var icon = p.icon && src ? new URL(p.icon, new URL('../../', src.src)).href : '';
-        var rk = MALL_RARITY[p.rarity] ? p.rarity : 'common';
+        var rk = MALL_RARITY[p.rarity] ? p.rarity : ''; // 轉盤類活動沒有稀有度，不顯示標籤
         var name = (p.name && (p.name[loc] || p.name.en)) || '';
         return '<li class="grid grid-cols-[44px_1fr_auto] items-center gap-3 p-[10px_12px] rounded-md border border-line bg-bg-panel">' +
           '<span class="w-11 h-11 rounded-md bg-bg grid place-items-center">' + (icon ? '<img class="w-[30px] h-[30px] object-contain" src="' + escapeHtml(icon) + '" alt="" loading="lazy">' : '') + '</span>' +
           '<span class="text-[14px] font-bold text-text min-w-0 [overflow-wrap:anywhere]">' + escapeHtml(name) + '</span>' +
-          '<span class="text-[11px] font-bold py-1 px-2.5 rounded-full border whitespace-nowrap ' + MALL_RARITY[rk] + '" data-rarity="' + rk + '">' + escapeHtml(mallText('mall.rarity.' + rk, label[rk])) + '</span></li>';
+          (rk ? '<span class="text-[11px] font-bold py-1 px-2.5 rounded-full border whitespace-nowrap ' + MALL_RARITY[rk] + '" data-rarity="' + rk + '">' + escapeHtml(mallText('mall.rarity.' + rk, label[rk])) + '</span>' : '') + '</li>';
       }).join('');
       var body = items ? '<ul class="list-none m-0 p-0 flex flex-col gap-2.5" data-mall-prize-list>' + items + '</ul>'
         : '<p class="m-0 text-center text-text-mid">' + escapeHtml(mallText('mall.prizeEmpty', 'No prizes available')) + '</p>';
