@@ -7,9 +7,8 @@ const events = [
   ['20261118_card_pack', 'card-pack'], ['20261118_blind_box', 'blind-box']
 ];
 const sites = ['v1.5/site', 'v2/site', 'v2/site-mobile', 'v3/site', 'v3/site-mobile', 'v4/site', 'v5/site', 'v6/site'];
-const labels = { en: 'Shop', ko: '상점', th: 'ร้านค้า' };
+const labels = { en: 'Shop Now', ko: '상점에서 구매', th: 'ซื้อที่ร้านค้า' };
 const accessibleLabels = { en: 'Shop Now', ko: '상점에서 구매', th: 'ซื้อที่ร้านค้า' };
-const baseline = process.env.SHOP_BASELINE ? JSON.parse(fs.readFileSync(process.env.SHOP_BASELINE)) : [];
 const screenshots = process.env.CHECK_OUTPUT || '/tmp/event-shop';
 fs.mkdirSync(screenshots, { recursive: true });
 
@@ -38,25 +37,17 @@ fs.mkdirSync(screenshots, { recursive: true });
         p.on('pageerror', e => errors.push(e.message));
         await p.goto(`${base}/event/${event}/?lang=${locale}`);
         await p.locator('#loading').waitFor({ state: 'hidden' });
-        const before = baseline.find(x => x.event === event && x.width === width);
-        if (before && locale === 'en' && height === 900) {
-          for (const expected of before.coords) {
-            const actual = await p.locator('#' + expected.id).evaluate(e => { const r = e.getBoundingClientRect(); return { x:r.x, y:r.y, width:r.width, height:r.height }; });
-            for (const field of ['x', 'y', 'width', 'height']) assert(Math.abs(actual[field] - expected[field]) < 1, `${event} ${expected.id} ${field} moved`);
-          }
-        }
         const link = p.locator('#btnShop');
         assert.equal(await link.count(), 1);
         assert.equal(await link.innerText(), labels[locale]);
         assert.equal(await link.getAttribute('aria-label'), accessibleLabels[locale]);
-        const firstRect = await link.boundingBox();
-        assert(firstRect.y >= 0 && firstRect.y + firstRect.height <= height, `${event}: shop outside first screen`);
-        assert.equal(await p.evaluate(() => scrollY), 0);
-        assert(await link.evaluate(e => { const r=e.getBoundingClientRect(); return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('#btnShop') === e; }), 'Shop is covered');
-        for (const other of await p.locator('#langSwitch,#btnSound,#btnShare,#btnSpin,#btnAction').all()) {
-          const box=await other.boundingBox();
-          if (box) assert(!(box.x < firstRect.x+firstRect.width && box.x+box.width > firstRect.x && box.y < firstRect.y+firstRect.height && box.y+box.height > firstRect.y), 'Shop overlaps existing controls');
-        }
+        const shopBox = await link.boundingBox();
+        const primary = await p.locator(event.includes('wheel') || event.includes('spin') ? '#btnAutoSpin' : '#btnAction').boundingBox();
+        const ticker = await p.locator('#ticker').boundingBox();
+        assert(shopBox.y >= primary.y + primary.height - 1, 'Shop must follow the main action');
+        assert(shopBox.y + shopBox.height <= ticker.y + 1, 'Shop must precede the ticker');
+        const sound = await p.locator('#btnSound').evaluate(e => { const r=e.getBoundingClientRect(), top=e.closest('.ev-topbar').getBoundingClientRect(); return {right:r.right,edge:top.right}; });
+        assert(Math.abs(sound.edge-sound.right-16)<1, 'Sound must be rightmost');
         let url = new URL(await link.getAttribute('href'));
         assert(url.pathname.endsWith('/v2/site/mall.html')); assert.equal(url.searchParams.get('lang'), locale);
         assert.equal(await link.getAttribute('target'), '_self');
@@ -68,14 +59,16 @@ fs.mkdirSync(screenshots, { recursive: true });
           assert.equal(new URL(await link.getAttribute('href')).searchParams.get('lang'), 'th');
           await p.evaluate(() => EventI18n.setLocale('en'));
         }
+        await link.scrollIntoViewIfNeeded();
         const rect = await link.boundingBox(); assert(rect.height >= 44);
+        assert(await link.evaluate(e => { const r=e.getBoundingClientRect(); return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('#btnShop') === e; }), 'Shop is covered');
         if (width === 390) await p.screenshot({ path: `${screenshots}/${event}-${locale}.png` });
         await Promise.all([p.waitForURL(u => u.pathname.endsWith('/v2/site/mall.html'), { waitUntil: 'domcontentloaded' }), link.click()]);
         assert.deepEqual(errors, []);
-        report.push({ event, width, locale, standaloneNavigation: true, firstScreen: true, layoutUnchanged: !!before && locale === 'en' && height === 900 });
+        report.push({ event, width, locale, standaloneNavigation: true, actionRow: true, soundRightmost: true });
         await p.close();
       }
-      console.log('PASS standalone: three languages, 320/360/390/1440 first-screen visibility, no overlap and mall navigation', event);
+      console.log('PASS standalone: three languages, 320/360/390/1440 action-row order, sound right and mall navigation', event);
     }
     for (const site of sites) for (const [event, slug] of events) {
       const p = await page(390, undefined, 640);
@@ -83,9 +76,8 @@ fs.mkdirSync(screenshots, { recursive: true });
       const frame = p.frameLocator('#luckyWheelFrame');
       await frame.locator('#loading').waitFor({ state: 'hidden' });
       const link = frame.locator('#btnShop');
-      const box = await link.boundingBox();
-      assert(box.y >= 0 && box.y + box.height <= 640, 'Embedded shop outside first screen');
-      assert.equal(await p.evaluate(() => scrollY), 0);
+      const sound = await frame.locator('#btnSound').evaluate(e => { const r=e.getBoundingClientRect(), top=e.closest('.ev-topbar').getBoundingClientRect(); return {right:r.right,edge:top.right}; });
+      assert(Math.abs(sound.edge-sound.right-16)<1, 'Embedded sound must be rightmost');
       assert(new URL(await link.getAttribute('href')).pathname.endsWith(`/${site}/mall.html`));
       assert.equal(await link.getAttribute('target'), '_parent');
       await Promise.all([p.waitForURL(u => u.pathname.endsWith(`/${site}/mall.html`), { waitUntil: 'domcontentloaded' }), link.click()]);

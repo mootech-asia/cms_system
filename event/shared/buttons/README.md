@@ -6,6 +6,6 @@
 
 分享及音效使用 Survival Spin 原始交付 WebP，原稿位於 `event/20261111_survival_spin/source/ui/`。方向鍵底框以同素材延伸生成，原稿保留在 `../source/images/shared_SRC001_arrow-frame-original.png`，網頁用 128px WebP；箭頭由 CSS 疊加，可保持小尺寸清晰。
 
-輔助按鈕的可見美術尺寸統一為 36 × 36 CSS px（Lucky Wheel／Survival Spin 基準），由共用 `--ev-control-size` 控制；分享、音效、方向鍵皆適用。方向鍵美術在原點擊區中央；分享／音效容器固定 36×36px。頂列 padding 為 8px 16px 0，按鈕間距 8px，頂端對齊；語系列可見時靠右，嵌入繼承語系時靠左。
+輔助按鈕的可見美術尺寸統一為 36 × 36 CSS px（Lucky Wheel／Survival Spin 基準），由共用 `--ev-control-size` 控制；分享、音效、方向鍵皆適用。方向鍵美術在原點擊區中央；分享／音效容器固定 36×36px。頂列 padding 為 8px 16px 0，按鈕間距 8px，頂端對齊；音量按鈕一律靠最右，包含嵌入時語系列隱藏的情況。
 
-商城導引 `#btnShop` 另沿用各活動自己的 `btnPrimary`，不是輔助按鈕的共用 36px 底圖。商城按鈕位於頂端工具列，保留 44px 點擊高度；轉盤 400×110、卡包／寶箱 900×270 的背景圖依原始比例縮放，文字由 i18n 疊加，完整購買說明由 aria-label／title 提供。
+商城導引 `#btnShop` 另沿用各活動自己的 `btnPrimary`，不是輔助按鈕的共用 36px 底圖。商城按鈕位於主要操作按鈕之後、跑馬燈之前，保留至少 44px 點擊高度；轉盤 400×110、卡包／寶箱 900×270 的背景圖依原始比例縮放，文字由 i18n 疊加，完整購買說明由 aria-label／title 提供。
