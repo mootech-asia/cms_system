@@ -7,7 +7,8 @@ const events = [
   ['20261118_card_pack', 'card-pack'], ['20261118_blind_box', 'blind-box']
 ];
 const sites = ['v1.5/site', 'v2/site', 'v2/site-mobile', 'v3/site', 'v3/site-mobile', 'v4/site', 'v5/site', 'v6/site'];
-const labels = { en: 'Shop Now', ko: '상점에서 구매', th: 'ซื้อที่ร้านค้า' };
+const labels = { en: 'Shop', ko: '상점', th: 'ร้านค้า' };
+const accessibleLabels = { en: 'Shop Now', ko: '상점에서 구매', th: 'ซื้อที่ร้านค้า' };
 const baseline = process.env.SHOP_BASELINE ? JSON.parse(fs.readFileSync(process.env.SHOP_BASELINE)) : [];
 const screenshots = process.env.CHECK_OUTPUT || '/tmp/event-shop';
 fs.mkdirSync(screenshots, { recursive: true });
@@ -15,8 +16,8 @@ fs.mkdirSync(screenshots, { recursive: true });
 (async () => {
   const browser = await chromium.launch({ executablePath: '/usr/bin/chromium', args: ['--no-sandbox', '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
   const report = [];
-  async function page(width = 390, setup) {
-    const p = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion: 'reduce', ignoreHTTPSErrors: true });
+  async function page(width = 390, setup, height = 900) {
+    const p = await browser.newPage({ viewport: { width, height }, reducedMotion: 'reduce', ignoreHTTPSErrors: true });
     p.setDefaultTimeout(15000);
     if (setup) await p.addInitScript(setup.code, setup.arg);
     return p;
@@ -32,13 +33,13 @@ fs.mkdirSync(screenshots, { recursive: true });
   }
   try {
     for (const [event] of events) {
-      for (const width of [360, 390, 1440]) for (const locale of ['en', 'ko', 'th']) {
-        const p = await page(width), errors = [];
+      for (const [width, height] of [[320,568], [360,640], [390,844], [1440,900]]) for (const locale of ['en', 'ko', 'th']) {
+        const p = await page(width, undefined, height), errors = [];
         p.on('pageerror', e => errors.push(e.message));
         await p.goto(`${base}/event/${event}/?lang=${locale}`);
         await p.locator('#loading').waitFor({ state: 'hidden' });
         const before = baseline.find(x => x.event === event && x.width === width);
-        if (before && locale === 'en') {
+        if (before && locale === 'en' && height === 900) {
           for (const expected of before.coords) {
             const actual = await p.locator('#' + expected.id).evaluate(e => { const r = e.getBoundingClientRect(); return { x:r.x, y:r.y, width:r.width, height:r.height }; });
             for (const field of ['x', 'y', 'width', 'height']) assert(Math.abs(actual[field] - expected[field]) < 1, `${event} ${expected.id} ${field} moved`);
@@ -47,7 +48,15 @@ fs.mkdirSync(screenshots, { recursive: true });
         const link = p.locator('#btnShop');
         assert.equal(await link.count(), 1);
         assert.equal(await link.innerText(), labels[locale]);
-        assert.equal(await link.getAttribute('aria-label'), labels[locale]);
+        assert.equal(await link.getAttribute('aria-label'), accessibleLabels[locale]);
+        const firstRect = await link.boundingBox();
+        assert(firstRect.y >= 0 && firstRect.y + firstRect.height <= height, `${event}: shop outside first screen`);
+        assert.equal(await p.evaluate(() => scrollY), 0);
+        assert(await link.evaluate(e => { const r=e.getBoundingClientRect(); return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('#btnShop') === e; }), 'Shop is covered');
+        for (const other of await p.locator('#langSwitch,#btnSound,#btnShare,#btnSpin,#btnAction').all()) {
+          const box=await other.boundingBox();
+          if (box) assert(!(box.x < firstRect.x+firstRect.width && box.x+box.width > firstRect.x && box.y < firstRect.y+firstRect.height && box.y+box.height > firstRect.y), 'Shop overlaps existing controls');
+        }
         let url = new URL(await link.getAttribute('href'));
         assert(url.pathname.endsWith('/v2/site/mall.html')); assert.equal(url.searchParams.get('lang'), locale);
         assert.equal(await link.getAttribute('target'), '_self');
@@ -59,22 +68,24 @@ fs.mkdirSync(screenshots, { recursive: true });
           assert.equal(new URL(await link.getAttribute('href')).searchParams.get('lang'), 'th');
           await p.evaluate(() => EventI18n.setLocale('en'));
         }
-        await link.scrollIntoViewIfNeeded();
         const rect = await link.boundingBox(); assert(rect.height >= 44);
         if (width === 390) await p.screenshot({ path: `${screenshots}/${event}-${locale}.png` });
         await Promise.all([p.waitForURL(u => u.pathname.endsWith('/v2/site/mall.html'), { waitUntil: 'domcontentloaded' }), link.click()]);
         assert.deepEqual(errors, []);
-        report.push({ event, width, locale, standaloneNavigation: true, layoutUnchanged: !!before && locale === 'en' });
+        report.push({ event, width, locale, standaloneNavigation: true, firstScreen: true, layoutUnchanged: !!before && locale === 'en' && height === 900 });
         await p.close();
       }
-      console.log('PASS standalone: three languages, 360/390/1440, live locale update and mall navigation', event);
+      console.log('PASS standalone: three languages, 320/360/390/1440 first-screen visibility, no overlap and mall navigation', event);
     }
     for (const site of sites) for (const [event, slug] of events) {
-      const p = await page();
+      const p = await page(390, undefined, 640);
       await p.goto(`${base}/${site}/${slug}.html`);
       const frame = p.frameLocator('#luckyWheelFrame');
       await frame.locator('#loading').waitFor({ state: 'hidden' });
       const link = frame.locator('#btnShop');
+      const box = await link.boundingBox();
+      assert(box.y >= 0 && box.y + box.height <= 640, 'Embedded shop outside first screen');
+      assert.equal(await p.evaluate(() => scrollY), 0);
       assert(new URL(await link.getAttribute('href')).pathname.endsWith(`/${site}/mall.html`));
       assert.equal(await link.getAttribute('target'), '_parent');
       await Promise.all([p.waitForURL(u => u.pathname.endsWith(`/${site}/mall.html`), { waitUntil: 'domcontentloaded' }), link.click()]);
