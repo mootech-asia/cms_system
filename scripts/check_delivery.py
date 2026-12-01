@@ -6,7 +6,7 @@
   python3 scripts/check_delivery.py <勾選表路徑>          只檢查已打勾的列
   python3 scripts/check_delivery.py <勾選表路徑> --all    未打勾的列也檢查（看目前檔案離規格多遠）
 
-例：python3 scripts/check_delivery.py event/20261111_lucky_wheel/DELIVERY_CHECKLIST.md
+例：python3 scripts/check_delivery.py event/20261111_lucky_wheel/docs/DELIVERY_CHECKLIST.md
     python3 scripts/check_delivery.py brand/moo-rabbit/DELIVERY_CHECKLIST.md
 
 結果：OK＝符合；FAIL＝已打勾但不符（仍是佔位圖、尺寸／幀數錯、commit 裡沒有這個檔案…，exit code 1）；TODO＝未打勾；
@@ -19,6 +19,7 @@ import re
 import signal
 import subprocess
 import sys
+from urllib.parse import unquote, urlsplit
 
 signal.signal(signal.SIGPIPE, signal.SIG_DFL)
 
@@ -27,6 +28,8 @@ if not _args:
     sys.exit(__doc__)
 CHECKLIST = os.path.abspath(_args[0])
 ROOT = os.path.dirname(CHECKLIST)
+if os.path.basename(ROOT) == "docs" and os.path.isfile(os.path.join(ROOT, "..", "index.html")):
+    ROOT = os.path.dirname(ROOT)
 # event/20261111_lucky_wheel mock 階段的佔位圖指紋（sha256 前 16 碼）：交付檔若仍是這些檔案，代表沒有真的換圖。
 PLACEHOLDERS = {
     '3f16928fa15311b8',  # survival/btn-go.svg
@@ -103,6 +106,11 @@ PLACEHOLDERS = {
     'f4cf3c4861664d01',
     'f644e3678cf0184e',
     'fdf1fb27ec7749af',
+    '9f8ade3a0fc9b157',  # 20261118_*/icon/icon-tap.svg
+    '682a17e027981244',  # regen3/3d/chest-front.svg
+    '9eb4647ec2ec4a5d',  # regen3/3d/chest-lid-end.svg
+    '45fbb7a79581e7c9',  # regen3/3d/chest-lid.svg
+    'd8ab76d92fd8c4ea',  # regen3/3d/chest-side.svg
     # event/20261118_card_pack、20261118_blind_box mock 佔位圖（event/shared/unbox-3d/tools/make_placeholders.py 產生）
     '79f55ed94e49a6ae',  # 20261118_card_pack/btn-arrow.svg
     'c0172a5e423b7227',  # 20261118_card_pack/btn-primary.svg
@@ -191,7 +199,7 @@ def check_file(rel, spec):
     p = os.path.join(ROOT, found[0])
     if hashlib.sha256(open(p, 'rb').read()).hexdigest()[:16] in PLACEHOLDERS:
         return False, found[0] + ' 仍是 mock 佔位圖，尚未換成正式素材'
-    if p.endswith(('.mp3', '.mp4')):
+    if p.endswith(('.mp3', '.mp4', '.wav', '.ogg', '.m4a', '.flac')):
         return os.path.getsize(p) > 0, found[0] + '（長度／內容需人工確認）'
     got = image_size(p)
     if size and got != size:
@@ -223,7 +231,7 @@ def check_file(rel, spec):
             return True, '%s %d 幀，%dms，頭尾一致' % (found[0], frames, total_ms)
         # 所有動作同長度，程式才能在一輪結束（回到基準幀）時切換；長度要等於 config.mascot.loopMs
         if abs(total_ms - MASCOT_LOOP_MS) > 20:
-            return False, '%s 一輪 %dms，所有動作必須是 %dms（48 幀）' % (found[0], total_ms, MASCOT_LOOP_MS)
+            return False, '%s 一輪 %dms，所有動作必須是 %dms（依目前角色幀率規格）' % (found[0], total_ms, MASCOT_LOOP_MS)
         # 任何一幀的角色（含耳朵、手、跳起、影子、特效）都不能碰到畫布邊緣，否則會被裁切
         if union and min(union[0], union[1], w - union[2], h - union[3]) < EDGE_MARGIN:
             return False, '%s 角色或影子貼到畫布邊緣（全部幀的外框 %s，四邊至少要留 %dpx），會被裁切' % (found[0], union, EDGE_MARGIN)
@@ -287,7 +295,7 @@ def check_config(rel='assets/js/config.js'):
     cfg_path = os.path.normpath(os.path.join(ROOT, rel))
     base = os.path.dirname(os.path.dirname(os.path.dirname(cfg_path)))
     src = open(cfg_path, encoding='utf-8').read()
-    missing = [p for p in re.findall(r"'((?:assets|skins)/[^']+)'", src) if not os.path.isfile(os.path.join(base, p))]
+    missing = [p for p in re.findall(r"'((?:assets|skins)/[^']+)'", src) if not os.path.isfile(os.path.join(base, unquote(urlsplit(p).path)))]
     if missing:
         return False, 'config.js 指向不存在的檔案：' + ', '.join(missing)
     return True, 'config.js 所有路徑都存在'

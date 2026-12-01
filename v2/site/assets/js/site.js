@@ -3284,8 +3284,8 @@
     'referral.statusPending': { zh: '尚未完成', en: 'Not completed', ko: '미완료', th: 'ยังไม่สำเร็จ' },
     'nav.Event': { zh: '活動', en: 'Event', ko: '이벤트', th: 'กิจกรรม' },
     'nav.Check-in': { zh: '每日簽到', en: 'Daily Check-in', ko: '출석 체크', th: 'เช็คอินรายวัน' },
-    'nav.CardPack': { zh: '拆卡包', en: 'Card Pack', ko: '카드팩 오픈', th: 'เปิดซองการ์ด' },
-    'nav.BlindBox': { zh: '拆盲盒', en: 'Blind Box', ko: '랜덤박스', th: 'กล่องสุ่ม' },
+    'nav.CardPack': { zh: '宇宙神奇魔幻卡包', en: 'Magic Card Pack', ko: '신비한 우주 마법 카드팩', th: 'ซองการ์ดเวทมนตร์มหัศจรรย์จักรวาล' },
+    'nav.BlindBox': { zh: '沙漠精靈的贈禮', en: 'Genie’s Gift', ko: '사막 정령의 선물', th: 'ของขวัญจากภูตทะเลทราย' },
     'nav.SurvivalSpin': { zh: '生存轉盤', en: 'Survival Spin', ko: '서바이벌 스핀', th: 'สปินเอาตัวรอด' },
     'nav.LuckyWheel': { zh: '幸運轉盤', en: 'Lucky Wheel', ko: '행운의 룰렛', th: 'วงล้อนำโชค' },
     'nav.Referral': { zh: '推薦中心', en: 'Referral Center', ko: '추천 센터', th: 'ศูนย์แนะนำ' }
@@ -3526,6 +3526,10 @@
     handle.setAttribute('aria-label', 'Customer Service');
     handle.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="rotate-180 transition-transform group-[.is-collapsed]/qrd:rotate-0" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>';
     rail.parentElement.insertBefore(dock, rail);
+    if (document.getElementById('luckyWheelFrame')) {
+      dock.classList.add('is-collapsed');
+      handle.setAttribute('aria-expanded', 'false');
+    }
     dock.appendChild(handle);
     dock.appendChild(rail);
     rail.className += ' max-[768px]:static! max-[768px]:translate-y-0! max-[768px]:[transform:none]! max-[768px]:gap-2.5! max-[768px]:p-1.5! max-[768px]:rounded-[27px_0_0_27px]! max-[768px]:border-r-0! max-[768px]:group-[.is-collapsed]/qrd:hidden! max-[768px]:[&_.qr-btn]:w-10! max-[768px]:[&_.qr-btn]:h-10! max-[768px]:[&_.qr-btn_img]:w-7! max-[768px]:[&_.qr-btn_img]:h-7! max-[768px]:[&_.qr-btn_svg]:w-4.5! max-[768px]:[&_.qr-btn_svg]:h-4.5!';

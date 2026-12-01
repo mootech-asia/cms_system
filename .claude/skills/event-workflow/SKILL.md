@@ -5,15 +5,27 @@ description: "在 cms_system 的 event/ 底下新增或修改任何活動頁（�
 
 # 活動頁工作流（mock up → 製作美術圖 → 套用）
 
-範本：`event/20261111_lucky_wheel/`。新活動先讀它的 `DESIGN_TASKS.md`、`GPT_ASSET_BRIEF.md`、
-`DELIVERY_CHECKLIST.md`、`assets/js/*.js`，照同樣結構做，不要重新發明。
+範本：`event/20261111_lucky_wheel/`。新活動先讀它的 `docs/DESIGN_TASKS.md`、`docs/GPT_ASSET_BRIEF.md`、
+`docs/DELIVERY_CHECKLIST.md`、`assets/js/*.js`，照同樣結構做，不要重新發明。
+
+## 美術品質前置檢查
+
+開始任何介面製作或品質修正前，必須套用 `CLAUDE.md` 的「主題美術與設計品質鐵則」。套圖後先按真實手機尺寸做視覺驗收；不得用功能通過代替美術驗收，也不得以換色、細框或重複花邊貼圖充數。動態需求要檢查連續畫面的可辨識效果。
 
 ## 第 0 步：開資料夾
 
 - 命名 `event/YYYYMMDD_event_name[_N]`（英文小寫底線；同日同名才加 `_2` 起的編號），並在 `event/README.md` 活動列表加一列。
-- 結構：`index.html`、`DESIGN_TASKS.md`（美術需求）、`GPT_ASSET_BRIEF.md`（給 GPT 的步驟與提示詞）、
-  `DELIVERY_CHECKLIST.md`（交付勾選表）、`reference/`、`assets/{css,js,img}`。
+- 結構：`index.html`、`docs/DESIGN_TASKS.md`（美術需求）、`docs/GPT_ASSET_BRIEF.md`（給 GPT 的步驟與提示詞）、
+  `docs/DELIVERY_CHECKLIST.md`（交付勾選表）、`docs/ASSETS.md`（素材製作清單）、`source/`、`assets/{css,js,images,music,sounds,effects,3d}`。
 - 免建置純 HTML/CSS/JS；CSS 用 token（`:root` 變數），不寫死任意色碼。
+
+## 素材目錄與防遺漏規格
+
+- 依 `event/_template/README.md` 執行 `python3 scripts/event-assets.py init --from <現有活動資料夾> --name YYYYMMDD_event_name`，繼承相同玩法的完整素材槽位；不要手動只複製幾張圖。
+- 圖片／音樂／音效／視覺特效／3D 分開為 `assets/images`、`music`、`sounds`、`effects`、`3d`。正式檔名為 `活動名稱_IMG001_用途.webp` 等固定分類編號；source 用相同五類收納可編輯原稿、序列幀、母帶與授權。
+- `event/ASSET_MANIFEST.json` 是唯一登錄資料；素材用途、尺寸、透明、時間與程式引用皆登記，再用 `catalog` 產生清單、`check` 檢查遺漏與額外檔案。新素材接續編號，既有編號不重排。
+- 舊版本由 Git 回溯，不保留 alternatives、測試截圖、快取及過期一次性產圖工具。無模型時不建立空 GLB，明確記錄程式建立幾何的來源。
+- 同玩法換圖必須保持尺寸、透明區、錨點、UV、動畫時間；色票另由主題 CSS 管理。改幾何、骨架或玩法不能只換圖。
 
 ## 第 1 步：mock up（先能玩、先能看）
 
@@ -68,7 +80,7 @@ description: "在 cms_system 的 event/ 底下新增或修改任何活動頁（�
 ## 換皮（同一個活動程式做不同主題）
 
 - 活動建好後，新主題＝新皮：`skins/<名稱>/` 放 `skin.css`（只覆寫色票）、`img/`（只放跟預設不同的圖片槽）、
-  `DESIGN_TASKS.md`／`GPT_ASSET_BRIEF.md`／`DELIVERY_CHECKLIST.md`（交付路徑以皮資料夾為基準）。
+  `docs/DESIGN_TASKS.md`／`docs/GPT_ASSET_BRIEF.md`／`docs/DELIVERY_CHECKLIST.md`（交付路徑以皮資料夾為基準）。
 - `config.js` 的 `skins.<名稱>` 列出圖片槽覆蓋與 css；`assets/js/skin.js` 依 `config.skin` 或網址 `?skin=` 套用，
   色票載入後發 `ev:skin` 讓轉盤重畫扇區顏色；分享連結會帶上非預設的 skin。
 - 新皮先做 mock（佔位 SVG＋色票，指紋加進 `check_delivery.py`），再開需求、交 GPT。
@@ -85,18 +97,18 @@ description: "在 cms_system 的 event/ 底下新增或修改任何活動頁（�
      可先交靜態假圖讓頁面成形（假圖不打勾）。
    - 需求單開頭放「製作優先級」表與本案順序；勾選表每列最後一欄寫 P0～P3，`check_delivery.py` 會分級顯示進度。
 
-1. `DESIGN_TASKS.md`：美術方向、語系規則、共通規格、**每個圖片槽一列**（檔名、外框尺寸、構圖與可放字區域、
+1. `docs/DESIGN_TASKS.md`：美術方向、語系規則、共通規格、**每個圖片槽一列**（檔名、外框尺寸、構圖與可放字區域、
    透明區、九宮格切法）、主視覺文字專節（三語文案、字體方向、手機可讀性、泰文上下標留白、交可編輯原始檔）、
    吉祥物比對驗收表、音效（選配）、哪些是後台內容不要做成圖。
-2. `GPT_ASSET_BRIEF.md`：STYLE LOCK 共通段落＋每項英文提示詞；GPT 原生尺寸（1024²/1536×1024/1024×1536）
-   與目標尺寸不同時寫明縮放裁切；吉祥物動態用 sprite sheet 3×4 + 組 GIF 腳本（400×500、24fps、≥24 幀、無縫循環、
-   GIF 1-bit 透明用舞台暖色 matte）。
-   **共用基準幀**：所有吉祥物 GIF 第一幀＝最後一幀＝同一張 `base-frame.png`，且每段長度相同（48 幀、2 秒）→
+2. `docs/GPT_ASSET_BRIEF.md`：STYLE LOCK 共通段落＋每項英文提示詞；GPT 原生尺寸（1024²/1536×1024/1024×1536）
+   與目標尺寸不同時寫明縮放裁切；吉祥物動態直接繪製 24 個連續姿勢（例如 sprite sheet 6×4），再組裝透明動畫 WebP（400×500、12fps、24 幀、無縫循環、
+   固定鏡頭、比例、站位與錨點；檢查真透明背景，禁止大跨度姿勢光流補幀／淡化混合）。
+   **共用基準幀**：所有吉祥物 GIF 第一幀＝最後一幀＝同一張 `base-frame.png`，且每段長度相同（24 幀、2 秒）→
    無縫循環、可隨時換動作；程式（`showMascot`）在一輪結束時才切換，`check_delivery.py` 會驗證頭尾與基準幀。
 3. 吉祥物形象一律以品牌包為準：Moo Rabbit `brand/moo-rabbit/`（cms_system 事業部）、熊北官方
    `mootech-asia/mootech_website` 的 `brand/moo-bear/`。生成時附四視圖＋官方 MOOTECH logo
    （藍綠→黃綠漸層的「不可能 M」，不是橘色 M）。驗收時放大檢查**背心字樣拼字**（AI 常拼錯）。
-4. `DELIVERY_CHECKLIST.md`：每個交付物一列（提交☐/☑、尺寸、交付路徑、commit、審核）。GPT 只能打「提交」勾並填
+4. `docs/DELIVERY_CHECKLIST.md`：路徑以活動根目錄為基準；每個交付物一列（提交☐/☑、尺寸、交付路徑、commit、審核）。GPT 只能打「提交」勾並填
    commit；「審核」欄由我們填。進度與真偽一律用腳本：
    `python3 scripts/check_delivery.py <勾選表>`（`--all` 看全部）。腳本會擋：仍是佔位圖（sha256 指紋，
    新增佔位圖後要把指紋加進 `PLACEHOLDERS`）、尺寸錯、GIF 幀數/循環、commit 裡沒有該檔或之後又改過、
@@ -116,6 +128,9 @@ description: "在 cms_system 的 event/ 底下新增或修改任何活動頁（�
    結論；回報附正式站網址與 pre-report-check 輸出，未驗證項目照實寫。
 
 ## 效能（手機慢網路／低階機，每個活動都要檢查）
+
+- 遵守根目錄設計鐵則第 10 項。使用 `scripts/optimize_event_images.py` 比較靜態交付圖，預設只分析；`--write --report <path>` 才套用。不得反覆重壓已壓縮素材來追求數字；後續修圖應從保留原稿重新輸出。尺寸與 alpha 不變、PSNR 門檻只是工程篩選，仍須目視套圖驗收。
+- 量測正式頁面實際請求，不以含原稿／歷史檔的資料夾容量冒充首屏下載量。載入、互動和離屏暫停都要驗證；報告標示 CPU／網速／瀏覽器與實機未驗證範圍。
 
 - **吉祥物動態圖**：交付 GIF（每段約 1.2MB）→ 用 `tools/gif_to_webp.py` 轉動態 WebP（約 1/3）給網頁載入；
   頁面 load 後背景預載所有狀態（先 spinning／result 再 idle），切換時目標還沒下載完就保留目前動作——

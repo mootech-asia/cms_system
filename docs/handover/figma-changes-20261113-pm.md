@@ -26,7 +26,7 @@
 | 活動 | 獨立網址 | 社群分享圖（og:image，1200×630） |
 |---|---|---|
 | Lucky Wheel（百老匯） | https://mootech-asia.github.io/cms_system/event/20261111_lucky_wheel/ | `event/20261111_lucky_wheel/assets/img/share-preview.jpg` |
-| Survival Spin（生存） | https://mootech-asia.github.io/cms_system/event/20261111_survival_spin/ | `event/20261111_survival_spin/img/share-preview.jpg`（美術新交付：生存主標＋桃紅轉盤＋面具人物比讚＋墨綠階梯大廳） |
+| Survival Spin（生存） | https://mootech-asia.github.io/cms_system/event/20261111_survival_spin/ | `event/20261111_survival_spin/assets/img/share-preview.jpg`（美術新交付：生存主標＋桃紅轉盤＋面具人物比讚＋墨綠階梯大廳） |
 
 - 生存輪盤不再是「Lucky Wheel 加 `?skin=survival`」，而是自己的目錄與入口頁，社群平台抓得到自己的分享圖。
 - 語系：`?lang=en|ko|th`。**嵌在 CMS 裡時跟隨網站語系**（網站切韓文，轉盤同步韓文），此時轉盤右上角自己的語言切換鈕隱藏；獨立開啟時才顯示語言鈕。
@@ -49,7 +49,7 @@
 | 活動 | 目前版本 | 檔案 |
 |---|---|---|
 | Lucky Wheel | 兔比（Moo Rabbit）四段核准動態：待機、期待、慶祝、鼓勵 | `event/20261111_lucky_wheel/assets/img/mascot/`（idle-1、spinning、result、lose；400×500） |
-| Survival Spin | **第一版**桃紅面具人物六段（待機 ×3、期待、慶祝、失望） | `event/20261111_survival_spin/img/mascot/`；Figma 靜態圖用 `base-frame.png` |
+| Survival Spin | **第一版**桃紅面具人物六段（待機 ×3、期待、慶祝、失望） | `event/20261111_survival_spin/assets/img/mascot/`；Figma 靜態圖用 `base-frame.png` |
 
 - 之後的 V2、V3 面具人物動態已退回，不要用；設定圖 V2（`source/guard-character-v2/`）仍只是參考。
 - 位置同 11/12 交接：手機 390 寬 x=213 y=334、290×362，站在轉盤右前方；生存版再往右一點（`9d87e42`，約 +10px）。

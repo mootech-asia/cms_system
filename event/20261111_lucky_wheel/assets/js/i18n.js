@@ -18,6 +18,16 @@ window.EventI18n = (function () {
   var URL_LOCALE = null;
 
   var STRINGS = {
+    'navigation.top': { en: 'Back to top', ko: '맨 위로', th: 'กลับด้านบน', zh: '回到頂部' },
+
+    'records.previous': { en: 'Previous', ko: '이전', th: 'ก่อนหน้า', zh: '上一頁' },
+    'records.next': { en: 'Next', ko: '다음', th: 'ถัดไป', zh: '下一頁' },
+
+    'auto.start': { en: 'Auto ×{n}', ko: '자동 ×{n}', th: 'อัตโนมัติ ×{n}', zh: '自動轉 {n} 次' },
+    'auto.skip': { en: 'Skip', ko: '건너뛰기', th: 'ข้าม', zh: '略過動畫' },
+    'auto.progress': { en: 'Auto {n} / {total}', ko: '자동 {n} / {total}', th: 'อัตโนมัติ {n} / {total}', zh: '自動轉 {n} / {total}' },
+    'auto.results': { en: '{n} spin results', ko: '{n}회 결과', th: 'ผลหมุน {n} ครั้ง', zh: '{n} 次抽獎結果' },
+    'loading.scene': {"en": "The stage is coming to life", "ko": "무대가 준비되고 있어요", "th": "เวทีกำลังเปิดม่าน", "zh": "舞台即將揭幕"},
     'lang.aria': { en: 'Language', ko: '언어', th: 'ภาษา', zh: '語言' },
     'sound.off': { en: 'Turn sound off', ko: '사운드 끄기', th: 'ปิดเสียง', zh: '關閉音效' },
     'sound.on': { en: 'Turn sound on', ko: '사운드 켜기', th: 'เปิดเสียง', zh: '開啟音效' },
@@ -53,7 +63,7 @@ window.EventI18n = (function () {
     'ticker.label': { en: 'Winners', ko: '당첨자', th: 'ผู้โชคดี', zh: '中獎名單' },
     'ticker.item': { en: '{name} won {prize}', ko: '{name}님 {prize} 당첨', th: '{name} ได้รับ {prize}', zh: '{name} 抽中 {prize}' },
     'modal.win': { en: 'Congratulations!', ko: '축하합니다!', th: 'ยินดีด้วย!', zh: '恭喜中獎' },
-    'modal.lose': { en: 'Better luck next time', ko: '다음 기회에', th: 'โชคดีครั้งหน้า', zh: '再接再厲' },
+    'modal.lose': { en: 'One more spin!', ko: '스핀 1회 추가!', th: 'ได้รับสิทธิ์หมุนเพิ่ม 1 ครั้ง!', zh: '多一次轉盤機會！' },
     'modal.claim': { en: 'Claim Prize', ko: '상품 받기', th: 'รับรางวัล', zh: '收下獎勵' },
     'modal.ok': { en: 'Got it', ko: '확인', th: 'ตกลง', zh: '知道了' },
     'toast.noPrizes': { en: 'No prizes have been set up yet', ko: '아직 상품이 설정되지 않았습니다', th: 'ยังไม่ได้ตั้งค่ารางวัล', zh: '活動尚未設定獎項' },
