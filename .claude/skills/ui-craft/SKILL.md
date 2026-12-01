@@ -1,18 +1,19 @@
 ---
 name: ui-craft
-description: "在本 repo 新增或修改任何頁面的視覺呈現時使用——排版、間距、顏色、陰影、視覺層級、版面構成/變化性(不對稱分欄/留白集中/鏡子測試)、動效/轉場時長、hover微互動/scroll動效、換膚 skin 色板、無障礙(ARIA/鍵盤操作)、表單設計、多語言排版(韓文/泰文字長撐版面)、投注/交易記錄這類資料表格、新寫錯誤訊息/空狀態/通知文案、loading/骨架載入畫面、響應式斷點與流體字級(clamp/container query/觸控熱區)、感知效能與圖片字型載入(LCP/CLS/首屏圖別lazy)、儲值提款註冊這類金融頁的信任感與安全信號、深色主題深度與博弈視覺語言、v1.5~v3 轉 Tailwind 時挑值怎麼挑，或是被要求「這個畫面看起來很業餘/雜亂/沒重點/廉價/普通/卡頓/每個區塊都長一樣」時的診斷與修正。Triggers include: 'UI 看起來不對', '幫這個頁面/元件做設計', '視覺層級', '視覺排列/版面構成', '變化性不夠/每頁都一樣', '間距/圓角/陰影怎麼抓', '這個組件看起來很普通/AI 感很重', '動效/轉場怎麼做', '互動能力/手勢/hover效果', '無障礙/ARIA/鍵盤操作', '表單怎麼設計/驗證', '多語言版面會不會爆/文字被裁切', '記錄表格/table 怎麼設計', '錯誤訊息/空狀態文案怎麼寫', 'loading/skeleton 載入畫面怎麼做', 'improve this UI', 'visual hierarchy', 'layout composition', 'design tokens', 'diagnose UI', 'motion/transition', 'micro-interaction', 'accessibility', 'form validation', 'i18n layout', 'data table', 'ux writing', 'error message copy', 'skeleton loading', 'loading state', 'responsive', 'fluid typography', 'clamp', 'breakpoint', 'container query', 'touch target', 'performance', 'LCP', 'CLS', 'image loading', 'lazy load', 'font loading', 'fintech trust', 'payment form', 'deposit/withdrawal UX', 'security signal', 'dark theme', 'dark mode depth', 'casino/game UI', '設計要有突破/新意', '設計能力迭代'。整合十五份公開來源（第1~11項為公開 Claude skill，部分檔案照搬；第12~15項為 Utopia／Google web.dev／Material 等公開官方文件或方法論，只取通用原則改寫、不照搬檔案、不宣稱授權），並針對本 repo「每個版本已有完整 token 系統、不得發明新任意值」與「內容逐字保留」的鐵則做了覆寫。第14項金融信任感與第15項博弈視覺語言查無權威來源，已於參考檔標明為自身綜合。"
+description: "在本 repo 新增或修改任何頁面的視覺呈現時使用——排版、間距、顏色、陰影、視覺層級、版面構成/變化性(不對稱分欄/留白集中/鏡子測試)、動效/轉場時長、hover微互動/scroll動效、換膚 skin 色板、無障礙(ARIA/鍵盤操作)、表單設計、多語言排版(韓文/泰文字長撐版面)、投注/交易記錄這類資料表格、新寫錯誤訊息/空狀態/通知文案、loading/骨架載入畫面、響應式斷點與流體字級(clamp/container query/觸控熱區)、感知效能與圖片字型載入(LCP/CLS/首屏圖別lazy)、儲值提款註冊這類金融頁的信任感與安全信號、深色主題深度與博弈視覺語言、3D 設計(CSS 3D 翻面傾斜/Three.js 場景/重用 unbox-3d 引擎/WebGL fallback)、質感提升(grain 顆粒/分層陰影光感/金屬光澤/避免廉價平面感)、v1.5~v3 轉 Tailwind 時挑值怎麼挑，或是被要求「這個畫面看起來很業餘/雜亂/沒重點/廉價/普通/卡頓/每個區塊都長一樣」時的診斷與修正。Triggers include: 'UI 看起來不對', '幫這個頁面/元件做設計', '視覺層級', '視覺排列/版面構成', '變化性不夠/每頁都一樣', '間距/圓角/陰影怎麼抓', '這個組件看起來很普通/AI 感很重', '動效/轉場怎麼做', '互動能力/手勢/hover效果', '無障礙/ARIA/鍵盤操作', '表單怎麼設計/驗證', '多語言版面會不會爆/文字被裁切', '記錄表格/table 怎麼設計', '錯誤訊息/空狀態文案怎麼寫', 'loading/skeleton 載入畫面怎麼做', 'improve this UI', 'visual hierarchy', 'layout composition', 'design tokens', 'diagnose UI', 'motion/transition', 'micro-interaction', 'accessibility', 'form validation', 'i18n layout', 'data table', 'ux writing', 'error message copy', 'skeleton loading', 'loading state', 'responsive', 'fluid typography', 'clamp', 'breakpoint', 'container query', 'touch target', 'performance', 'LCP', 'CLS', 'image loading', 'lazy load', 'font loading', 'fintech trust', 'payment form', 'deposit/withdrawal UX', 'security signal', 'dark theme', 'dark mode depth', 'casino/game UI', '3D', '3D 設計', '3d card/卡片翻面', 'CSS 3D transform', 'three.js/webgl', 'unbox/拆卡包/盲盒 3D', '質感', '質感提升', 'premium/texture', 'grain/noise 顆粒', '金屬光澤/metallic', '看起來很廉價/很平', '設計要有突破/新意', '設計能力迭代'。整合十七份公開來源（第1~11項為公開 Claude skill，部分檔案照搬；第12~17項為 Utopia／Google web.dev／Material／MDN／Smashing 等公開官方文件或口碑實務文，只取通用原則改寫、不照搬檔案、不宣稱授權），並針對本 repo「每個版本已有完整 token 系統、不得發明新任意值」與「內容逐字保留」的鐵則做了覆寫。第14項金融信任感與第15項博弈視覺語言查無權威來源、已標為自身綜合；第16項 3D 以本 repo 既有 unbox-3d 引擎為「既有優先」對象。"
 ---
 
 # UI 製作與視覺突破技能
 
 ## 來源與改編說明
 
-這份技能整合十五個外部來源，都是上網搜尋找到、口碑良好的公開分享。
-**第 1~11 項是公開的 Claude skill（多為 MIT/Apache，部分檔案照搬）；第 12~15 項
-是公開的官方文件／方法論（Utopia、Google web.dev、Google Material），不是 skill
-檔案，只取跟框架無關的通用原則改寫，沒有照搬檔案，也不宣稱授權（引用公開文件之
-原則）。第 14 項「金融信任感」與第 15 項的「博弈視覺語言」半段查不到權威來源，
-已在對應參考檔標明是我自己的綜合、非引用定論。**
+這份技能整合十七個外部來源，都是上網搜尋找到、口碑良好的公開分享。
+**第 1~11 項是公開的 Claude skill（多為 MIT/Apache，部分檔案照搬）；第 12~17 項
+是公開的官方文件／方法論／口碑實務文（Utopia、Google web.dev、Google Material、
+MDN、Smashing Magazine 等），不是 skill 檔案，只取跟框架無關的通用原則改寫，沒有
+照搬檔案，也不宣稱授權（引用公開文件之原則）。第 14 項「金融信任感」與第 15 項的
+「博弈視覺語言」半段查不到權威來源，已在對應參考檔標明是我自己的綜合、非引用定論；
+第 16 項 3D 以本 repo 既有的 `event/shared/unbox-3d` 引擎為「既有優先」要重用的對象。**
 
 1. **[s0xDk/refactoring-ui-skill](https://github.com/s0xDk/refactoring-ui-skill)**（MIT
    license）——把 Adam Wathan／Steve Schoger《Refactoring UI》濃縮成可執行規則的 Claude
@@ -129,6 +130,21 @@ description: "在本 repo 新增或修改任何頁面的視覺呈現時使用—
     token；(B) 博弈視覺語言搜不到任何權威公開來源，整段標明是**我自己的綜合**
     （一般視覺原則＋既有 skin 做法），當可被推翻的建議，不是引用定論。金屬/光感一律
     用既有金色色階疊階做，不新增寫死色碼；賠率/金額/條款逐字保留。
+16. **3D 設計（[web.dev 動畫效能](https://web.dev/articles/animations-and-performance)
+    ＋[MDN CSS/JS 動畫效能](https://developer.mozilla.org/en-US/docs/Web/Performance/CSS_JavaScript_animation_performance)
+    ＋本 repo 既有引擎）**——不是 skill 檔，`references/three-d.md` 的技術判斷取公開
+    文件「CSS 3D vs WebGL 怎麼選、只動 transform/opacity」等跟框架無關的原則；更重要
+    的一半是把本 repo **已上線的** Three.js 拆包引擎 `event/shared/unbox-3d/` 抽成
+    「3D 既有優先」要先重用的對象與鐵則（3D 顏色走 `--ev-3d-*` token、WebGL 偵測失敗
+    退 2D、程式畫接地陰影、資源可釋放、reduced-motion 關自轉、3D 要有鍵盤替代）。
+    沒有照搬任何第三方 3D 模板。
+17. **質感/texture（Smashing Magazine textures 系列＋SitePoint＋Web Designer Depot
+    的口碑實務原則）**——不是 skill 檔，`references/texture-depth.md` 取「grain 要很淡
+    且在最上層、可讀性第一、noise 平衡 chaos 與 order」等共通原則；搜到的 Framer/stock
+    市集「premium 元件」是廣告，其高級感宣稱不收。grain/漸層/光感/金屬質感的做法全部
+    接回本 repo 既有 `--color-*`／金色色階 token（延伸明度，不寫死新 hex），且特別重申
+    第二層紅線：質感不是靠套「紫/靛漸層＋玻璃＋發光」那組 AI fallback，是用該版本既有
+    品牌色做出別人沒做過的層次。
 
 ## 第一層：基本功（不能先跳過）——覆寫原技能的「自建 scale」前提
 
@@ -431,6 +447,48 @@ footnote/版權這類，正文絕不用最淺那階）。
   題材上站得住腳但單頁限一到兩個、要能被 `prefers-reduced-motion` 關掉；「貴/興奮」
   靠對比與克制高光，不是堆到滿版（瞇眼測試還能看出重點才過）。賠率/金額/條款逐字保留。
 
+## 第十三層：3D 設計——既有優先，先重用 unbox-3d
+
+使用者要求「做更多 3D 設計」。這層講 3D 怎麼做、且先重用本 repo 既有引擎，見
+`references/three-d.md`：
+
+- **先分清兩種 3D**：卡片翻面/傾斜/視差/轉場＝**CSS 3D transform**（元素仍是可點、
+  可被輔助科技讀的 DOM）；真實打光/材質/自由視角/大量物件＝**WebGL/Three.js**。
+  不確定先試 CSS 3D（GPU 跑、退化乾淨、免建置）。
+- **WebGL 既有優先**：要做「拆/開/轉/揭曉」這類 3D 互動，**先重用 `event/shared/
+  unbox-3d/`**（已上線的拆卡包/盲盒共用引擎，新活動原則上只改 config/theme/img，
+  免建置），不要又從零接一套 Three.js。
+- **本 repo 3D 鐵則**（從 unbox-3d 抽出）：3D 顏色一律走 `--ev-3d-*` token（第一層
+  token 鐵則延伸到 3D，禁材質寫死 hex）；WebGL 偵測失敗要乾淨退 2D，不留空白/報錯；
+  接地陰影程式畫、取 `--ev-3d-shadow`；geometry/material/texture 收 disposables
+  離場 dispose；Three.js 子集由 `tools/event-3d` 產生，不塞整包原版。
+- **CSS 3D**：`perspective`＋`preserve-3d`＋`rotateX/Y`/`translateZ`；只動
+  `transform`/`opacity`（第三/十層同條）；`will-change` 用完拿掉；tilt 要是有意義的
+  回饋不是無故亂抖（接第三層）。
+- **效能與無障礙（3D 最常漏）**：`prefers-reduced-motion` 必須關自轉/自動開場（unbox
+  已處理）；低階機先量幀率；離屏暫停 render loop；3D 互動要有鍵盤替代（接第四層）；
+  載入期間先骨架/2D 佔位（第八/十層）。
+
+## 第十四層：質感與表面層次（texture / premium polish）
+
+使用者要求「提升設計質感」。這層講怎麼把「平、廉價」做成「有材質、有光」，見
+`references/texture-depth.md`。核心：**質感＝可控的細節，不是更多裝飾**；廉價感多半
+是面太平、層次太假（純色大色塊、單一硬陰影、機械漸層）。
+
+- **Grain/noise**：一層全幅 `::after` 鋪 noise 放最上層（`pointer-events:none`＋低
+  opacity＋`mix-blend-mode`），**很淡才對**（看得出有噪點就太重）；優先 SVG
+  `feTurbulence` 不塞大張 PNG；**不疊在正文/表格/數字上**（可讀性第一）。
+- **漸層**：避免死板兩點機械漸層，用多點柔和/同色相明度漸層＋極淡 grain 打散色帶；
+  色標全走既有 token，**不寫死新 hex**；不要套第二層點名的「紫/靛＋玻璃＋發光」AI
+  fallback。
+- **光感深度**：分層陰影（cast+contact，接第三層）＋邊緣高光/內陰影模擬上方來光；
+  一頁只用一種深度策略別混用；深色主題的光感走第十二層。
+- **金屬/光澤（博弈紅金，接第十二層）**：多階金色漸層（暗金→亮金→一條窄高光）＋
+  分層陰影＋極淡 grain，全用既有金色色階 token 疊，**不新增寫死金色碼**；高光是窄亮線
+  不是整塊發光；動態光澤 <300ms、只動 transform/opacity、reduced-motion 能關。
+- **界線**：質感只加在視覺表面，**不改任何內容**（賠率/金額/文案/條款逐字保留）；
+  不引進外部 premium kit 的色票/字型，缺 token 支撐的效果先回報討論加 token。
+
 ## 驗收時的自我檢查
 
 - 記憶點是否真的體現在畫面上，還是只停留在描述？互換/瞇眼/記憶點/token 四個測試
@@ -467,5 +525,13 @@ footnote/版權這類，正文絕不用最淺那階）。
 - 深色/博弈：分層靠亮度階差不是陰影？強調色去飽和不震動？金屬/光感用既有金色 token
   疊階、沒新增寫死金色碼？重點（獎項/金額/CTA）有靠對比頂出來？特效限量、能被
   reduced-motion 關掉？賠率/金額/條款有沒有被動到？
+- 3D：新 3D 是先重用 `event/shared/unbox-3d` 還是又從零接 Three.js（後者要有理由）？
+  3D 顏色全走 `--ev-3d-*` token、沒在材質寫死 hex？有 WebGL 偵測＋2D fallback（沒
+  WebGL 看到 2D 不是空白/報錯）？`prefers-reduced-motion` 下自轉/自動動畫有停？CSS 3D
+  只動 transform/opacity、`will-change` 用完拿掉？3D 互動有鍵盤替代、離屏有暫停 render？
+- 質感：grain 是「幾乎看不到但感覺得到」、沒疊在正文/數字上、沒塞大張 PNG？漸層色標
+  是既有 token 延伸不是新寫死 hex、沒套成紫/靛＋玻璃＋發光 AI fallback？用了分層陰影
+  （cast+contact）＋邊緣高光、一頁只一種深度策略？金屬是既有金色 token 疊階、高光是
+  窄亮線不是整塊發光？可讀性沒被質感犧牲（瞇眼重點還在、正文還清楚）？
 - Hard rules 七條有沒有踩到任何一條？
 - 是否符合本 repo 驗收標準（視覺 pixel-diff、功能互動點、內容逐字保留、console 不變多）？
