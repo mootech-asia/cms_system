@@ -24,7 +24,7 @@
 | IMG012 | [card_pack_IMG012_title-ko.webp](../assets/images/title/card_pack_IMG012_title-ko.webp) | 韓文活動主標 | 690×240 | 保留 alpha · webp | `images.title.ko` |
 | IMG013 | [card_pack_IMG013_title-main.webp](../assets/images/title/card_pack_IMG013_title-main.webp) | 主標基底／內部預覽 | 690×240 | 保留 alpha · webp | `images.title.zh` |
 | IMG014 | [card_pack_IMG014_title-th.webp](../assets/images/title/card_pack_IMG014_title-th.webp) | 泰文活動主標 | 690×240 | 保留 alpha · webp | `images.title.th` |
-| IMG015 | [card_pack_IMG015_btn-primary.webp](../assets/images/ui/card_pack_IMG015_btn-primary.webp) | 主要操作及領獎按鈕底圖 | 900×270 | 保留 alpha · webp | `images.btnPrimary` |
+| IMG015 | [card_pack_IMG015_btn-primary.webp](../assets/images/ui/card_pack_IMG015_btn-primary.webp) | 主要操作、領獎及商城導引按鈕底圖 | 900×270 | 保留 alpha · webp | `images.btnPrimary` |
 | IMG016 | [card_pack_IMG016_card-frame.svg](../assets/images/ui/card_pack_IMG016_card-frame.svg) | 資訊卡外框 | 120×120 | 保留 SVG 原透明區 · svg | `images.cardFrame` |
 | IMG017 | [card_pack_IMG017_card-title.svg](../assets/images/ui/card_pack_IMG017_card-title.svg) | 規則／紀錄標題底圖 | 400×72 | 保留 SVG 原透明區 · svg | `images.cardTitle` |
 | IMG018 | [card_pack_IMG018_chances-badge.webp](../assets/images/ui/card_pack_IMG018_chances-badge.webp) | 剩餘次數銘牌 | 630×210 | 保留 alpha · webp | `images.chancesBadge` |

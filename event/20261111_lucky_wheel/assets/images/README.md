@@ -3,7 +3,7 @@
 完整編號、用途、尺寸與程式引用見 [素材製作清單](../../docs/ASSETS.md)。
 
 - `IMG001` — `lucky_wheel_IMG001_btn-go.webp`：轉盤中央 SPIN 按鈕；200×200。
-- `IMG002` — `lucky_wheel_IMG002_btn-primary.webp`：主要操作及領獎按鈕底圖；400×110。
+- `IMG002` — `lucky_wheel_IMG002_btn-primary.webp`：主要操作、領獎及商城導引按鈕底圖；400×110。
 - `IMG003` — `lucky_wheel_IMG003_card-frame.webp`：資訊卡外框；120×120。
 - `IMG004` — `lucky_wheel_IMG004_card-title.webp`：規則／紀錄標題底圖；400×72。
 - `IMG005` — `lucky_wheel_IMG005_chances-badge.webp`：剩餘次數銘牌；360×88。
@@ -33,6 +33,5 @@
 - `IMG029` — `lucky_wheel_IMG029_title-en.webp`：英文活動主標；690×240。
 - `IMG030` — `lucky_wheel_IMG030_title-ko.webp`：韓文活動主標；690×240。
 - `IMG031` — `lucky_wheel_IMG031_title-th.webp`：泰文活動主標；690×240。
-- `IMG032` — `lucky_wheel_IMG032_title-zh.svg`：內部預覽主標；690×240。
 - `IMG033` — `lucky_wheel_IMG033_wheel-frame.webp`：轉盤外框；680×680。
 - `IMG034` — `lucky_wheel_IMG034_wheel-stand.webp`：轉盤立柱與底座；400×600。

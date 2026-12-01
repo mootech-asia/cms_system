@@ -11,7 +11,7 @@
 | 編號 | 檔案 | 用途 | 尺寸／時間 | 透明／格式 | 引用槽位 |
 |---|---|---|---|---|---|
 | IMG001 | [lucky_wheel_IMG001_btn-go.webp](../assets/images/ui/lucky_wheel_IMG001_btn-go.webp) | 轉盤中央 SPIN 按鈕 | 200×200 | 保留 alpha · webp | `images.btnGo` |
-| IMG002 | [lucky_wheel_IMG002_btn-primary.webp](../assets/images/ui/lucky_wheel_IMG002_btn-primary.webp) | 主要操作及領獎按鈕底圖 | 400×110 | 保留 alpha · webp | `images.btnPrimary` |
+| IMG002 | [lucky_wheel_IMG002_btn-primary.webp](../assets/images/ui/lucky_wheel_IMG002_btn-primary.webp) | 主要操作、領獎及商城導引按鈕底圖 | 400×110 | 保留 alpha · webp | `images.btnPrimary` |
 | IMG003 | [lucky_wheel_IMG003_card-frame.webp](../assets/images/ui/lucky_wheel_IMG003_card-frame.webp) | 資訊卡外框 | 120×120 | 保留 alpha · webp | `images.cardFrame` |
 | IMG004 | [lucky_wheel_IMG004_card-title.webp](../assets/images/ui/lucky_wheel_IMG004_card-title.webp) | 規則／紀錄標題底圖 | 400×72 | 保留 alpha · webp | `images.cardTitle` |
 | IMG005 | [lucky_wheel_IMG005_chances-badge.webp](../assets/images/ui/lucky_wheel_IMG005_chances-badge.webp) | 剩餘次數銘牌 | 360×88 | 保留 alpha · webp | `images.chancesBadge` |
@@ -38,10 +38,9 @@
 | IMG026 | [lucky_wheel_IMG026_stage-bg.webp](../assets/images/scene/lucky_wheel_IMG026_stage-bg.webp) | 主舞台背景 | 750×1000 | 不透明 · webp | `images.stageBg` |
 | IMG027 | [lucky_wheel_IMG027_stage-floor.webp](../assets/images/scene/lucky_wheel_IMG027_stage-floor.webp) | 舞台地板 | 750×140 | 保留 alpha · webp | `images.stageFloor` |
 | IMG028 | [lucky_wheel_IMG028_ticker-bar.webp](../assets/images/ui/lucky_wheel_IMG028_ticker-bar.webp) | 中獎跑馬燈底圖 | 690×64 | 保留 alpha · webp | `images.tickerBar` |
-| IMG029 | [lucky_wheel_IMG029_title-en.webp](../assets/images/title/lucky_wheel_IMG029_title-en.webp) | 英文活動主標 | 690×240 | 保留 alpha · webp | `images.title.en` |
+| IMG029 | [lucky_wheel_IMG029_title-en.webp](../assets/images/title/lucky_wheel_IMG029_title-en.webp) | 英文活動主標 | 690×240 | 保留 alpha · webp | `images.title.en`、`images.title.zh` |
 | IMG030 | [lucky_wheel_IMG030_title-ko.webp](../assets/images/title/lucky_wheel_IMG030_title-ko.webp) | 韓文活動主標 | 690×240 | 保留 alpha · webp | `images.title.ko` |
 | IMG031 | [lucky_wheel_IMG031_title-th.webp](../assets/images/title/lucky_wheel_IMG031_title-th.webp) | 泰文活動主標 | 690×240 | 保留 alpha · webp | `images.title.th` |
-| IMG032 | [lucky_wheel_IMG032_title-zh.svg](../assets/images/title/lucky_wheel_IMG032_title-zh.svg) | 內部預覽主標 | 690×240 | 保留 SVG 原透明區 · svg | `images.title.zh` |
 | IMG033 | [lucky_wheel_IMG033_wheel-frame.webp](../assets/images/ui/lucky_wheel_IMG033_wheel-frame.webp) | 轉盤外框 | 680×680 | 保留 alpha · webp | `images.wheelFrame` |
 | IMG034 | [lucky_wheel_IMG034_wheel-stand.webp](../assets/images/ui/lucky_wheel_IMG034_wheel-stand.webp) | 轉盤立柱與底座 | 400×600 | 保留 alpha · webp | `images.wheelStand` |
 

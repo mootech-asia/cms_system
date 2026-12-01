@@ -24,6 +24,42 @@
   document.addEventListener('DOMContentLoaded', function () {
     var info = document.querySelector('.ev-info');
     if (!info || !window.EventI18n) return;
+    var shopLink = document.getElementById('btnShop');
+    if (shopLink) {
+      function safeUrl(value) {
+        if (typeof value !== 'string' || !value.trim()) return null;
+        try {
+          var url = new URL(value, document.baseURI);
+          return url.protocol === 'http:' || url.protocol === 'https:' ? url : null;
+        } catch (e) { return null; }
+      }
+      function cmsMall(value) {
+        var url = safeUrl(value);
+        if (!url || url.origin !== location.origin) return null;
+        // The host page identifies its own independently deployed storefront.
+        if (!/\/(?:v1\.5\/site|v[23]\/site(?:-mobile)?|v[456]\/site)\/[^/]*$/.test(url.pathname)) return null;
+        var mall = new URL('mall.html', url);
+        if (url.searchParams.has('skin')) mall.searchParams.set('skin', url.searchParams.get('skin'));
+        return mall;
+      }
+      function updateShop() {
+        var hostMall = null;
+        try { if (window.parent !== window) hostMall = cmsMall(window.parent.location.href); }
+        catch (e) { /* Cross-origin hosts use the configured or standalone storefront. */ }
+        var configured = safeUrl((window.EVENT_CONFIG || {}).shopUrl);
+        var target = configured || hostMall || cmsMall(document.referrer) || new URL('../../v2/site/mall.html', document.baseURI);
+        var locale = window.EventI18n.getLocale();
+        if (!target.searchParams.has('lang')) target.searchParams.set('lang', /^(en|ko|th)$/.test(locale) ? locale : 'en');
+        var text = window.EventI18n.t('navigation.shop');
+        shopLink.textContent = text;
+        shopLink.setAttribute('aria-label', text);
+        shopLink.href = target.href;
+        shopLink.target = hostMall ? '_parent' : '_self';
+      }
+      document.addEventListener('ev:locale', updateShop);
+      updateShop();
+    }
+
     var button = document.createElement('button');
     button.id = 'btnBackTop';
     button.type = 'button';

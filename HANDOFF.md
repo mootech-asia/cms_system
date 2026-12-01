@@ -1,6 +1,6 @@
 # cms_system — Codex／Claude 交接
 
-更新日期：2026-11-20（Asia/Taipei）。適用本 repo 與同組專案協作；專案規則以 CLAUDE.md、AGENTS.md 與使用者最新指示為準。
+更新日期：2026-12-01（Asia/Taipei）。適用本 repo 與同組專案協作；專案規則以 CLAUDE.md、AGENTS.md 與使用者最新指示為準。
 
 ## 開始前必讀
 
@@ -121,3 +121,8 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
 - 2026-12-01／Claude：四款活動（blind_box、card_pack、lucky_wheel、survival_spin）`assets/js/config.js` 的活動規則改為使用者指定的 3 條（en 原文；第 1 條依玩法改為 open boxes／open card packs／spin the wheel；ko／th／zh 由 Claude 翻譯）。驗證：本機 Playwright 390 寬 en／ko／th 讀取 `#rulesList` 內容正確、console 0 錯誤，目視 card_pack th、survival_spin en 截圖未跑版；zh（預覽語系）、桌機寬度、CMS 嵌入未驗證。
 - 2026-12-01／Claude：v3 商城紀錄。`v3/site/mall.html` 移除「紅利餘額」卡，「我的獎勵／查看紀錄與報表」改為「查看紀錄／查看抽獎紀錄」並連到新頁 `mall-record.html#draw`；新頁「商城紀錄」沿用提款紀錄版面（返回、日期篩選、rec-table），以既有 `cv-tabs` 做「購買紀錄（購買時間到秒／訂單號碼／金額）」「抽獎紀錄（抽獎時間到分／獎項）」兩分頁；v3/site 全部 30 頁側欄在「儲值紀錄」下加「商城紀錄」；studio 頁面清單同步。新 i18n key（mallRecordsLabel、mallViewDrawRecords、Mall/Purchase/Draw Record）四語，未改舊 key，避免影響共用 i18n 的 v3/site-mobile。資料為佔位假資料；日期「確認」鍵與其他紀錄頁一樣未接篩選。v3/site-mobile 未改。
 - 2026-12-01／Claude：四款活動 `index.html` 的分享按鈕 `#btnShare` 加 `hidden`（`2df9ebf`，合併 main 後 `3a87fdd` 推上 main，Deploy GitHub Pages success）。分享 sheet 與 share.js 保留，移除 `hidden` 即可恢復；音效按鈕位置不變（頂 8px、右 16px、36×36）。驗證：正式站 Playwright 四款活動 × 獨立頁／v3 嵌入頁 × 390／1440 寬，`#btnShare` 皆不可見，card_pack 截圖目視確認；其他版本（v1.5／v2／v4–v6）嵌入頁未逐一驗證。使用者曾提出「商城購買次數要跟 event 次數連動」，後已取消，未實作。
+
+- 2026-12-01／Codex：四款 event 新增商城購買導引 `#btnShop`（舞台後、規則前），支援三語、當前 CMS 版本導向及 `EVENT_CONFIG.shopUrl` 正式商城覆寫。共用邏輯在 event/shared/event-runtime.js；保留原舞台、Auto／Skip、音效與已隱藏分享按鈕的位置。詳見 event/README.md「商城購買入口」。
+  - 驗證腳本：`CHECK_BASE=http://127.0.0.1:8900 node scripts/verify-event-shop.cjs`；三語 × 360／390／1440 × 四款獨立頁、v1.5/site、v2/site、v2/site-mobile、v3/site、v3/site-mobile、v4/site、v5/site、v6/site 的四款實際嵌入頁、零次數／鍵盤／不安全網址回退／自訂商城／studio 預覽。
+  - 範圍：僅前往商城，不連動購買與活動次數，保留先前取消決定。必要清理：目前 HEAD 的 lucky_wheel config 已將內部 zh 主標指向英文圖，舊 IMG032 中文 SVG 未被引用且會阻擋資源檢查，移除舊檔與登錄；其他素材編號不重排。
+  - 未驗證：實體手機、正式付款與後端發放次數；導引不代表金流／次數串接完成。發布提交與 workflow 結論以本次 Git／Actions 紀錄為準。
