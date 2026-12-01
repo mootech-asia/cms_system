@@ -22,7 +22,7 @@
     <link rel="preload" as="image" href="assets/images/ui/survival_spin_IMG016_loading-emblem.webp?v=20261118-loading1" fetchpriority="high" />
     <link rel="stylesheet" href="../shared/loading/loading.css?v=20261120-assets-v1" />
     <link rel="stylesheet" href="../shared/css/desktop-scrollbars.css?v=20261120-assets-v1" />
-    <link rel="stylesheet" href="../shared/buttons/buttons.css?v=20261201-shop" />
+    <link rel="stylesheet" href="../shared/buttons/buttons.css?v=20261201-shop-first-screen" />
       <link rel="stylesheet" href="../shared/records/pager.css?v=20261120-assets-v1" />
   </head>
   <body data-event-controls="pink">
@@ -51,6 +51,12 @@
             <img id="soundIcon" alt="" />
           </button>
           <span class="ev-asset ev-asset--sound" data-asset="share sound" aria-hidden="true"></span>
+        </div>
+        <div class="ev-shop">
+          <a id="btnShop" class="ev-btn ev-shop-link" href="../../v2/site/mall.html" data-img="btnPrimary" data-i18n-aria="navigation.shop" aria-label="Shop Now" title="Shop Now">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h2l3 12h10l3-9H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+            <span class="ev-shop-label" data-i18n="navigation.shopShort">Shop</span>
+          </a>
         </div>
       </div>
 
@@ -136,9 +142,6 @@
 
     <section class="ev-info" data-img="infoBg" data-i18n-aria="info.aria">
       <div class="ev-info-inner">
-        <div class="ev-shop">
-          <a id="btnShop" class="ev-btn ev-shop-link" href="../../v2/site/mall.html" data-img="btnPrimary" data-i18n="navigation.shop">Shop Now</a>
-        </div>
         <span class="ev-asset ev-asset--floor" data-asset="stageBg stageFloor spotlight stageVignette" aria-hidden="true"></span>
         <article class="ev-card">
           <span class="ev-asset ev-asset--card" data-asset="cardFrame cardTitle" aria-hidden="true"></span>
@@ -196,11 +199,11 @@
       <span class="ev-asset ev-asset--rotate" data-asset="rotateHint" aria-hidden="true"></span>
     </div>
 
-    <script defer src="../shared/event-runtime.js?v=20261201-shop"></script>
+    <script defer src="../shared/event-runtime.js?v=20261201-shop-first-screen"></script>
     <script defer src="../shared/records/pager.js?v=20261120-assets-v1"></script>
     <script defer src="assets/js/config.js?v=20261120-assets-v1"></script>
     <script defer src="assets/js/skin.js?v=20261120-assets-v1"></script>
-    <script defer src="assets/js/i18n.js?v=20261201-shop"></script>
+    <script defer src="assets/js/i18n.js?v=20261201-shop-first-screen"></script>
     <script defer src="assets/js/store.js?v=20261120-assets-v1"></script>
     <script defer src="assets/js/sound.js?v=20261120-assets-v1"></script>
     <script defer src="assets/js/share.js?v=20261120-assets-v1"></script>

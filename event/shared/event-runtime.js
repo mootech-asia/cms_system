@@ -51,7 +51,8 @@
         var locale = window.EventI18n.getLocale();
         if (!target.searchParams.has('lang')) target.searchParams.set('lang', /^(en|ko|th)$/.test(locale) ? locale : 'en');
         var text = window.EventI18n.t('navigation.shop');
-        shopLink.textContent = text;
+        shopLink.querySelector('.ev-shop-label').textContent = window.EventI18n.t('navigation.shopShort');
+        shopLink.title = text;
         shopLink.setAttribute('aria-label', text);
         shopLink.href = target.href;
         shopLink.target = hostMall ? '_parent' : '_self';

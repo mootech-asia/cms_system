@@ -48,17 +48,19 @@ body :is(#btnShare,#btnSound) { width: var(--ev-control-size); height: var(--ev-
 body #btnBackTop { position:fixed; z-index:20; right:max(12px, calc((100vw - var(--ev-page-max, 480px)) / 2 + 12px)); bottom:calc(16px + env(safe-area-inset-bottom, 0px)); width:44px; height:44px; cursor:pointer; --ev-control-art:url("../assets/images/shared_IMG001_arrow-frame.webp"); }
 body #btnBackTop::after { left:50%; top:calc(50% + var(--ev-control-size) * .04); transform:translate(-50%,-50%) rotate(-45deg); }
 
-/* Reuse each theme's primary artwork without moving the game controls. */
-.ev-shop { display:flex; justify-content:center; width:100%; }
-.ev-shop .ev-shop-link {
-  position:relative; inset:auto; display:flex; align-items:center; justify-content:center;
-  width:min(100%,300px); height:auto; min-height:44px; aspect-ratio:40 / 11; margin:0; padding:12px 42px;
-  border:0; border-radius:0; transform:none; box-shadow:none;
-  background:var(--ev-img-btnPrimary) center / 100% 100% no-repeat;
-  color:var(--ev-control-label,var(--ev-color-on-primary));
-  font:700 15px/1.4 var(--ev-font); letter-spacing:0; text-decoration:none; text-align:center;
+/* The compact storefront link stays in the first-screen toolbar. */
+.ev-topbar .ev-shop {
+  position:absolute; top:2px; right:60px; width:clamp(84px,calc(100% - 252px),140px);
 }
-.ev-shop .ev-shop-link:focus-visible { outline:3px solid var(--ev-color-focus,var(--ev-color-gold)); outline-offset:3px; }
+.ev-shop .ev-shop-link {
+  position:relative; inset:auto; display:flex; align-items:center; justify-content:center; gap:5px;
+  width:100%; height:44px; min-height:44px; margin:0; padding:0 8px;
+  border:0; border-radius:0; transform:none; box-shadow:none;
+  background:var(--ev-img-btnPrimary) center / 100% auto no-repeat;
+  color:var(--ev-control-label,var(--ev-color-on-primary));
+  font:700 12px/1.2 var(--ev-font); letter-spacing:0; text-decoration:none; text-align:center;
+  white-space:nowrap;
+}
+.ev-shop-link svg { width:15px; height:15px; flex:none; }
+.ev-shop .ev-shop-link:focus-visible { outline:3px solid var(--ev-color-focus,var(--ev-color-gold)); outline-offset:1px; }
 .ev-shop .ev-shop-link:active { transform:translateY(2px); }
-
-.ev-shop .ev-action.ev-shop-link { aspect-ratio:10 / 3; }

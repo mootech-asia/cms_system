@@ -18,6 +18,7 @@ window.EventI18n = (function () {
   var URL_LOCALE = null;
 
   var STRINGS = {
+    'navigation.shopShort': { en: 'Shop', ko: '상점', th: 'ร้านค้า', zh: '商城' },
     'navigation.shop': { en: 'Shop Now', ko: '상점에서 구매', th: 'ซื้อที่ร้านค้า', zh: '前往商城購買' },
     'navigation.top': { en: 'Back to top', ko: '맨 위로', th: 'กลับด้านบน', zh: '回到頂部' },
 

@@ -128,4 +128,10 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
   - 未驗證：實體手機、正式付款與後端發放次數；導引不代表金流／次數串接完成。發布提交與 workflow 結論以本次 Git／Actions 紀錄為準。
 - 2026-12-01／Claude：v3/site-mobile 同步商城紀錄：mall.html 移除紅利餘額卡、改「查看紀錄／查看抽獎紀錄」連到 `mall-record.html#draw`；新 `site-mobile/mall-record.html`（同 site 版內容）；30 頁側欄在儲值紀錄下加「商城紀錄」。移除已無任何頁面引用的舊 i18n key（mallBonusBal、mallMyRewards、mallViewRecords）。驗證：Playwright site-mobile 360／390、site 1440，四語系點卡片→商城紀錄抽獎分頁、切購買分頁欄位、側欄位置、表格無橫向溢出、console 0 錯誤。
 - 2026-12-01／Claude：v3 site／site-mobile 商城標題旁加「獎項清單」按鈕，點開以既有 `.modal sm`（showDialog，Esc／關閉鈕／點背景可關）列出盲盒活動獎項：資料直接讀 `event/20261118_blind_box/assets/js/config.js` 的 defaultContent.prizes（排除空獎），顯示圖示、名稱（依語系）與文字稀有度標籤。後台若改以 EVENT_CONTENT 提供獎項，此彈窗仍只讀 mock，需再接。10 頁 site.js 版本參數改為 `?v=20261201-mall1`。驗證：Playwright site 1440、site-mobile 360／390 四語系、white skin，圖示載入、console 0 錯誤。
+
+
+- 2026-12-01／Codex：修正上一版商城入口需向下捲動的問題，四款 `#btnShop` 改放頂端工具列（取代上一筆「舞台後、規則前」的位置），使用購物車與短文案、完整 aria-label／title；維持 44px 點擊高度及主題背景原比例。音訊設定未更動，商城導向與購買／活動次數不連動的規則保持不變。
+  - 驗證：`CHECK_BASE=http://127.0.0.1:8900 node scripts/verify-event-shop.cjs`，新增 320×568／360×640／390×844／1440×900 三語首屏可見、未捲動、中心點未遮擋、與語系／音效／主要操作不重疊；八種 CMS 前台以 390×640 實際內嵌四款活動並點擊商城。完整導向／零次數／鍵盤／自訂網址／studio 測試沿用。
+  - 未驗證：實體裝置與正式金流／發放次數；發布版本與結果見對應 Git commit／Actions。後續改版須維持首屏可見，不能再把唯一商城入口放到規則區。
+
 - 2026-12-01／Claude：修正獎項清單彈窗顯示 `t.nav.mallPrizeTitle` 等 key 字串（上一輪造成：只更新 site.js 版本參數，i18n.js 無版本參數，瀏覽器以新 site.js 配舊 i18n.js；且 `tr(path, null)` 找不到時回傳 key）。修正：`tr` 明確傳 null 時回 null，applyI18n 保留 HTML 內建文字；彈窗文字改以 tr 加英文後備；v3 site／site-mobile 62 頁的 i18n.js、i18n-member.js、site.js 統一加 `?v=20261201-mall2`，studio 的 i18n.js 同步。驗證：以攔截方式餵舊版 i18n.js 重現，修正後無 key 字串；site／site-mobile 全 31 頁 en／zh 無 key 殘留、無 JS 錯誤。
