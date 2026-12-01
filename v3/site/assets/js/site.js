@@ -129,7 +129,8 @@
   function tr(path, fallback) {
     var v = resolvePath(localeRoot(LOCALE), path);
     if (v == null) v = resolvePath(localeRoot(FALLBACK_LOCALE), path);
-    return (v == null || typeof v !== 'string') ? (fallback != null ? fallback : path) : v;
+    /* fallback 明確傳 null 時回傳 null（applyI18n 據此保留 HTML 內建文字），不回傳 key 字串 */
+    return (v == null || typeof v !== 'string') ? (fallback !== undefined ? fallback : path) : v;
   }
   function setLocale(loc) {
     if (zhPreviewOn() && I18N.LANGS && I18N.LANGS[loc]) {
@@ -1994,6 +1995,7 @@
       var cfg = window.EVENT_CONFIG && window.EVENT_CONFIG.defaultContent;
       var prizes = ((cfg && cfg.prizes) || []).filter(function (p) { return p && p.type !== 'empty'; });
       var rarityKey = { common: 'mallRarityCommon', rare: 'mallRarityRare', epic: 'mallRarityEpic', legendary: 'mallRarityLegendary' };
+      var rarityLabel = { common: 'Common', rare: 'Rare', epic: 'Super Rare', legendary: 'Legendary' };
       var pickName = function (n) { return (n && (n[LOCALE] || n.en)) || ''; };
       var items = prizes.map(function (p) {
         var icon = p.icon && src ? new URL(p.icon, new URL('../../', src.src)).href : '';
@@ -2001,12 +2003,12 @@
         return '<li class="mall-prize-item">' +
           '<span class="mall-prize-icon">' + (icon ? '<img src="' + escapeAttr(icon) + '" alt="" loading="lazy">' : '') + '</span>' +
           '<span class="mall-prize-name">' + escapeHtml(pickName(p.name)) + '</span>' +
-          '<span class="mall-rarity" data-rarity="' + rk + '" data-i18n="t.nav.' + rarityKey[rk] + '"></span></li>';
+          '<span class="mall-rarity" data-rarity="' + rk + '">' + escapeHtml(tr('t.nav.' + rarityKey[rk], rarityLabel[rk])) + '</span></li>';
       }).join('');
       var body = items ? '<ul class="mall-prize-list">' + items + '</ul>'
-        : '<p class="mall-prize-empty" data-i18n="t.nav.mallPrizeEmpty"></p>';
+        : '<p class="mall-prize-empty">' + escapeHtml(tr('t.nav.mallPrizeEmpty', 'No prizes available')) + '</p>';
       showDialog('<div class="modal sm mall-prize-modal" role="dialog" aria-modal="true" aria-labelledby="mallPrizeTitle"><div class="modal-head">' +
-        '<div id="mallPrizeTitle" class="mall-prize-title" data-i18n="t.nav.mallPrizeTitle"></div>' +
+        '<div id="mallPrizeTitle" class="mall-prize-title">' + escapeHtml(tr('t.nav.mallPrizeTitle', 'Prize List')) + '</div>' +
         '<button type="button" class="modal-close" aria-label="' + escapeAttr(tr('t.modal.close', 'Close')) + '"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></button>' +
         '</div><div class="modal-body">' + body + '</div></div>');
     });
