@@ -49,7 +49,7 @@ body #btnBackTop { position:fixed; z-index:20; right:max(12px, calc((100vw - var
 body #btnBackTop::after { left:50%; top:calc(50% + var(--ev-control-size) * .04); transform:translate(-50%,-50%) rotate(-45deg); }
 
 /* Storefront navigation follows the main action, before the winners ticker. */
-.ev-console .ev-shop { display:flex; justify-content:center; width:100%; }
+.ev-console .ev-shop { position:relative; z-index:2; display:flex; justify-content:center; width:100%; }
 .ev-shop .ev-shop-link {
   position:relative; inset:auto; display:flex; align-items:center; justify-content:center; gap:8px;
   width:min(100%,280px); height:auto; min-height:44px; aspect-ratio:40 / 11; margin:0; padding:12px 36px;
