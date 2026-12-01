@@ -1984,6 +1984,34 @@
    *  - rec-confirm 按鈕未接任何動作（日期範圍從未真的套用到 rows 篩選），
    *    維持現狀，不捏造篩選邏輯
    * ========================================================== */
+  /* mall.html「獎項清單」：讀盲盒活動 config（與活動頁同一份來源）的獎項，排除空獎；
+     icon 路徑相對於活動根目錄（index.html 所在處），非 config.js 的 assets/js/，故以其上兩層解析。 */
+  function initMallPrizes() {
+    var btn = document.querySelector('[data-mall-prizes]');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var src = document.querySelector('script[data-mall-prize-source]');
+      var cfg = window.EVENT_CONFIG && window.EVENT_CONFIG.defaultContent;
+      var prizes = ((cfg && cfg.prizes) || []).filter(function (p) { return p && p.type !== 'empty'; });
+      var rarityKey = { common: 'mallRarityCommon', rare: 'mallRarityRare', epic: 'mallRarityEpic', legendary: 'mallRarityLegendary' };
+      var pickName = function (n) { return (n && (n[LOCALE] || n.en)) || ''; };
+      var items = prizes.map(function (p) {
+        var icon = p.icon && src ? new URL(p.icon, new URL('../../', src.src)).href : '';
+        var rk = rarityKey[p.rarity] ? p.rarity : 'common';
+        return '<li class="mall-prize-item">' +
+          '<span class="mall-prize-icon">' + (icon ? '<img src="' + escapeAttr(icon) + '" alt="" loading="lazy">' : '') + '</span>' +
+          '<span class="mall-prize-name">' + escapeHtml(pickName(p.name)) + '</span>' +
+          '<span class="mall-rarity" data-rarity="' + rk + '" data-i18n="t.nav.' + rarityKey[rk] + '"></span></li>';
+      }).join('');
+      var body = items ? '<ul class="mall-prize-list">' + items + '</ul>'
+        : '<p class="mall-prize-empty" data-i18n="t.nav.mallPrizeEmpty"></p>';
+      showDialog('<div class="modal sm mall-prize-modal" role="dialog" aria-modal="true" aria-labelledby="mallPrizeTitle"><div class="modal-head">' +
+        '<div id="mallPrizeTitle" class="mall-prize-title" data-i18n="t.nav.mallPrizeTitle"></div>' +
+        '<button type="button" class="modal-close" aria-label="' + escapeAttr(tr('t.modal.close', 'Close')) + '"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></button>' +
+        '</div><div class="modal-body">' + body + '</div></div>');
+    });
+  }
+
   function initRecordPage() {
     var table = document.querySelector('.rec-table');
     if (!table) return;
@@ -3596,6 +3624,7 @@
     safe(initSecurityCenterPage);
     safe(initPersonalInfoPage);
     safe(initRecordPage);
+    safe(initMallPrizes);
     safe(initCheckinPage);
     safe(initReferralPage);
     safe(initFavoritesPage);
