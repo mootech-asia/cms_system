@@ -1,6 +1,9 @@
 (function () {
   'use strict';
   var eventRoot = new URL('../', document.currentScript.src);
+  /* 各版在 script 標籤以 data-selector-class／data-button-class 指定自己的頁籤樣式；
+     未指定時用 mall-products.css 的共用樣式。選中狀態同時給 active／is-active，對應各版既有的分頁寫法。 */
+  var styleHook = document.currentScript.dataset || {};
   var keys = ['card_pack', 'blind_box', 'lucky_wheel', 'survival_spin'];
   var folders = ['20261118_card_pack', '20261118_blind_box', '20261111_lucky_wheel', '20261111_survival_spin'];
   var pages = ['card-pack.html', 'blind-box.html', 'lucky-wheel.html', 'survival-spin.html'];
@@ -22,7 +25,7 @@
   var heading = grid.previousElementSibling;
   var prizeButtons = Array.from(document.querySelectorAll('[data-mall-prizes]'));
   var selector = document.createElement('div');
-  selector.className = 'mall-event-selector';
+  selector.className = styleHook.selectorClass || 'mall-event-selector';
   selector.setAttribute('role', 'group');
   var status = document.createElement('p');
   status.className = 'mall-event-status';
@@ -40,7 +43,7 @@
   var buttons = keys.map(function (key) {
     var button = document.createElement('button');
     button.type = 'button';
-    button.className = 'mall-event-button';
+    button.className = styleHook.buttonClass || 'mall-event-button';
     button.dataset.mallEvent = key;
     button.addEventListener('click', function () { select(key); });
     selector.appendChild(button);
@@ -56,6 +59,11 @@
     buttons.forEach(function (button, i) {
       button.textContent = labels[lang][i];
       button.setAttribute('aria-pressed', String(keys[i] === selected));
+      button.classList.toggle('active', keys[i] === selected);
+      button.classList.toggle('is-active', keys[i] === selected);
+      if (keys[i] === selected && selector.scrollWidth > selector.clientWidth) {
+        selector.scrollLeft = Math.max(0, button.offsetLeft - selector.offsetLeft - (selector.clientWidth - button.offsetWidth) / 2);
+      }
     });
     heading.removeAttribute('data-i18n');
     heading.textContent = labels[lang][keys.indexOf(selected)] + ' · ' + words[lang][1];
