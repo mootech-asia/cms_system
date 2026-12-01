@@ -34,6 +34,10 @@
 | IMG022 | [card_pack_IMG022_period-badge.webp](../assets/images/ui/card_pack_IMG022_period-badge.webp) | 活動期間底牌 | 900×150 | 保留 alpha · webp | `images.periodBadge` |
 | IMG023 | [card_pack_IMG023_ticker-bar.webp](../assets/images/ui/card_pack_IMG023_ticker-bar.webp) | 中獎跑馬燈底圖 | 1000×180 | 保留 alpha · webp | `images.tickerBar` |
 | IMG024 | [card_pack_IMG024_tool-medallion.webp](../assets/images/ui/card_pack_IMG024_tool-medallion.webp) | 工具列金屬底框 | 160×160 | 保留 alpha · webp | `images.toolMedallion` |
+| IMG025 | [card_pack_IMG025_mall-single.webp](../assets/images/mall/card_pack_IMG025_mall-single.webp) | 商城卡包商品宣傳圖：single；所有版本共用 | 768×512 | 不透明 · webp | `mallProducts.single` |
+| IMG026 | [card_pack_IMG026_mall-ten.webp](../assets/images/mall/card_pack_IMG026_mall-ten.webp) | 商城卡包商品宣傳圖：ten；所有版本共用 | 768×512 | 不透明 · webp | `mallProducts.ten` |
+| IMG027 | [card_pack_IMG027_mall-value.webp](../assets/images/mall/card_pack_IMG027_mall-value.webp) | 商城卡包商品宣傳圖：value；所有版本共用 | 768×512 | 不透明 · webp | `mallProducts.value` |
+| IMG028 | [card_pack_IMG028_mall-vip.webp](../assets/images/mall/card_pack_IMG028_mall-vip.webp) | 商城卡包商品宣傳圖：vip；所有版本共用 | 768×512 | 不透明 · webp | `mallProducts.vip` |
 
 ### 背景音樂 — `assets/music/`
 
@@ -105,6 +109,7 @@
 | 圖片 | [source/images/card_pack_SRC005_secret](../source/images/card_pack_SRC005_secret) | 可編輯原稿／製作來源：secret | 3 |
 | 圖片 | [source/images/card_pack_SRC006_title](../source/images/card_pack_SRC006_title) | 可編輯原稿／製作來源：title | 11 |
 | 圖片 | [source/images/card_pack_SRC007_ui](../source/images/card_pack_SRC007_ui) | 可編輯原稿／製作來源：ui | 11 |
+| 圖片 | [source/images/card_pack_SRC004_mall-products.png](../source/images/card_pack_SRC004_mall-products.png) | 商城四款商品宣傳圖母稿；2×2 等分，對應 single／ten／value／vip；影像生成，以現行卡包素材為視覺參考 | 1 |
 
 ## 製作／替換驗收
 

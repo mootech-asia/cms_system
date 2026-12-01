@@ -80,3 +80,10 @@ Preserve the approved rabbit identity. Create an obsidian, platinum and moonston
 
 ## 2026-11-19 production sources
 `alternatives/source/images/card_pack_SRC007_ui-20261119/utility-frame.png`: transparent horizontal medallion matching the main CTA, carved champagne-silver structure, purple enamel well, amethyst crown and turquoise lower jewel. No icon or text baked into artwork.
+
+
+## 商城商品宣傳圖（IMG025–IMG028）
+
+- 與現行宇宙卡包／兔比魔術師素材保持角色、彩虹鏡片、紫金披風、星雲與燙金箔材質一致。單包、扇形多包、成套卡包、VIP 收藏禮盒各一張；圖中組合為宣傳構圖，實際抽數以商城文字為準。
+- 母稿：`source/images/card_pack_SRC004_mall-products.png`，1536×1024、2×2 等分；依左上、右上、左下、右下輸出 768×512 WebP 到 `assets/images/mall/`。保留完整商品及底座，左上留標籤位置，不烘焙數量、價格、優惠或多語文字。
+- 共用展示比例 3:2，不裁切；八個版本入口直接引用同一份素材。換圖時同步核對商城 HTML 的 src 與 config 的 mallProducts 清單。此清單不加入活動舞台預載，避免商城宣傳圖增加活動首屏流量。

@@ -9,3 +9,4 @@
 - `card_pack_SRC005_secret`：可編輯原稿／製作來源：secret。
 - `card_pack_SRC006_title`：可編輯原稿／製作來源：title。
 - `card_pack_SRC007_ui`：可編輯原稿／製作來源：ui。
+- `card_pack_SRC004_mall-products.png`：商城四款商品宣傳圖母稿；2×2 等分，對應 single／ten／value／vip；影像生成，以現行卡包素材為視覺參考。

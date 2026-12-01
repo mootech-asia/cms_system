@@ -2986,6 +2986,70 @@
       "slots": [
         "20261118_blind_box:images.statusBadges"
       ]
+    },
+    {
+      "event": "20261118_card_pack",
+      "id": "IMG025",
+      "category": "images",
+      "path": "assets/images/mall/card_pack_IMG025_mall-single.webp",
+      "purpose": "商城卡包商品宣傳圖：single；所有版本共用",
+      "bytes": 93344,
+      "sha256": "11496c3efbd60afc4226c4c47a70c5a2bb6f9e53fe5e864781697f9818994d81",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.single"
+      ]
+    },
+    {
+      "event": "20261118_card_pack",
+      "id": "IMG026",
+      "category": "images",
+      "path": "assets/images/mall/card_pack_IMG026_mall-ten.webp",
+      "purpose": "商城卡包商品宣傳圖：ten；所有版本共用",
+      "bytes": 107200,
+      "sha256": "87b4bb449ab2d393f47bdf07e66a42e1d1f05550f8f649a1e0fc2bc3571a7229",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.ten"
+      ]
+    },
+    {
+      "event": "20261118_card_pack",
+      "id": "IMG027",
+      "category": "images",
+      "path": "assets/images/mall/card_pack_IMG027_mall-value.webp",
+      "purpose": "商城卡包商品宣傳圖：value；所有版本共用",
+      "bytes": 116066,
+      "sha256": "b6bb034172fc7ef35ba6e599cf13ba142b1669e92dd430412443ed86dcefb721",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.value"
+      ]
+    },
+    {
+      "event": "20261118_card_pack",
+      "id": "IMG028",
+      "category": "images",
+      "path": "assets/images/mall/card_pack_IMG028_mall-vip.webp",
+      "purpose": "商城卡包商品宣傳圖：vip；所有版本共用",
+      "bytes": 112234,
+      "sha256": "afb1c9bdcb339d5fdcb1d3c47525647c836c0347983dc55cde0755e9617214eb",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.vip"
+      ]
     }
   ],
   "sources": [
@@ -3225,6 +3289,13 @@
       "category": "images",
       "path": "source/images/shared_SRC001_arrow-frame-original.png",
       "purpose": "共用方向按鈕底框可編輯原稿",
+      "files": 1
+    },
+    {
+      "event": "20261118_card_pack",
+      "category": "images",
+      "path": "source/images/card_pack_SRC004_mall-products.png",
+      "purpose": "商城四款商品宣傳圖母稿；2×2 等分，對應 single／ten／value／vip；影像生成，以現行卡包素材為視覺參考",
       "files": 1
     }
   ],
