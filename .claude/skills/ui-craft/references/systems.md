@@ -147,3 +147,34 @@ secondary text look identical.
 Use perceived brightness instead: **rotate the text's hue toward cyan, magenta or yellow.** You
 gain contrast while keeping the text visibly colored and visibly secondary. A blue-violet panel
 with cyan-shifted body text can clear AAA and still look like part of the panel.
+
+---
+
+<!-- 以下為新增補充，不屬於上面照搬自 s0xDk/refactoring-ui-skill 的原文，來源是
+     CSS Color Module 4 規格（oklch() 已是公開 W3C 標準，各主流瀏覽器皆支援）＋
+     Evil Martians 的 OKLCH 系列公開文章，只取跟框架無關的通用原理改寫。 -->
+
+## 補充：用 OKLCH 取代上面的「色相旋轉」補償手法
+
+上面「Perceived brightness and hue rotation」整段，本質是在補 HSL 的先天缺陷：
+HSL 的 L（lightness）不是人眼感知的亮度，所以同一個 L 值在不同色相上看起來
+亮度完全不同，才需要用「旋轉色相 20–30°」這個手動補償去代償。
+
+**OKLCH（`oklch(L C H)`）的 L 軸本身就是以人眼感知亮度校正過的**，不需要上面
+那個色相旋轉補償：同一個 L 值換到任何色相，人眼感覺到的明暗都接近一致。做法：
+
+- 鎖定既有品牌色的 **H（色相）和 C（彩度）不變**，只調整 **L（亮度）** 來產生
+  整條色階（例如 900 用低 L、100 用高 L、500 用中段 L），比 HSL 的「調
+  lightness 又要補救性旋轉 hue」單步驟就做到接近感知均勻。
+- 深色模式一樣適用：不用「機械反轉 ramp」（跟上面 Dark mode 一節規則一致），
+  只是在 OKLCH 空間裡選不同的 L 值分佈，H/C 可以沿用亮色模式同一色相微調彩度。
+- **本 repo 落地方式**：既有 `:root` token 全部是寫死 hex（見
+  `repo-tokens-map.md`），**計算時可以用 OKLCH 當中間工具**（算出感知均勻的
+  L 階梯，再轉換回 hex 寫進既有 `:root`/`skins/*.css`），但**最終寫進檔案的
+  token 格式維持跟現有變數一致的 hex**，不要把 `oklch()` 函式直接寫進本 repo
+  CSS（避免跟既有一整批 hex token 混用格式、增加閱讀/比對既有色階的成本）。
+  這條只是「算色階用什麼色彩空間」的方法升級，不影響第一層「不自己發明新
+  hex 任意值」的鐵則——新色階仍然要源自該版本既有品牌色相，只是用 OKLCH
+  算出比純手調更均勻的中間階，而不是真的新增一個跟品牌無關的顏色。
+- OKLCH 不會自動保證可讀性對比——算完色階仍要照上面「Hitting contrast ratios」
+  一節的 4.5:1／3:1 規則實際核對，不能假設感知均勻＝對比合格。

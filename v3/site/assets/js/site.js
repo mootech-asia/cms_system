@@ -2022,6 +2022,26 @@
       document.addEventListener('click', function (e) { if (!e.target.closest('.rec-status-wrap')) closeStatusMenu(); });
     }
 
+    /* mall-record.html：購買／抽獎分頁；網址 #draw 直接開抽獎分頁（商城「查看抽獎紀錄」入口） */
+    var recTabs = document.querySelector('.rec-tabs');
+    if (recTabs) {
+      var showRecPanel = function (key) {
+        Array.prototype.forEach.call(recTabs.querySelectorAll('[data-rec-tab]'), function (b) {
+          var on = b.getAttribute('data-rec-tab') === key;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-selected', String(on));
+        });
+        Array.prototype.forEach.call(document.querySelectorAll('[data-rec-panel]'), function (p) {
+          p.hidden = p.getAttribute('data-rec-panel') !== key;
+        });
+      };
+      recTabs.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-rec-tab]');
+        if (b) showRecPanel(b.getAttribute('data-rec-tab'));
+      });
+      if (location.hash === '#draw') showRecPanel('draw');
+    }
+
     Array.prototype.forEach.call(document.querySelectorAll('.rec-date-cell'), function (cell) {
       cell.addEventListener('click', function () {
         var inp = cell.querySelector('input');

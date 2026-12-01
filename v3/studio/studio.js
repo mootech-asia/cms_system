@@ -141,6 +141,7 @@
     { label: 'Support', file: 'support.html' },
     { label: 'Betting Record', file: 'betting-record.html' },
     { label: 'Deposit Record', file: 'deposit-record.html' },
+    { label: 'Mall Record', file: 'mall-record.html' },
     { label: 'Withdrawal Record', file: 'withdrawal-record.html' },
     { label: 'Profit And Loss', file: 'profit-loss.html' },
     { label: 'Account Record', file: 'account-record.html' }
