@@ -25,7 +25,7 @@
   function icon(name) { return IMG + 'icon/' + name; }
   /* 對照 layouts/usercenter.vue 覆蓋的頁面清單 */
   var USER_CENTER_PAGES = ['account', 'deposit', 'withdrawal', 'betting-record', 'deposit-record',
-    'profit-loss', 'withdrawal-record', 'withdrawal-detail', 'account-record', 'banking-details',
+    'profit-loss', 'withdrawal-record', 'mall-record', 'withdrawal-detail', 'account-record', 'banking-details',
     'personal-info', 'security', 'change-password', 'transaction-info', 'check-in', 'referral', 'card-pack', 'blind-box', 'survival-spin', 'lucky-wheel'];
   function isUserCenterPage() { return USER_CENTER_PAGES.indexOf(pageName()) !== -1; }
   /* 對照真實網站截圖:只有儲值/提款兩個交易頁面不顯示右下角浮動客服 */
@@ -555,6 +555,7 @@
     withdrawal: 'userCenter.withdrawal',
     'deposit-record': 'userCenter.sidebar.depositRecord',
     'withdrawal-record': 'userCenter.sidebar.withdrawalRecord',
+    'mall-record': 'nav.MallRecord',
     'withdrawal-detail': 'userCenter.sidebar.withdrawalDetail',
     'betting-record': 'userCenter.sidebar.bettingRecord',
     'profit-loss': 'userCenter.sidebar.profitAndLoss',
@@ -1265,6 +1266,50 @@
     return (map[crLocale()] || 'en') + '-u-ca-gregory';
   }
 
+  /* mall.html「獎項清單」：讀盲盒活動 config（與活動頁同一份來源）的獎項，排除空獎；
+     icon 路徑相對於活動根目錄（index.html 所在處），故以 config.js 上兩層解析。外框沿用客服彈窗樣式。
+     t() 找不到字串會回傳 key，因此帶英文後備。 */
+  function initMallPrizes() {
+    var btns = qsa('[data-mall-prizes]');
+    if (!btns.length) return;
+    var RARITY = { common: '!border-border text-subtitle', rare: '!border-navy text-navy', epic: '!border-navy bg-[#fff3d6] text-navy', legendary: '!border-transparent bg-[image:var(--g-action)] text-navy' };
+    var FB = { 'nav.mallPrizeList': 'Prize List', 'nav.mallPrizeEmpty': 'No prizes available', 'nav.mallRarityCommon': 'Common', 'nav.mallRarityRare': 'Rare', 'nav.mallRarityEpic': 'Super Rare', 'nav.mallRarityLegendary': 'Legendary' };
+    var RKEY = { common: 'nav.mallRarityCommon', rare: 'nav.mallRarityRare', epic: 'nav.mallRarityEpic', legendary: 'nav.mallRarityLegendary' };
+    function tf(k) { var v = t(k); return v === k ? FB[k] : v; }
+    var root = null;
+    function close() { if (root) { root.remove(); root = null; } }
+    on(document, 'keydown', function (e) { if (e.key === 'Escape') close(); });
+    btns.forEach(function (btn) { on(btn, 'click', openPrizes); });
+    function openPrizes() {
+      var src = qs('script[data-mall-prize-source]');
+      var cfg = window.EVENT_CONFIG && window.EVENT_CONFIG.defaultContent;
+      var loc = currentLocale();
+      var items = ((cfg && cfg.prizes) || []).filter(function (p) { return p && p.type !== 'empty'; }).map(function (p) {
+        var src2 = p.icon && src ? new URL(p.icon, new URL('../../', src.src)).href : '';
+        var rk = RARITY[p.rarity] ? p.rarity : 'common';
+        var name = (p.name && (p.name[loc] || p.name.en)) || '';
+        return '<li class="grid grid-cols-[44px_1fr_auto] items-center gap-3 rounded-xl border border-border bg-[#f6f6f6] px-3 py-2.5 text-left">' +
+          '<span class="grid h-11 w-11 place-items-center rounded-lg bg-white">' + (src2 ? '<img class="h-[30px] w-[30px] object-contain" src="' + crEsc(src2) + '" alt="" loading="lazy">' : '') + '</span>' +
+          '<span class="min-w-0 text-[14px] font-bold text-navy [overflow-wrap:anywhere]">' + crEsc(name) + '</span>' +
+          '<span class="whitespace-nowrap rounded-full border px-2.5 py-1 text-[11px] font-bold ' + RARITY[rk] + '" data-rarity="' + rk + '">' + crEsc(tf(RKEY[rk])) + '</span></li>';
+      }).join('');
+      close();
+      root = document.createElement('div');
+      root.setAttribute('data-mall-prize-modal', '');
+      root.innerHTML =
+        '<div class="fixed inset-0 z-[1000] flex items-center justify-center bg-[rgba(40,38,46,0.8)] p-4" data-mall-prize-backdrop>' +
+        '<div class="relative w-full max-w-[360px] rounded-2xl bg-white shadow-[0_25px_50px_-12px_rgba(0,0,0,0.25)] p-4 flex flex-col gap-3" role="dialog" aria-modal="true" aria-labelledby="mallPrizeTitle">' +
+        '<button type="button" class="absolute -top-4 -right-4 w-8 h-8 rounded-full !bg-white !border !border-pink flex items-center justify-center shadow-[0_4px_12px_rgba(0,0,0,0.15)]" data-mall-prize-close aria-label="close"><img src="' + icon('sidebar-close.svg') + '" alt="" class="w-3 h-3"></button>' +
+        '<h3 class="m-0 pb-3 border-b border-border text-navy text-[18px] font-bold text-center" id="mallPrizeTitle">' + crEsc(tf('nav.mallPrizeList')) + '</h3>' +
+        (items ? '<ul class="m-0 p-0 list-none flex flex-col gap-2 max-h-[60vh] overflow-y-auto" data-mall-prize-list>' + items + '</ul>'
+          : '<p class="m-0 text-center text-subtitle text-[14px]">' + crEsc(tf('nav.mallPrizeEmpty')) + '</p>') +
+        '</div></div>';
+      document.body.appendChild(root);
+      on(qs('[data-mall-prize-close]', root), 'click', close);
+      on(qs('[data-mall-prize-backdrop]', root), 'click', function (e) { if (e.target === e.currentTarget) close(); });
+    }
+  }
+
   function initCheckinPage() {
     var root = document.getElementById('ci-root');
     if (!root) return;
@@ -1458,6 +1503,7 @@
     applyLocale();
     if (typeof window.WIN15_PAGE_INIT === 'function') window.WIN15_PAGE_INIT();
     initCheckinPage();
+    initMallPrizes();
     initReferralPage();
   });
 })();

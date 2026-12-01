@@ -33,26 +33,22 @@
     <div class="max-w-[1360px] mx-auto grid grid-cols-[220px_minmax(0,1fr)] gap-5 pt-5 pb-12 pl-5 pr-24 items-start max-[720px]:pr-5 max-[720px]:grid-cols-[1fr] member-shell">
       <aside class="sticky top-5 bg-bg-panel border border-line rounded-lg p-4 shadow-card max-[720px]:hidden max-h-[calc(100vh-40px)] overflow-y-auto" data-member-nav></aside>
       <div class="min-w-0 flex flex-col gap-4 member-shell-main">
-        <h1 class="text-[22px] font-extrabold m-0 text-text" data-i18n="mall.nav">Mall</h1>
-        <p class="text-text-mid text-[13.5px] m-0 -mt-1 max-w-[640px]" data-i18n="mall.subtitle">Buy blind boxes and start your lucky draw. The more you buy at once, the richer the extra rewards.</p>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-1">
+        <div class="flex items-center gap-3 flex-wrap"><h1 class="text-[22px] font-extrabold m-0 text-text" data-i18n="mall.nav">Mall</h1><button type="button" class="inline-flex items-center gap-1.5 py-1.5 px-3.5 rounded-full border border-line-hi bg-bg-panel text-text text-[13px] font-bold shadow-card transition-[filter] duration-150 hover:brightness-[1.06]" data-mall-prizes aria-haspopup="dialog"><svg class="w-4 h-4 shrink-0 text-gold-deep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"></rect><path d="M12 8v13"></path><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"></path></svg><span data-i18n="mall.prizeList">Prize List</span></button></div>
+        <p class="text-text-mid text-[13.5px] m-0 -mt-1 max-w-[640px]" data-i18n="mall.subtitle">Buy draws and start your lucky draw. The more you buy at once, the richer the extra rewards.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-1">
           <div class="rounded-lg p-4 bg-bg-panel border border-line shadow-card">
             <p class="text-[11.5px] text-text-dim m-0 uppercase tracking-wide font-bold" data-i18n="mall.remainingDraws">Remaining Draws</p>
             <p class="text-[26px] font-extrabold m-0 mt-1 text-gold-deep">12</p>
           </div>
-          <div class="rounded-lg p-4 bg-bg-panel border border-line shadow-card">
-            <p class="text-[11.5px] text-text-dim m-0 uppercase tracking-wide font-bold" data-i18n="mall.bonusBalance">Bonus Balance</p>
-            <p class="text-[26px] font-extrabold m-0 mt-1 text-text">&#8361; 8,420</p>
-          </div>
-          <a href="account.html" class="rounded-lg p-4 bg-[image:linear-gradient(135deg,var(--panel-tint)_0%,var(--bg-panel)_65%)] border border-line shadow-card flex items-center justify-between gap-3 no-underline transition-[transform] duration-150 hover:-translate-y-0.5">
+          <a href="mall-record.html#draw" class="rounded-lg p-4 bg-[image:linear-gradient(135deg,var(--panel-tint)_0%,var(--bg-panel)_65%)] border border-line shadow-card flex items-center justify-between gap-3 no-underline transition-[transform] duration-150 hover:-translate-y-0.5">
             <span class="min-w-0">
-              <span class="block text-[11.5px] text-text-dim uppercase tracking-wide font-bold" data-i18n="mall.myRewards">My Rewards</span>
-              <span class="block text-[15px] font-extrabold text-text mt-1" data-i18n="mall.viewRecords">View records and reports</span>
+              <span class="block text-[11.5px] text-text-dim uppercase tracking-wide font-bold" data-i18n="mall.recordsLabel">View Records</span>
+              <span class="block text-[15px] font-extrabold text-text mt-1" data-i18n="mall.viewDrawRecords">View draw records</span>
             </span>
             <svg class="w-5 h-5 shrink-0 text-gold-deep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
           </a>
         </div>
-        <h2 class="text-[16px] font-extrabold m-0 mt-2 text-text" data-i18n="mall.sectionTitle">Blind Box Mall</h2>
+        <h2 class="text-[16px] font-extrabold m-0 mt-2 text-text" data-i18n="mall.sectionTitle">Draw Packages</h2>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <div class="rounded-lg bg-bg-panel border border-line shadow-card overflow-hidden flex flex-col transition-[transform,border-color] duration-200 hover:-translate-y-1">
             <div class="h-32 flex items-center justify-center relative bg-[image:linear-gradient(135deg,var(--panel-tint)_0%,var(--bg-panel)_70%)]">
@@ -61,7 +57,7 @@
             </div>
             <div class="p-3.5 flex flex-col gap-2.5 flex-1">
               <div>
-                <h3 class="text-[14px] font-extrabold m-0 text-text" data-i18n="mall.prod.x1">Blind Box x1 (Single)</h3>
+                <h3 class="text-[14px] font-extrabold m-0 text-text" data-i18n="mall.prod.x1">Draw x1 (Single)</h3>
                 <p class="text-[12px] text-text-dim m-0 mt-1" data-i18n="mall.sub.x1">Daily limit 50 &middot; 1 draw</p>
               </div>
               <div class="mt-auto flex items-center justify-between gap-2 pt-1">
@@ -77,7 +73,7 @@
             </div>
             <div class="p-3.5 flex flex-col gap-2.5 flex-1">
               <div>
-                <h3 class="text-[14px] font-extrabold m-0 text-text" data-i18n="mall.prod.x10">Blind Box x10 (10-Draw)</h3>
+                <h3 class="text-[14px] font-extrabold m-0 text-text" data-i18n="mall.prod.x10">Draw x10 (10-Draw)</h3>
                 <p class="text-[12px] text-text-dim m-0 mt-1" data-i18n="mall.sub.x10">Daily limit 20 &middot; 10 draws</p>
               </div>
               <span class="inline-flex items-center gap-1 self-start rounded-full border border-line bg-bg text-[11px] font-bold px-2 py-1 text-gold-deep" data-i18n="mall.bonus.free2">Extra reward: Free draws +2</span>
@@ -94,7 +90,7 @@
             </div>
             <div class="p-3.5 flex flex-col gap-2.5 flex-1">
               <div>
-                <h3 class="text-[14px] font-extrabold m-0 text-text" data-i18n="mall.prod.x30">Blind Box x30 (Value Pack)</h3>
+                <h3 class="text-[14px] font-extrabold m-0 text-text" data-i18n="mall.prod.x30">Draw x30 (Value Pack)</h3>
                 <p class="text-[12px] text-text-dim m-0 mt-1" data-i18n="mall.sub.x30">Daily limit 10 &middot; 30 draws</p>
               </div>
               <span class="inline-flex items-center gap-1 self-start rounded-full border border-line bg-bg text-[11px] font-bold px-2 py-1 text-gold-deep" data-i18n="mall.bonus.b500">Extra reward: Bonus +500</span>
@@ -111,7 +107,7 @@
             </div>
             <div class="p-3.5 flex flex-col gap-2.5 flex-1">
               <div>
-                <h3 class="text-[14px] font-extrabold m-0 text-text" data-i18n="mall.prod.x50">VIP Blind Box x50</h3>
+                <h3 class="text-[14px] font-extrabold m-0 text-text" data-i18n="mall.prod.x50">VIP Draw x50</h3>
                 <p class="text-[12px] text-text-dim m-0 mt-1" data-i18n="mall.sub.x50">Daily limit 5 &middot; 50 draws</p>
               </div>
               <span class="inline-flex items-center gap-1 self-start rounded-full border border-line bg-bg text-[11px] font-bold px-2 py-1 text-gold-deep" data-i18n="mall.bonus.b1500">Extra reward: Bonus +1,500</span>
@@ -160,7 +156,8 @@
   </div>
 
 
-  <script src="assets/js/i18n.js"></script>
-  <script src="assets/js/site.js?v=20261119-mobile1"></script>
+  <script src="assets/js/i18n.js?v=20261201-mall3"></script>
+  <script src="../../event/20261118_blind_box/assets/js/config.js" data-mall-prize-source></script>
+  <script src="assets/js/site.js?v=20261201-mall3"></script>
 </body>
 </html>

@@ -2043,6 +2043,63 @@
   /* ---- useMemberPage port: password eye toggle (.absolute buttons, e.g.
      withdrawal.html), quick-amount select, promo radio, legacy status menu -- */
 
+  /* mall-record.html：購買／抽獎分頁；網址 #draw 直接開抽獎分頁（商城「查看抽獎紀錄」入口） */
+  function initMallRecordTabs() {
+    var tabs = document.querySelector('[data-rec-tabs]');
+    if (!tabs) return;
+    function show(key) {
+      $all('[data-rec-tab]', tabs).forEach(function (b) {
+        var onTab = b.getAttribute('data-rec-tab') === key;
+        b.classList.toggle('is-active', onTab);
+        b.setAttribute('aria-selected', String(onTab));
+      });
+      $all('[data-rec-panel]').forEach(function (p) { p.hidden = p.getAttribute('data-rec-panel') !== key; });
+    }
+    on(tabs, 'click', function (e) { var b = e.target.closest('[data-rec-tab]'); if (b) show(b.getAttribute('data-rec-tab')); });
+    if (location.hash === '#draw') show('draw');
+  }
+
+  /* mall.html「獎項清單」：讀盲盒活動 config（與活動頁同一份來源）的獎項，排除空獎；
+     icon 路徑相對於活動根目錄（index.html 所在處），故以 config.js 上兩層解析。外框沿用會員彈窗 mf-overlay／mf-modal。 */
+  function initMallPrizes() {
+    var btn = document.querySelector('[data-mall-prizes]');
+    if (!btn) return;
+    var RARITY = { common: 'border-border-soft text-text-3', rare: 'border-primary text-primary', epic: 'border-primary bg-bg text-primary', legendary: 'border-transparent bg-[image:var(--g-primary)] text-on-primary' };
+    var FB = { 'mall.prizeList': 'Prize List', 'mall.prizeEmpty': 'No prizes available', 'mall.close': 'Close', 'mall.rarity.common': 'Common', 'mall.rarity.rare': 'Rare', 'mall.rarity.epic': 'Super Rare', 'mall.rarity.legendary': 'Legendary' };
+    function txt(key) { var d = (D.I18N || {})[currentLocale()] || {}; return d[key] || FB[key]; }
+    on(btn, 'click', function () {
+      var src = document.querySelector('script[data-mall-prize-source]');
+      var cfg = window.EVENT_CONFIG && window.EVENT_CONFIG.defaultContent;
+      var loc = currentLocale();
+      var prizes = ((cfg && cfg.prizes) || []).filter(function (p) { return p && p.type !== 'empty'; });
+      var items = prizes.map(function (p) {
+        var icon = p.icon && src ? new URL(p.icon, new URL('../../', src.src)).href : '';
+        var rk = RARITY[p.rarity] ? p.rarity : 'common';
+        var name = (p.name && (p.name[loc] || p.name.en)) || '';
+        return '<li class="grid grid-cols-[44px_1fr_auto] items-center gap-3 rounded-xl border border-border-soft bg-bg px-3 py-2.5 text-left">' +
+          '<span class="grid h-11 w-11 place-items-center rounded-lg bg-surface">' + (icon ? '<img class="h-[30px] w-[30px] object-contain" src="' + escapeHtml(icon) + '" alt="" loading="lazy">' : '') + '</span>' +
+          '<span class="min-w-0 text-sm font-bold text-text [overflow-wrap:anywhere]">' + escapeHtml(name) + '</span>' +
+          '<span class="whitespace-nowrap rounded-full border px-2.5 py-1 text-[11px] font-bold ' + RARITY[rk] + '" data-rarity="' + rk + '">' + escapeHtml(txt('mall.rarity.' + rk)) + '</span></li>';
+      }).join('');
+      closeMemberModal();
+      var wrap = document.createElement('div');
+      wrap.className = 'mf-overlay';
+      wrap.setAttribute('data-mall-prize-modal', '');
+      wrap.style.zIndex = '9500'; // 高於右側浮動客服列（z 9000）
+      wrap.innerHTML = '<div class="mf-modal" role="dialog" aria-modal="true" aria-labelledby="mallPrizeTitle">' +
+        '<h3 class="mf-modal-title" id="mallPrizeTitle">' + escapeHtml(txt('mall.prizeList')) + '</h3>' +
+        (items ? '<ul class="mt-4 mb-5 flex max-h-[60vh] list-none flex-col gap-2.5 overflow-y-auto p-0" data-mall-prize-list>' + items + '</ul>'
+          : '<p class="mf-modal-msg">' + escapeHtml(txt('mall.prizeEmpty')) + '</p>') +
+        '<button type="button" class="mf-modal-btn" data-mf-confirm>' + escapeHtml(txt('mall.close')) + '</button></div>';
+      document.body.appendChild(wrap);
+      memberModalRoot = wrap;
+      lockBodyScroll();
+      on(wrap, 'click', function (e) { if (e.target === wrap) closeMemberModal(); });
+      on(wrap.querySelector('[data-mf-confirm]'), 'click', closeMemberModal);
+    });
+    on(document, 'keydown', function (e) { if (e.key === 'Escape' && memberModalRoot && memberModalRoot.hasAttribute('data-mall-prize-modal')) closeMemberModal(); });
+  }
+
   function initMemberPageBehaviors() {
     var root = document.querySelector('main') || document.body;
     var AMT_RE = /^\d{1,3}(,\d{3})+$/;
@@ -3634,6 +3691,8 @@
     initSportProviderTabs();
     initSportLoadMore();
     initMemberPageBehaviors();
+    initMallRecordTabs();
+    initMallPrizes();
     initMfEyeToggles();
     initAccountBankCarousel();
     initAccountWalletCard();

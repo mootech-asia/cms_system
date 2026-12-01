@@ -485,6 +485,54 @@
     if (empty) empty.hidden = shown !== 0;
     if (loadMoreBtn) loadMoreBtn.hidden = !!q || matched <= limit;
   }
+  /* mall-record.html：購買／抽獎分頁；網址 #draw 直接開抽獎分頁（商城「查看抽獎紀錄」入口） */
+  function initMallRecordTabs() {
+    var tabs = document.querySelector('[data-rec-tabs]');
+    if (!tabs) return;
+    function show(key) {
+      Array.prototype.forEach.call(tabs.querySelectorAll('[data-rec-tab]'), function (b) {
+        var onTab = b.getAttribute('data-rec-tab') === key;
+        b.classList.toggle('active', onTab);
+        b.setAttribute('aria-selected', String(onTab));
+      });
+      Array.prototype.forEach.call(document.querySelectorAll('[data-rec-panel]'), function (p) {
+        p.hidden = p.getAttribute('data-rec-panel') !== key;
+      });
+    }
+    on(tabs, 'click', function (e) { var b = e.target.closest('[data-rec-tab]'); if (b) show(b.getAttribute('data-rec-tab')); });
+    if (location.hash === '#draw') show('draw');
+  }
+
+  /* mall.html「獎項清單」：讀盲盒活動 config（與活動頁同一份來源）的獎項，排除空獎。
+     icon 路徑相對於活動根目錄（index.html 所在處），非 config.js 的 assets/js/，故以其上兩層解析。
+     tr() 找不到字串會回傳 key，因此每段文字都帶英文後備。 */
+  var MALL_RARITY = { common: 'border-line text-text-mid', rare: 'border-accent text-accent', epic: 'border-accent bg-bg text-accent-hi', legendary: 'border-accent bg-[image:var(--accent-grad)] text-accent-ink' };
+  function mallText(key, fb) { var v = tr(key, fb); return (!v || v === key) ? fb : v; }
+  function initMallPrizes() {
+    var btn = document.querySelector('[data-mall-prizes]');
+    if (!btn) return;
+    on(btn, 'click', function () {
+      var src = document.querySelector('script[data-mall-prize-source]');
+      var cfg = window.EVENT_CONFIG && window.EVENT_CONFIG.defaultContent;
+      var loc = window.CMS_I18N && window.CMS_I18N.getLocale ? window.CMS_I18N.getLocale() : 'en';
+      var label = { common: 'Common', rare: 'Rare', epic: 'Super Rare', legendary: 'Legendary' };
+      var prizes = ((cfg && cfg.prizes) || []).filter(function (p) { return p && p.type !== 'empty'; });
+      var items = prizes.map(function (p) {
+        var icon = p.icon && src ? new URL(p.icon, new URL('../../', src.src)).href : '';
+        var rk = MALL_RARITY[p.rarity] ? p.rarity : 'common';
+        var name = (p.name && (p.name[loc] || p.name.en)) || '';
+        return '<li class="grid grid-cols-[44px_1fr_auto] items-center gap-3 p-[10px_12px] rounded-md border border-line bg-bg-panel">' +
+          '<span class="w-11 h-11 rounded-md bg-bg grid place-items-center">' + (icon ? '<img class="w-[30px] h-[30px] object-contain" src="' + escapeHtml(icon) + '" alt="" loading="lazy">' : '') + '</span>' +
+          '<span class="text-[14px] font-bold text-text min-w-0 [overflow-wrap:anywhere]">' + escapeHtml(name) + '</span>' +
+          '<span class="text-[11px] font-bold py-1 px-2.5 rounded-full border whitespace-nowrap ' + MALL_RARITY[rk] + '" data-rarity="' + rk + '">' + escapeHtml(mallText('mall.rarity.' + rk, label[rk])) + '</span></li>';
+      }).join('');
+      var body = items ? '<ul class="list-none m-0 p-0 flex flex-col gap-2.5" data-mall-prize-list>' + items + '</ul>'
+        : '<p class="m-0 text-center text-text-mid">' + escapeHtml(mallText('mall.prizeEmpty', 'No prizes available')) + '</p>';
+      var root = openPayModal(escapeHtml(mallText('mall.prizeList', 'Prize List')), body);
+      root.setAttribute('data-mall-prize-modal', '');
+    });
+  }
+
   function initListingTabs() {
     var tabs = Array.prototype.slice.call(document.querySelectorAll('.listing-tab'));
     if (!tabs.length) return;
@@ -674,6 +722,7 @@
       { href: 'account.html', key: 'sidebar.overview', fb: '帳戶總覽', icon: '<rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/>' },
       { href: 'betting-record.html', key: 'sidebar.bettingRecord', fb: '投注紀錄', icon: '<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/>' },
       { href: 'deposit-record.html', key: 'sidebar.depositRecord', fb: '儲值紀錄', icon: '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/>' },
+      { href: 'mall-record.html', key: 'sidebar.mallRecord', fb: '商城紀錄', icon: '<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>' },
       { href: 'profit-loss.html', key: 'sidebar.profitLoss', fb: '損益報表', icon: '<path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/>' },
       { href: 'withdrawal-record.html', key: 'sidebar.withdrawalRecord', fb: '提款紀錄', icon: '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M12 12v6"/><path d="m15 15-3-3-3 3"/>' },
       { href: 'withdrawal-detail.html', key: 'sidebar.withdrawalDetail', fb: '提款明細', icon: '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><circle cx="11.5" cy="14.5" r="2.5"/><path d="M13.3 16.3 15 18"/>' },
@@ -1856,6 +1905,8 @@
     safe(initWdPasswordToggle);
     safe(initWithdrawalAccountForm);
     safe(initPaySubmitHandlers);
+    safe(initMallRecordTabs);
+    safe(initMallPrizes);
     safe(applyStudioSections);
     safe(applyStudioSiteName);
     safe(applyStudioSkin);

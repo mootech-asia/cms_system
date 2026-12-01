@@ -711,3 +711,59 @@
   window.__v2mOpenMenuDrawer = openMenuDrawer;
   window.__v2mCloseMenuDrawer = closeMenuDrawer;
 })();
+
+/* mall-record.html：購買／抽獎分頁（#draw 直接開抽獎分頁）；mall.html「獎項清單」彈窗：
+   讀盲盒活動 config 的獎項（排除空獎），icon 相對於活動根目錄，以 config.js 上兩層解析。 */
+(function () {
+  'use strict';
+  function t(key, fb) { var v = window.__v2mT ? window.__v2mT(key) : key; return (!v || v === key) ? fb : v; }
+  function loc() { return window.__v2mLocale ? window.__v2mLocale() : 'en'; }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  var tabs = document.querySelector('[data-rec-tabs]');
+  if (tabs) {
+    var show = function (key) {
+      Array.prototype.forEach.call(tabs.querySelectorAll('[data-rec-tab]'), function (b) {
+        var on = b.getAttribute('data-rec-tab') === key;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-selected', String(on));
+      });
+      Array.prototype.forEach.call(document.querySelectorAll('[data-rec-panel]'), function (p) { p.hidden = p.getAttribute('data-rec-panel') !== key; });
+    };
+    tabs.addEventListener('click', function (e) { var b = e.target.closest('[data-rec-tab]'); if (b) show(b.getAttribute('data-rec-tab')); });
+    if (location.hash === '#draw') show('draw');
+  }
+  var btn = document.querySelector('[data-mall-prizes]');
+  if (!btn) return;
+  var RARITY = { common: 'border-border-soft text-text-3', rare: 'border-primary text-primary', epic: 'border-primary bg-bg text-primary', legendary: 'border-transparent bg-[image:var(--g-primary)] text-on-primary' };
+  var LABEL = { common: 'Common', rare: 'Rare', epic: 'Super Rare', legendary: 'Legendary' };
+  var root = null;
+  function close() { if (root) { root.remove(); root = null; document.documentElement.classList.remove('overflow-hidden'); } }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  btn.addEventListener('click', function () {
+    var src = document.querySelector('script[data-mall-prize-source]');
+    var cfg = window.EVENT_CONFIG && window.EVENT_CONFIG.defaultContent;
+    var l = loc();
+    var items = ((cfg && cfg.prizes) || []).filter(function (p) { return p && p.type !== 'empty'; }).map(function (p) {
+      var icon = p.icon && src ? new URL(p.icon, new URL('../../', src.src)).href : '';
+      var rk = RARITY[p.rarity] ? p.rarity : 'common';
+      var name = (p.name && (p.name[l] || p.name.en)) || '';
+      return '<li class="grid grid-cols-[40px_1fr_auto] items-center gap-3 rounded-xl border border-border-soft bg-bg px-3 py-2.5 text-left">' +
+        '<span class="grid h-10 w-10 place-items-center rounded-lg bg-surface">' + (icon ? '<img class="h-7 w-7 object-contain" src="' + esc(icon) + '" alt="" loading="lazy">' : '') + '</span>' +
+        '<span class="min-w-0 text-[13.5px] font-bold text-text [overflow-wrap:anywhere]">' + esc(name) + '</span>' +
+        '<span class="whitespace-nowrap rounded-full border px-2.5 py-1 text-[11px] font-bold ' + RARITY[rk] + '" data-rarity="' + rk + '">' + esc(t('mall.rarity.' + rk, LABEL[rk])) + '</span></li>';
+    }).join('');
+    close();
+    root = document.createElement('div');
+    root.className = 'fixed inset-0 z-[80] grid place-items-center bg-black/60 p-6';
+    root.setAttribute('data-mall-prize-modal', '');
+    root.style.zIndex = '9500'; // 高於右側浮動客服列
+    root.innerHTML = '<div class="w-full max-w-[340px] rounded-2xl border border-border bg-surface p-5 shadow-card" role="dialog" aria-modal="true" aria-labelledby="mallPrizeTitle">' +
+      '<h3 class="text-center text-[16px] font-bold text-text" id="mallPrizeTitle">' + esc(t('mall.prizeList', 'Prize List')) + '</h3>' +
+      (items ? '<ul class="mt-4 flex max-h-[60vh] list-none flex-col gap-2 overflow-y-auto p-0" data-mall-prize-list>' + items + '</ul>'
+        : '<p class="mt-3 text-center text-[13px] text-text-2">' + esc(t('mall.prizeEmpty', 'No prizes available')) + '</p>') +
+      '<button type="button" class="mt-5 h-11 w-full rounded-xl bg-[image:var(--g-primary)] text-[14px] font-bold text-on-primary" data-mall-prize-close>' + esc(t('mall.close', 'Close')) + '</button></div>';
+    document.body.appendChild(root);
+    document.documentElement.classList.add('overflow-hidden');
+    root.addEventListener('click', function (e) { if (e.target === root || e.target.closest('[data-mall-prize-close]')) close(); });
+  });
+})();

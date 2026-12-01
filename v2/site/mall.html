@@ -90,27 +90,23 @@
         <main class="min-w-0 pt-4 pr-4 pb-24 pl-4 md:ml-64 md:pt-8 md:pr-8 md:pb-24 md:pl-8">
           <div class="mx-auto w-full max-w-5xl">
             <div class="mb-6 md:mb-8">
-              <h1 class="text-text text-2xl font-bold md:text-3xl">商城</h1>
-              <p class="mt-2 text-text-3 text-sm md:text-base">購買盲盒，開啟你的幸運抽獎。單次購買數量越多，額外獎勵越豐厚。</p>
+              <div class="flex items-center gap-3 flex-wrap"><h1 class="text-text text-2xl font-bold md:text-3xl">商城</h1><button type="button" class="inline-flex items-center gap-1.5 rounded-full border border-border-soft bg-surface px-3.5 py-1.5 text-sm font-semibold text-text transition-[filter] duration-150 hover:brightness-110" data-mall-prizes aria-haspopup="dialog"><svg class="w-4 h-4 shrink-0 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"></rect><path d="M12 8v13"></path><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"></path></svg><span>獎項清單</span></button></div>
+              <p class="mt-2 text-text-3 text-sm md:text-base">購買抽獎次數，開啟你的幸運抽獎。單次購買數量越多，額外獎勵越豐厚。</p>
             </div>
-            <div class="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
+            <div class="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
               <div class="rounded-2xl p-5 bg-surface border border-border-soft">
                 <div class="text-text-3 text-xs font-semibold uppercase tracking-wide">剩餘抽獎次數</div>
                 <div class="mt-2 text-text text-2xl font-bold">12</div>
               </div>
-              <div class="rounded-2xl p-5 bg-surface border border-border-soft">
-                <div class="text-text-3 text-xs font-semibold uppercase tracking-wide">紅利餘額</div>
-                <div class="mt-2 text-text text-2xl font-bold">₩ 8,420</div>
-              </div>
-              <a href="account.html" class="rounded-2xl p-5 bg-[image:var(--g-primary)] text-on-primary flex items-center justify-between gap-3 transition-[filter] duration-150 hover:brightness-110">
+              <a href="mall-record.html#draw" class="rounded-2xl p-5 bg-[image:var(--g-primary)] text-on-primary flex items-center justify-between gap-3 transition-[filter] duration-150 hover:brightness-110">
                 <div>
-                  <div class="text-xs font-semibold uppercase tracking-wide opacity-90">我的獎勵</div>
-                  <div class="mt-2 text-lg font-bold">查看紀錄與報表</div>
+                  <div class="text-xs font-semibold uppercase tracking-wide opacity-90">查看紀錄</div>
+                  <div class="mt-2 text-lg font-bold">查看抽獎紀錄</div>
                 </div>
                 <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
               </a>
             </div>
-            <h2 class="text-text text-lg font-bold mb-4">盲盒商城</h2>
+            <h2 class="text-text text-lg font-bold mb-4">抽獎方案</h2>
             <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
               <div class="group relative overflow-hidden rounded-2xl bg-surface border border-border-soft flex flex-col transition-[transform,border-color] duration-200 hover:-translate-y-1 hover:border-primary">
                 <div class="relative h-36 flex items-center justify-center bg-[linear-gradient(135deg,rgb(var(--c-primary-faint))_0,rgb(var(--c-surface))_60%,rgb(var(--c-bg)))]">
@@ -119,7 +115,7 @@
                 </div>
                 <div class="flex flex-col gap-3 p-4 flex-1">
                   <div>
-                    <h3 class="text-text font-bold">盲盒 x1（單抽）</h3>
+                    <h3 class="text-text font-bold">抽獎 x1（單抽）</h3>
                     <p class="mt-1 text-text-3 text-xs">每日上限 50 次 · 1 次抽獎</p>
                   </div>
                   <div class="mt-auto flex items-center justify-between gap-3 pt-1">
@@ -135,7 +131,7 @@
                 </div>
                 <div class="flex flex-col gap-3 p-4 flex-1">
                   <div>
-                    <h3 class="text-text font-bold">盲盒 x10（十連抽）</h3>
+                    <h3 class="text-text font-bold">抽獎 x10（十連抽）</h3>
                     <p class="mt-1 text-text-3 text-xs">每日上限 20 次 · 10 次抽獎</p>
                   </div>
                   <div class="inline-flex items-center gap-1.5 self-start rounded-full bg-[rgb(var(--c-primary)/0.12)] text-primary px-2.5 py-1 text-xs font-semibold">
@@ -155,7 +151,7 @@
                 </div>
                 <div class="flex flex-col gap-3 p-4 flex-1">
                   <div>
-                    <h3 class="text-text font-bold">盲盒 x30（超值包）</h3>
+                    <h3 class="text-text font-bold">抽獎 x30（超值包）</h3>
                     <p class="mt-1 text-text-3 text-xs">每日上限 10 次 · 30 次抽獎</p>
                   </div>
                   <div class="inline-flex items-center gap-1.5 self-start rounded-full bg-[rgb(var(--c-primary)/0.12)] text-primary px-2.5 py-1 text-xs font-semibold">
@@ -175,7 +171,7 @@
                 </div>
                 <div class="flex flex-col gap-3 p-4 flex-1">
                   <div>
-                    <h3 class="text-text font-bold">VIP 限定盲盒 x50</h3>
+                    <h3 class="text-text font-bold">VIP 限定抽獎 x50</h3>
                     <p class="mt-1 text-text-3 text-xs">每日上限 5 次 · 50 次抽獎</p>
                   </div>
                   <div class="inline-flex items-center gap-1.5 self-start rounded-full bg-[rgb(var(--c-primary)/0.12)] text-primary px-2.5 py-1 text-xs font-semibold">
@@ -225,7 +221,8 @@
         ><span class="absolute right-[calc(100%+14px)] top-1/2 -translate-y-1/2 translate-x-2.5 bg-bg text-text whitespace-nowrap font-bold text-base max-md:text-sm py-3 px-5.5 max-md:py-2.5 max-md:px-4 rounded-[14px] opacity-0 pointer-events-none [transition:opacity_0.18s_ease,transform_0.18s_ease] shadow-[0_10px_28px_#00000073] group-hover:opacity-100 group-hover:translate-x-0 max-md:group-hover:opacity-0 max-md:group-hover:translate-x-2.5 group-focus-visible:opacity-100 group-focus-visible:translate-x-0">FAQ</span></a
       >
     </div>
-    <script src="assets/js/data.js"></script>
-    <script src="assets/js/site.js?v=20261119-mobile1"></script>
+    <script src="assets/js/data.js?v=20261201-mall3"></script>
+    <script src="../../event/20261118_blind_box/assets/js/config.js" data-mall-prize-source></script>
+    <script src="assets/js/site.js?v=20261201-mall3"></script>
   </body>
 </html>

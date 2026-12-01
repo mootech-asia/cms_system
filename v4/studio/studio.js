@@ -99,6 +99,7 @@
     { path: 'withdrawal.html', label: '會員 - 提款' },
     { path: 'betting-record.html', label: '會員 - 投注紀錄' },
     { path: 'deposit-record.html', label: '會員 - 儲值紀錄' },
+    { path: 'mall-record.html', label: '會員 - 商城紀錄' },
     { path: 'withdrawal-record.html', label: '會員 - 提款紀錄' },
     { path: 'account-record.html', label: '會員 - 帳戶紀錄' },
     { path: 'profit-loss.html', label: '會員 - 損益報表' },
