@@ -127,3 +127,4 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
   - 範圍：僅前往商城，不連動購買與活動次數，保留先前取消決定。必要清理：目前 HEAD 的 lucky_wheel config 已將內部 zh 主標指向英文圖，舊 IMG032 中文 SVG 未被引用且會阻擋資源檢查，移除舊檔與登錄；其他素材編號不重排。
   - 未驗證：實體手機、正式付款與後端發放次數；導引不代表金流／次數串接完成。發布提交與 workflow 結論以本次 Git／Actions 紀錄為準。
 - 2026-12-01／Claude：v3/site-mobile 同步商城紀錄：mall.html 移除紅利餘額卡、改「查看紀錄／查看抽獎紀錄」連到 `mall-record.html#draw`；新 `site-mobile/mall-record.html`（同 site 版內容）；30 頁側欄在儲值紀錄下加「商城紀錄」。移除已無任何頁面引用的舊 i18n key（mallBonusBal、mallMyRewards、mallViewRecords）。驗證：Playwright site-mobile 360／390、site 1440，四語系點卡片→商城紀錄抽獎分頁、切購買分頁欄位、側欄位置、表格無橫向溢出、console 0 錯誤。
+- 2026-12-01／Claude：v3 site／site-mobile 商城標題旁加「獎項清單」按鈕，點開以既有 `.modal sm`（showDialog，Esc／關閉鈕／點背景可關）列出盲盒活動獎項：資料直接讀 `event/20261118_blind_box/assets/js/config.js` 的 defaultContent.prizes（排除空獎），顯示圖示、名稱（依語系）與文字稀有度標籤。後台若改以 EVENT_CONTENT 提供獎項，此彈窗仍只讀 mock，需再接。10 頁 site.js 版本參數改為 `?v=20261201-mall1`。驗證：Playwright site 1440、site-mobile 360／390 四語系、white skin，圖示載入、console 0 錯誤。
