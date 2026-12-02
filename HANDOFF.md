@@ -168,3 +168,5 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
   - 前批 `6e6ea42` 已推 main；Pages run 46845210043／素材 run 46845210046 均 success。本次封邊修正的提交與發布結論仍以最新 Git／Actions 為準，不能用前批結果冒認新圖已部署。
   - 原 `verify-pack-rotation.cjs` 與 `verify-unbox-art.cjs` 實際執行未通過：分別固定期待 5→4 與卡包 5→4／寶箱 3→2，但本次基準 main 的兩個 config 早已 freeOpens=20；art 腳本後段亦嘗試點已隱藏分享鍵。未順手修改舊腳本。新回歸 `verify-sweet-kingdom.cjs` 依現役 20→19 驗證兩個原活動的選擇、開啟、揭曉、紀錄及原單路徑材質。結果以 docs/VALIDATION.json 為準。
 - 2026-12-02／Claude：全版本商城「剩餘抽獎次數」卡右側加「馬上抽」（四語：馬上抽／Draw Now／지금 뽑기／ลุ้นเลย），樣式沿用各版卡片的購買按鈕；連結由 `event/shared/mall-products.js` 依目前選中活動設定（同購買鍵，帶 ?lang=），點擊直接進活動頁。v2 手機版卡片半欄寬，按鈕置於數字下方。另修我上一輪造成的 v3/site 手機寬度 4px 橫向溢出（活動選擇列 cv-tabs 的 -4px 外距；main 舊版即可重現），於 mall.css 對 `.mall-wrap > .cv-tabs` 取消左右外距。mall-products `?v=20261202-drawnow1`、v3 mall.css `?v=20261202-drawnow2`。驗證：8 入口 × 三語（v1.5 為 zh／en／ko）× 1440／360／390：切幸運轉盤與卡包時按鈕文字與連結正確、按鈕在卡內、無橫向溢出、實際點擊進入 card-pack.html、無 JS 錯誤；截圖桌機 6 版、手機 4 版目視。
+
+- 2026-12-02／Codex：依使用者截圖，Sweet Kingdom 的主操作與 Shop 按鈕文字改為 `--ev-color-on-primary` 白色，SVG 購物車繼承 currentColor；其他文字、位置與素材不變。僅更新新活動 theme.css 與其載入版本，驗證兩按鈕 computed color 與實際手機截圖，無新增測試檔。

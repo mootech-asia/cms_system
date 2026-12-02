@@ -197,7 +197,7 @@ body[data-event-controls="candy"] :is(#btnPrev,#btnNext)::before {
 .ev-ticker-label,.ev-ticker-items { color:var(--ev-color-text); }
 body[data-event-controls="candy"] :is(#btnPrev,#btnNext),body[data-event-controls="candy"] :is(#btnPrev,#btnNext)::before { background:none; box-shadow:none; }
 .ev-scene .ev-pick-hint { color:var(--ev-color-on-primary); text-shadow:none; }
-.ev-action,.ev-shop-link { color:var(--ev-color-text); }
+.ev-action,.ev-shop-link { color:var(--ev-color-on-primary); }
 .ev-reveal-inner,.ev-reveal .ev-link { color:var(--ev-color-text); }
 .ev-prize-icon { width:76%; height:46%; top:46%; }
 .ev-prize-front[data-edition="secret"] .ev-prize-icon { width:76%; height:46%; top:46%; }
