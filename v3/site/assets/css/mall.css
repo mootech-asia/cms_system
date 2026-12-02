@@ -7,6 +7,9 @@
 .mall-sub { color: var(--text-mid); font-size: 14px; margin: 0; max-width: 640px; line-height: 1.6; }
 .mall-summary { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
 .mall-stat { padding: 18px 20px; border-radius: var(--radius-lg); background: linear-gradient(180deg, var(--bg-card-hi) 0%, var(--bg-card) 100%); border: 1px solid var(--line); }
+/* 共用 .cv-tabs 以負外距保留焦點框空間；商城容器在手機沒有左右內距，會造成橫向溢出 */
+.mall-wrap > .cv-tabs { margin-inline: 0; }
+.mall-stat-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .mall-stat-label { font-size: 12px; color: var(--text-mid); text-transform: uppercase; letter-spacing: .06em; font-weight: 700; margin: 0; }
 .mall-stat-val { font-size: 26px; font-weight: 800; color: var(--text); margin: 6px 0 0; }
 .mall-stat-val.accent { color: var(--accent); }
