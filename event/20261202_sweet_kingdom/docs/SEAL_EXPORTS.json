@@ -1,7 +1,7 @@
 {
   "nativeSource": "source/3d/sweet_kingdom_SRC003_locked-art/seal-colors.png",
   "sourceSHA256": "9d9c93b52ff252df292fa07833d113d423487567db7c733a4fc554cefb2f827a",
-  "contract": "Each band RGB512x64, existing seal geometry and position unchanged. Crop inside metal silhouette to avoid gray gutters. Array order matches princess/knight/duo faces.",
+  "contract": "RGB512x64; normal pack pink/cyan/purple, gold is hidden-only. Same UV and lid mesh slot; shared plush geometry and spacing explicitly authorized by user.",
   "exports": [
     {
       "id": "3D003",
@@ -34,7 +34,21 @@
         1528,
         882
       ],
-      "path": "assets/3d/textures/sweet_kingdom_3D011_crimp-gold.webp"
+      "path": "assets/3d/textures/sweet_kingdom_3D011_crimp-gold.webp",
+      "use": "images.secretCrimp (hidden only)"
+    },
+    {
+      "id": "3D012",
+      "color": "purple",
+      "nativeSource": "source/images/sweet_kingdom_SRC004_localized-motion/gold-secret-and-purple-seal.png",
+      "box": [
+        810,
+        480,
+        1490,
+        575
+      ],
+      "path": "assets/3d/textures/sweet_kingdom_3D012_crimp-purple.webp",
+      "use": "images.packCrimp.2"
     }
   ]
 }

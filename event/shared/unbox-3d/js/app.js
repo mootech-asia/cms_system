@@ -5,7 +5,7 @@
 import { createAtmosphere } from './atmosphere.js?v=20261119-desert1';
 import { createRevealVortex } from './reveal-vortex.js?v=20261119-hd-motion';
 import { createSecretCycle } from './secret-cycle.js?v=20261119-fixed100';
-import { createScene } from './scene.js?v=20261202-seal-colors';
+import { createScene } from './scene.js?v=20261202-hug12-spacing';
 
 var cfg = window.EVENT_CONFIG;
 var I18n = window.EventI18n;
@@ -37,6 +37,7 @@ var $ = function (id) { return document.getElementById(id); };
 var stage = $('stage');
 createAtmosphere(stage, cfg.type, cfg.images.atmosphereSprite, cfg.images.starSprite, { mode:cfg.atmosphereMode, flowers:cfg.images.windFlowers, palm:cfg.images.windPalm, circle:cfg.images.magicCircle, depthLayers:cfg.type === 'blind-box' ? {desert:cfg.images.depthDesert, floor:cfg.images.depthFloor, columns:cfg.images.depthColumns, curtain:cfg.images.depthCurtain} : null });
 var sceneEl = $('scene');
+sceneEl.classList.toggle('is-card-pack', cfg.type === 'card-pack');
 var btnAction = $('btnAction');
 var reveal = $('reveal');
 // Older embedded markup can survive a script/config refresh.
@@ -600,7 +601,7 @@ function cardHtml(r, small) {
     '<span class="ev-card-stars" aria-hidden="true">' + (Store.isEmpty(r) ? '' : '✦'.repeat(Store.rarityRank(r) + 1)) + '</span>' +
     (r.icon ? '<img class="ev-prize-icon" src="' + esc(r.icon) + '" alt="" />' : '') +
     (Store.isEmpty(r) ? '' : '<span class="ev-rarity-tag" data-rarity="' + rarity + '">' + esc(t(r.edition === 'secret' ? 'edition.secret' : 'rarity.' + rarity)) + '</span>') +
-    '<span class="ev-prize-name' + (small ? ' is-small' : '') + '">' + esc(pick(r.name)) + '</span></span>';
+    '<span class="ev-prize-name' + (small ? ' is-small' : '') + '" title="' + esc(pick(r.name)) + '">' + esc(pick(r.name)) + '</span></span>';
 }
 
 function treasureHtml(r) {
@@ -900,9 +901,10 @@ scene = createScene(sceneEl, {
   carouselCameraY: cfg.carouselCameraY,
   shape: cfg.shape,
   sceneArt: cfg.sceneArt,
-  secretImages: cfg.secretEvery ? {front:cfg.images.secretPack,side:cfg.images.secretSide,back:cfg.images.secretBack} : null,
+  secretImages: cfg.secretEvery ? {front:cfg.images.secretPack,side:cfg.images.secretSide,back:cfg.images.secretPackBack || cfg.images.secretBack,crimp:cfg.images.secretCrimp} : null,
   mascot: cfg.mascot && cfg.mascot.layout !== 'hero' ? { img: $('mascot'), poster: cfg.mascot.poster, height: cfg.mascot.height, offsetX: cfg.mascot.offsetX, offsetZ: cfg.mascot.offsetZ } : null,
   onSelect: function () { Sound.play('move'); renderPickLabel(); },
+  canInteract: function () { return state === 'select' || state === 'ready'; },
   onSwipeOpen: open,
   onHover: function () { if (Sound.hover) Sound.hover(); },
   onPick: pickItem
@@ -918,15 +920,17 @@ if (!scene) {
   var fallbackStart = null;
   $('sceneFallback').addEventListener('pointerdown', function (event) {
     if (state !== 'ready') return;
-    fallbackStart = { x:event.clientX, y:event.clientY, time:performance.now() };
+    var rect = event.currentTarget.getBoundingClientRect();
+    fallbackStart = { x:event.clientX, y:event.clientY, time:performance.now(), pointer:event.pointerId, seal:event.clientY <= rect.top + rect.height*.25 };
     event.currentTarget.setPointerCapture(event.pointerId);
   });
   $('sceneFallback').addEventListener('pointerup', function (event) {
-    if (!fallbackStart) return;
+    if (!fallbackStart || fallbackStart.pointer !== event.pointerId) return;
     var dx = event.clientX - fallbackStart.x, dy = event.clientY - fallbackStart.y;
     var speed = Math.abs(dx) / Math.max(16, performance.now()-fallbackStart.time);
+    var tapSeal = fallbackStart.seal && Math.hypot(dx,dy) <= 18;
     fallbackStart = null;
-    if (state === 'ready' && (cfg.type === 'blind-box' ? dy < -55 && Math.abs(dy) > Math.abs(dx) : Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy)*1.2)) open({speed:speed});
+    if (state === 'ready' && (cfg.type === 'blind-box' ? dy < -55 && Math.abs(dy) > Math.abs(dx) : tapSeal || Math.abs(dx) >= 28 && Math.abs(dx) > Math.abs(dy)*.85)) open(tapSeal ? {method:'tap'} : {speed:speed});
   });
   $('sceneFallback').addEventListener('pointercancel', function () { fallbackStart = null; });
 }
@@ -1061,38 +1065,69 @@ function runLoading() {
   var total = list.length + (scene ? 1 : 0);
   var done = 0;
   var finished = false;
+  var failed = false;
+  var strict = cfg.requireArtworkReady === true;
+  var retry = null;
+  var regions = [stage, document.querySelector('.ev-info')].filter(Boolean);
+  if (strict) regions.forEach(function (el) { el.inert = true; });
   function render() {
     var pct = total ? Math.round(done / total * 100) : 100;
     $('loadingFill').style.width = pct + '%';
     $('loadingPct').textContent = pct + '%';
     $('loadingProgress').setAttribute('aria-valuenow', pct);
   }
-  function step() { done += 1; render(); if (done >= total) finish(); }
+  function showFailure() {
+    if (finished || !strict) return;
+    failed = true;
+    clearTimeout(timer);
+    $('loadingTitle').textContent = t('loading.failed');
+    if (!retry) {
+      retry = document.createElement('button');
+      retry.type = 'button'; retry.id = 'loadingRetry'; retry.className = 'ev-action ev-loading-retry';
+      retry.textContent = t('loading.retry');
+      retry.addEventListener('click', function () { location.reload(); });
+      overlay.querySelector('.ev-loading-box').appendChild(retry);
+    }
+  }
+  function step(ok) {
+    done += 1; render();
+    if (strict && ok === false) showFailure();
+    if (done >= total && !failed) finish();
+  }
   function finish() {
-    if (finished) return;
-    finished = true;
-    overlay.hidden = true;
-    syncPickHintCycle();
-    setMascot('idle');
-    // Warm reveal artwork only after the interactive stage is ready.
-    var warm = function () {
-      ['rewardBack', 'rewardFrameCommon', 'statusBadges'].forEach(function (key) {
-        var src = pick(cfg.images[key]);
-        if (typeof src === 'string') { var img = new Image(); img.decoding = 'async'; img.fetchPriority = 'low'; img.src = src; }
-      });
-    };
-    if ('requestIdleCallback' in window) requestIdleCallback(warm, { timeout: 1500 });
-    else setTimeout(warm, 300);
+    if (finished || (strict && failed)) return;
+    finished = true; clearTimeout(timer);
+    function revealReady() {
+      overlay.hidden = true;
+      if (strict) regions.forEach(function (el) { el.inert = false; });
+      syncPickHintCycle(); setMascot('idle');
+      var warm = function () {
+        ['rewardBack', 'rewardFrameCommon', 'statusBadges'].forEach(function (key) {
+          var src = pick(cfg.images[key]);
+          if (typeof src === 'string') { var img = new Image(); img.decoding = 'async'; img.fetchPriority = 'low'; img.src = src; }
+        });
+      };
+      if ('requestIdleCallback' in window) requestIdleCallback(warm, { timeout: 1500 });
+      else setTimeout(warm, 300);
+    }
+    if (strict) requestAnimationFrame(function () { requestAnimationFrame(revealReady); });
+    else revealReady();
   }
   render();
-  setTimeout(finish, 10000);
+  var timer = setTimeout(strict ? showFailure : finish, cfg.loadingTimeoutMs || 10000);
   if (!total) { finish(); return; }
   list.forEach(function (src) {
     var img = new Image();
-    img.onload = img.onerror = step;
+    img.onload = function () {
+      if (strict && img.decode) img.decode().then(function () { step(true); }, function () { step(false); });
+      else step(true);
+    };
+    img.onerror = function () { step(false); };
     img.src = src;
   });
-  if (scene) scene.ready.then(step);
+  if (scene) scene.ready.then(function (results) {
+    step(!Array.isArray(results) || results.every(function (ok) { return ok !== false; }));
+  }, function () { step(false); });
 }
 
 try {

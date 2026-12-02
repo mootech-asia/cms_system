@@ -14,7 +14,7 @@
 - `IMG017` — `sweet_kingdom_IMG017_card-title.webp`：規則／紀錄標題底圖；400×72。
 - `IMG018` — `sweet_kingdom_IMG018_chances-badge.webp`：剩餘次數銘牌；630×210。
 - `IMG019` — `sweet_kingdom_IMG019_folio-header.webp`：規則與紀錄冊頁標頭；900×300。
-- `IMG020` — `sweet_kingdom_IMG020_loading-emblem.webp`：進站 loading 主題徽章；480×480。
+- `IMG020` — `sweet_kingdom_IMG020_loading-emblem.webp`：獎品皇冠徽章；480×480。
 - `IMG021` — `sweet_kingdom_IMG021_panel-frame.webp`：規則與紀錄面板外框；768×768。
 - `IMG022` — `sweet_kingdom_IMG022_period-badge.webp`：活動期間底牌；900×150。
 - `IMG023` — `sweet_kingdom_IMG023_ticker-bar.webp`：中獎跑馬燈底圖；1000×180。
@@ -23,3 +23,10 @@
 - `IMG029` — `sweet_kingdom_IMG029_princess.webp`：Candy collection princess reward illustration; matches approved character sheet；384×548。
 - `IMG030` — `sweet_kingdom_IMG030_knight.webp`：Candy collection knight reward illustration; matches approved character sheet；384×548。
 - `IMG031` — `sweet_kingdom_IMG031_duo.webp`：Candy collection duo reward illustration; matches approved character sheet；384×548。
+- `IMG012` — `sweet_kingdom_IMG012_title-ko.webp`：ko 本地化活動主標；690×240。
+- `IMG014` — `sweet_kingdom_IMG014_title-th.webp`：th 本地化活動主標；690×240。
+- `IMG032` — `sweet_kingdom_IMG032_arrowPrev.webp`：左糖果導航箭頭；128×128。
+- `IMG033` — `sweet_kingdom_IMG033_arrowNext.webp`：右糖果導航箭頭；128×128。
+- `IMG005` — `sweet_kingdom_IMG005_secret-back.webp`：隱藏金色卡背；600×900。
+- `IMG035` — `sweet_kingdom_IMG035_hug-poster.webp`：抱抱 loading 靜態與減少動態替代；480×480。
+- `IMG034` — `sweet_kingdom_IMG034_hug-loop.webp`：公主抱騎士原生24姿勢循環 12fps/2秒；480×480；24 幀／?ms 無縫循環。

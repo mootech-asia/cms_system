@@ -849,3 +849,6 @@ button { font: inherit; -webkit-tap-highlight-color: transparent; }
 .ev-reveal-grid.is-batch-grid .ev-treasure-caption { grid-row: 3; gap: 0; padding-block: 2px; }
 .ev-reveal-grid.is-batch-grid .ev-treasure-caption .ev-rarity-tag { width: 90px; max-width: 100%; height: 30px; padding-inline: 10px; }
 .ev-reveal-grid.is-batch-grid .ev-treasure-caption strong { font-size: 11px; }
+
+.ev-scene.is-flat.is-card-pack .ev-scene-fallback { scale:1.09 1; }
+.ev-scene[data-gesture="tear"] .ev-pack-seal-cue { opacity:.35; }

@@ -182,7 +182,7 @@ body[data-event-controls="candy"] :is(#btnPrev,#btnNext)::before {
 }
 
 /* Candy materials share the existing layout and common auxiliary controls. */
-:root { --ev-control-tint:#e97eaa; --ev-control-label:#583047; --ev-control-shadow:transparent; --ev-tool-ink:#713b50; }
+:root { --ev-control-tint:hue-rotate(0deg); --ev-control-label:#583047; --ev-control-shadow:transparent; --ev-tool-ink:#713b50; }
 .ev-status,.ev-pick-label,.ev-stage .ev-link,.ev-scene-note { color:var(--ev-color-text); text-shadow:none; }
 .ev-chances strong { color:var(--ev-color-primary); }
 .ev-prize-front { background:var(--ev-color-surface); }
@@ -204,3 +204,47 @@ body[data-event-controls="candy"] :is(#btnPrev,#btnNext),body[data-event-control
 .ev-prize-front .ev-rarity-tag,.ev-prize-front[data-edition="secret"] .ev-rarity-tag { top:13%; }
 .ev-prize-name,.ev-prize-front[data-edition="secret"] .ev-prize-name { bottom:16%; }
 .ev-card-stars,.ev-prize-front[data-edition="secret"] .ev-card-stars { bottom:10%; }
+
+/* Preserve the foil edge while darkening only the label well for white-text contrast. */
+body[data-event-controls="candy"] .ev-action::before {
+  content:''; display:block; position:absolute; inset:0; z-index:-1;
+  border:0; border-radius:0; pointer-events:none;
+  background:var(--ev-img-btnPrimary) center/100% 100% no-repeat;
+  filter:brightness(.72);
+  mask-image:radial-gradient(ellipse 46% 34% at 50% 50%,#000 76%,transparent 100%);
+}
+.ev-loading-retry { margin:12px auto 0; }
+.ev-prize-icon,.ev-prize-front[data-edition="secret"] .ev-prize-icon { top:43%; height:40%; }
+.ev-prize-name,.ev-prize-front[data-edition="secret"] .ev-prize-name {
+  display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3;
+  overflow:hidden; min-height:0; max-height:3.75em;
+}
+.ev-reveal-grid .ev-prize-name { -webkit-line-clamp:2; max-height:2.5em; }
+.ev-reveal-grid .ev-prize-front .ev-rarity-tag {
+  left:10%; width:80%; font-size:10px; letter-spacing:.15px;
+}
+.ev-record-list .ev-record .ev-rarity-tag {
+  color:var(--ev-color-primary); font-size:11px; letter-spacing:.1px;
+  white-space:normal; max-width:6em; text-align:center; overflow-wrap:anywhere;
+}
+
+/* Keep the shared 36px arrow artwork / hit area and use directional candy art. */
+body[data-event-controls="candy"] #btnPrev { --ev-control-art:var(--ev-img-arrowPrev); }
+body[data-event-controls="candy"] #btnNext { --ev-control-art:var(--ev-img-arrowNext); }
+body[data-event-controls="candy"] :is(#btnPrev,#btnNext)::after { content:none; }
+body[data-event-controls="candy"] :is(#btnPrev,#btnNext)::before {
+  background:var(--ev-control-art) center/contain no-repeat; filter:none;
+}
+/* Hearts are independent effects; character motion is the native 24-pose WebP. */
+.ev-loading-art .ev-loading-aura { animation:none; }
+.candy-loading-heart { display:none; position:absolute; z-index:2; pointer-events:none;
+  left:calc(28% + var(--heart-index) * 6%); top:50%; font-size:calc(12px + var(--heart-index) * 1.5px);
+  color:#ff629b; text-shadow:0 1px 2px #fff7; opacity:0; }
+.is-hug-playing .candy-loading-heart { display:block; animation:candy-hug-heart 2s steps(24,end) infinite; animation-delay:calc(var(--heart-index) * -250ms); }
+@keyframes candy-hug-heart {
+  0% { opacity:0; transform:translate(0,0) scale(.45); }
+  20% { opacity:.95; }
+  80% { opacity:.75; }
+  100% { opacity:0; transform:translate(calc((var(--heart-index) - 3.5) * 6px),-115px) scale(1.1); }
+}
+@media(prefers-reduced-motion:reduce) { .candy-loading-heart { display:none!important; animation:none!important; } }

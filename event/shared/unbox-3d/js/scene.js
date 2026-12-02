@@ -43,7 +43,7 @@ export function createScene(stage, opts) {
   var COUNT = opts.slots ? opts.slots.length : capacity;
   var STEP = COUNT ? Math.PI * 2 / COUNT : 0;
   // Keep foil faces separated on the expanded, single carousel ring.
-  function carouselRadius(count) { return box ? 2.65 : Math.max(1.8, 5.2 * count / capacity); }
+  function carouselRadius(count) { return box ? 2.65 : Math.max(1.8, 5.75 * count / capacity); }
   var RADIUS = carouselRadius(COUNT);
   // 先用測試畫布確認有 WebGL，避免 Three.js 建立失敗時在 console 印錯誤
   // 失敗原因寫在 console.info，回報「3D 無法啟用」時用來判斷是瀏覽器不支援 WebGL2、完全沒有 WebGL 還是建立時出錯
@@ -124,22 +124,23 @@ export function createScene(stage, opts) {
   }
   function geo(w, h, d) { return keep(new THREE.BoxGeometry(w, h, d)); }
 
+  var PACK_WIDTH = 1.62, PACK_HALF = PACK_WIDTH / 2;
   var foilGeos = {};
   function foilGeometry(low) {
     var detail = low ? "far" : "near";
     if (foilGeos[detail]) return foilGeos[detail];
-    var foil = foilGeos[detail] = keep(new THREE.BoxGeometry(1.48, 2.22, .028, low ? 12 : 32, low ? 16 : 40, 2));
+    var foil = foilGeos[detail] = keep(new THREE.BoxGeometry(PACK_WIDTH, 2.22, .028, low ? 12 : 32, low ? 16 : 40, 2));
     var position = foil.attributes.position;
     for (var vertex = 0; vertex < position.count; vertex++) {
       var x = position.getX(vertex), y = position.getY(vertex), z = position.getZ(vertex);
-      var nx = x / .74, ny = y / 1.11;
+      var nx = x / PACK_HALF, ny = y / 1.11;
       // The filled pouch tapers into a thin welded perimeter, including both seals.
       var across = Math.pow(Math.max(0, Math.cos(nx * Math.PI / 2)), .65);
       var along = Math.pow(Math.max(0, Math.cos(ny * Math.PI / 2)), .55);
       var fullness = across * along;
       var pleat = .004 * Math.sin(ny * Math.PI * 7 + Math.abs(nx) * 9) * Math.pow(Math.abs(nx), 6) * along * across;
-      position.setX(vertex, x * (1 + .018 * along - .012 * Math.pow(Math.abs(ny), 12)));
-      position.setZ(vertex, z + Math.sign(z) * (.125 * fullness + pleat));
+      position.setX(vertex, x * (1 + .03 * along - .012 * Math.pow(Math.abs(ny), 12)));
+      position.setZ(vertex, z + Math.sign(z) * (.18 * fullness + pleat));
     }
     position.needsUpdate = true;
     foil.computeVertexNormals();
@@ -149,11 +150,11 @@ export function createScene(stage, opts) {
   var sealGeo;
   function sealGeometry() {
     if (sealGeo) return sealGeo;
-    sealGeo = keep(new THREE.BoxGeometry(1.462, .18, .028, 80, 4, 1));
+    sealGeo = keep(new THREE.BoxGeometry(PACK_WIDTH * .988, .18, .028, 80, 4, 1));
     var points = sealGeo.attributes.position;
     for (var v = 0; v < points.count; v++) {
       var x = points.getX(v), y = points.getY(v), z = points.getZ(v);
-      var fold = Math.cos((x / 1.48 + .5) * Math.PI * 80);
+      var fold = Math.cos((x / PACK_WIDTH + .5) * Math.PI * 80);
       points.setZ(v, z + Math.sign(z) * (.002 + .002 * fold));
       if (Math.abs(y) > .08) points.setY(v, y + Math.sign(y) * .004 * fold);
     }
@@ -211,7 +212,7 @@ export function createScene(stage, opts) {
     var body = new THREE.Group();
     group.add(body);
     // Foil packs may be tinted; chest surfaces retain one consistent gold finish.
-    var side = (chest || !box) ? art(images.side) : mapped(keep(new THREE.MeshStandardMaterial({ metalness: 0.48, roughness: 0.3 })), images.side);
+    var side = (chest || !box) ? art(Array.isArray(images.side) ? images.side[i % images.side.length] : images.side) : mapped(keep(new THREE.MeshStandardMaterial({ metalness: 0.48, roughness: 0.3 })), images.side);
     if (box && !chest) tinted.push(side);
     var base, lid, pivot = null, contents = null;
     if (chest) {
@@ -256,7 +257,7 @@ export function createScene(stage, opts) {
       lid = new THREE.Mesh(geo(1.65, 0.24, 1.65), [lidSide, lidSide, lidTop, lidSide, lidSide, lidSide]);
     } else {
       var face = art(fronts[i % fronts.length]);
-      var back = art(images.back);
+      var back = art(Array.isArray(images.back) ? images.back[i % images.back.length] : images.back);
       base = new THREE.Mesh(foilGeometry(), [side, side, side, side, face, back]);
       contents = [];
       var cardArt = art(images.rewardBack || images.back);
@@ -309,7 +310,7 @@ export function createScene(stage, opts) {
     group.rotation.y = a;
     group.visible = i < COUNT;
     ring.add(group);
-    items.push({ id:i, batchLight:batchLight, group: group, body: body, lid: lid, pivot: pivot, contents: contents, base: base, normalMaterials: !box ? base.material : null, normalContent: !box ? contents[0].material[4] : null, secret:false, sealRest: !box ? lid.geometry.attributes.position.array.slice() : null, shadow: shadowMat, contact: contactMat });
+    items.push({ id:i, batchLight:batchLight, group: group, body: body, lid: lid, pivot: pivot, contents: contents, base: base, bottom: !box ? bottom : null, normalSealMaterials: !box ? lid.material : null, normalMaterials: !box ? base.material : null, normalContent: !box ? contents[0].material[4] : null, secret:false, sealRest: !box ? lid.geometry.attributes.position.array.slice() : null, shadow: shadowMat, contact: contactMat });
   }
 
   var pool = items;
@@ -390,7 +391,7 @@ export function createScene(stage, opts) {
   function setSecret(active) {
     if (box || !opts.secretImages) return;
     secretActive = active; invalidate();
-    if (active && !secretMaterials) secretMaterials = {front:art(opts.secretImages.front),side:art(opts.secretImages.side),back:art(opts.secretImages.back)};
+    if (active && !secretMaterials) secretMaterials = {front:art(opts.secretImages.front),side:art(opts.secretImages.side),back:art(opts.secretImages.back),crimp:opts.secretImages.crimp ? art(opts.secretImages.crimp) : null};
   }
   var mode = 'select';
   var zoom = 0, zoomTarget = 0, focusDone = null;
@@ -401,12 +402,13 @@ export function createScene(stage, opts) {
   var target = 0;
   var startX = null, startY = null, gestureStart = 0;
   var inspectAngle = 0, inspectStart = 0, gestureMode = '';
+  var tapSlop = 12, tearPreview = 0, tearTarget = 0, tearDirection = 1;
   var sealCue = stage.querySelector('#packSealCue');
   function onSeal(x,y) {
     var r = renderer.domElement.getBoundingClientRect();
     var body = items[selected].body;
     body.updateWorldMatrix(true, false);
-    var points = [-.74,.74].flatMap(function (edge) {
+    var points = [-PACK_HALF,PACK_HALF].flatMap(function (edge) {
       return [-.14,.14].map(function (z) {
         var p = new THREE.Vector3(edge,LID_Y,z).applyMatrix4(body.matrixWorld).project(camera);
         return { x:r.left+(p.x+1)*r.width/2, y:r.top+(1-p.y)*r.height/2 };
@@ -479,9 +481,10 @@ export function createScene(stage, opts) {
   }
 
   on(stage, 'pointerdown', function (e) {
-    if (!COUNT || (mode !== 'select' && mode !== 'ready')) return;
+    if (!COUNT || (mode !== 'select' && mode !== 'ready') || (opts.canInteract && !opts.canInteract())) return;
     if (e.target !== renderer.domElement || e.isPrimary === false || activePointer !== null) return;
     activePointer = e.pointerId;
+    tapSlop = e.pointerType === 'touch' || e.pointerType === 'pen' ? 18 : 10;
     angularVelocity = 0;
     if (mode === 'select') { target = Math.round(angle / STEP) * STEP; selectAngle(); }
     dragStartAngle = angle;
@@ -489,11 +492,13 @@ export function createScene(stage, opts) {
     swipeSamples = [];
     sampleSwipe(e.clientX, e.timeStamp);
     gestureMode = !box && mode === 'ready' ? (onSeal(e.clientX,e.clientY) ? 'tear' : 'rotate') : '';
+    if (gestureMode === 'tear') { tearDirection = 1; stage.dataset.gesture = 'tear'; }
     inspectStart = inspectAngle;
     jellyIndex = -1; hovered = -1; invalidate();
     startX = e.clientX; startY = e.clientY; gestureStart = performance.now();
     drag = 0; dragY = 0;
     stage.setPointerCapture(e.pointerId);
+    e.preventDefault();
   });
   on(stage, 'pointermove', function (e) {
     if (startX === null) {
@@ -512,15 +517,37 @@ export function createScene(stage, opts) {
     if (e.pointerId !== activePointer) return;
     sampleSwipe(e.clientX, e.timeStamp);
     drag = e.clientX - startX; dragY = e.clientY - startY;
-    if (mode === 'select' && COUNT > 1 && Math.abs(drag) > Math.abs(dragY)) {
+    if (mode === 'select' && COUNT > 1 && Math.abs(drag) > tapSlop && Math.abs(drag) > Math.abs(dragY)) {
       angle = target = dragStartAngle + drag * dragScale;
       selectAngle(); invalidate();
     }
-    else if (!box && mode === 'ready' && gestureMode === 'rotate') { inspectAngle = inspectStart + drag*.018; invalidate(); }
+    else if (!box && mode === 'ready' && gestureMode === 'rotate' && Math.abs(drag) > tapSlop) { inspectAngle = inspectStart + drag*.018; invalidate(); }
+    else if (!box && mode === 'ready' && gestureMode === 'tear') {
+      tearDirection = drag < 0 ? -1 : 1;
+      tearTarget = Math.min(.22, Math.abs(drag) / Math.max(28, stage.clientWidth * .1) * .22);
+      stage.style.setProperty('--ev-tear-progress', String(tearTarget / .22));
+      invalidate();
+    }
   });
+  function releasePointer(keepTear) {
+    var id = activePointer;
+    startX = startY = activePointer = null;
+    gestureMode = '';
+    if (!keepTear) tearTarget = 0;
+    delete stage.dataset.gesture;
+    stage.style.removeProperty('--ev-tear-progress');
+    if (id !== null && stage.hasPointerCapture(id)) stage.releasePointerCapture(id);
+    invalidate();
+  }
   on(stage, 'pointerup', function (e) {
     if (startX === null || e.pointerId !== activePointer) return;
-    if (mode === 'select' && COUNT > 1 && Math.abs(drag) > 25 && Math.abs(drag) > Math.abs(dragY)) {
+    drag = e.clientX - startX; dragY = e.clientY - startY;
+    var distance = Math.hypot(drag, dragY);
+    var canOpen = mode === 'ready' && (box
+      ? dragY < -55 && Math.abs(dragY) > Math.abs(drag)
+      : gestureMode === 'tear' && (distance <= tapSlop ||
+        Math.abs(drag) >= Math.max(28, Math.min(42, stage.clientWidth * .1)) && Math.abs(drag) > Math.abs(dragY) * .85));
+    if (mode === 'select' && COUNT > 1 && Math.abs(drag) > tapSlop && Math.abs(drag) > Math.abs(dragY)) {
       sampleSwipe(e.clientX, e.timeStamp);
       var first = swipeSamples[0], lastSample = swipeSamples[swipeSamples.length - 1];
       var speed = (lastSample.x - first.x) / Math.max(16, lastSample.time - first.time);
@@ -528,18 +555,23 @@ export function createScene(stage, opts) {
       if (Math.abs(angularVelocity) < .25) angularVelocity = 0;
       target = angularVelocity ? angle : Math.round(angle / STEP) * STEP;
       selectAngle(); invalidate();
-    }
-    else if (mode === 'ready' && (box ? dragY < -55 && Math.abs(dragY) > Math.abs(drag) : gestureMode === 'tear' && Math.abs(drag) > 55 && Math.abs(drag) > Math.abs(dragY)*1.2) && opts.onSwipeOpen) opts.onSwipeOpen({ speed: Math.abs(drag) / Math.max(16, performance.now()-gestureStart) });
-    else if (mode === 'select' && Math.abs(drag) < 8 && opts.onPick) {
-      // 沒有拖曳＝點選：點到哪一包就選哪一包
+    } else if (canOpen && opts.onSwipeOpen) {
+      var gesture = distance <= tapSlop ? {method:'tap'} : {speed:Math.abs(drag) / Math.max(16, performance.now()-gestureStart)};
+      releasePointer(true);
+      opts.onSwipeOpen(gesture);
+      return;
+    } else if (mode === 'select' && distance <= tapSlop && opts.onPick) {
       var i = pick(e.clientX, e.clientY);
+      if (i < 0) i = pick(startX, startY);
+      releasePointer(false);
       if (i >= 0) opts.onPick(i);
+      return;
     }
-    startX = null; startY = null; activePointer = null;
+    releasePointer(false);
   });
   on(stage, 'pointerleave', function () { hovered = -1; renderer.domElement.style.cursor = ''; });
   function cancelSwipe() {
-    startX = startY = activePointer = null;
+    releasePointer(false);
     angularVelocity = 0;
     if (COUNT) { target = Math.round(angle / STEP) * STEP; selectAngle(); }
     invalidate();
@@ -580,7 +612,7 @@ export function createScene(stage, opts) {
 
   function finishOpen() {
     progress = 1;
-    mode = 'opened';
+    mode = 'opened'; tearPreview = tearTarget = 0;
     invalidate();
     var cb = openDone;
     openDone = null;
@@ -594,12 +626,16 @@ export function createScene(stage, opts) {
     rendering = true;
     var jellyActive = mode === 'select' && !reduced.matches && jellyIndex >= 0 && now - jellyStart < jellyDuration;
     if (!jellyActive && jellyIndex >= 0) { jellyIndex = -1; invalidate(); }
-    var changing = Math.abs(angularVelocity) > 0 || jellyActive || mode === 'opening' || Math.abs(zoomTarget - zoom) > .001 || Math.abs(target - angle) > .0001 || startX !== null;
+    var changing = Math.abs(tearPreview - tearTarget) > .001 || Math.abs(angularVelocity) > 0 || jellyActive || mode === 'opening' || Math.abs(zoomTarget - zoom) > .001 || Math.abs(target - angle) > .0001 || startX !== null;
     var animate = changing;
     if (!dirty && !animate) { last = now; rendering = false; return; }
     dirty = false;
     var dt = Math.min((now - last) / 1000, 0.05);
     last = now;
+    if (!box && mode !== 'opening') {
+      tearPreview += (tearTarget - tearPreview) * (reduced.matches ? 1 : Math.min(1, dt * 16));
+      if (Math.abs(tearPreview-tearTarget) < .001) tearPreview = tearTarget;
+    }
     zoom += (zoomTarget - zoom) * (reduced.matches ? 1 : Math.min(1, dt * 9));
     if (Math.abs(zoomTarget - zoom) < .002) {
       zoom = zoomTarget;
@@ -663,6 +699,8 @@ export function createScene(stage, opts) {
           it.secret = isSecret;
           it.base.material = isSecret ? [secretMaterials.side,secretMaterials.side,secretMaterials.side,secretMaterials.side,secretMaterials.front,secretMaterials.back] : it.normalMaterials;
           it.contents.forEach(function(card) {card.material[4] = card.material[5] = isSecret ? secretMaterials.back : it.normalContent;});
+          var secretSeal = isSecret && secretMaterials.crimp && secretMaterials.crimp.map ? [secretMaterials.side,secretMaterials.side,secretMaterials.side,secretMaterials.side,secretMaterials.crimp,secretMaterials.crimp] : it.normalSealMaterials;
+          it.lid.material = it.bottom.material = secretSeal;
         }
         it.base.geometry = foilGeometry(!mine && !batch);
         if (!batch) {
@@ -690,6 +728,8 @@ export function createScene(stage, opts) {
           card.rotation.y = index === 2 ? Math.sin(lift * Math.PI) * -.15 : 0;
         });
       }
+      var sealProgress = !box && mine && !batch ? Math.max(p, tearPreview) : p;
+      if (mode === 'opening' && p >= tearPreview) tearPreview = tearTarget = 0;
       // 前 20%：包裝抖動蓄力；之後封條／盒蓋飛出
       var shake = mine && mode === 'opening' && p < 0.2 && !reduced.matches ? Math.sin(now * 0.08) * 0.04 : 0;
       var fly = Math.max(0, (p - 0.2) / 0.8);
@@ -704,21 +744,22 @@ export function createScene(stage, opts) {
       }
       if (it.pivot) {
         it.pivot.rotation.x = -ease * 1.7;
-      } else if (!box && it.lastTear !== p && (batch || mine || it.lastTear)) {
-        it.lastTear = p;
-        var tear = Math.min(1, p / .64);
+      } else if (!box && it.lastTear !== sealProgress && (batch || mine || it.lastTear)) {
+        it.lastTear = sealProgress;
+        var tear = Math.min(1, sealProgress / .64);
         var release = Math.max(0, Math.min(1, (p - .64) / .22));
         var attr = it.lid.geometry.attributes.position;
         for (var vertex = 0; vertex < attr.count; vertex++) {
           var offset = vertex * 3, sx = it.sealRest[offset], sy = it.sealRest[offset + 1], sz = it.sealRest[offset + 2];
-          var u = (sx + .74) / 1.48;
+          var u = (sx + PACK_HALF) / PACK_WIDTH;
+          if (tearDirection < 0 && mine && !batch) u = 1 - u;
           var peeled = Math.pow(Math.max(0, (tear - u) / Math.max(tear, .001)), .7);
           attr.setXYZ(vertex, sx + peeled * .06, sy + peeled * .46, sz + Math.sin(peeled * Math.PI) * .22);
         }
         attr.needsUpdate = true;
         it.lid.geometry.computeVertexNormals();
-        it.lid.position.set(release * .8, LID_Y + release * 1.2, release * .15);
-        it.lid.rotation.z = -release * .65;
+        it.lid.position.set(release * .8 * (mine && !batch ? tearDirection : 1), LID_Y + release * 1.2, release * .15);
+        it.lid.rotation.z = -release * .65 * (mine && !batch ? tearDirection : 1);
       } else if (box) {
         it.lid.position.y = LID_Y + ease * 2;
         it.lid.position.x = 0;
@@ -746,6 +787,7 @@ export function createScene(stage, opts) {
     if (!disposed) raf = requestAnimationFrame(frame);
   }
   function arrangeSlots(ids) {
+    tearPreview = tearTarget = 0;
     pool.forEach(function (item) { item.group.visible = false; });
     items = ids.map(function (id) { return pool[id]; });
     COUNT = items.length;
@@ -795,7 +837,8 @@ export function createScene(stage, opts) {
       mode = m;
       angularVelocity = 0;
       if (COUNT) target = Math.round(target / STEP) * STEP;
-      if (m === 'select') { batch = null; scene.fog = groundFog; inspectAngle = 0; progress = 0; openDone = null; zoomTarget = 0; focusDone = null; }
+      if (m === 'ready') tearPreview = tearTarget = 0;
+      if (m === 'select') { tearPreview = tearTarget = 0; batch = null; scene.fog = groundFog; inspectAngle = 0; progress = 0; openDone = null; zoomTarget = 0; focusDone = null; }
     },
     open: startOpening,
     openBatch: function (draws, ms) {
