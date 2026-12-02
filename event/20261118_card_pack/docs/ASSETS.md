@@ -10,8 +10,8 @@
 
 | 編號 | 檔案 | 用途 | 尺寸／時間 | 透明／格式 | 引用槽位 |
 |---|---|---|---|---|---|
-| IMG001 | [card_pack_IMG001_icon-rotate.svg](../assets/images/icons/card_pack_IMG001_icon-rotate.svg) | 獎項／操作圖示：rotate | 160×160 | 保留 SVG 原透明區 · svg | `images.rotateHint` |
-| IMG002 | [card_pack_IMG002_icon-tap.svg](../assets/images/icons/card_pack_IMG002_icon-tap.svg) | 獎項／操作圖示：tap | 160×160 | 保留 SVG 原透明區 · svg | `images.tapHint` |
+| IMG001 | [card_pack_IMG001_icon-rotate.svg](../assets/images/icons/card_pack_IMG001_icon-rotate.svg) | 獎項／操作圖示：rotate | 160×160 | 保留 SVG 原透明區 · svg | `images.rotateHint`、`20261202_sweet_kingdom:images.rotateHint` |
+| IMG002 | [card_pack_IMG002_icon-tap.svg](../assets/images/icons/card_pack_IMG002_icon-tap.svg) | 獎項／操作圖示：tap | 160×160 | 保留 SVG 原透明區 · svg | `images.tapHint`、`20261202_sweet_kingdom:images.tapHint` |
 | IMG003 | [card_pack_IMG003_reward-back.webp](../assets/images/reveal/card_pack_IMG003_reward-back.webp) | 揭曉卡片／稀有度圖：reward-back | 600×900 | 不透明 · webp | `images.rewardBack` |
 | IMG004 | [card_pack_IMG004_reward-front.webp](../assets/images/reveal/card_pack_IMG004_reward-front.webp) | 揭曉卡片／稀有度圖：reward-front | 600×900 | 不透明 · webp | `images.rewardFrameCommon`、`images.rewardFrameRare`、`images.rewardFrameEpic`、`images.rewardFrameLegendary` |
 | IMG005 | [card_pack_IMG005_secret-back.webp](../assets/images/reveal/card_pack_IMG005_secret-back.webp) | 揭曉卡片／稀有度圖：secret-back | 600×900 | 不透明 · webp | `images.secretBack` |
@@ -60,7 +60,7 @@
 | SFX009 | [card_pack_SFX009_reward.mp3](../assets/sounds/card_pack_SFX009_reward.mp3) | 得獎音效 | 1.045 秒 | 音訊依音量配置；不得削波 · mp3 | `sounds.reward` |
 | SFX010 | [card_pack_SFX010_secret.mp3](../assets/sounds/card_pack_SFX010_secret.mp3) | 隱藏卡揭曉音效 | 2.038 秒 | 音訊依音量配置；不得削波 · mp3 | `sounds.secret` |
 | SFX011 | [card_pack_SFX011_select.mp3](../assets/sounds/card_pack_SFX011_select.mp3) | 選定物件音效 | 0.418 秒 | 音訊依音量配置；不得削波 · mp3 | `sounds.select` |
-| SFX012 | [card_pack_SFX012_tear.wav](../assets/sounds/card_pack_SFX012_tear.wav) | 卡包撕封音效 | 0.385 秒 | 音訊依音量配置；不得削波 · wav | `sounds.tear` |
+| SFX012 | [card_pack_SFX012_tear.wav](../assets/sounds/card_pack_SFX012_tear.wav) | 卡包撕封音效 | 0.385 秒 | 音訊依音量配置；不得削波 · wav | `sounds.tear`、`20261202_sweet_kingdom:sounds.tear` |
 
 ### 視覺特效 — `assets/effects/`
 
@@ -77,7 +77,7 @@
 |---|---|---|---|---|---|
 | 3D001 | [card_pack_3D001_pack-back.webp](../assets/3d/textures/card_pack_3D001_pack-back.webp) | 3D 卡包貼圖：pack-back | 512×768 | 不透明 · webp | `images.packBack` |
 | 3D002 | [card_pack_3D002_pack-contents.webp](../assets/3d/textures/card_pack_3D002_pack-contents.webp) | 3D 卡包貼圖：pack-contents | 256×384 | 不透明 · webp | `images.packContents` |
-| 3D003 | [card_pack_3D003_pack-crimp.webp](../assets/3d/textures/card_pack_3D003_pack-crimp.webp) | 3D 卡包貼圖：pack-crimp | 512×64 | 不透明 · webp | `images.packCrimp` |
+| 3D003 | [card_pack_3D003_pack-crimp.webp](../assets/3d/textures/card_pack_3D003_pack-crimp.webp) | 3D 卡包貼圖：pack-crimp | 512×64 | 不透明 · webp | `images.packCrimp`、`20261202_sweet_kingdom:images.packCrimp` |
 | 3D004 | [card_pack_3D004_pack-front-1.webp](../assets/3d/textures/card_pack_3D004_pack-front-1.webp) | 3D 卡包貼圖：pack-front-1 | 512×768 | 不透明 · webp | `images.packFront.0` |
 | 3D005 | [card_pack_3D005_pack-front-2.webp](../assets/3d/textures/card_pack_3D005_pack-front-2.webp) | 3D 卡包貼圖：pack-front-2 | 512×768 | 不透明 · webp | `images.packFront.1` |
 | 3D006 | [card_pack_3D006_pack-front-3.webp](../assets/3d/textures/card_pack_3D006_pack-front-3.webp) | 3D 卡包貼圖：pack-front-3 | 512×768 | 不透明 · webp | `images.packFront.2` |
