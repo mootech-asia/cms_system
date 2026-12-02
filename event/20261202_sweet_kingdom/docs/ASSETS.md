@@ -40,6 +40,7 @@
 | IMG034 | [sweet_kingdom_IMG034_hug-loop.webp](../assets/images/ui/sweet_kingdom_IMG034_hug-loop.webp) | 公主抱騎士原生24姿勢循環 12fps/2秒 | 480×480；24 幀／?ms 無縫循環 | 保留 alpha · webp | `images.loadingAnimation` |
 | IMG036 | [sweet_kingdom_IMG036_rulesCandy.webp](../assets/images/ui/sweet_kingdom_IMG036_rulesCandy.webp) | 立體草莓棒棒糖 | 128×128 | 保留 alpha · webp | `images.rulesCandy` |
 | IMG037 | [sweet_kingdom_IMG037_utilityCandy.webp](../assets/images/ui/sweet_kingdom_IMG037_utilityCandy.webp) | 粉色糖果控制鍵底圖 | 128×128 | 保留 alpha · webp | `images.utilityCandy` |
+| IMG038 | [sweet_kingdom_IMG038_rules-wreath.webp](../assets/images/ui/sweet_kingdom_IMG038_rules-wreath.webp) | 規則項目編號立體花圈 | 160×160 | 保留 alpha · webp | `images.rulesWreath` |
 
 ### 背景音樂 — `assets/music/`
 
@@ -112,7 +113,7 @@
 | 圖片 | [source/images/sweet_kingdom_SRC003_locked-art](../source/images/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 5 |
 | 3D 物件與貼圖 | [source/3d/sweet_kingdom_SRC003_locked-art](../source/3d/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 4 |
 | 視覺特效 | [source/effects/sweet_kingdom_SRC003_locked-art](../source/effects/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 1 |
-| 圖片 | [source/images/sweet_kingdom_SRC004_localized-motion](../source/images/sweet_kingdom_SRC004_localized-motion) | Native localized logos, arrows, same-color foil and 24 direct hug poses; PNG frames timing authority. | 41 |
+| 圖片 | [source/images/sweet_kingdom_SRC004_localized-motion](../source/images/sweet_kingdom_SRC004_localized-motion) | Native localized logos, arrows, same-color foil and 24 direct hug poses; PNG frames timing authority. | 42 |
 
 ## 製作／替換驗收
 

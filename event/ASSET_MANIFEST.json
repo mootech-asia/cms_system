@@ -4261,6 +4261,23 @@
       "status": "已交付",
       "bytes": 17360,
       "sha256": "bacb82302afd8a4df57247775715e7c9cad2d152556611ff792e0fb55317e610"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG038",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG038_rules-wreath.webp",
+      "purpose": "規則項目編號立體花圈",
+      "width": 160,
+      "height": 160,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.rulesWreath"
+      ],
+      "status": "已交付",
+      "bytes": 42688,
+      "sha256": "2c72969c30e40ac3786f0de233385040caa288e809a736d7f746545fb0fd4f03"
     }
   ],
   "sources": [
@@ -4576,7 +4593,7 @@
       "event": "20261202_sweet_kingdom",
       "category": "images",
       "path": "source/images/sweet_kingdom_SRC004_localized-motion",
-      "files": 41,
+      "files": 42,
       "purpose": "Native localized logos, arrows, same-color foil and 24 direct hug poses; PNG frames timing authority."
     }
   ],

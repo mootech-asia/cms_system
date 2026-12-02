@@ -32,3 +32,4 @@
 - `IMG034` — `sweet_kingdom_IMG034_hug-loop.webp`：公主抱騎士原生24姿勢循環 12fps/2秒；480×480；24 幀／?ms 無縫循環。
 - `IMG036` — `sweet_kingdom_IMG036_rulesCandy.webp`：立體草莓棒棒糖；128×128。
 - `IMG037` — `sweet_kingdom_IMG037_utilityCandy.webp`：粉色糖果控制鍵底圖；128×128。
+- `IMG038` — `sweet_kingdom_IMG038_rules-wreath.webp`：規則項目編號立體花圈；160×160。

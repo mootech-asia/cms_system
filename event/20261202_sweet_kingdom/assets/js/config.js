@@ -107,6 +107,7 @@ window.EVENT_CONFIG = {
     "secretPackBack": "assets/3d/textures/sweet_kingdom_3D017_back-gold.webp?v=20261202-hug12-spacing",
     "loadingAnimation": "assets/images/ui/sweet_kingdom_IMG034_hug-loop.webp?v=stable2",
     "secretCrimp": "assets/3d/textures/sweet_kingdom_3D011_crimp-gold.webp?v=20261202-hug12-spacing",
+    "rulesWreath": "assets/images/ui/sweet_kingdom_IMG038_rules-wreath.webp",
     "rulesCandy": "assets/images/ui/sweet_kingdom_IMG036_rulesCandy.webp",
     "utilityCandy": "assets/images/ui/sweet_kingdom_IMG037_utilityCandy.webp"
   },
