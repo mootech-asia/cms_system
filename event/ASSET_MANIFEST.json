@@ -2243,7 +2243,8 @@
       "sha256": "97a1703face4286672fc90cb18c6095d5a8e60117431e1b960be6aea1cacf947",
       "durationSeconds": 0.385,
       "slots": [
-        "sounds.tear"
+        "sounds.tear",
+        "20261202_sweet_kingdom:sounds.tear"
       ]
     },
     {
@@ -2294,7 +2295,8 @@
       "frames": 1,
       "transparency": "不透明",
       "slots": [
-        "images.packCrimp"
+        "images.packCrimp",
+        "20261202_sweet_kingdom:images.packCrimp"
       ]
     },
     {
@@ -2412,7 +2414,8 @@
       "height": 160,
       "transparency": "保留 SVG 原透明區",
       "slots": [
-        "images.rotateHint"
+        "images.rotateHint",
+        "20261202_sweet_kingdom:images.rotateHint"
       ]
     },
     {
@@ -2428,7 +2431,8 @@
       "height": 160,
       "transparency": "保留 SVG 原透明區",
       "slots": [
-        "images.tapHint"
+        "images.tapHint",
+        "20261202_sweet_kingdom:images.tapHint"
       ]
     },
     {
@@ -2888,7 +2892,9 @@
         "20261118_blind_box:images.btnArrow",
         "20261118_blind_box:assetSpecs.btnArrow",
         "20261118_card_pack:images.btnArrow",
-        "20261118_card_pack:assetSpecs.btnArrow"
+        "20261118_card_pack:assetSpecs.btnArrow",
+        "20261202_sweet_kingdom:images.btnArrow",
+        "20261202_sweet_kingdom:assetSpecs.btnArrow"
       ]
     },
     {
@@ -2912,7 +2918,9 @@
         "20261118_blind_box:images.share",
         "20261118_blind_box:assetSpecs.share",
         "20261118_card_pack:images.share",
-        "20261118_card_pack:assetSpecs.share"
+        "20261118_card_pack:assetSpecs.share",
+        "20261202_sweet_kingdom:images.share",
+        "20261202_sweet_kingdom:assetSpecs.share"
       ]
     },
     {
@@ -2932,7 +2940,8 @@
         "20261111_lucky_wheel:images.soundOff",
         "20261111_survival_spin:skins.survival.images.soundOff",
         "20261118_blind_box:images.soundOff",
-        "20261118_card_pack:images.soundOff"
+        "20261118_card_pack:images.soundOff",
+        "20261202_sweet_kingdom:images.soundOff"
       ]
     },
     {
@@ -2952,7 +2961,8 @@
         "20261111_lucky_wheel:images.soundOn",
         "20261111_survival_spin:skins.survival.images.soundOn",
         "20261118_blind_box:images.soundOn",
-        "20261118_card_pack:images.soundOn"
+        "20261118_card_pack:images.soundOn",
+        "20261202_sweet_kingdom:images.soundOn"
       ]
     },
     {
@@ -3242,6 +3252,698 @@
       "slots": [
         "mallProducts.vip"
       ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "3D001",
+      "category": "3d",
+      "path": "assets/3d/textures/sweet_kingdom_3D001_pack-back.webp",
+      "purpose": "3D 卡包貼圖：pack-back",
+      "width": 512,
+      "height": 768,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "images.packBack"
+      ],
+      "status": "已交付",
+      "bytes": 538988,
+      "sha256": "3146f157983768dd0c4b5b55458800f4d4567059dc106e57a754497e85a9593f"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "3D002",
+      "category": "3d",
+      "path": "assets/3d/textures/sweet_kingdom_3D002_pack-contents.webp",
+      "purpose": "3D 卡包貼圖：pack-contents",
+      "width": 256,
+      "height": 384,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "images.packContents"
+      ],
+      "status": "已交付",
+      "bytes": 150136,
+      "sha256": "fa929994f9014eed4746443624884038ee0a062e934f1af0bfcf58a9f27341bd"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "3D004",
+      "category": "3d",
+      "path": "assets/3d/textures/sweet_kingdom_3D004_pack-front-1.webp",
+      "purpose": "3D 卡包貼圖：pack-front-1",
+      "width": 512,
+      "height": 768,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "images.packFront.0"
+      ],
+      "status": "已交付",
+      "bytes": 522554,
+      "sha256": "dfb381fe8bd06d9741b54f2c54d46375576f4d4e4e8505d8c053eab94f3a5b8b"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "3D005",
+      "category": "3d",
+      "path": "assets/3d/textures/sweet_kingdom_3D005_pack-front-2.webp",
+      "purpose": "3D 卡包貼圖：pack-front-2",
+      "width": 512,
+      "height": 768,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "images.packFront.1"
+      ],
+      "status": "已交付",
+      "bytes": 516246,
+      "sha256": "23366681a6054069d9c160885e19d51d7465e47962e2a0957cd470143fb774c2"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "3D006",
+      "category": "3d",
+      "path": "assets/3d/textures/sweet_kingdom_3D006_pack-front-3.webp",
+      "purpose": "3D 卡包貼圖：pack-front-3",
+      "width": 512,
+      "height": 768,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "images.secretPack",
+        "images.packFront.2"
+      ],
+      "status": "已交付",
+      "bytes": 576476,
+      "sha256": "15607311d792c291f0a79bdf9cd41a2fa46bd56fa670356a845278be675720d2"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "3D007",
+      "category": "3d",
+      "path": "assets/3d/textures/sweet_kingdom_3D007_pack-side.webp",
+      "purpose": "3D 卡包貼圖：pack-side",
+      "width": 128,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "images.packSide"
+      ],
+      "status": "已交付",
+      "bytes": 82252,
+      "sha256": "725f90fd49bd2f3068a0c5a8342df41e7c5b084941ac4669f19af3c6ee84d969"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "3D009",
+      "category": "3d",
+      "path": "assets/3d/textures/sweet_kingdom_3D009_secret-side.webp",
+      "purpose": "3D 卡包貼圖：secret-side",
+      "width": 128,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "images.secretSide"
+      ],
+      "status": "已交付",
+      "bytes": 66532,
+      "sha256": "06a096baa8565358409002149a6707c68980d3f8b5442d53eacb2c63745b9d5b"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG003",
+      "category": "images",
+      "path": "assets/images/reveal/sweet_kingdom_IMG003_reward-back.webp",
+      "purpose": "揭曉卡片／稀有度圖：reward-back",
+      "width": 600,
+      "height": 900,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "images.secretBack",
+        "images.rewardBack"
+      ],
+      "status": "已交付",
+      "bytes": 724242,
+      "sha256": "3ebb7341237464ec097e9727ecab1fc569b99beddf211e92f52ef6b816405859"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG004",
+      "category": "images",
+      "path": "assets/images/reveal/sweet_kingdom_IMG004_reward-front.webp",
+      "purpose": "揭曉卡片／稀有度圖：reward-front",
+      "width": 600,
+      "height": 900,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "images.secretFront",
+        "images.rewardFrameCommon",
+        "images.rewardFrameRare",
+        "images.rewardFrameEpic",
+        "images.rewardFrameLegendary"
+      ],
+      "status": "已交付",
+      "bytes": 435178,
+      "sha256": "7fefefc86f5353b9d30d2026d255fc640573465c1a8b4908a745c10ed6872029"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "VFX001",
+      "category": "effects",
+      "path": "assets/effects/sweet_kingdom_VFX001_atmosphere.webp",
+      "purpose": "環境粒子／沙霧貼圖",
+      "width": 640,
+      "height": 454,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.atmosphereSprite"
+      ],
+      "status": "已交付",
+      "bytes": 77994,
+      "sha256": "cef69d62c46582a83498788a308db968f2e17fce657b204825f5867887ebcdcd"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG007",
+      "category": "images",
+      "path": "assets/images/scene/sweet_kingdom_IMG007_footer-deco.webp",
+      "purpose": "頁尾裝飾",
+      "width": 750,
+      "height": 160,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.footerDeco"
+      ],
+      "status": "已交付",
+      "frames": 1,
+      "bytes": 153934,
+      "sha256": "c9c061142b8deb7d81480e558f0963345a2aae0e1d99394f36244a2efbb6f1d0"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG008",
+      "category": "images",
+      "path": "assets/images/scene/sweet_kingdom_IMG008_info-bg.webp",
+      "purpose": "規則與紀錄區底圖",
+      "width": 750,
+      "height": 750,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.infoBg"
+      ],
+      "status": "已交付",
+      "frames": 1,
+      "bytes": 441634,
+      "sha256": "439d60f338e6b5885741ce9b9f9540c374b7d5ce111975410dfb3360622dd4f4"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "VFX002",
+      "category": "effects",
+      "path": "assets/effects/sweet_kingdom_VFX002_magic-circle.webp",
+      "purpose": "宇宙魔法陣",
+      "width": 640,
+      "height": 640,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.magicCircle"
+      ],
+      "status": "已交付",
+      "bytes": 308454,
+      "sha256": "1095e5d6157aabc333935f9c6690b4ce45e0d53d574793c145c13c95b0718971"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG009",
+      "category": "images",
+      "path": "assets/images/scene/sweet_kingdom_IMG009_stage-bg.webp",
+      "purpose": "主舞台背景",
+      "width": 750,
+      "height": 1000,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "images.stageBg"
+      ],
+      "status": "已交付",
+      "bytes": 729930,
+      "sha256": "76f92b473ee7346875f54a1b8a06fec03180e97428967574862a7ffb62f6accc"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG010",
+      "category": "images",
+      "path": "assets/images/share/sweet_kingdom_IMG010_share-preview.jpg",
+      "purpose": "社群分享預覽圖",
+      "width": 1200,
+      "height": 630,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [],
+      "status": "已交付",
+      "bytes": 310437,
+      "sha256": "b91ac732fe05cbc9e19a9a2979e2e526f0875d853dff703285d99c9b257c7e01"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG011",
+      "category": "images",
+      "path": "assets/images/title/sweet_kingdom_IMG011_title-en.webp",
+      "purpose": "英文活動主標",
+      "width": 690,
+      "height": 240,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.title.en",
+        "images.title.ko",
+        "images.title.th",
+        "images.title.zh"
+      ],
+      "status": "已交付",
+      "bytes": 156364,
+      "sha256": "3d91e01c7a3d51712224df1b7db20fb8f137d72cbfeaa4c7b9ac5732fa11c5d3"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG015",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG015_btn-primary.webp",
+      "purpose": "主要操作、領獎及商城導引按鈕底圖",
+      "width": 900,
+      "height": 270,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.btnPrimary"
+      ],
+      "status": "已交付",
+      "bytes": 185912,
+      "sha256": "ad02d29cad19a7ce32c46dd56ac040517bf63ee231a5d7e5a57836da01678246"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG016",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG016_card-frame.webp",
+      "purpose": "資訊卡外框",
+      "width": 120,
+      "height": 120,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.cardFrame"
+      ],
+      "status": "已交付",
+      "frames": 1,
+      "bytes": 16510,
+      "sha256": "c0613a37f4d493558cfc9e8156f52918042940065a1c8eb8e7a1d915652cc396"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG017",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG017_card-title.webp",
+      "purpose": "規則／紀錄標題底圖",
+      "width": 400,
+      "height": 72,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.cardTitle"
+      ],
+      "status": "已交付",
+      "frames": 1,
+      "bytes": 24794,
+      "sha256": "c2ce57f9ea349390395d5a5495aac49d2415edb36fad5fff0379cb5371707ba7"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG018",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG018_chances-badge.webp",
+      "purpose": "剩餘次數銘牌",
+      "width": 630,
+      "height": 210,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.chancesBadge"
+      ],
+      "status": "已交付",
+      "bytes": 101542,
+      "sha256": "bc5c40d1306e15d5bb1a374be8780f93435032fe1de1ebc3bc301cb6d3de7104"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG019",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG019_folio-header.webp",
+      "purpose": "規則與紀錄冊頁標頭",
+      "width": 900,
+      "height": 300,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "images.folioHeader"
+      ],
+      "status": "已交付",
+      "bytes": 173964,
+      "sha256": "0faecbc497bc30c9d63a224f2bf00b8ea4067106cba87a411aee9a785feeba01"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG020",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG020_loading-emblem.webp",
+      "purpose": "進站 loading 主題徽章",
+      "width": 480,
+      "height": 480,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.loadingEmblem",
+        "defaultContent.prizes.1.icon",
+        "defaultContent.prizes.5.icon"
+      ],
+      "status": "已交付",
+      "bytes": 197890,
+      "sha256": "12261dd35e27eead05d56f88e9dd560b02c3f874148bbb438a5dd619dab21e86"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG021",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG021_panel-frame.webp",
+      "purpose": "規則與紀錄面板外框",
+      "width": 768,
+      "height": 768,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.panelFrame"
+      ],
+      "status": "已交付",
+      "bytes": 387810,
+      "sha256": "af2119093440318f78749f7530bf401b58ae4294cdfbdea93352ee14f68ac53d"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG022",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG022_period-badge.webp",
+      "purpose": "活動期間底牌",
+      "width": 900,
+      "height": 150,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.periodBadge"
+      ],
+      "status": "已交付",
+      "bytes": 85568,
+      "sha256": "bf57ffd1af6e159bde9717ca1a8e88cc24d0a046cf621845695c367cb8657385"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "VFX003",
+      "category": "effects",
+      "path": "assets/effects/sweet_kingdom_VFX003_reveal-aura.webp",
+      "purpose": "揭曉光暈",
+      "width": 900,
+      "height": 900,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.revealRays",
+        "assetSpecs.revealRays"
+      ],
+      "status": "已交付",
+      "bytes": 428324,
+      "sha256": "acb7c0d7990433bf5113f423c804f9adbc25021d6d78a0eea2b81a47b1e544d8"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "VFX004",
+      "category": "effects",
+      "path": "assets/effects/sweet_kingdom_VFX004_star-glint.webp",
+      "purpose": "星光閃耀粒子",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.starSprite",
+        "defaultContent.prizes.0.icon"
+      ],
+      "status": "已交付",
+      "bytes": 15920,
+      "sha256": "c09834f9fad48608933c4afc5fe615e0640c6a0d3f9aa7227bd0033fcef9a8bd"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG023",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG023_ticker-bar.webp",
+      "purpose": "中獎跑馬燈底圖",
+      "width": 1000,
+      "height": 180,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.tickerBar"
+      ],
+      "status": "已交付",
+      "bytes": 148400,
+      "sha256": "5634f9cf8f616eca7e55a41eb4de5bd49550951a5b5e0c48fa94db21e07a0464"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG024",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG024_tool-medallion.webp",
+      "purpose": "工具列金屬底框",
+      "width": 160,
+      "height": 160,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.toolMedallion"
+      ],
+      "status": "已交付",
+      "bytes": 30464,
+      "sha256": "8bc051d9017ca230149d3b64139b007da750464991d5fd950b3a2134543b7235"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG025",
+      "category": "images",
+      "path": "assets/images/mall/sweet_kingdom_IMG025_mall-single.webp",
+      "purpose": "商城卡包商品宣傳圖：single；所有版本共用",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "mallProducts.single",
+        "mallProducts.ten",
+        "mallProducts.value",
+        "mallProducts.vip"
+      ],
+      "status": "已交付",
+      "bytes": 585522,
+      "sha256": "33627babc7f3ef6cca7a6f2bc3e7b7c2ef73f83f8220bef5006e7e776df98744"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG029",
+      "category": "images",
+      "path": "assets/images/reveal/sweet_kingdom_IMG029_princess.webp",
+      "purpose": "Candy collection princess reward illustration; matches approved character sheet",
+      "width": 384,
+      "height": 548,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 158260,
+      "sha256": "d20810db93aec5891d67c719bea824313b97f12970c1dfc603ebe84c83a52d02",
+      "slots": [
+        "images.rewardPrincess",
+        "defaultContent.prizes.3.icon"
+      ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG030",
+      "category": "images",
+      "path": "assets/images/reveal/sweet_kingdom_IMG030_knight.webp",
+      "purpose": "Candy collection knight reward illustration; matches approved character sheet",
+      "width": 384,
+      "height": 548,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 144216,
+      "sha256": "c90b26299fac8474fe8d58a29219d4df72e1b7952e659360fb0e626e28deb40a",
+      "slots": [
+        "images.rewardKnight",
+        "defaultContent.prizes.2.icon"
+      ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG031",
+      "category": "images",
+      "path": "assets/images/reveal/sweet_kingdom_IMG031_duo.webp",
+      "purpose": "Candy collection duo reward illustration; matches approved character sheet",
+      "width": 384,
+      "height": 548,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 162954,
+      "sha256": "f7fbe77c7a3424ee98d51ebd0120fd5bb68e61b206f97a2638384f3e3787207d",
+      "slots": [
+        "images.rewardDuo",
+        "defaultContent.prizes.4.icon"
+      ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "BGM001",
+      "category": "music",
+      "path": "assets/music/sweet_kingdom_BGM001_bgm.mp3",
+      "purpose": "User audio: bgm",
+      "durationSeconds": 33.488,
+      "status": "已交付",
+      "bytes": 908532,
+      "sha256": "55f0ae3c77ddb91b4a55f68050b4b5c543099ceb15c75b76fad94282ed7f024b",
+      "slots": [
+        "sounds.bgm"
+      ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "SFX001",
+      "category": "sounds",
+      "path": "assets/sounds/sweet_kingdom_SFX001_click.mp3",
+      "purpose": "User audio: click, count",
+      "durationSeconds": 0.5,
+      "status": "已交付",
+      "bytes": 4421,
+      "sha256": "8cb4a5de6ffe8e28c2cf9775bb394fccc31eb823fe16529947c28f161ccfaa37",
+      "slots": [
+        "sounds.count",
+        "sounds.click"
+      ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "SFX002",
+      "category": "sounds",
+      "path": "assets/sounds/sweet_kingdom_SFX002_move.mp3",
+      "purpose": "User audio: move, hover",
+      "durationSeconds": 0.813,
+      "status": "已交付",
+      "bytes": 17706,
+      "sha256": "a1efc2725c78ba5a6763f9a1451c0ea694c12f336fea90f5daf5d352716bd844",
+      "slots": [
+        "sounds.hover",
+        "sounds.move"
+      ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "SFX003",
+      "category": "sounds",
+      "path": "assets/sounds/sweet_kingdom_SFX003_select.mp3",
+      "purpose": "User audio: select",
+      "durationSeconds": 1.562,
+      "status": "已交付",
+      "bytes": 46522,
+      "sha256": "7ac5f93d4bdf8aa938bd26954a44299b8763bb4a0e779316f6a49139641c5ea8",
+      "slots": [
+        "sounds.select"
+      ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "SFX005",
+      "category": "sounds",
+      "path": "assets/sounds/sweet_kingdom_SFX005_flip.mp3",
+      "purpose": "User audio: flip",
+      "durationSeconds": 0.977,
+      "status": "已交付",
+      "bytes": 21541,
+      "sha256": "5d90f2b48192703e21e45cbb14fd39121758c0f9e8238b448bf52180cf181dc2",
+      "slots": [
+        "sounds.flip"
+      ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "SFX006",
+      "category": "sounds",
+      "path": "assets/sounds/sweet_kingdom_SFX006_reveal-common.mp3",
+      "purpose": "User audio: reveal-common, reveal-rare",
+      "durationSeconds": 0.977,
+      "status": "已交付",
+      "bytes": 20083,
+      "sha256": "2a56b5849bdd4e440bc27b7ca28ae72800e83f99cb878a4d3efcc26a045b2269",
+      "slots": [
+        "sounds.reveal-common",
+        "sounds.reveal-rare"
+      ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "SFX007",
+      "category": "sounds",
+      "path": "assets/sounds/sweet_kingdom_SFX007_reveal-epic.mp3",
+      "purpose": "User audio: reveal-epic, reveal-legendary, secret",
+      "durationSeconds": 2.042,
+      "status": "已交付",
+      "bytes": 43450,
+      "sha256": "8433445f1b22597ffba529535aaf6a46a4c28afe8556b7e1cddb34b9a0a58edd",
+      "slots": [
+        "sounds.secret",
+        "sounds.reveal-epic",
+        "sounds.reveal-legendary"
+      ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "SFX008",
+      "category": "sounds",
+      "path": "assets/sounds/sweet_kingdom_SFX008_reward.mp3",
+      "purpose": "User audio: reward",
+      "durationSeconds": 8,
+      "status": "已交付",
+      "bytes": 180867,
+      "sha256": "f8c994fced49c9b7ef223961ba3639b4f5d59a6ea0688a859cca471439914e36",
+      "slots": [
+        "sounds.reward"
+      ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "SFX009",
+      "category": "sounds",
+      "path": "assets/sounds/sweet_kingdom_SFX009_collect.mp3",
+      "purpose": "User audio: collect",
+      "durationSeconds": 0.813,
+      "status": "已交付",
+      "bytes": 17706,
+      "sha256": "a1efc2725c78ba5a6763f9a1451c0ea694c12f336fea90f5daf5d352716bd844",
+      "slots": [
+        "sounds.collect"
+      ]
     }
   ],
   "sources": [
@@ -3510,6 +4212,48 @@
       "path": "source/images/survival_spin_SRC007_mall-products.png",
       "purpose": "四方案商城宣傳圖母稿；2×2 等分，左上／右上／左下／右下為 single／ten／value／vip，影像生成，依現行活動美術製作",
       "files": 1
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "path": "source/images/sweet_kingdom_SRC001_art",
+      "files": 5,
+      "purpose": "Approved references and native image-generation masters; alpha and resolution retained.",
+      "category": "images"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "category": "music",
+      "path": "source/music/sweet_kingdom_SRC002_user-audio",
+      "files": 3,
+      "purpose": "User-supplied Google Drive SFX folder, original WAV files preserved"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "category": "sounds",
+      "path": "source/sounds/sweet_kingdom_SRC002_user-audio",
+      "files": 21,
+      "purpose": "User-supplied Google Drive SFX folder, original WAV files preserved"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "category": "images",
+      "path": "source/images/sweet_kingdom_SRC003_locked-art",
+      "files": 5,
+      "purpose": "Native masters exported against SPEC_LOCK.json; no native detail enlargement."
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "category": "3d",
+      "path": "source/3d/sweet_kingdom_SRC003_locked-art",
+      "files": 3,
+      "purpose": "Native masters exported against SPEC_LOCK.json; no native detail enlargement."
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "category": "effects",
+      "path": "source/effects/sweet_kingdom_SRC003_locked-art",
+      "files": 1,
+      "purpose": "Native masters exported against SPEC_LOCK.json; no native detail enlargement."
     }
   ],
   "cleanup": {
@@ -3581,6 +4325,18 @@
     },
     {
       "event": "20261118_card_pack",
+      "id": "CODE002",
+      "path": "../shared/unbox-3d/js/atmosphere.js",
+      "purpose": "Canvas 星光／風沙／花瓣環境特效"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "CODE001",
+      "path": "../shared/unbox-3d/js/scene.js",
+      "purpose": "3D 卡包／寶箱即時幾何、UV、開啟與拖曳動態"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
       "id": "CODE002",
       "path": "../shared/unbox-3d/js/atmosphere.js",
       "purpose": "Canvas 星光／風沙／花瓣環境特效"
