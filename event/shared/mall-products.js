@@ -14,10 +14,10 @@
     th: ['ซองการ์ดเวทมนตร์จักรวาล', 'ของขวัญจากภูตทะเลทราย', 'วงล้อนำโชค', 'สปินเอาตัวรอด']
   };
   var words = {
-    en: ['Choose an event', 'Draw Packages', 'Unable to load this event. Please try again.'],
-    zh: ['選擇活動', '抽獎方案', '無法載入活動，請重試。'],
-    ko: ['이벤트 선택', '뽑기 패키지', '이벤트를 불러올 수 없습니다. 다시 시도해 주세요.'],
-    th: ['เลือกกิจกรรม', 'แพ็กเกจลุ้นรางวัล', 'โหลดกิจกรรมไม่ได้ โปรดลองอีกครั้ง']
+    en: ['Choose an event', 'Draw Packages', 'Unable to load this event. Please try again.', 'Draw Now'],
+    zh: ['選擇活動', '抽獎方案', '無法載入活動，請重試。', '馬上抽'],
+    ko: ['이벤트 선택', '뽑기 패키지', '이벤트를 불러올 수 없습니다. 다시 시도해 주세요.', '지금 뽑기'],
+    th: ['เลือกกิจกรรม', 'แพ็กเกจลุ้นรางวัล', 'โหลดกิจกรรมไม่ได้ โปรดลองอีกครั้ง', 'ลุ้นเลย']
   };
   var slots = Array.from(document.querySelectorAll('.mall-promo-art'));
   if (slots.length !== 4) return;
@@ -77,6 +77,11 @@
       var card = slot.parentElement;
       var buy = card.querySelector('a[href]');
       if (buy) buy.href = link.href;
+    });
+    /* 剩餘次數卡的「馬上抽」：前往目前選中的活動 */
+    document.querySelectorAll('[data-mall-draw-now]').forEach(function (a) {
+      a.href = link.href;
+      a.textContent = words[lang][3];
     });
   }
   function load(key) {
