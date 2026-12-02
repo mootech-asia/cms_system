@@ -266,8 +266,8 @@
       "path": "assets/images/reveal/sweet_kingdom_IMG029_princess.webp",
       "width": 384,
       "height": 548,
-      "bytes": 54832,
-      "sha256": "97735b15b46e0004d46945091fc9517d20c561e6feba737279a108a97ccf8549",
+      "bytes": 57768,
+      "sha256": "8da5188505bd756ba43ab5395edfeb6daf23db8dec55fbb4d1c74b69c74e349e",
       "frames": 1
     },
     {
@@ -275,8 +275,8 @@
       "path": "assets/images/reveal/sweet_kingdom_IMG030_knight.webp",
       "width": 384,
       "height": 548,
-      "bytes": 47396,
-      "sha256": "84b2fd442a9060b0cba42c985dd63f714f656beb74425588bea8a234fb6a65e7",
+      "bytes": 50032,
+      "sha256": "00dccae6d28152ffad7630c5431d7368c6982c376cd2f0512fa044b689dc5f92",
       "frames": 1
     },
     {
@@ -284,8 +284,8 @@
       "path": "assets/images/reveal/sweet_kingdom_IMG031_duo.webp",
       "width": 384,
       "height": 548,
-      "bytes": 48396,
-      "sha256": "28f15a3abe635217a00ec775e6a76a9c570003296e9379f943d0e1be32e4adb3",
+      "bytes": 48082,
+      "sha256": "a8763eaea87bd74809a8b2192354b50f0f3d5613fb1abd3073ae9739594f0c12",
       "frames": 1
     },
     {
@@ -419,8 +419,8 @@
       "path": "assets/images/ui/sweet_kingdom_IMG034_hug-loop.webp",
       "width": 480,
       "height": 480,
-      "bytes": 1086900,
-      "sha256": "cdd38f019b85cc0c9c9a1cfab2e89bf4358c46b766f30bbb526ad9c4b483c3d7",
+      "bytes": 1086338,
+      "sha256": "528a99e8957d0c3bbb6a3b3078410e3973fbce4e37d42f05d62823d2461cfeac",
       "frames": 24
     },
     {

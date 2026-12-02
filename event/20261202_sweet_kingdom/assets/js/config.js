@@ -99,13 +99,13 @@ window.EVENT_CONFIG = {
     "rewardFrameRare": "assets/images/reveal/sweet_kingdom_IMG004_reward-front.webp?v=20261202-hug12-spacing",
     "rewardFrameEpic": "assets/images/reveal/sweet_kingdom_IMG004_reward-front.webp?v=20261202-hug12-spacing",
     "rewardFrameLegendary": "assets/images/reveal/sweet_kingdom_IMG004_reward-front.webp?v=20261202-hug12-spacing",
-    "rewardPrincess": "assets/images/reveal/sweet_kingdom_IMG029_princess.webp?v=20261202-hug12-spacing",
-    "rewardKnight": "assets/images/reveal/sweet_kingdom_IMG030_knight.webp?v=20261202-hug12-spacing",
-    "rewardDuo": "assets/images/reveal/sweet_kingdom_IMG031_duo.webp?v=20261202-hug12-spacing",
+    "rewardPrincess": "assets/images/reveal/sweet_kingdom_IMG029_princess.webp?v=reward-crop2",
+    "rewardKnight": "assets/images/reveal/sweet_kingdom_IMG030_knight.webp?v=reward-crop2",
+    "rewardDuo": "assets/images/reveal/sweet_kingdom_IMG031_duo.webp?v=reward-crop2",
     "arrowPrev": "assets/images/ui/sweet_kingdom_IMG032_arrowPrev.webp?v=20261202-hug12-spacing",
     "arrowNext": "assets/images/ui/sweet_kingdom_IMG033_arrowNext.webp?v=20261202-hug12-spacing",
     "secretPackBack": "assets/3d/textures/sweet_kingdom_3D017_back-gold.webp?v=20261202-hug12-spacing",
-    "loadingAnimation": "assets/images/ui/sweet_kingdom_IMG034_hug-loop.webp?v=20261202-hug12-spacing",
+    "loadingAnimation": "assets/images/ui/sweet_kingdom_IMG034_hug-loop.webp?v=stable2",
     "secretCrimp": "assets/3d/textures/sweet_kingdom_3D011_crimp-gold.webp?v=20261202-hug12-spacing"
   },
   "loadingImages": [
@@ -378,7 +378,7 @@ window.EVENT_CONFIG = {
           "th": "อัศวินสายรุ้ง",
           "zh": "彩虹騎士"
         },
-        "icon": "assets/images/reveal/sweet_kingdom_IMG030_knight.webp",
+        "icon": "assets/images/reveal/sweet_kingdom_IMG030_knight.webp?v=reward-crop2",
         "rarity": "rare",
         "weight": 16
       },
@@ -389,7 +389,7 @@ window.EVENT_CONFIG = {
           "th": "เจ้าหญิงแสนหวาน",
           "zh": "甜心公主"
         },
-        "icon": "assets/images/reveal/sweet_kingdom_IMG029_princess.webp",
+        "icon": "assets/images/reveal/sweet_kingdom_IMG029_princess.webp?v=reward-crop2",
         "rarity": "rare",
         "weight": 8
       },
@@ -400,7 +400,7 @@ window.EVENT_CONFIG = {
           "th": "ปาร์ตี้ราชวงศ์",
           "zh": "皇家派對"
         },
-        "icon": "assets/images/reveal/sweet_kingdom_IMG031_duo.webp",
+        "icon": "assets/images/reveal/sweet_kingdom_IMG031_duo.webp?v=reward-crop2",
         "rarity": "epic",
         "weight": 5
       },

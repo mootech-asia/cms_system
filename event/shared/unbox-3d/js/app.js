@@ -5,7 +5,7 @@
 import { createAtmosphere } from './atmosphere.js?v=20261119-desert1';
 import { createRevealVortex } from './reveal-vortex.js?v=20261119-hd-motion';
 import { createSecretCycle } from './secret-cycle.js?v=20261119-fixed100';
-import { createScene } from './scene.js?v=20261202-hug12-spacing';
+import { createScene } from './scene.js?v=tear2';
 
 var cfg = window.EVENT_CONFIG;
 var I18n = window.EventI18n;
@@ -930,7 +930,7 @@ if (!scene) {
     var speed = Math.abs(dx) / Math.max(16, performance.now()-fallbackStart.time);
     var tapSeal = fallbackStart.seal && Math.hypot(dx,dy) <= 18;
     fallbackStart = null;
-    if (state === 'ready' && (cfg.type === 'blind-box' ? dy < -55 && Math.abs(dy) > Math.abs(dx) : tapSeal || Math.abs(dx) >= 28 && Math.abs(dx) > Math.abs(dy)*.85)) open(tapSeal ? {method:'tap'} : {speed:speed});
+    if (state === 'ready' && (cfg.type === 'blind-box' ? dy < -55 && Math.abs(dy) > Math.abs(dx) : tapSeal || Math.abs(dx) >= 18 && Math.abs(dx) >= Math.abs(dy)*.6)) open(tapSeal ? {method:'tap'} : {speed:speed});
   });
   $('sceneFallback').addEventListener('pointercancel', function () { fallbackStart = null; });
 }

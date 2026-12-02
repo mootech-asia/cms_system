@@ -36,136 +36,136 @@
       458
     ],
     [
-      21,
+      19,
       20,
+      457,
+      458
+    ],
+    [
+      19,
+      18,
       459,
       458
     ],
     [
-      37,
-      29,
-      443,
-      458
-    ],
-    [
       20,
       18,
-      460,
+      449,
       458
     ],
     [
-      28,
+      19,
+      17,
+      449,
+      457
+    ],
+    [
+      19,
+      17,
+      459,
+      457
+    ],
+    [
+      19,
+      17,
+      449,
+      457
+    ],
+    [
+      19,
       26,
-      453,
-      458
-    ],
-    [
-      31,
-      31,
-      450,
-      458
-    ],
-    [
-      39,
-      31,
-      441,
-      458
+      459,
+      457
     ],
     [
       20,
-      18,
+      24,
       460,
-      458
+      456
     ],
     [
-      25,
       21,
-      455,
-      458
+      24,
+      446,
+      456
     ],
     [
-      26,
-      18,
-      455,
-      458
+      20,
+      16,
+      460,
+      456
+    ],
+    [
+      20,
+      16,
+      439,
+      443
+    ],
+    [
+      20,
+      17,
+      439,
+      457
+    ],
+    [
+      42,
+      28,
+      448,
+      457
     ],
     [
       38,
-      30,
-      443,
-      458
+      29,
+      440,
+      456
+    ],
+    [
+      21,
+      19,
+      451,
+      456
+    ],
+    [
+      23,
+      17,
+      428,
+      445
     ],
     [
       20,
-      26,
+      17,
       460,
-      458
+      457
+    ],
+    [
+      19,
+      17,
+      451,
+      457
     ],
     [
       20,
       27,
-      460,
-      458
-    ],
-    [
-      25,
-      18,
-      455,
-      458
+      449,
+      457
     ],
     [
       20,
-      18,
+      17,
       460,
-      458
+      446
     ],
     [
       20,
-      24,
+      23,
       460,
-      458
-    ],
-    [
-      26,
-      28,
-      455,
-      458
+      457
     ],
     [
       20,
-      18,
+      17,
       460,
-      458
-    ],
-    [
-      24,
-      18,
-      456,
-      458
-    ],
-    [
-      25,
-      18,
-      455,
-      458
-    ],
-    [
-      31,
-      18,
-      450,
-      458
-    ],
-    [
-      20,
-      29,
-      460,
-      458
-    ],
-    [
-      20,
-      18,
-      460,
-      458
+      457
     ],
     [
       20,
@@ -238,31 +238,31 @@
     }
   ],
   "firstEqualsLast": true,
-  "runtimeBytes": 1086900,
+  "runtimeBytes": 1086338,
   "nativePoseOrder": [
     0,
     1,
-    4,
-    10,
-    9,
-    11,
-    5,
     2,
-    6,
     3,
-    7,
-    8,
-    12,
-    13,
-    14,
-    16,
-    17,
-    20,
-    21,
     15,
+    14,
+    13,
+    12,
+    8,
+    9,
+    10,
+    11,
     19,
-    18,
+    4,
+    5,
+    6,
+    7,
     22,
+    21,
+    17,
+    18,
+    16,
+    20,
     23
   ],
   "verification": {
@@ -271,12 +271,16 @@
     "sourceUniquePoses": 23,
     "sourceFirstEqualsLast": true,
     "decodedFirstEqualsLast": false,
-    "minimumCanvasMarginPx": 18,
+    "minimumCanvasMarginPx": 16,
     "interpolation": false,
     "headTailDifferenceBBox": null,
     "decodedVisibleFirstEqualsLast": true,
     "decodedVisibleRGBMAE": 0,
     "transparentRGBNote": "Decoded RGBA storage differs only in invisible RGB under alpha; visible head/tail RGB are identical."
   },
-  "baseFrame": "source/images/sweet_kingdom_SRC004_localized-motion/base-frame.png"
+  "baseFrame": "source/images/sweet_kingdom_SRC004_localized-motion/base-frame.png",
+  "groundAnchor": [
+    241,
+    436
+  ]
 }

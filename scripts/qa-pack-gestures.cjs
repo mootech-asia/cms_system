@@ -19,7 +19,7 @@ for(const event of ['20261118_card_pack','20261202_sweet_kingdom'])for(const tes
  }else{
   await touch('touchStart',x,y);
   if(['left-swipe','diagonal-swipe','cancel'].includes(test)){
-   const dx=test==='left-swipe'?-48:48,dy=test==='diagonal-swipe'?38:3;
+   const dx=test==='left-swipe'?-22:22,dy=test==='diagonal-swipe'?30:3;
    await touch('touchMove',x+dx,y+dy);await p.waitForTimeout(120);
    if(test==='cancel')await p.screenshot({path:`${out}/${event}-curl.png`});
    await touch(test==='cancel'?'touchCancel':'touchEnd',x+dx,y+dy);

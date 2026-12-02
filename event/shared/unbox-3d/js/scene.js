@@ -419,7 +419,7 @@ export function createScene(stage, opts) {
     var maxX = Math.max.apply(null,points.map(function(p){return p.x;}));
     var minY = Math.min.apply(null,points.map(function(p){return p.y;}));
     var maxY = Math.max.apply(null,points.map(function(p){return p.y;}));
-    var below = Math.max(44,Math.min(76,r.height*.17));
+    var below = Math.max(52,Math.min(92,r.height*.21));
     return x >= minX-32 && x <= maxX+32 && y >= minY-26 && y <= maxY+below;
   }
   var drag = 0, dragY = 0;
@@ -546,7 +546,7 @@ export function createScene(stage, opts) {
     var canOpen = mode === 'ready' && (box
       ? dragY < -55 && Math.abs(dragY) > Math.abs(drag)
       : gestureMode === 'tear' && (distance <= tapSlop ||
-        Math.abs(drag) >= Math.max(28, Math.min(42, stage.clientWidth * .1)) && Math.abs(drag) > Math.abs(dragY) * .85));
+        Math.abs(drag) >= tapSlop && Math.abs(drag) >= Math.abs(dragY) * .6));
     if (mode === 'select' && COUNT > 1 && Math.abs(drag) > tapSlop && Math.abs(drag) > Math.abs(dragY)) {
       sampleSwipe(e.clientX, e.timeStamp);
       var first = swipeSamples[0], lastSample = swipeSamples[swipeSamples.length - 1];
