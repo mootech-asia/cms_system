@@ -110,7 +110,7 @@
 | 圖片 | [source/images/sweet_kingdom_SRC003_locked-art](../source/images/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 5 |
 | 3D 物件與貼圖 | [source/3d/sweet_kingdom_SRC003_locked-art](../source/3d/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 4 |
 | 視覺特效 | [source/effects/sweet_kingdom_SRC003_locked-art](../source/effects/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 1 |
-| 圖片 | [source/images/sweet_kingdom_SRC004_localized-motion](../source/images/sweet_kingdom_SRC004_localized-motion) | Native localized logos, arrows, same-color foil and 24 direct hug poses; PNG frames timing authority. | 39 |
+| 圖片 | [source/images/sweet_kingdom_SRC004_localized-motion](../source/images/sweet_kingdom_SRC004_localized-motion) | Native localized logos, arrows, same-color foil and 24 direct hug poses; PNG frames timing authority. | 40 |
 
 ## 製作／替換驗收
 

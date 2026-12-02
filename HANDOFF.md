@@ -177,3 +177,6 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
   - QA：9語系／尺寸、3版面對照、17視覺與長文案／secret／zero／empty狀態、16手勢、15音效解碼、單包／十連／保存／拒絕／reduced PASS；v3實際iframe390×758無溢出且Shop至v3。逐圖親檢紫包及金包前後、間距、韓文主標、泰文長名。完整證據 docs/QA_20261202.json、MOTION_EXPORTS.json；最後優化後冷網路測試與正式站抽驗將接續，不能把先前數據當最終實機FPS。
   - 原生母稿不變；既有runtime WebP壓縮10項省2.879MB，新增母稿輸出再省.912MB，尺寸與alpha不變、PSNR≥36（標誌／包面40），未達門檻的不壓。manifest253項／45組原稿、根1192、49繼承槽、結構／測試／diff check通過。
   - 限制：實體手機未測、CMS其餘入口未重驗、mock／正式發獎／金流未串接。發布狀態以此次Git與Actions結果為準；使用者尚未視覺終審。
+
+  - 最終壓縮／URL對齊後冷網路重測：390×844／Chromium SwiftShader／CPU6x／1.6Mbps150ms／停快取，必要圖與材質解碼可操作32.413秒、6.29MB（優化前37.732秒／7.39MB）；2秒idle task268ms、揭曉task344ms、離屏WebGL停止，無pageerror。RAF量測並非3D實際FPS，實體裝置未測。視覺版本1d28db1已推main，Pages46856202359與素材46856202379結果待查。
+  - 發布已確認：UI 1d28db1 的 Pages46856202359／素材46856202379 success；正式站EN／KO／TH各語主標、糖果箭頭、同色素材引用／無金色正常封邊／無橫向溢出與零pageerror通過，正式站封口點擊完成20→19、翻卡揭曉通過。此後提交僅補QA證據與同基準base-frame原稿，不改runtime。

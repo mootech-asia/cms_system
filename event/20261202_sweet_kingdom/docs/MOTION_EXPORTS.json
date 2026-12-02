@@ -273,6 +273,10 @@
     "decodedFirstEqualsLast": false,
     "minimumCanvasMarginPx": 18,
     "interpolation": false,
-    "headTailDifferenceBBox": null
-  }
+    "headTailDifferenceBBox": null,
+    "decodedVisibleFirstEqualsLast": true,
+    "decodedVisibleRGBMAE": 0,
+    "transparentRGBNote": "Decoded RGBA storage differs only in invisible RGB under alpha; visible head/tail RGB are identical."
+  },
+  "baseFrame": "source/images/sweet_kingdom_SRC004_localized-motion/base-frame.png"
 }
