@@ -78,7 +78,7 @@ window.EVENT_CONFIG = {
     ],
     "packSide": "assets/3d/textures/sweet_kingdom_3D007_pack-side.webp?v=20261202-candy1",
     "packBack": "assets/3d/textures/sweet_kingdom_3D001_pack-back.webp?v=20261202-candy1",
-    "packCrimp": "../20261118_card_pack/assets/3d/textures/card_pack_3D003_pack-crimp.webp?v=20261202-candy1",
+    "packCrimp": ["assets/3d/textures/sweet_kingdom_3D003_crimp-pink.webp", "assets/3d/textures/sweet_kingdom_3D010_crimp-cyan.webp", "assets/3d/textures/sweet_kingdom_3D011_crimp-gold.webp"],
     "revealRays": "assets/effects/sweet_kingdom_VFX003_reveal-aura.webp?v=20261202-candy1",
     "rewardBack": "assets/images/reveal/sweet_kingdom_IMG003_reward-back.webp?v=20261202-candy1",
     "rewardFrameCommon": "assets/images/reveal/sweet_kingdom_IMG004_reward-front.webp?v=20261202-candy1",

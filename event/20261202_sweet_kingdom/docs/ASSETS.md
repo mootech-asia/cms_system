@@ -71,6 +71,9 @@
 | 3D006 | [sweet_kingdom_3D006_pack-front-3.webp](../assets/3d/textures/sweet_kingdom_3D006_pack-front-3.webp) | 3D 卡包貼圖：pack-front-3 | 512×768 | 不透明 · webp | `images.secretPack`、`images.packFront.2` |
 | 3D007 | [sweet_kingdom_3D007_pack-side.webp](../assets/3d/textures/sweet_kingdom_3D007_pack-side.webp) | 3D 卡包貼圖：pack-side | 128×512 | 不透明 · webp | `images.packSide` |
 | 3D009 | [sweet_kingdom_3D009_secret-side.webp](../assets/3d/textures/sweet_kingdom_3D009_secret-side.webp) | 3D 卡包貼圖：secret-side | 128×512 | 不透明 · webp | `images.secretSide` |
+| 3D003 | [sweet_kingdom_3D003_crimp-pink.webp](../assets/3d/textures/sweet_kingdom_3D003_crimp-pink.webp) | pink foil upper and lower heat-sealed crimp; matched to same pack-front index | 512×64 | 不透明 · webp | `images.packCrimp.0` |
+| 3D010 | [sweet_kingdom_3D010_crimp-cyan.webp](../assets/3d/textures/sweet_kingdom_3D010_crimp-cyan.webp) | cyan foil upper and lower heat-sealed crimp; matched to same pack-front index | 512×64 | 不透明 · webp | `images.packCrimp.1` |
+| 3D011 | [sweet_kingdom_3D011_crimp-gold.webp](../assets/3d/textures/sweet_kingdom_3D011_crimp-gold.webp) | gold foil upper and lower heat-sealed crimp; matched to same pack-front index | 512×64 | 不透明 · webp | `images.packCrimp.2` |
 
 ## 程式生成的動態／3D 物件
 
@@ -91,7 +94,7 @@
 | 背景音樂 | [source/music/sweet_kingdom_SRC002_user-audio](../source/music/sweet_kingdom_SRC002_user-audio) | User-supplied Google Drive SFX folder, original WAV files preserved | 3 |
 | 音效 | [source/sounds/sweet_kingdom_SRC002_user-audio](../source/sounds/sweet_kingdom_SRC002_user-audio) | User-supplied Google Drive SFX folder, original WAV files preserved | 21 |
 | 圖片 | [source/images/sweet_kingdom_SRC003_locked-art](../source/images/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 5 |
-| 3D 物件與貼圖 | [source/3d/sweet_kingdom_SRC003_locked-art](../source/3d/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 3 |
+| 3D 物件與貼圖 | [source/3d/sweet_kingdom_SRC003_locked-art](../source/3d/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 4 |
 | 視覺特效 | [source/effects/sweet_kingdom_SRC003_locked-art](../source/effects/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 1 |
 
 ## 製作／替換驗收
@@ -112,7 +115,6 @@
 | `images.share` | `../shared/assets/images/shared_IMG002_icon-share.webp` |
 | `images.rotateHint` | `../20261118_card_pack/assets/images/icons/card_pack_IMG001_icon-rotate.svg` |
 | `images.tapHint` | `../20261118_card_pack/assets/images/icons/card_pack_IMG002_icon-tap.svg` |
-| `images.packCrimp` | `../20261118_card_pack/assets/3d/textures/card_pack_3D003_pack-crimp.webp` |
 | `sounds.tear` | `../20261118_card_pack/assets/sounds/card_pack_SFX012_tear.wav` |
 | `assetSpecs.btnArrow` | `../shared/assets/images/shared_IMG001_arrow-frame.webp` |
 | `assetSpecs.share` | `../shared/assets/images/shared_IMG002_icon-share.webp` |

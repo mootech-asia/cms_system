@@ -266,7 +266,7 @@ export function createScene(stage, opts) {
         card.position.set((n - 1) * .012, 0, -.015 + n * .022);
         body.add(card); contents.push(card);
       }
-      var crimp = art(images.crimp);
+      var crimp = art(Array.isArray(images.crimp) ? images.crimp[i % images.crimp.length] : images.crimp);
       lid = new THREE.Mesh(keep(sealGeometry().clone()), [side, side, side, side, crimp, crimp]);
       var bottom = new THREE.Mesh(sealGeometry(), [side, side, side, side, crimp, crimp]);
       bottom.position.y = -LID_Y;

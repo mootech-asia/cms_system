@@ -163,3 +163,7 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
   - 交接：原生母稿在新活動 source/{images,3d,effects}/sweet_kingdom_SRC003_locked-art；輸出與裁切見 LOCKED_EXPORTS.json。早期比例錯誤母稿已移除並記錄 REJECTED_EXPORTS.json；無另建候選頁或截圖資料夾。
   - 限制：獎項／日期／20 次／紀錄仍為 mock；不顯示假得獎名單；Shop 使用既有卡包商城方案。實機、正式後端／資格／發獎、專屬商城 SKU、完整隱藏版流程及各版 CMS 內嵌未重驗。
   - Git／發布：基準 main `5afffd2`；本次修改與交接一併提交。提交當下尚未確認 Pages 部署，發布結論以本次對話 Git／Actions 回報為準；不把提交等同上線。
+
+- 2026-12-02／Codex 補充：使用者選定亮面金屬箔上／下封邊，新增粉紅／湖水藍／金色三款 512×64 RGB；config `images.packCrimp` 依包面索引給陣列，共用 scene.js 僅新增陣列選圖，原單路徑維持原行為，幾何／UV／座標不變。app.js 與新活動 HTML 已更新版本參數，避免舊模組讀到新陣列。母稿與裁切索引在 `source/3d/sweet_kingdom_SRC003_locked-art/seal-colors.png`、`docs/SEAL_EXPORTS.json`。
+  - 前批 `6e6ea42` 已推 main；Pages run 46845210043／素材 run 46845210046 均 success。本次封邊修正的提交與發布結論仍以最新 Git／Actions 為準，不能用前批結果冒認新圖已部署。
+  - 原 `verify-pack-rotation.cjs` 與 `verify-unbox-art.cjs` 實際執行未通過：分別固定期待 5→4 與卡包 5→4／寶箱 3→2，但本次基準 main 的兩個 config 早已 freeOpens=20；art 腳本後段亦嘗試點已隱藏分享鍵。未順手修改舊腳本。新回歸 `verify-sweet-kingdom.cjs` 依現役 20→19 驗證兩個原活動的選擇、開啟、揭曉、紀錄及原單路徑材質。結果以 docs/VALIDATION.json 為準。

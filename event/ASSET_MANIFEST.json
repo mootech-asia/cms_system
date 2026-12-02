@@ -2295,8 +2295,7 @@
       "frames": 1,
       "transparency": "不透明",
       "slots": [
-        "images.packCrimp",
-        "20261202_sweet_kingdom:images.packCrimp"
+        "images.packCrimp"
       ]
     },
     {
@@ -3944,6 +3943,57 @@
       "slots": [
         "sounds.collect"
       ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "3D003",
+      "category": "3d",
+      "path": "assets/3d/textures/sweet_kingdom_3D003_crimp-pink.webp",
+      "purpose": "pink foil upper and lower heat-sealed crimp; matched to same pack-front index",
+      "width": 512,
+      "height": 64,
+      "frames": 1,
+      "transparency": "不透明",
+      "status": "已交付",
+      "bytes": 38010,
+      "sha256": "ac11f0a1013b0c45b082258ce52199ba0f76d635e135c5730fc58046d7731a20",
+      "slots": [
+        "images.packCrimp.0"
+      ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "3D010",
+      "category": "3d",
+      "path": "assets/3d/textures/sweet_kingdom_3D010_crimp-cyan.webp",
+      "purpose": "cyan foil upper and lower heat-sealed crimp; matched to same pack-front index",
+      "width": 512,
+      "height": 64,
+      "frames": 1,
+      "transparency": "不透明",
+      "status": "已交付",
+      "bytes": 36672,
+      "sha256": "9cb9eb712196f1d4bdc3f78e6e564e31a1e38b179c7e8b4a06052a0552a108d4",
+      "slots": [
+        "images.packCrimp.1"
+      ]
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "3D011",
+      "category": "3d",
+      "path": "assets/3d/textures/sweet_kingdom_3D011_crimp-gold.webp",
+      "purpose": "gold foil upper and lower heat-sealed crimp; matched to same pack-front index",
+      "width": 512,
+      "height": 64,
+      "frames": 1,
+      "transparency": "不透明",
+      "status": "已交付",
+      "bytes": 39336,
+      "sha256": "5c9db16363c2ff3dd1d10980ea9e0ad50a6a048865f57fd639239ffea7e28ad5",
+      "slots": [
+        "images.packCrimp.2"
+      ]
     }
   ],
   "sources": [
@@ -4245,7 +4295,7 @@
       "event": "20261202_sweet_kingdom",
       "category": "3d",
       "path": "source/3d/sweet_kingdom_SRC003_locked-art",
-      "files": 3,
+      "files": 4,
       "purpose": "Native masters exported against SPEC_LOCK.json; no native detail enlargement."
     },
     {

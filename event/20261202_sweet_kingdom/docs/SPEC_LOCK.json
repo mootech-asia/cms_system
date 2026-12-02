@@ -374,5 +374,20 @@
       "transparency": "不透明",
       "purpose": "商城卡包商品宣傳圖：vip；所有版本共用"
     }
-  ]
+  ],
+  "crimpVariants": {
+    "source": "user-selected approved-packs reference",
+    "target": [
+      512,
+      64
+    ],
+    "mode": "RGB, opaque",
+    "order": [
+      "pink",
+      "cyan",
+      "gold"
+    ],
+    "geometry": "unchanged",
+    "config": "images.packCrimp accepts three matching variants; inherited single path remains compatible"
+  }
 }

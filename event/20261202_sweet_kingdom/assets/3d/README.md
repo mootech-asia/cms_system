@@ -9,3 +9,6 @@
 - `3D006` — `sweet_kingdom_3D006_pack-front-3.webp`：3D 卡包貼圖：pack-front-3；512×768。
 - `3D007` — `sweet_kingdom_3D007_pack-side.webp`：3D 卡包貼圖：pack-side；128×512。
 - `3D009` — `sweet_kingdom_3D009_secret-side.webp`：3D 卡包貼圖：secret-side；128×512。
+- `3D003` — `sweet_kingdom_3D003_crimp-pink.webp`：pink foil upper and lower heat-sealed crimp; matched to same pack-front index；512×64。
+- `3D010` — `sweet_kingdom_3D010_crimp-cyan.webp`：cyan foil upper and lower heat-sealed crimp; matched to same pack-front index；512×64。
+- `3D011` — `sweet_kingdom_3D011_crimp-gold.webp`：gold foil upper and lower heat-sealed crimp; matched to same pack-front index；512×64。

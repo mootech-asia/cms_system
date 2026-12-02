@@ -61,6 +61,8 @@
     }
   ],
   "flows": [
+    "20261118_card_pack: original single-string crimp, select/open/reveal/collect 20→19",
+    "20261118_blind_box: original single-string crimp, select/open/reveal/collect 20→19",
     "choose, open, flip, collect, persist, decode supplied audio, mute",
     "batch 10 results and deduction",
     "zero",
@@ -70,7 +72,7 @@
   ],
   "performance": {
     "conditions": "Chromium SwiftShader, 6x CPU throttle, 1.6Mbps down / 150ms latency; simulated, not device measurement",
-    "loadingMs": 23231
+    "loadingMs": 23184
   },
   "audio": [
     {
@@ -134,10 +136,10 @@
       "seconds": 0.8125170068027211
     }
   ],
-  "specificationCheck": "PASS: 43 inherited image slots exact dimensions/alpha; original tear audio, carousel scale and camera retained.",
+  "specificationCheck": "PASS: 45 inherited image variants retain exact dimensions/alpha; original tear, carousel scale and camera retained.",
   "staticChecks": [
     "tools/assets.py check: 1192 repo assets PASS",
-    "event-assets.py check: 236 runtime assets, 44 source groups PASS",
+    "event-assets.py check: 239 runtime assets, 44 source groups PASS",
     "check-event-structure.cjs PASS",
     "test_event_assets.py: 2 tests PASS",
     "npm run build PASS, no Tailwind output changes"
@@ -148,7 +150,8 @@
       "390 en initial: centered single logo, full-bleed 2:3 front, no padded side strips",
       "360 th initial: long text and date fit at original coordinates",
       "390 en revealed: prize artwork, dynamic name, rarity and collect button",
-      "390 batch reveal grid: 10 cards and collect action"
+      "390 batch reveal grid: 10 cards and collect action",
+      "390 en initial after seal update: pink/cyan/gold upper and lower foil match pack-front index"
     ],
     "evidence": "Actual browser screenshots captured and inspected in this chat. Not committed to avoid preview-image clutter."
   },
@@ -159,5 +162,10 @@
     "full secret-edition sequence",
     "hidden share UI and clipboard-denial path",
     "all CMS host variants; the 9 current screenshots are standalone H5 pages"
-  ]
+  ],
+  "legacyScripts": {
+    "verify-pack-rotation.cjs": "Failed at hardcoded5 vs current20 initial chances. Baseline config in commit6e6ea42 is also20.",
+    "verify-unbox-art.cjs": "Failed at hardcoded4 vs current19 after opening; baseline both activities start20. Hidden share step is also outdated.",
+    "replacement": "verify-sweet-kingdom.cjs includes original card-pack/body-rotation and blind-box single-string seal regression; both20→19, records and errors checked."
+  }
 }

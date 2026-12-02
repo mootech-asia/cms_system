@@ -1,0 +1,40 @@
+{
+  "nativeSource": "source/3d/sweet_kingdom_SRC003_locked-art/seal-colors.png",
+  "sourceSHA256": "9d9c93b52ff252df292fa07833d113d423487567db7c733a4fc554cefb2f827a",
+  "contract": "Each band RGB512x64, existing seal geometry and position unchanged. Crop inside metal silhouette to avoid gray gutters. Array order matches princess/knight/duo faces.",
+  "exports": [
+    {
+      "id": "3D003",
+      "color": "pink",
+      "box": [
+        8,
+        146,
+        1528,
+        290
+      ],
+      "path": "assets/3d/textures/sweet_kingdom_3D003_crimp-pink.webp"
+    },
+    {
+      "id": "3D010",
+      "color": "cyan",
+      "box": [
+        8,
+        442,
+        1528,
+        586
+      ],
+      "path": "assets/3d/textures/sweet_kingdom_3D010_crimp-cyan.webp"
+    },
+    {
+      "id": "3D011",
+      "color": "gold",
+      "box": [
+        8,
+        738,
+        1528,
+        882
+      ],
+      "path": "assets/3d/textures/sweet_kingdom_3D011_crimp-gold.webp"
+    }
+  ]
+}

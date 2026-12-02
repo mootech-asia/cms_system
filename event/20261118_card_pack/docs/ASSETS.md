@@ -77,7 +77,7 @@
 |---|---|---|---|---|---|
 | 3D001 | [card_pack_3D001_pack-back.webp](../assets/3d/textures/card_pack_3D001_pack-back.webp) | 3D 卡包貼圖：pack-back | 512×768 | 不透明 · webp | `images.packBack` |
 | 3D002 | [card_pack_3D002_pack-contents.webp](../assets/3d/textures/card_pack_3D002_pack-contents.webp) | 3D 卡包貼圖：pack-contents | 256×384 | 不透明 · webp | `images.packContents` |
-| 3D003 | [card_pack_3D003_pack-crimp.webp](../assets/3d/textures/card_pack_3D003_pack-crimp.webp) | 3D 卡包貼圖：pack-crimp | 512×64 | 不透明 · webp | `images.packCrimp`、`20261202_sweet_kingdom:images.packCrimp` |
+| 3D003 | [card_pack_3D003_pack-crimp.webp](../assets/3d/textures/card_pack_3D003_pack-crimp.webp) | 3D 卡包貼圖：pack-crimp | 512×64 | 不透明 · webp | `images.packCrimp` |
 | 3D004 | [card_pack_3D004_pack-front-1.webp](../assets/3d/textures/card_pack_3D004_pack-front-1.webp) | 3D 卡包貼圖：pack-front-1 | 512×768 | 不透明 · webp | `images.packFront.0` |
 | 3D005 | [card_pack_3D005_pack-front-2.webp](../assets/3d/textures/card_pack_3D005_pack-front-2.webp) | 3D 卡包貼圖：pack-front-2 | 512×768 | 不透明 · webp | `images.packFront.1` |
 | 3D006 | [card_pack_3D006_pack-front-3.webp](../assets/3d/textures/card_pack_3D006_pack-front-3.webp) | 3D 卡包貼圖：pack-front-3 | 512×768 | 不透明 · webp | `images.packFront.2` |

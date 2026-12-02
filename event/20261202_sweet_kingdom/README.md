@@ -7,7 +7,7 @@
 - 素材登錄：[ASSETS.md](docs/ASSETS.md)；輸出來源：[LOCKED_EXPORTS.json](docs/LOCKED_EXPORTS.json)。
 - 人物／品牌概念已在對話認可；本次實際套圖仍待使用者視覺驗收，不把路徑或功能檢查當成終審。
 - Logo 為固定品牌名稱；en／ko／th 共用同一個 690×240 透明品牌圖，沒有額外的活動名稱框；介面與無障礙文案仍在 config／i18n 分語系。
-- 原版撕包音效及中性封條材質直接引用原活動；共用輔助鍵不複製。其他音效來自使用者提供的 Drive WAV，見 [AUDIO_MAP.json](docs/AUDIO_MAP.json)。
+- 原版撕包音效直接引用原活動；上／下緣以粉紅、湖水藍、金色 512×64 專屬封邊跟隨三款包面；共用輔助鍵不複製。其他音效來自使用者提供的 Drive WAV，見 [AUDIO_MAP.json](docs/AUDIO_MAP.json)。
 - `EVENT_CONTENT`／`EVENT_RESOLVE` 後端契約不變。目前獎項、日期、20 次開包與紀錄為本機 mock；不顯示假得獎跑馬燈。正式資格、扣次數、發獎及商城 SKU 尚未串接。
 - Shop 目前前往既有卡包商城方案，不宣稱新增 SKU 或購買／活動次數連動。
 
