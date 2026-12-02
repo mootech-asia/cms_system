@@ -106,7 +106,9 @@ window.EVENT_CONFIG = {
     "arrowNext": "assets/images/ui/sweet_kingdom_IMG033_arrowNext.webp?v=20261202-hug12-spacing",
     "secretPackBack": "assets/3d/textures/sweet_kingdom_3D017_back-gold.webp?v=20261202-hug12-spacing",
     "loadingAnimation": "assets/images/ui/sweet_kingdom_IMG034_hug-loop.webp?v=stable2",
-    "secretCrimp": "assets/3d/textures/sweet_kingdom_3D011_crimp-gold.webp?v=20261202-hug12-spacing"
+    "secretCrimp": "assets/3d/textures/sweet_kingdom_3D011_crimp-gold.webp?v=20261202-hug12-spacing",
+    "rulesCandy": "assets/images/ui/sweet_kingdom_IMG036_rulesCandy.webp",
+    "utilityCandy": "assets/images/ui/sweet_kingdom_IMG037_utilityCandy.webp"
   },
   "loadingImages": [
     "magicCircle",

@@ -4227,6 +4227,40 @@
       "status": "已交付",
       "bytes": 37164,
       "sha256": "9b3a90771f5fab3042d44c1eeca009df9b10a47585ee8abf250ae93d7220682c"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG036",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG036_rulesCandy.webp",
+      "purpose": "立體草莓棒棒糖",
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.rulesCandy"
+      ],
+      "status": "已交付",
+      "bytes": 14696,
+      "sha256": "66d41816b8af918b4a8770fed69cae0ba3a7bfb4e2b7cd55d7b338dfd66b6001"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG037",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG037_utilityCandy.webp",
+      "purpose": "粉色糖果控制鍵底圖",
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.utilityCandy"
+      ],
+      "status": "已交付",
+      "bytes": 17360,
+      "sha256": "bacb82302afd8a4df57247775715e7c9cad2d152556611ff792e0fb55317e610"
     }
   ],
   "sources": [
@@ -4542,7 +4576,7 @@
       "event": "20261202_sweet_kingdom",
       "category": "images",
       "path": "source/images/sweet_kingdom_SRC004_localized-motion",
-      "files": 40,
+      "files": 41,
       "purpose": "Native localized logos, arrows, same-color foil and 24 direct hug poses; PNG frames timing authority."
     }
   ],

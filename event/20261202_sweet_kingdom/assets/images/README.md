@@ -30,3 +30,5 @@
 - `IMG005` — `sweet_kingdom_IMG005_secret-back.webp`：隱藏金色卡背；600×900。
 - `IMG035` — `sweet_kingdom_IMG035_hug-poster.webp`：抱抱 loading 靜態與減少動態替代；480×480。
 - `IMG034` — `sweet_kingdom_IMG034_hug-loop.webp`：公主抱騎士原生24姿勢循環 12fps/2秒；480×480；24 幀／?ms 無縫循環。
+- `IMG036` — `sweet_kingdom_IMG036_rulesCandy.webp`：立體草莓棒棒糖；128×128。
+- `IMG037` — `sweet_kingdom_IMG037_utilityCandy.webp`：粉色糖果控制鍵底圖；128×128。
