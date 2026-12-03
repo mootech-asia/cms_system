@@ -11,7 +11,7 @@
 | 編號 | 檔案 | 用途 | 尺寸／時間 | 透明／格式 | 引用槽位 |
 |---|---|---|---|---|---|
 | IMG003 | [sweet_kingdom_IMG003_reward-back.webp](../assets/images/reveal/sweet_kingdom_IMG003_reward-back.webp) | 揭曉卡片／稀有度圖：reward-back | 600×900 | 不透明 · webp | `images.rewardBack` |
-| IMG004 | [sweet_kingdom_IMG004_reward-front.webp](../assets/images/reveal/sweet_kingdom_IMG004_reward-front.webp) | 揭曉卡片／稀有度圖：reward-front | 600×900 | 不透明 · webp | `images.secretFront`、`images.rewardFrameCommon`、`images.rewardFrameRare`、`images.rewardFrameEpic`、`images.rewardFrameLegendary` |
+| IMG004 | [sweet_kingdom_IMG004_reward-front.webp](../assets/images/reveal/sweet_kingdom_IMG004_reward-front.webp) | 揭曉卡片／稀有度圖：reward-front | 600×900 | 不透明 · webp | `images.rewardFrameCommon`、`images.rewardFrameRare`、`images.rewardFrameEpic`、`images.rewardFrameLegendary` |
 | IMG007 | [sweet_kingdom_IMG007_footer-deco.webp](../assets/images/scene/sweet_kingdom_IMG007_footer-deco.webp) | 頁尾裝飾 | 750×160 | 保留 alpha · webp | `images.footerDeco` |
 | IMG008 | [sweet_kingdom_IMG008_info-bg.webp](../assets/images/scene/sweet_kingdom_IMG008_info-bg.webp) | 規則與紀錄區底圖 | 750×750 | 保留 alpha · webp | `images.infoBg` |
 | IMG009 | [sweet_kingdom_IMG009_stage-bg.webp](../assets/images/scene/sweet_kingdom_IMG009_stage-bg.webp) | 主舞台背景 | 750×1000 | 不透明 · webp | `images.stageBg` |
@@ -41,6 +41,7 @@
 | IMG036 | [sweet_kingdom_IMG036_rulesCandy.webp](../assets/images/ui/sweet_kingdom_IMG036_rulesCandy.webp) | 立體草莓棒棒糖 | 128×128 | 保留 alpha · webp | `images.rulesCandy` |
 | IMG037 | [sweet_kingdom_IMG037_utilityCandy.webp](../assets/images/ui/sweet_kingdom_IMG037_utilityCandy.webp) | 粉色糖果控制鍵底圖 | 128×128 | 保留 alpha · webp | `images.utilityCandy` |
 | IMG038 | [sweet_kingdom_IMG038_rules-wreath.webp](../assets/images/ui/sweet_kingdom_IMG038_rules-wreath.webp) | 規則項目編號立體花圈 | 160×160 | 保留 alpha · webp | `images.rulesWreath` |
+| IMG006 | [sweet_kingdom_IMG006_secret-front.webp](../assets/images/reveal/sweet_kingdom_IMG006_secret-front.webp) | 隱藏版獎卡金色皇冠正面 | 600×900 | 不透明 · webp | `images.secretFront` |
 
 ### 背景音樂 — `assets/music/`
 
@@ -110,7 +111,7 @@
 | 圖片 | [source/images/sweet_kingdom_SRC001_art](../source/images/sweet_kingdom_SRC001_art) | Approved references and native image-generation masters; alpha and resolution retained. | 5 |
 | 背景音樂 | [source/music/sweet_kingdom_SRC002_user-audio](../source/music/sweet_kingdom_SRC002_user-audio) | User-supplied Google Drive SFX folder, original WAV files preserved | 3 |
 | 音效 | [source/sounds/sweet_kingdom_SRC002_user-audio](../source/sounds/sweet_kingdom_SRC002_user-audio) | User-supplied Google Drive SFX folder, original WAV files preserved | 21 |
-| 圖片 | [source/images/sweet_kingdom_SRC003_locked-art](../source/images/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 5 |
+| 圖片 | [source/images/sweet_kingdom_SRC003_locked-art](../source/images/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 6 |
 | 3D 物件與貼圖 | [source/3d/sweet_kingdom_SRC003_locked-art](../source/3d/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 4 |
 | 視覺特效 | [source/effects/sweet_kingdom_SRC003_locked-art](../source/effects/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 1 |
 | 圖片 | [source/images/sweet_kingdom_SRC004_localized-motion](../source/images/sweet_kingdom_SRC004_localized-motion) | Native localized logos, arrows, same-color foil and 24 direct hug poses; PNG frames timing authority. | 42 |

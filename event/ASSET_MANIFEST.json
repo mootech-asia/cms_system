@@ -3399,7 +3399,6 @@
       "frames": 1,
       "transparency": "不透明",
       "slots": [
-        "images.secretFront",
         "images.rewardFrameCommon",
         "images.rewardFrameRare",
         "images.rewardFrameEpic",
@@ -4278,6 +4277,23 @@
       "status": "已交付",
       "bytes": 42688,
       "sha256": "2c72969c30e40ac3786f0de233385040caa288e809a736d7f746545fb0fd4f03"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG006",
+      "category": "images",
+      "path": "assets/images/reveal/sweet_kingdom_IMG006_secret-front.webp",
+      "purpose": "隱藏版獎卡金色皇冠正面",
+      "width": 600,
+      "height": 900,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "images.secretFront"
+      ],
+      "status": "已交付",
+      "bytes": 126468,
+      "sha256": "ed2bf10fa6855cf1a7b9083c40e00c0d911e78f69ce50eed35e618db459eaa88"
     }
   ],
   "sources": [
@@ -4572,7 +4588,7 @@
       "event": "20261202_sweet_kingdom",
       "category": "images",
       "path": "source/images/sweet_kingdom_SRC003_locked-art",
-      "files": 5,
+      "files": 6,
       "purpose": "Native masters exported against SPEC_LOCK.json; no native detail enlargement."
     },
     {

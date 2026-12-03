@@ -33,3 +33,4 @@
 - `IMG036` — `sweet_kingdom_IMG036_rulesCandy.webp`：立體草莓棒棒糖；128×128。
 - `IMG037` — `sweet_kingdom_IMG037_utilityCandy.webp`：粉色糖果控制鍵底圖；128×128。
 - `IMG038` — `sweet_kingdom_IMG038_rules-wreath.webp`：規則項目編號立體花圈；160×160。
+- `IMG006` — `sweet_kingdom_IMG006_secret-front.webp`：隱藏版獎卡金色皇冠正面；600×900。
