@@ -17,7 +17,9 @@
     const brush = tile.getContext('2d');
     const halo = brush.createRadialGradient(16, 16, 0, 16, 16, 16);
     halo.addColorStop(0, '#fffdf1');
-    halo.addColorStop(.24, color);
+    halo.addColorStop(.14, '#fff4b6');
+    halo.addColorStop(.32, color);
+    halo.addColorStop(.64, color + '66');
     halo.addColorStop(1, color + '00');
     brush.fillStyle = halo;
     brush.fillRect(0, 0, 32, 32);
@@ -30,7 +32,7 @@
     }
     return tile;
   }
-  const sprites = [glow('#ffe19e', false), glow('#ffd1df', false), glow('#fff2cb', true)];
+  const sprites = [glow('#ffae26', false), glow('#ffcd59', false), glow('#ffad21', true)];
   const dust = Array.from({length:640}, (_, i) => {
     const upper = i < 360;
     const star = i % 31 === 0;
@@ -39,8 +41,9 @@
       duration:2450 + Math.random() * 750,
       height:(upper ? .28 : .74) + (Math.random() - .5) * .46,
       phase:Math.random() * Math.PI * 2,
-      size:star ? 8 + Math.random() * 5 : 1.8 + Math.random() ** 2 * 5,
-      alpha:star ? .85 : .28 + Math.random() * .48,
+      star,
+      size:star ? 13 + Math.random() * 6 : 1.8 + Math.random() ** 2 * 5,
+      alpha:star ? 1 : .45 + Math.random() * .5,
       sprite:sprites[star ? 2 : i % 2]
     };
   });
@@ -54,8 +57,10 @@
       if (t >= 1) continue;
       const x = (-.04 + 1.08 * t) * width;
       const y = (p.height - t * .13 + Math.sin(t * Math.PI * 2 + p.phase) * .046) * height;
-      ctx.globalAlpha = p.alpha * Math.min(1, t * 7, (1 - t) * 7);
-      ctx.drawImage(p.sprite, x, y, p.size, p.size);
+      const shimmer = (.5 + .5 * Math.sin(12 * t + p.phase)) ** 2;
+      const size = p.star ? p.size * (.65 + .55 * shimmer) : p.size;
+      ctx.globalAlpha = p.alpha * (.6 + .4 * shimmer) * Math.min(1, t * 7, (1 - t) * 7);
+      ctx.drawImage(p.sprite, x - size / 2, y - size / 2, size, size);
     }
   }
   new ResizeObserver(([entry]) => {
