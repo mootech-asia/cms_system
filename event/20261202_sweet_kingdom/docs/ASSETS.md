@@ -111,7 +111,7 @@
 | 圖片 | [source/images/sweet_kingdom_SRC001_art](../source/images/sweet_kingdom_SRC001_art) | Approved references and native image-generation masters; alpha and resolution retained. | 5 |
 | 背景音樂 | [source/music/sweet_kingdom_SRC002_user-audio](../source/music/sweet_kingdom_SRC002_user-audio) | User-supplied Google Drive SFX folder, original WAV files preserved | 3 |
 | 音效 | [source/sounds/sweet_kingdom_SRC002_user-audio](../source/sounds/sweet_kingdom_SRC002_user-audio) | User-supplied Google Drive SFX folder, original WAV files preserved | 21 |
-| 圖片 | [source/images/sweet_kingdom_SRC003_locked-art](../source/images/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 6 |
+| 圖片 | [source/images/sweet_kingdom_SRC003_locked-art](../source/images/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 7 |
 | 3D 物件與貼圖 | [source/3d/sweet_kingdom_SRC003_locked-art](../source/3d/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 4 |
 | 視覺特效 | [source/effects/sweet_kingdom_SRC003_locked-art](../source/effects/sweet_kingdom_SRC003_locked-art) | Native masters exported against SPEC_LOCK.json; no native detail enlargement. | 1 |
 | 圖片 | [source/images/sweet_kingdom_SRC004_localized-motion](../source/images/sweet_kingdom_SRC004_localized-motion) | Native localized logos, arrows, same-color foil and 24 direct hug poses; PNG frames timing authority. | 42 |

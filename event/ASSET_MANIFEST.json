@@ -4156,8 +4156,8 @@
         "images.secretBack"
       ],
       "status": "已交付",
-      "bytes": 626146,
-      "sha256": "1b1bc9e45e60501cee7c9855bd178457a3d8e62cc9858a9391573304c07b97e4"
+      "bytes": 237576,
+      "sha256": "cfed0dbb94138329edc9e485a10a2fed0eae4ea0ec78c7e905a153fa8ff8a7f6"
     },
     {
       "event": "20261202_sweet_kingdom",
@@ -4588,7 +4588,7 @@
       "event": "20261202_sweet_kingdom",
       "category": "images",
       "path": "source/images/sweet_kingdom_SRC003_locked-art",
-      "files": 6,
+      "files": 7,
       "purpose": "Native masters exported against SPEC_LOCK.json; no native detail enlargement."
     },
     {

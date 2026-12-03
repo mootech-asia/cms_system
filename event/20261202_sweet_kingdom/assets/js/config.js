@@ -42,7 +42,7 @@ window.EVENT_CONFIG = {
   "images": {
     "secretPack": "assets/3d/textures/sweet_kingdom_3D008_secret-gold.webp?v=20261202-hug12-spacing",
     "secretSide": "assets/3d/textures/sweet_kingdom_3D009_secret-side.webp?v=20261202-hug12-spacing",
-    "secretBack": "assets/images/reveal/sweet_kingdom_IMG005_secret-back.webp?v=20261202-hug12-spacing",
+    "secretBack": "assets/images/reveal/sweet_kingdom_IMG005_secret-back.webp?v=crownback1",
     "secretFront": "assets/images/reveal/sweet_kingdom_IMG006_secret-front.webp",
     "magicCircle": "assets/effects/sweet_kingdom_VFX002_magic-circle.webp?v=20261202-hug12-spacing",
     "loadingEmblem": "assets/images/ui/sweet_kingdom_IMG035_hug-poster.webp?v=20261202-hug12-spacing",

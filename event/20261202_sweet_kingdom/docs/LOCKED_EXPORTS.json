@@ -401,8 +401,8 @@
       "path": "assets/images/reveal/sweet_kingdom_IMG005_secret-back.webp",
       "width": 600,
       "height": 900,
-      "bytes": 626146,
-      "sha256": "1b1bc9e45e60501cee7c9855bd178457a3d8e62cc9858a9391573304c07b97e4",
+      "bytes": 237576,
+      "sha256": "cfed0dbb94138329edc9e485a10a2fed0eae4ea0ec78c7e905a153fa8ff8a7f6",
       "frames": 1
     },
     {
@@ -588,6 +588,10 @@
     {
       "path": "source/images/sweet_kingdom_SRC004_localized-motion/title-th.png",
       "sha256": "070e56b806ce1f72bde0021813112af4d3a5d25c5800c4c019afb76082d97455"
+    },
+    {
+      "path": "source/images/sweet_kingdom_SRC003_locked-art/secret-crown-back.png",
+      "sha256": "9a7ad631f80133207cbf28d5d580549d7cf3a30af87cc358afd6d071f8fdf61f"
     }
   ],
   "currentRevision": "20261202-hug12-spacing",
