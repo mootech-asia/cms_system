@@ -197,3 +197,4 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
 - 依使用者截圖，隱藏卡包「點擊翻牌前」IMG005 改為一般皇冠菱格卡背的專屬金色版，四角愛心寶石、扭糖圓框與中央大皇冠；600×900 RGB。390px Chromium 實際驗證一般單包仍顯示粉色 IMG003，隱藏包三張翻前皆為金色 IMG005，並附實際展開畫面。素材與尺寸檢查通過。
 - 2026-12-03：Sweet Kingdom Drop 新增至 v1.5～v6 的 CMS Event 選單與獨立 sweet-kingdom.html，含 v2／v3 site-mobile；v3～v6 Studio 活動預覽與商城選擇器同步加入。以 Chromium 跑過八個入口，驗證商城選中主題、馬上抽目的頁、Event 選單項目、實際 iframe 載入與 Shop 帶回 event=sweet_kingdom；v2 手機抽屜亦驗證。npm build、根素材與活動結構檢查通過；活動資料沿用既有展示設定。
 - 甜點王國：卡包地面柔影改為莓棕色 #773e54，在亮粉色舞台上增加包底對比。390×844 Chromium 以相同選包狀態比對調整前後。
+- Sweet Kingdom Drop 選包場景加入兩陣暖金色光粒，12fps、8 秒循環。390×844 Chromium 驗證選包、開包、揭曉期間暫停及減少動態設定。

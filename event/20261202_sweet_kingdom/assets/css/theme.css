@@ -256,3 +256,8 @@ body[data-event-controls="candy"] :is(#btnPrev,#btnNext)::before {
 .ev-section-index.candy-lollipop { background:var(--ev-img-rulesCandy) center/contain no-repeat; }
 body[data-event-controls="candy"] :is(#btnSound[aria-pressed],#btnShare,#btnBackTop) { --ev-control-art:var(--ev-img-utilityCandy); color:#fff5df; }
 body[data-event-controls="candy"] :is(#btnSound,#btnShare) > .ev-tool-glyph { display:block; width:19px; height:19px; stroke-width:2.4; filter:drop-shadow(0 1px 1px #96314f); }
+
+.candy-breeze { position:absolute; inset:0; z-index:2; overflow:hidden; pointer-events:none; container-type:size; }
+.candy-breeze i { position:absolute; left:0; opacity:0; }
+.breeze-mote { border-radius:50%; background:radial-gradient(circle,#fffbea 12%,#ffdb8b 48%,transparent 75%); box-shadow:0 0 3px #f4b857; }
+.breeze-glint { background:#fff2be; clip-path:polygon(50% 0,62% 38%,100% 50%,62% 61%,50% 100%,39% 61%,0 50%,39% 38%); }
