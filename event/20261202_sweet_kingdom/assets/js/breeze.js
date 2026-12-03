@@ -1,51 +1,79 @@
-// Two bands of sugar dust pass at different heights, then the scene settles.
+// Two waves of sugar dust, painted together at 12 fps.
 (function () {
   const scene = document.getElementById('scene');
   const loading = document.getElementById('loading');
   const reveal = document.getElementById('reveal');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const air = document.createElement('div');
+  const air = document.createElement('canvas');
   air.className = 'candy-breeze';
   air.setAttribute('aria-hidden', 'true');
   scene.appendChild(air);
+  const ctx = air.getContext('2d');
+  if (!ctx) return;
 
-  const animations = [];
-  let inView = false;
-  function build() {
-    const firstCount = 36;
-    const secondCount = 28;
-    for (let i = 0; i < firstCount + secondCount; i++) {
-      const second = i >= firstCount;
-      const n = second ? i - firstCount : i;
-      const speck = document.createElement('i');
-      speck.className = n % 5 === 0 ? 'breeze-glint' : 'breeze-mote';
-      speck.style.top = ((second ? 72 : 30) + Math.sin(n * 2.4) * 12) + '%';
-      const size = n % 5 === 0 ? 8 : 3 + n % 3;
-      speck.style.width = speck.style.height = size + 'px';
-      air.appendChild(speck);
-
-      // Sample the curved path at 12 poses per second, with a blank interval between gusts.
-      const count = 34 + n % 5;
-      const keys = [];
-      for (let frame = 0; frame <= count; frame++) {
-        const t = frame / count;
-        const x = -6 + 114 * t;
-        const y = -14 * t + Math.sin(t * Math.PI * 2 + n * .19) * (second ? 4 : 7);
-        const opacity = Math.min(1, t * 7, (1 - t) * 6) * (.7 + .23 * Math.sin(t * 9 + n));
-        keys.push({ transform: 'translate(' + x + 'cqw,' + y + 'cqh)', opacity, easing:'steps(1,end)' });
-      }
-      keys.forEach((key, index) => { key.offset = index / 96; });
-      keys.push({offset:1, opacity:0, transform:keys[keys.length - 1].transform});
-      const animation = speck.animate(keys, {duration:8000, iterations:Infinity, delay:(second ? 4200 : 180) + n * 24});
-      animation.pause();
-      animations.push(animation);
+  function glow(color, star) {
+    const tile = document.createElement('canvas');
+    tile.width = tile.height = 32;
+    const brush = tile.getContext('2d');
+    const halo = brush.createRadialGradient(16, 16, 0, 16, 16, 16);
+    halo.addColorStop(0, '#fffdf1');
+    halo.addColorStop(.24, color);
+    halo.addColorStop(1, color + '00');
+    brush.fillStyle = halo;
+    brush.fillRect(0, 0, 32, 32);
+    if (star) {
+      brush.fillStyle = '#fff9e7';
+      brush.beginPath();
+      brush.moveTo(16, 0);
+      for (const [x, y] of [[18,13],[28,16],[18,19],[16,32],[14,19],[4,16],[14,13]]) brush.lineTo(x, y);
+      brush.fill();
+    }
+    return tile;
+  }
+  const sprites = [glow('#ffe19e', false), glow('#ffd1df', false), glow('#fff2cb', true)];
+  const dust = Array.from({length:640}, (_, i) => {
+    const upper = i < 360;
+    const star = i % 31 === 0;
+    return {
+      start:(upper ? 180 : 4200) + Math.random() * 880,
+      duration:2450 + Math.random() * 750,
+      height:(upper ? .28 : .74) + (Math.random() - .5) * .46,
+      phase:Math.random() * Math.PI * 2,
+      size:star ? 8 + Math.random() * 5 : 1.8 + Math.random() ** 2 * 5,
+      alpha:star ? .85 : .28 + Math.random() * .48,
+      sprite:sprites[star ? 2 : i % 2]
+    };
+  });
+  let width = 0, height = 0, inView = false, timer = null, frame = 0;
+  function draw() {
+    ctx.clearRect(0, 0, width, height);
+    const time = frame * 1000 / 12;
+    frame = (frame + 1) % 96;
+    for (const p of dust) {
+      const t = ((time - p.start + 8000) % 8000) / p.duration;
+      if (t >= 1) continue;
+      const x = (-.04 + 1.08 * t) * width;
+      const y = (p.height - t * .13 + Math.sin(t * Math.PI * 2 + p.phase) * .046) * height;
+      ctx.globalAlpha = p.alpha * Math.min(1, t * 7, (1 - t) * 7);
+      ctx.drawImage(p.sprite, x, y, p.size, p.size);
     }
   }
+  new ResizeObserver(([entry]) => {
+    width = entry.contentRect.width;
+    height = entry.contentRect.height;
+    const scale = Math.min(window.devicePixelRatio || 1, 2);
+    air.width = Math.round(width * scale);
+    air.height = Math.round(height * scale);
+    ctx.setTransform(scale, 0, 0, scale, 0, 0);
+  }).observe(scene);
   function update() {
     const active = inView && !document.hidden && !reduced.matches && loading.hidden && reveal.hidden;
     air.hidden = !active;
-    if (active && !animations.length) build();
-    animations.forEach(animation => active ? animation.play() : animation.pause());
+    if (active && timer === null) timer = setInterval(draw, 1000 / 12);
+    if (!active && timer !== null) {
+      clearInterval(timer);
+      timer = null;
+    }
   }
   new IntersectionObserver(([entry]) => { inView = entry.isIntersecting; update(); }).observe(scene);
   const observer = new MutationObserver(update);
