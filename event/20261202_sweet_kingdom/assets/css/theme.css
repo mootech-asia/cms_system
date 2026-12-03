@@ -150,7 +150,11 @@
 :root { --ev-secret-ink:#713b50; --ev-secret-metal:#b97825; --ev-secret-ground:#f6d4e9; }
 .ev-secret-notice { position:absolute; z-index:4; top:0; left:8%; width:84%; margin:0; text-align:center; color:var(--ev-secret-ink); font:600 16px/1.5 Georgia,serif; text-shadow:0 2px 8px var(--ev-secret-ground); pointer-events:none; }
 .ev-secret-notice::before,.ev-secret-notice::after { content:'✧'; margin-inline:9px; color:var(--ev-secret-metal); }
-.ev-prize-card[data-edition="secret"] .ev-prize-back { background-image:var(--ev-img-secretBack); }
+.ev-prize-card[data-edition="secret"] .ev-prize-back {
+  background-image:var(--ev-img-secretBack);
+  box-shadow:5px 8px 20px var(--ev-color-scrim);
+}
+.ev-prize-card[data-edition="secret"] .ev-prize-back::after { border:0; }
 .ev-prize-front[data-edition="secret"] > .ev-prize-frame { background-image:var(--ev-img-secretFront); }
 .ev-prize-front[data-edition="secret"] { --card-foil:var(--ev-secret-metal); }
 .ev-prize-front[data-edition="secret"] .ev-prize-icon { top:47%; width:48%; height:30%; }

@@ -186,3 +186,4 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
 
 - Sweet Kingdom：活動規則 01／02／03 改用透明立體玫瑰花圈 IMG038（160×160，25px 顯示），深莓色 10px 編號由 CSS counter 繪製。已在 Chromium 390px 英文、360px 韓文、320px 泰文各驗證三條規則與無水平溢出，目視英文實際截圖。原稿已登錄，素材檢查通過。
 - Sweet Kingdom：My Prizes 標題改用與 Event Rules 相同的 36px 立體棒棒糖，移除裝飾序號 02。360px Chromium 英／韓／泰實際比對兩標題圖檔、尺寸、字型、字色一致，英文截圖已目視。
+- Sweet Kingdom 金色隱藏卡背：移除卡背繼承的淺色描邊與硬邊陰影。390px Chromium 實際開啟隱藏包，檢視三張卡展開與圓角，並驗證首張翻牌成功。
