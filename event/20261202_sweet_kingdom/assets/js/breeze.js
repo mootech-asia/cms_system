@@ -12,12 +12,14 @@
   const animations = [];
   let inView = false;
   function build() {
-    for (let i = 0; i < 24; i++) {
-      const second = i >= 14;
-      const n = second ? i - 14 : i;
+    const firstCount = 36;
+    const secondCount = 28;
+    for (let i = 0; i < firstCount + secondCount; i++) {
+      const second = i >= firstCount;
+      const n = second ? i - firstCount : i;
       const speck = document.createElement('i');
       speck.className = n % 5 === 0 ? 'breeze-glint' : 'breeze-mote';
-      speck.style.top = ((second ? 72 : 30) + Math.sin(n * 2.4) * 9) + '%';
+      speck.style.top = ((second ? 72 : 30) + Math.sin(n * 2.4) * 12) + '%';
       const size = n % 5 === 0 ? 8 : 3 + n % 3;
       speck.style.width = speck.style.height = size + 'px';
       air.appendChild(speck);
@@ -34,7 +36,7 @@
       }
       keys.forEach((key, index) => { key.offset = index / 96; });
       keys.push({offset:1, opacity:0, transform:keys[keys.length - 1].transform});
-      const animation = speck.animate(keys, {duration:8000, iterations:Infinity, delay:(second ? 4200 : 180) + n * 65});
+      const animation = speck.animate(keys, {duration:8000, iterations:Infinity, delay:(second ? 4200 : 180) + n * 24});
       animation.pause();
       animations.push(animation);
     }
