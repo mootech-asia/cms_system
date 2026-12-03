@@ -195,3 +195,4 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
 - Sweet Kingdom 金色隱藏卡背：移除卡背繼承的淺色描邊與硬邊陰影。390px Chromium 實際開啟隱藏包，檢視三張卡展開與圓角，並驗證首張翻牌成功。
 - Sweet Kingdom 隱藏版獎卡正面：新增專屬金色皇冠與糖果絞紋邊框 IMG006（600×900），獨立 secretFront 槽，原稿保留。Chromium 390px 驗證隱藏包三張翻開皆使用新圖，保留動態獎項與文字；素材／繼承尺寸檢查通過。
 - 依使用者截圖，隱藏卡包「點擊翻牌前」IMG005 改為一般皇冠菱格卡背的專屬金色版，四角愛心寶石、扭糖圓框與中央大皇冠；600×900 RGB。390px Chromium 實際驗證一般單包仍顯示粉色 IMG003，隱藏包三張翻前皆為金色 IMG005，並附實際展開畫面。素材與尺寸檢查通過。
+- 2026-12-03：Sweet Kingdom Drop 新增至 v1.5～v6 的 CMS Event 選單與獨立 sweet-kingdom.html，含 v2／v3 site-mobile；v3～v6 Studio 活動預覽與商城選擇器同步加入。以 Chromium 跑過八個入口，驗證商城選中主題、馬上抽目的頁、Event 選單項目、實際 iframe 載入與 Shop 帶回 event=sweet_kingdom；v2 手機抽屜亦驗證。npm build、根素材與活動結構檢查通過；活動資料沿用既有展示設定。

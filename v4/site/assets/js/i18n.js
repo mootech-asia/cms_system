@@ -150,6 +150,7 @@
     'mall.buy': { zh: '購買', en: 'Buy', ko: '구매', th: 'ซื้อ' },
     'nav.Check-in': { zh: '每日簽到', en: 'Daily Check-in', ko: '출석 체크', th: 'เช็คอินรายวัน' },
     'nav.CardPack': { zh: '宇宙神奇魔幻卡包', en: 'Magic Card Pack', ko: '신비한 우주 마법 카드팩', th: 'ซองการ์ดเวทมนตร์มหัศจรรย์จักรวาล' },
+    'nav.SweetKingdom': { zh: '甜點王國', en: 'Sweet Kingdom Drop', ko: '스위트 킹덤 드롭', th: 'สวีตคิงดอม ดรอป' },
     'nav.BlindBox': { zh: '沙漠精靈的贈禮', en: 'Genie’s Gift', ko: '사막 정령의 선물', th: 'ของขวัญจากภูตทะเลทราย' },
     'nav.SurvivalSpin': { zh: '生存轉盤', en: 'Survival Spin', ko: '서바이벌 스핀', th: 'สปินเอาตัวรอด' },
     'nav.LuckyWheel': { zh: '幸運轉盤', en: 'Lucky Wheel', ko: '행운의 룰렛', th: 'วงล้อนำโชค' },

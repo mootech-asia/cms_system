@@ -134,6 +134,7 @@
     { label: 'Referral', file: 'referral.html' },
     { label: 'Check-in', file: 'check-in.html' },
     { label: 'Card Pack', file: 'card-pack.html' },
+    { label: 'Sweet Kingdom Drop', file: 'sweet-kingdom.html' },
     { label: 'Blind Box', file: 'blind-box.html' },
     { label: 'Survival Spin', file: 'survival-spin.html' },
     { label: 'Lucky Wheel', file: 'lucky-wheel.html' },

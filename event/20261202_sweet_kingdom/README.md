@@ -26,3 +26,5 @@ CHECK_BASE=http://127.0.0.1:3000 node scripts/verify-sweet-kingdom.cjs
 Loading 使用 480×480 透明原生 24 姿勢 WebP，83／83／84ms ×8＝2000ms，12fps。PNG 序列在 source 為權威，見 docs/MOTION_EXPORTS.json；第一與最後為同基準姿勢。愛心另行播放，隱藏 loading／背景分頁／減少動態時停止；減少動態用靜態 poster。必要美術解碼完才開放操作，失敗可重試。
 
 追加 QA：scripts/qa-pack-gestures.cjs、qa-sweet-states.cjs、qa-sweet-loading.cjs、qa-sweet-performance.cjs。整合驗證見 docs/QA_20261202.json。
+
+CMS Event 選單已加入 Sweet Kingdom Drop，各版本活動入口為 `sweet-kingdom.html`。商城支援 `mall.html?event=sweet_kingdom`，Shop 會回到所在 CMS 版本的甜點王國頁籤。

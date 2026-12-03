@@ -4,14 +4,14 @@
   /* 各版在 script 標籤以 data-selector-class／data-button-class 指定自己的頁籤樣式；
      未指定時用 mall-products.css 的共用樣式。選中狀態同時給 active／is-active，對應各版既有的分頁寫法。 */
   var styleHook = document.currentScript.dataset || {};
-  var keys = ['card_pack', 'blind_box', 'lucky_wheel', 'survival_spin'];
-  var folders = ['20261118_card_pack', '20261118_blind_box', '20261111_lucky_wheel', '20261111_survival_spin'];
-  var pages = ['card-pack.html', 'blind-box.html', 'lucky-wheel.html', 'survival-spin.html'];
+  var keys = ['card_pack', 'blind_box', 'lucky_wheel', 'survival_spin', 'sweet_kingdom'];
+  var folders = ['20261118_card_pack', '20261118_blind_box', '20261111_lucky_wheel', '20261111_survival_spin', '20261202_sweet_kingdom'];
+  var pages = ['card-pack.html', 'blind-box.html', 'lucky-wheel.html', 'survival-spin.html', 'sweet-kingdom.html'];
   var labels = {
-    en: ['Cosmic Magic Card Pack', 'Desert Genie’s Gift', 'Lucky Wheel', 'Survival Spin'],
-    zh: ['宇宙魔法卡包', '沙漠精靈的贈禮', '幸運轉盤', '生存轉盤'],
-    ko: ['우주 마법 카드팩', '사막 정령의 선물', '행운의 룰렛', '서바이벌 스핀'],
-    th: ['ซองการ์ดเวทมนตร์จักรวาล', 'ของขวัญจากภูตทะเลทราย', 'วงล้อนำโชค', 'สปินเอาตัวรอด']
+    en: ['Cosmic Magic Card Pack', 'Desert Genie’s Gift', 'Lucky Wheel', 'Survival Spin', 'Sweet Kingdom Drop'],
+    zh: ['宇宙魔法卡包', '沙漠精靈的贈禮', '幸運轉盤', '生存轉盤', '甜點王國'],
+    ko: ['우주 마법 카드팩', '사막 정령의 선물', '행운의 룰렛', '서바이벌 스핀', '스위트 킹덤 드롭'],
+    th: ['ซองการ์ดเวทมนตร์จักรวาล', 'ของขวัญจากภูตทะเลทราย', 'วงล้อนำโชค', 'สปินเอาตัวรอด', 'สวีตคิงดอม ดรอป']
   };
   var words = {
     en: ['Choose an event', 'Draw Packages', 'Unable to load this event. Please try again.', 'Draw Now'],

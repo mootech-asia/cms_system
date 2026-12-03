@@ -327,6 +327,7 @@
       { title: 'Event', items: [
         { label: 'Daily Check-in', href: 'check-in.html', icon: 'calendarCheck' },
         { label: 'Magic Card Pack', href: 'card-pack.html', icon: 'cardPack' },
+        { label: 'Sweet Kingdom Drop', href: 'sweet-kingdom.html', icon: 'cardPack' },
         { label: 'Genie’s Gift', href: 'blind-box.html', icon: 'blindBox' },
         { label: 'Survival Spin', href: 'survival-spin.html', icon: 'survivalWheel' },
         { label: 'Lucky Wheel', href: 'lucky-wheel.html', icon: 'wheel' }
@@ -1246,6 +1247,7 @@
     "Event": "活動",
     "My Account": "我的帳戶",
     "Magic Card Pack": "宇宙神奇魔幻卡包",
+    "Sweet Kingdom Drop": "甜點王國",
     "Genie’s Gift": "沙漠精靈的贈禮",
     "Survival Spin": "生存轉盤",
     "Lucky Wheel": "幸運轉盤",
@@ -1625,6 +1627,7 @@
     "Event": "이벤트",
     "My Account": "내 계정",
     "Magic Card Pack": "신비한 우주 마법 카드팩",
+    "Sweet Kingdom Drop": "스위트 킹덤 드롭",
     "Genie’s Gift": "사막 정령의 선물",
     "Survival Spin": "서바이벌 스핀",
     "Lucky Wheel": "행운의 룰렛",
@@ -2004,6 +2007,7 @@
     "Event": "กิจกรรม",
     "My Account": "บัญชีของฉัน",
     "Magic Card Pack": "ซองการ์ดเวทมนตร์มหัศจรรย์จักรวาล",
+    "Sweet Kingdom Drop": "สวีตคิงดอม ดรอป",
     "Genie’s Gift": "ของขวัญจากภูตทะเลทราย",
     "Survival Spin": "สปินเอาตัวรอด",
     "Lucky Wheel": "วงล้อนำโชค",

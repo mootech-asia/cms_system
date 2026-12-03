@@ -176,6 +176,7 @@
       'nav.mallBuy': '購買',
       'nav.Check-in': '每日簽到',
       'nav.CardPack': '宇宙神奇魔幻卡包',
+      'nav.SweetKingdom': '甜點王國',
       'nav.BlindBox': '沙漠精靈的贈禮',
       'nav.SurvivalSpin': '生存轉盤',
       'nav.LuckyWheel': '幸運轉盤',
@@ -601,6 +602,7 @@
       'nav.mallBuy': '구매',
       'nav.Check-in': '출석 체크',
       'nav.CardPack': '신비한 우주 마법 카드팩',
+      'nav.SweetKingdom': '스위트 킹덤 드롭',
       'nav.BlindBox': '사막 정령의 선물',
       'nav.SurvivalSpin': '서바이벌 스핀',
       'nav.LuckyWheel': '행운의 룰렛',
@@ -1026,6 +1028,7 @@
       'nav.mallBuy': 'Buy',
       'nav.Check-in': 'Daily Check-in',
       'nav.CardPack': 'Magic Card Pack',
+      'nav.SweetKingdom': 'Sweet Kingdom Drop',
       'nav.BlindBox': 'Genie’s Gift',
       'nav.SurvivalSpin': 'Survival Spin',
       'nav.LuckyWheel': 'Lucky Wheel',
@@ -1426,6 +1429,7 @@
     { tKey: 'nav.Event', items: [
       { id: 'dailyCheckin', tKey: 'nav.Check-in', url: 'check-in.html', icon: 'date.svg' },
       { id: 'cardPack', tKey: 'nav.CardPack', url: 'card-pack.html', icon: 'card-pack.svg' },
+      { id: 'sweetKingdom', tKey: 'nav.SweetKingdom', url: 'sweet-kingdom.html', icon: 'card-pack.svg' },
       { id: 'blindBox', tKey: 'nav.BlindBox', url: 'blind-box.html', icon: 'blind-box.svg' },
       { id: 'survivalSpin', tKey: 'nav.SurvivalSpin', url: 'survival-spin.html', icon: 'survival-wheel.svg' },
       { id: 'luckyWheel', tKey: 'nav.LuckyWheel', url: 'lucky-wheel.html', icon: 'wheel.svg' }
