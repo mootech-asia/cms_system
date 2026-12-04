@@ -2,6 +2,7 @@
   'use strict';
   var canvas, context, poster, current, queued, started = 0, frame = -1, raf = 0, visible = true, loading = null;
   var pending = [];
+  var previousTick = 0;
   var cfg = window.EVENT_CONFIG.mascot;
   var columns = cfg.atlas.columns, tileWidth = cfg.atlas.tileWidth, tileHeight = cfg.atlas.tileHeight;
   var partFrames = columns * cfg.atlas.rows;
@@ -88,7 +89,35 @@
     raf = 0;
     if (stopped() || !current) { if (current && frame !== 0) { draw(0); frame = 0; } return; }
     if (!started) started = time;
+    // First-use texture uploads can delay a callback on phones. Give each new
+    // drawing a turn on screen instead of jumping over part of the gesture.
+    if (current.preserveFrames && previousTick) {
+      started += Math.max(0, time - previousTick - current.durationMs / current.frameCount);
+    }
+    previousTick = time;
     var elapsed = time - started;
+    // Linger in the original listening poses while the tree is drawing.
+    // Finish the small listening arc before moving through its recovery frames.
+    if (current.sustainFrames && !current.released) {
+      var frameMs = current.durationMs / current.frameCount;
+      var last = current.sustainFrames[1];
+      var span = last - current.sustainFrames[0];
+      var held = Math.floor(elapsed / frameMs) - last;
+      if (held >= 0) {
+        var phase = held % (2 * span);
+        if (queued && current.releaseAt == null) current.releaseAt = held + (2 * span - phase) % (2 * span);
+        if (current.releaseAt != null && held >= current.releaseAt) {
+          elapsed -= current.releaseAt * frameMs;
+          started = time - elapsed;
+          current.released = true;
+        } else {
+          var listening = last - Math.min(phase, 2 * span - phase);
+          if (frame !== listening) { draw(listening); frame = listening; }
+          raf = requestAnimationFrame(tick);
+          return;
+        }
+      }
+    }
     if (elapsed >= current.durationMs) {
       if (queued) {
         // A late animation callback can jump past the outgoing anchor. Paint it
@@ -113,7 +142,8 @@
     raf = requestAnimationFrame(tick);
   }
   function resume() {
-    cancelAnimationFrame(raf); raf = 0; started = 0; frame = -1;
+    cancelAnimationFrame(raf); raf = 0; started = 0; previousTick = 0; frame = -1;
+    if (current) { current.releaseAt = null; current.released = false; }
     if (current) draw(reduced.matches && current.celebrationPoseFrame ? current.celebrationPoseFrame : 0);
     if (!stopped() && current) { queueNextAtFinalLoop(); raf = requestAnimationFrame(tick); }
   }
@@ -145,7 +175,7 @@
       var spec = clip(src);
       return new Promise(function (entered) {
         pending.push({ src: src, frameCount: spec.frameCount, durationMs: spec.durationMs,
-          loopsLeft: loops, onLastLoop: onLastLoop,
+          preserveFrames: spec.preserveFrames, sustainFrames: spec.sustainFrames, loopsLeft: loops, onLastLoop: onLastLoop,
           celebrationPoseFrame: spec.celebrationPoseFrame, enter: entered });
         prepareNext();
       });

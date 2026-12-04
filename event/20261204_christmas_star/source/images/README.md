@@ -7,4 +7,4 @@
 - `christmas_star_SRC003_continuous_motion`：第一版24fps平滑微動修正：單一高清紋理、七段48格PNG／母帶／配方；依使用者指示先發布，動作幅度與差異性另依兔比流程重做。
 - `christmas_star_SRC004_red_controls`：與主按鈕相同紅絲絨及金色立體邊框的音效開關與左右箭頭原稿／輸出配方。
 - `christmas_star_SRC005_cheer_jump`：中獎歡呼小跳與髮尾擺動繪稿、原生連續圖。
-- `christmas_star_SRC007_host_performance`：主持人七段全身逐格原畫、透明序列與匯出器。
+- `christmas_star_SRC007_host_performance`：主持人九段全身逐格原畫、透明序列與匯出器。

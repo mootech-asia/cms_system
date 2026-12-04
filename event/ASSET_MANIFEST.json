@@ -5514,7 +5514,6 @@
         15
       ],
       "slots": [
-        "mascot.spinning",
         "mascot.clips.assets/images/mascot/christmas_star_IMG074_anticipation.webp?v=host-native1.images.0"
       ]
     },
@@ -5597,8 +5596,63 @@
         15
       ],
       "slots": [
-        "mascot.result.0",
         "mascot.clips.assets/images/mascot/christmas_star_IMG077_raised-palms.webp?v=winter-palms1.images.0"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG078",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG078_listen.webp",
+      "bytes": 3262314,
+      "sha256": "630389b7b5fdd9c6a1c3ab2bdb0ce1a85d9eb45996ca27569683ef8bb14a921e",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "purpose": "開獎中面向禮物側耳傾聽，燈停後收手",
+      "animationFps": 12,
+      "animationFrames": 16,
+      "clipFrames": 16,
+      "clipDurationMs": 1333.3333333333333,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "frameRange": [
+        0,
+        15
+      ],
+      "slots": [
+        "mascot.spinning",
+        "mascot.clips.assets/images/mascot/christmas_star_IMG078_listen.webp?v=listen-yes1.images.0"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG079",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG079_win-yes.webp",
+      "bytes": 3369980,
+      "sha256": "cbbc9decc82565e83866164d811e7fa2f803e38a5defb7afc718bd1c204a57ad",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "purpose": "揭曉時側踏握拳收肘，朝觀眾微笑歡呼",
+      "animationFps": 12,
+      "animationFrames": 16,
+      "clipFrames": 16,
+      "clipDurationMs": 1333.3333333333333,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "frameRange": [
+        0,
+        15
+      ],
+      "slots": [
+        "mascot.result.0",
+        "mascot.clips.assets/images/mascot/christmas_star_IMG079_win-yes.webp?v=listen-yes1.images.0"
       ]
     }
   ],
@@ -5964,8 +6018,8 @@
       "event": "20261204_christmas_star",
       "category": "images",
       "path": "source/images/christmas_star_SRC007_host_performance",
-      "purpose": "主持人七段全身逐格原畫、透明序列與匯出器",
-      "files": 122
+      "purpose": "主持人九段全身逐格原畫、透明序列與匯出器",
+      "files": 156
     },
     {
       "event": "20261204_christmas_star",
@@ -6076,7 +6130,7 @@
       "event": "20261204_christmas_star",
       "id": "CODE003",
       "path": "assets/css/theme.css",
-      "purpose": "三層 LED 流光、分相閃爍燈珠、微風飄雪與減少動態顯示"
+      "purpose": "樹頂五角星 LED 追光與分相燈點、三層燈帶和微風細雪"
     },
     {
       "event": "20261204_christmas_star",

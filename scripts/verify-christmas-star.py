@@ -38,7 +38,7 @@ async def main():
     await p.locator('#btnNext').click();assert await p.locator('#resultPage').inner_text()=='2 / 10'
     canvas=await p.locator('.cs-host').bounding_box();card=await p.locator('#resultModal').bounding_box()
     # Protect the whole character canvas, including maximum hand excursions, from the reward card.
-    assert card['x']+card['width']<=canvas['x']+canvas['width']*(140/600),(locale,width,card,canvas)
+    assert card['x']+card['width']<=canvas['x']+canvas['width']*(64/600),(locale,width,card,canvas)
     if width in [360,390]:await p.screenshot(path=f'/tmp/christmas-{locale}-{width}-result.png')
     await p.locator('#btnClose').click();assert await p.locator('#resultModal').is_hidden()
     assert await p.locator('.ev-record').count()==10
@@ -69,7 +69,7 @@ async def main():
    await p.evaluate('(src)=>ChristmasActor.request(src)',src)
    await p.wait_for_function('(src)=>document.querySelector("#mascotCanvas").dataset.clip===src',arg=src,timeout=5000)
    await p.wait_for_timeout(200)
-  await p.emulate_media(reduced_motion='reduce');await p.wait_for_timeout(200);first=await p.locator('#mascotCanvas').get_attribute('data-frame');await p.wait_for_timeout(300);assert await p.locator('#mascotCanvas').get_attribute('data-frame')==first and int(first) in (0,5,6,12)
+  await p.emulate_media(reduced_motion='reduce');await p.wait_for_timeout(200);first=await p.locator('#mascotCanvas').get_attribute('data-frame');await p.wait_for_timeout(300);assert await p.locator('#mascotCanvas').get_attribute('data-frame')==first and int(first) in (0,5,6,9,12)
   await p.emulate_media(reduced_motion='no-preference');await p.locator('.ev-info').scroll_into_view_if_needed();await p.wait_for_timeout(200);first=await p.locator('#mascotCanvas').get_attribute('data-frame');await p.wait_for_timeout(250);assert await p.locator('#mascotCanvas').get_attribute('data-frame')==first
   reports.append({'motion':f'{len(clips)} clips switch at boundaries; 24fps breathing observed; reduced/offscreen stop','framesOver2200ms':len(seen),'result':'PASS'});await p.close()
   # Adding/removing one gift preserves every surviving hook, label and source prize.
@@ -95,6 +95,29 @@ async def main():
   assert not errors,errors
   reports.append({'randomHooks':'3–12 prizes, stable survivors on add/remove, session restore, redraw','environment':'reduced motion','result':'PASS'})
   await p.close()
+  # Record the actual draw on the native timeline, including an artificial
+  # main-thread stall after entry and the shared neutral frames at each seam.
+  p,errors=await setup(b,duration=5000)
+  await p.wait_for_function("document.querySelector('#mascotCanvas').dataset.frame !== undefined")
+  await p.evaluate("""()=>{const c=document.querySelector('#mascotCanvas');window.poses={};
+    new MutationObserver(()=>{const src=c.dataset.clip,frame=Number(c.dataset.frame);
+      (poses[src]||=[]).push(frame);
+      if(src===EVENT_CONFIG.mascot.result[0] && frame===1){
+        const end=performance.now()+210;while(performance.now()<end){}
+      }
+    }).observe(c,{attributes:true,attributeFilter:['data-frame']});}""")
+  await p.locator('#btnSpin').click()
+  await p.wait_for_function("Object.values(poses).length>=3 && document.querySelector('#mascotCanvas').dataset.clip===EVENT_CONFIG.mascot.idle[0] && poses[EVENT_CONFIG.mascot.result[0]]?.includes(15)")
+  traces=await p.evaluate("()=>[poses[EVENT_CONFIG.mascot.spinning],poses[EVENT_CONFIG.mascot.result[0]]]")
+  wait,cheer=traces
+  assert set(wait)==set(range(16)) and wait[-1]==15 and wait.count(8)>1,wait
+  assert cheer==list(range(16)),cheer
+  assert await p.locator('.cs-star-points circle').count()==5
+  await p.emulate_media(reduced_motion='reduce')
+  assert await p.locator('.cs-star-filament').evaluate("e=>getComputedStyle(e).animationName")=='none'
+  assert not errors,errors
+  reports.append({'reveal':'listening sustain, then one full side-step cheer under a delayed callback, return to breath','star':'five LED tips and reduced motion','result':'PASS'})
+  await p.close()
   # Storage rejection keeps a functional in-memory draw.
   p=await b.new_page(viewport={'width':390,'height':844});await p.add_init_script("Storage.prototype.getItem=function(){throw new Error('denied')};Storage.prototype.setItem=function(){throw new Error('denied')}")
   await p.goto(f'{BASE}/event/{EVENT}/',wait_until='domcontentloaded');await p.locator('#loading').wait_for(state='hidden');await p.locator('#btnSpin').click();await p.locator('#btnSkipSpin').click();await p.locator('#resultModal').wait_for(state='visible');reports.append({'scenario':'storage denied','result':'PASS'});await p.close()
@@ -118,7 +141,8 @@ async def main():
  sets = [(70, sources/'christmas_star_SRC005_cheer_jump/finished')]
  for number, name in enumerate(('idle-wave','idle-tree','idle-beat','anticipation','win-clap','win-arms'),71):
   sets.append((number, sources/'christmas_star_SRC007_host_performance'/(name+'-frames')))
- sets.append((77, sources/'christmas_star_SRC007_host_performance/raised-palms-frames'))
+ for number, name in [(77,'raised-palms'),(78,'listen'),(79,'win-yes')]:
+  sets.append((number, sources/'christmas_star_SRC007_host_performance'/(name+'-frames')))
  for number, folder in sets:
   atlas = Image.open(next((event/'assets/images/mascot').glob(f'*IMG{number:03}_*.webp')))
   frames = sorted(folder.glob('*.png'))
@@ -131,6 +155,6 @@ async def main():
    if i in (0,15): assert pixels==base,path
    hashes.add(hashlib.sha256(pixels).digest())
   assert len(hashes)==15,folder
- reports.append({'sourceMotion':'8 archived and active native full-pose clips at 12fps, 16 frames per clip; exact common RGBA seam and lossless tiles','result':'PASS'})
+ reports.append({'sourceMotion':'10 archived and active native full-pose clips at 12fps, 16 frames per clip; exact common RGBA seam and lossless tiles','result':'PASS'})
  (ROOT/f'event/{EVENT}/docs/VALIDATION.json').write_text(json.dumps(reports,ensure_ascii=False,indent=2)+'\n');print('PASS',len(reports),'checks')
 asyncio.run(main())

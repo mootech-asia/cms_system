@@ -491,7 +491,12 @@
 
   function syncRewardRopes() {
     if (modal.hidden) return;
-    modal.style.setProperty('--cs-rope-length', Math.max(0, modal.getBoundingClientRect().top - stage.getBoundingClientRect().top) + 'px');
+    var card = modal.getBoundingClientRect();
+    var host = $('mascotCanvas').parentElement.getBoundingClientRect();
+    // The new side-step opens a palm as far left as x=64 on the 600px canvas.
+    var available = host.left + host.width * 64 / 600 - card.left - 3;
+    modal.style.setProperty('--cs-reward-space', Math.max(0, available) + 'px');
+    modal.style.setProperty('--cs-rope-length', Math.max(0, card.top - stage.getBoundingClientRect().top) + 'px');
   }
   window.addEventListener('resize', syncRewardRopes);
 

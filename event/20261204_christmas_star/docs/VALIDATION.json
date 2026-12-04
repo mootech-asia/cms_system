@@ -141,7 +141,7 @@
   },
   {
     "motion": "8 clips switch at boundaries; 24fps breathing observed; reduced/offscreen stop",
-    "framesOver2200ms": 46,
+    "framesOver2200ms": 47,
     "result": "PASS"
   },
   {
@@ -266,7 +266,12 @@
     "result": "PASS"
   },
   {
-    "sourceMotion": "8 archived and active native full-pose clips at 12fps, 16 frames per clip; exact common RGBA seam and lossless tiles",
+    "sourceMotion": "10 archived and active native full-pose clips at 12fps, 16 frames per clip; exact common RGBA seam and lossless tiles",
+    "result": "PASS"
+  },
+  {
+    "reveal": "listening sustain, then one full side-step cheer under a delayed callback, return to breath",
+    "star": "five LED tips and reduced motion",
     "result": "PASS"
   }
 ]

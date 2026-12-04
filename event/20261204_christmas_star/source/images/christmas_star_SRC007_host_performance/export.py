@@ -17,15 +17,22 @@ SPEC.loader.exec_module(material)
 material.CROWN = {}
 material.REGISTER = {1: .90, 2: .45, 3: .10, 12: .10, 13: .46, 14: .90}
 ACTIONS = {'idle-wave':71, 'idle-tree':72, 'idle-beat':73, 'anticipation':74,
-           'win-clap':75, 'win-arms':76, 'raised-palms':77}
+           'win-clap':75, 'win-arms':76, 'raised-palms':77, 'listen':78, 'win-yes':79}
 NEUTRAL = ROOT.parent / 'christmas_star_SRC003_continuous_motion/base-frame.png'
 
 
-def isolate(cell):
+def isolate(cell, action):
     rgb = cell[:, :, :3].copy()
     original = cell[:, :, 3].astype('float32') / 255
     rim = np.concatenate((original[0], original[-1], original[:, 0], original[:, -1]))
-    if np.median(rim) < .10:
+    if action == 'win-yes':
+        # This drawing carries a translucent rose backdrop below alpha 0.36.
+        # Recover coverage from its native matte, including fingers and curls.
+        alpha = np.clip((original - .40) / .55, 0, 1)
+        solid = original > .89
+        nearest = distance_transform_edt(~solid, return_distances=False, return_indices=True)
+        rgb = np.where(((alpha > 0) & (alpha < .9))[:, :, None], rgb[tuple(nearest)], rgb)
+    elif np.median(rim) < .10 and action != 'listen':
         alpha = np.clip((original - .012) / .974, 0, 1)
     else:
         # Some source sheets carry a pale backing in their alpha. Solve it
@@ -74,7 +81,7 @@ def registration(cell):
 def export(name):
     sheet = np.array(Image.open(ROOT / (name+'.png')).convert('RGBA'))
     h,w = sheet.shape[:2]
-    cells=[isolate(sheet[r*h//4:(r+1)*h//4,c*w//4:(c+1)*w//4])
+    cells=[isolate(sheet[r*h//4:(r+1)*h//4,c*w//4:(c+1)*w//4], action=name)
            for r in range(4) for c in range(4)]
     anchors=[registration(cell) for cell in cells]
     neutral=material.read(NEUTRAL)

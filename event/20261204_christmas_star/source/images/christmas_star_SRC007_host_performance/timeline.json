@@ -68,6 +68,21 @@
       "frames": "raised-palms-frames",
       "atlasId": "IMG077",
       "celebrationPoseFrame": 9
+    },
+    "listen": {
+      "nativeSheet": "listen.png",
+      "frames": "listen-frames",
+      "atlasId": "IMG078",
+      "sustainFrames": [
+        7,
+        9
+      ]
+    },
+    "win-yes": {
+      "nativeSheet": "win-yes.png",
+      "frames": "win-yes-frames",
+      "atlasId": "IMG079",
+      "celebrationPoseFrame": 9
     }
   },
   "additionalCheer": "SRC005 / IMG070",

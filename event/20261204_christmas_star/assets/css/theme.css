@@ -34,6 +34,15 @@
 .cs-led-glow path:nth-child(2) { animation-delay: -1.6s; }
 .cs-led-glow path:nth-child(3) { animation-delay: -3.2s; }
 @keyframes cs-led { to { stroke-dashoffset: -70; } }
+.cs-star-led { color: var(--cs-led-core); filter: drop-shadow(0 0 4px var(--cs-lamp-amber)); }
+.cs-star-filament { stroke: currentColor; stroke-width: 3.6px; stroke-dasharray: 12 5 2 1; animation: cs-star-chase 4s linear infinite; }
+.cs-star-points circle { fill: var(--cs-snow); animation: cs-star-pulse 2.5s ease-in-out infinite; }
+.cs-star-points circle:nth-child(2) { animation-delay: -.5s; }
+.cs-star-points circle:nth-child(3) { animation-delay: -1s; }
+.cs-star-points circle:nth-child(4) { animation-delay: -1.5s; }
+.cs-star-points circle:nth-child(5) { animation-delay: -2s; }
+@keyframes cs-star-chase { to { stroke-dashoffset: -100; } }
+@keyframes cs-star-pulse { 0%, 100% { opacity: .3; } 40% { opacity: 1; } }
 .cs-bulbs g { color: var(--cs-lamp-amber); animation: cs-twinkle 2.8s ease-in-out infinite alternate; }
 .cs-bulbs g:nth-child(3n + 1) { color: var(--cs-lamp-red); }
 .cs-bulbs g:nth-child(3n + 2) { color: var(--cs-lamp-mint); }
@@ -77,14 +86,14 @@
 @keyframes cs-card-in { 0% { opacity: 0; transform: translateY(-120vh); } 72% { opacity: 1; transform: translateY(5px); } 88% { transform: translateY(-2px); } 100% { transform: translateY(0); } }
 .cs-retry { margin-top: var(--ev-space-4); border: 1px solid var(--ev-color-gold); border-radius: var(--ev-radius-pill); padding: 10px 30px; background: var(--ev-color-primary); color: var(--ev-color-on-primary); font: 700 15px var(--ev-font); cursor: pointer; }
 .is-paused *, .is-paused *::before, .is-paused *::after { animation-play-state: paused !important; }
-@media (prefers-reduced-motion: reduce) { .cs-led-glow path, .cs-bulbs g, .ev-ticker-items { animation: none; } .cs-snow { display: none; } .ev-modal-wrap { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .cs-led-glow path, .cs-star-filament, .cs-star-points circle, .cs-bulbs g, .ev-ticker-items { animation: none; } .cs-snow { display: none; } .ev-modal-wrap { animation: none; } }
 .ev-ticker-label { color: var(--ev-color-on-primary); width: 34%; padding-left: calc(min(100vw, 480px) * .13 + 8px); text-align: left; font-size: 10px; }
 .cs-result-pager button { border: 0; padding: 0; width: 36px; height: 36px; color: var(--ev-color-on-primary); font-size: 0; position: relative; flex: 0 0 36px; }
 .is-spinning .cs-led-glow path { animation-duration: 2.4s; }
 .ev-modal .ev-btn { bottom: 3%; width: 76%; padding: 0 6px; height: 44px; font-size: clamp(9px, 2.5vw, 12px); line-height: 1.1; background-size: 100% auto; }
 .ev-period-wrap { min-height: 35.5px; height: 35.5px; }
 
-.ev-modal { position: absolute; inset: -18px auto auto; width: 180px; padding: 0; background: none; z-index: 7; left: calc((var(--ev-wheel-size) - min(100vw, 480px)) / 2 + 8px); }
+.ev-modal { position: absolute; inset: -18px auto auto; width: 180px; max-width: var(--cs-reward-space, 180px); padding: 0; background: none; z-index: 7; left: calc((var(--ev-wheel-size) - min(100vw, 480px)) / 2 + 8px); }
 .ev-modal-title { top: 33%; min-height: 0; font-size: 13px; }
 .ev-modal-icon { top: 45%; width: 17%; }
 .ev-modal-prize { top: 60%; left: 10%; right: 10%; font-size: 11px; line-height: 1.15; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }

@@ -52,3 +52,5 @@
 - `IMG075` — `christmas_star_IMG075_win-clap.webp`：開獎笑著拍手；2400×3000。
 - `IMG076` — `christmas_star_IMG076_win-arms.webp`：開獎向樹高舉雙臂歡呼；2400×3000。
 - `IMG077` — `christmas_star_IMG077_raised-palms.webp`：揭曉後張開五指高舉雙手，面向觀眾歡呼；2400×3000。
+- `IMG078` — `christmas_star_IMG078_listen.webp`：開獎中面向禮物側耳傾聽，燈停後收手；2400×3000。
+- `IMG079` — `christmas_star_IMG079_win-yes.webp`：揭曉時側踏握拳收肘，朝觀眾微笑歡呼；2400×3000。
