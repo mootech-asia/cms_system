@@ -43,7 +43,7 @@
       next.images = images;
       if (!next.cancelled) {
         queued = next;
-        if (!current || (stopped() && (reduced.matches || !current.cheerFrame))) {
+        if (!current || (stopped() && (reduced.matches || !current.celebrationPoseFrame))) {
           activate();
           resume();
         }
@@ -73,10 +73,6 @@
       context.drawImage(current.images[Math.floor(i / partFrames)], local % columns * tileWidth, Math.floor(local / columns) * tileHeight, tileWidth, tileHeight, 0, 0, 600, 750);
     }
     canvas.dataset.frame = String(i);
-    if (!current.voiced && i >= current.cheerFrame && !document.hidden && visible) {
-      current.voiced = true;
-      window.EventSound.cheer();
-    }
   }
   function tick(time) {
     raf = 0;
@@ -107,7 +103,7 @@
   }
   function resume() {
     cancelAnimationFrame(raf); raf = 0; started = 0; frame = -1;
-    if (current) draw(reduced.matches && current.cheerFrame ? current.cheerFrame : 0);
+    if (current) draw(reduced.matches && current.celebrationPoseFrame ? current.celebrationPoseFrame : 0);
     if (!stopped() && current) raf = requestAnimationFrame(tick);
   }
   window.ChristmasActor = {
@@ -138,7 +134,7 @@
       var spec = clip(src);
       return new Promise(function (entered) {
         pending.push({ src: src, frameCount: spec.frameCount, durationMs: spec.durationMs,
-          cheerFrame: spec.cheerFrame, voiced: false, enter: entered });
+          celebrationPoseFrame: spec.celebrationPoseFrame, enter: entered });
         prepareNext();
       });
     }

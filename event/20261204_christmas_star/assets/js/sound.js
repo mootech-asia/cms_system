@@ -209,7 +209,7 @@ window.EventSound = (function () {
     });
   }
   function prepareResult() {
-    ['reward', 'rewardLose', 'cheer'].forEach(function (key) {
+    ['reward', 'rewardLose'].forEach(function (key) {
       if (cfg.sounds[key]) loadClip(cfg.sounds[key]).bytes.catch(function () {});
     });
   }
@@ -625,7 +625,6 @@ window.EventSound = (function () {
 
   function stopAll() {
     stopClip('interaction');
-    stopClip('cheer');
     stopReward();
     bgmStop();
     playing.forEach(function (n) {
@@ -645,9 +644,6 @@ window.EventSound = (function () {
     stopReward: stopReward,
     hover: hover,
     click: click,
-    cheer: function () {
-      if (!document.hidden) playClip(cfg.sounds.cheer, 'cheer', 1.25);
-    },
     drumroll: drumroll,
     stopSpin: stopSpin,
     finale: finale,

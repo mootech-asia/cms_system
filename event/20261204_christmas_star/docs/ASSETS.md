@@ -70,7 +70,8 @@
 
 | 編號 | 檔案 | 用途 | 尺寸／時間 | 透明／格式 | 引用槽位 |
 |---|---|---|---|---|---|
-| SFX001 | [christmas_star_SFX001_host-cheer.wav](../assets/sounds/christmas_star_SFX001_host-cheer.wav) | Seal Online voice4010.wav · 主持人歡呼 | 0.824 秒 | 音訊依音量配置；不得削波 · wav | `sounds.cheer` |
+
+目前採程式合成／未配置背景曲；不建立假的音檔。
 
 ### 視覺特效 — `assets/effects/`
 
@@ -111,6 +112,7 @@
 | 圖片 | [source/images/christmas_star_SRC005_cheer_jump](../source/images/christmas_star_SRC005_cheer_jump) | 中獎歡呼小跳與髮尾擺動繪稿、原生連續圖 | 35 |
 | 背景音樂 | [source/music/christmas_star_SRC006_seal-audio](../source/music/christmas_star_SRC006_seal-audio) | Seal Online /bgm/34.mp3 原曲 | 1 |
 | 圖片 | [source/images/christmas_star_SRC007_host_performance](../source/images/christmas_star_SRC007_host_performance) | 主持人六段全身逐格原畫、透明序列與匯出器 | 105 |
+| 音效 | [source/sounds/christmas_star_SRC008_host-voice.wav](../source/sounds/christmas_star_SRC008_host-voice.wav) | 先前試用的主持人女聲原檔，已退出活動播放 | 1 |
 
 ## 製作／替換驗收
 

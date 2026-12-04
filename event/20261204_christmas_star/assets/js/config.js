@@ -101,7 +101,7 @@ window.EVENT_CONFIG = {
         "images": [
           "assets/images/mascot/christmas_star_IMG075_win-clap.webp?v=host-native1"
         ],
-        "cheerFrame": 5
+        "celebrationPoseFrame": 5
       },
       "assets/images/mascot/christmas_star_IMG076_win-arms.webp?v=host-native1": {
         "frameCount": 16,
@@ -109,10 +109,10 @@ window.EVENT_CONFIG = {
         "images": [
           "assets/images/mascot/christmas_star_IMG076_win-arms.webp?v=host-native1"
         ],
-        "cheerFrame": 6
+        "celebrationPoseFrame": 6
       },
       "assets/images/mascot/christmas_star_IMG070_cheer-jump.webp?v=20261204-hair-jump-seam2": {
-        "cheerFrame": 6,
+        "celebrationPoseFrame": 6,
         "frameCount": 16,
         "durationMs": 1333.3333333333333,
         "images": ["assets/images/mascot/christmas_star_IMG070_cheer-jump.webp?v=20261204-hair-jump-seam2"]
@@ -154,7 +154,7 @@ window.EVENT_CONFIG = {
         ]
       },
       "assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp?v=20261204-motion3-split": {
-        "cheerFrame": 12,
+        "celebrationPoseFrame": 12,
         "frameCount": 48,
         "durationMs": 2000,
         "images": [
@@ -164,7 +164,7 @@ window.EVENT_CONFIG = {
         ]
       },
       "assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp?v=20261204-motion3-split": {
-        "cheerFrame": 12,
+        "celebrationPoseFrame": 12,
         "frameCount": 48,
         "durationMs": 2000,
         "images": [
@@ -174,7 +174,7 @@ window.EVENT_CONFIG = {
         ]
       },
       "assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion3-split": {
-        "cheerFrame": 12,
+        "celebrationPoseFrame": 12,
         "frameCount": 48,
         "durationMs": 2000,
         "images": [
@@ -199,8 +199,7 @@ window.EVENT_CONFIG = {
     "click": "../20261111_survival_spin/assets/sounds/survival_spin_SFX001_click.mp3?v=active-v2",
     "reward": "",
     "rewardLose": "../20261111_survival_spin/assets/sounds/survival_spin_SFX003_reward-lose.mp3",
-    "bgm": "assets/music/christmas_star_BGM001_christmas-story.mp3",
-    "cheer": "assets/sounds/christmas_star_SFX001_host-cheer.wav"
+    "bgm": "assets/music/christmas_star_BGM001_christmas-story.mp3"
   },
   "assetSpecs": {
     "loadingEmblem": "loading-emblem · 480×480",

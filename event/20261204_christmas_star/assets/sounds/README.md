@@ -2,4 +2,5 @@
 
 完整編號、用途、尺寸與程式引用見 [素材製作清單](../../docs/ASSETS.md)。
 
-- `SFX001` — `christmas_star_SFX001_host-cheer.wav`：Seal Online voice4010.wav · 主持人歡呼；0.824 秒。
+
+目前不適用；不放佔位圖、靜音音檔或空模型。新增需求先登記 ASSET_MANIFEST.json，再製作交付檔。
