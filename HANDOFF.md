@@ -217,3 +217,6 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
   - Christmas Star程式／素材提交：`55a389f`。24個新正式素材的提交欄據此填寫，使用者審核欄不改；下一提交只補交付追蹤。尚未推送或確認Pages結論。
 
   - 初版已推main `d05f964`，Pages run47262556104與素材run47262556070均success。補做iPhone UA時發現本次新增的v2/site入口錯誤沿用甜點王國手機轉址，修正為`../site-mobile/christmas-star.html`；新增真實UA的Chromium模擬回歸，CMS／商城檢查更新為34項PASS（不是實體Safari驗證）。結果卡捲動改標準`auto`以維持瀏覽器相容。修正版提交與部署以最新Git／Actions為準。
+
+  - 最終功能版`bdfa886`已在origin/main；Pages [47262956088](https://github.com/mootech-asia/cms_system/actions/runs/47262956088)與素材 [47262955953](https://github.com/mootech-asia/cms_system/actions/runs/47262955953)均success。正式站抽驗5項PASS：EN／KO／TH各選3抽→Skip→結果三筆、v3內嵌與Shop返回v3聖誕商城、iPhone UA下v2正確進入聖誕手機版（Chromium模擬，非實體Safari）。詳見`docs/LIVE_VALIDATION.json`。`pre-report-check.sh`三項PASS：乾淨工作樹、HEAD在origin/main、重建Tailwind無差異。
+  - 正式入口：[v3聖誕星願](https://mootech-asia.github.io/cms_system/v3/site/christmas-star.html)、[獨立活動](https://mootech-asia.github.io/cms_system/event/20261204_christmas_star/)。本次最後僅補發布／交付紀錄，不再改runtime。美術仍待使用者終審，mock／實機限制同上；無功能阻塞。

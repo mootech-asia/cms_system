@@ -9,7 +9,7 @@
 - Shop位於主操作下方、跑馬燈上方，沿目前CMS版本前往商城並選中christmas_star。沒有增加購買與抽數連動。
 - 24個新正式素材、沿用的共用／通用素材、圖示與音效依[素材清單](docs/ASSETS.md)列管。樹體保留多視圖原稿，沒有假GLB、靜音檔或佔位圖片。
 
-規格與證據：[鎖規](docs/SPEC_LOCK.json)、[原版／新版對照](docs/BASELINE_COMPARISON.md)、[動作輸出](docs/MOTION_EXPORTS.json)、[功能與版型驗證](docs/VALIDATION.json)、[CMS／商城驗證](docs/CMS_VALIDATION.json)、[效能](docs/PERFORMANCE.json)、[聲音](docs/AUDIO_VALIDATION.json)。
+規格與證據：[鎖規](docs/SPEC_LOCK.json)、[原版／新版對照](docs/BASELINE_COMPARISON.md)、[動作輸出](docs/MOTION_EXPORTS.json)、[功能與版型驗證](docs/VALIDATION.json)、[CMS／商城驗證](docs/CMS_VALIDATION.json)、[效能](docs/PERFORMANCE.json)、[聲音](docs/AUDIO_VALIDATION.json)、[正式站驗證](docs/LIVE_VALIDATION.json)。
 
 在repo根目錄啟動靜態服務後驗證（Python腳本需Playwright；Chromium路徑沿現有環境）：
 

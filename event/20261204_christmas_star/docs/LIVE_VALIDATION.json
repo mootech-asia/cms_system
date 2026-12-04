@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-04T12:01:52.022463+08:00",
+  "codeCommit": "bdfa886",
+  "pagesRun": 47262956088,
+  "assetRun": 47262955953,
+  "checks": [
+    {
+      "url": "https://mootech-asia.github.io/cms_system/event/20261204_christmas_star/?lang=en",
+      "locale": "en",
+      "version": "tree.js final2",
+      "threeTierAndSevenGifts": true,
+      "select3AndSkipAndReward": "PASS",
+      "errors": []
+    },
+    {
+      "url": "https://mootech-asia.github.io/cms_system/event/20261204_christmas_star/?lang=ko",
+      "locale": "ko",
+      "version": "tree.js final2",
+      "threeTierAndSevenGifts": true,
+      "select3AndSkipAndReward": "PASS",
+      "errors": []
+    },
+    {
+      "url": "https://mootech-asia.github.io/cms_system/event/20261204_christmas_star/?lang=th",
+      "locale": "th",
+      "version": "tree.js final2",
+      "threeTierAndSevenGifts": true,
+      "select3AndSkipAndReward": "PASS",
+      "errors": []
+    },
+    {
+      "url": "https://mootech-asia.github.io/cms_system/v3/site/christmas-star.html?lang=en",
+      "iframe": "PASS",
+      "shopReturnsV3Christmas": "PASS"
+    },
+    {
+      "url": "https://mootech-asia.github.io/cms_system/v2/site-mobile/christmas-star.html?lang=en",
+      "mobileUserAgent": "iPhone UA via Chromium; not physical Safari",
+      "correctChristmasRedirect": "PASS"
+    }
+  ]
+}
