@@ -2,7 +2,7 @@
 
 Read and follow `CLAUDE.md` before changing this repository. Its instructions apply to the entire repository, including the section **主題美術與設計品質鐵則（整個 repo 適用）**. Visual acceptance is separate from functional checks; use actual rendered sizes and visible motion evidence. For `event/` work, also read `.claude/skills/event-workflow/SKILL.md`.
 
-For every character or mascot animation task, read and follow `.claude/skills/character-motion-rabbit/SKILL.md`. Use the verified whole-character Rabbit workflow; do not substitute detached limb rigs or static-image micro-motion and claim the same process. Record native pose count separately from interpolated output frames.
+For every character or mascot animation task, read and follow `.claude/skills/character-motion-rabbit/SKILL.md`. Respect the current event’s production method. Christmas Star host revisions require native continuous frames with no image interpolation. Use the verified Rabbit source for its historical workflow; do not substitute detached limb rigs or static-image micro-motion and claim the same process. Record native pose count separately from interpolated output frames.
 
 Do not delegate to subagents unless the user explicitly authorizes delegation for the current task.
 
