@@ -1,0 +1,338 @@
+[
+  {
+    "name": "idle-1",
+    "frames": 24,
+    "fps": 12,
+    "durationMs": 2000,
+    "frameDurationsMs": [
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84
+    ],
+    "sameEndpoints": true,
+    "distinctFrames": 23,
+    "sourceCanvas": [
+      400,
+      500
+    ],
+    "runtimeTile": [
+      200,
+      250
+    ],
+    "runtimeAtlas": [
+      1200,
+      1000
+    ],
+    "bytes": 537654,
+    "registration": "translation by boot soles, one fixed scale for every frame; no optical flow or blending"
+  },
+  {
+    "name": "idle-2",
+    "frames": 24,
+    "fps": 12,
+    "durationMs": 2000,
+    "frameDurationsMs": [
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84
+    ],
+    "sameEndpoints": true,
+    "distinctFrames": 23,
+    "sourceCanvas": [
+      400,
+      500
+    ],
+    "runtimeTile": [
+      200,
+      250
+    ],
+    "runtimeAtlas": [
+      1200,
+      1000
+    ],
+    "bytes": 381528,
+    "registration": "translation by boot soles, one fixed scale for every frame; no optical flow or blending"
+  },
+  {
+    "name": "idle-3",
+    "frames": 24,
+    "fps": 12,
+    "durationMs": 2000,
+    "frameDurationsMs": [
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84
+    ],
+    "sameEndpoints": true,
+    "distinctFrames": 23,
+    "sourceCanvas": [
+      400,
+      500
+    ],
+    "runtimeTile": [
+      200,
+      250
+    ],
+    "runtimeAtlas": [
+      1200,
+      1000
+    ],
+    "bytes": 368314,
+    "registration": "translation by boot soles, one fixed scale for every frame; no optical flow or blending"
+  },
+  {
+    "name": "anticipation",
+    "frames": 24,
+    "fps": 12,
+    "durationMs": 2000,
+    "frameDurationsMs": [
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84
+    ],
+    "sameEndpoints": true,
+    "distinctFrames": 23,
+    "sourceCanvas": [
+      400,
+      500
+    ],
+    "runtimeTile": [
+      200,
+      250
+    ],
+    "runtimeAtlas": [
+      1200,
+      1000
+    ],
+    "bytes": 387770,
+    "registration": "translation by boot soles, one fixed scale for every frame; no optical flow or blending"
+  },
+  {
+    "name": "win-1",
+    "frames": 24,
+    "fps": 12,
+    "durationMs": 2000,
+    "frameDurationsMs": [
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84
+    ],
+    "sameEndpoints": true,
+    "distinctFrames": 23,
+    "sourceCanvas": [
+      400,
+      500
+    ],
+    "runtimeTile": [
+      200,
+      250
+    ],
+    "runtimeAtlas": [
+      1200,
+      1000
+    ],
+    "bytes": 389800,
+    "registration": "translation by boot soles, one fixed scale for every frame; no optical flow or blending"
+  },
+  {
+    "name": "win-2",
+    "frames": 24,
+    "fps": 12,
+    "durationMs": 2000,
+    "frameDurationsMs": [
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84
+    ],
+    "sameEndpoints": true,
+    "distinctFrames": 23,
+    "sourceCanvas": [
+      400,
+      500
+    ],
+    "runtimeTile": [
+      200,
+      250
+    ],
+    "runtimeAtlas": [
+      1200,
+      1000
+    ],
+    "bytes": 378478,
+    "registration": "translation by boot soles, one fixed scale for every frame; no optical flow or blending"
+  },
+  {
+    "name": "win-3",
+    "frames": 24,
+    "fps": 12,
+    "durationMs": 2000,
+    "frameDurationsMs": [
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84,
+      83,
+      83,
+      84
+    ],
+    "sameEndpoints": true,
+    "distinctFrames": 23,
+    "sourceCanvas": [
+      400,
+      500
+    ],
+    "runtimeTile": [
+      200,
+      250
+    ],
+    "runtimeAtlas": [
+      1200,
+      1000
+    ],
+    "bytes": 393546,
+    "registration": "translation by boot soles, one fixed scale for every frame; no optical flow or blending"
+  }
+]

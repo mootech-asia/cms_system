@@ -105,7 +105,8 @@
       "frames": 1,
       "transparency": "保留 alpha",
       "slots": [
-        "images.cardFrame"
+        "images.cardFrame",
+        "20261204_christmas_star:images.cardFrame"
       ]
     },
     {
@@ -122,7 +123,8 @@
       "frames": 1,
       "transparency": "保留 alpha",
       "slots": [
-        "images.cardTitle"
+        "images.cardTitle",
+        "20261204_christmas_star:images.cardTitle"
       ]
     },
     {
@@ -139,7 +141,8 @@
       "frames": 1,
       "transparency": "保留 alpha",
       "slots": [
-        "images.chancesBadge"
+        "images.chancesBadge",
+        "20261204_christmas_star:images.chancesBadge"
       ]
     },
     {
@@ -156,7 +159,8 @@
       "frames": 1,
       "transparency": "保留 alpha",
       "slots": [
-        "images.footerDeco"
+        "images.footerDeco",
+        "20261204_christmas_star:images.footerDeco"
       ]
     },
     {
@@ -174,7 +178,8 @@
       "slots": [
         "defaultContent.prizes.2.icon",
         "20261118_blind_box:defaultContent.prizes.3.icon",
-        "20261118_card_pack:defaultContent.prizes.3.icon"
+        "20261118_card_pack:defaultContent.prizes.3.icon",
+        "20261204_christmas_star:defaultContent.prizes.2.icon"
       ]
     },
     {
@@ -192,7 +197,8 @@
       "slots": [
         "defaultContent.prizes.0.icon",
         "20261118_blind_box:defaultContent.prizes.5.icon",
-        "20261118_card_pack:defaultContent.prizes.5.icon"
+        "20261118_card_pack:defaultContent.prizes.5.icon",
+        "20261204_christmas_star:defaultContent.prizes.0.icon"
       ]
     },
     {
@@ -210,7 +216,8 @@
       "slots": [
         "defaultContent.prizes.4.icon",
         "20261118_blind_box:defaultContent.prizes.1.icon",
-        "20261118_card_pack:defaultContent.prizes.1.icon"
+        "20261118_card_pack:defaultContent.prizes.1.icon",
+        "20261204_christmas_star:defaultContent.prizes.4.icon"
       ]
     },
     {
@@ -228,7 +235,8 @@
       "slots": [
         "defaultContent.prizes.5.icon",
         "20261118_blind_box:defaultContent.prizes.4.icon",
-        "20261118_card_pack:defaultContent.prizes.4.icon"
+        "20261118_card_pack:defaultContent.prizes.4.icon",
+        "20261204_christmas_star:defaultContent.prizes.5.icon"
       ]
     },
     {
@@ -246,7 +254,8 @@
       "slots": [
         "defaultContent.prizes.3.icon",
         "20261118_blind_box:defaultContent.prizes.0.icon",
-        "20261118_card_pack:defaultContent.prizes.0.icon"
+        "20261118_card_pack:defaultContent.prizes.0.icon",
+        "20261204_christmas_star:defaultContent.prizes.3.icon"
       ]
     },
     {
@@ -263,7 +272,8 @@
       "frames": 1,
       "transparency": "保留 alpha",
       "slots": [
-        "images.rotateHint"
+        "images.rotateHint",
+        "20261204_christmas_star:images.rotateHint"
       ]
     },
     {
@@ -281,7 +291,8 @@
       "slots": [
         "defaultContent.prizes.1.icon",
         "20261118_blind_box:defaultContent.prizes.2.icon",
-        "20261118_card_pack:defaultContent.prizes.2.icon"
+        "20261118_card_pack:defaultContent.prizes.2.icon",
+        "20261204_christmas_star:defaultContent.prizes.1.icon"
       ]
     },
     {
@@ -297,7 +308,8 @@
       "height": 160,
       "transparency": "保留 SVG 原透明區",
       "slots": [
-        "defaultContent.prizes.6.icon"
+        "defaultContent.prizes.6.icon",
+        "20261204_christmas_star:defaultContent.prizes.6.icon"
       ]
     },
     {
@@ -314,7 +326,8 @@
       "frames": 1,
       "transparency": "不透明",
       "slots": [
-        "images.infoBg"
+        "images.infoBg",
+        "20261204_christmas_star:images.infoBg"
       ]
     },
     {
@@ -705,7 +718,8 @@
       "durationSeconds": 1.202,
       "slots": [
         "20261111_lucky_wheel:sounds.click",
-        "sounds.click"
+        "sounds.click",
+        "20261204_christmas_star:sounds.click"
       ]
     },
     {
@@ -722,7 +736,8 @@
         "20261111_lucky_wheel:sounds.hover",
         "sounds.hover",
         "20261118_blind_box:sounds.hover",
-        "20261118_card_pack:sounds.hover"
+        "20261118_card_pack:sounds.hover",
+        "20261204_christmas_star:sounds.hover"
       ]
     },
     {
@@ -737,7 +752,8 @@
       "durationSeconds": 0.549,
       "slots": [
         "20261111_lucky_wheel:sounds.rewardLose",
-        "sounds.rewardLose"
+        "sounds.rewardLose",
+        "20261204_christmas_star:sounds.rewardLose"
       ]
     },
     {
@@ -2919,7 +2935,9 @@
         "20261118_card_pack:images.share",
         "20261118_card_pack:assetSpecs.share",
         "20261202_sweet_kingdom:images.share",
-        "20261202_sweet_kingdom:assetSpecs.share"
+        "20261202_sweet_kingdom:assetSpecs.share",
+        "20261204_christmas_star:images.share",
+        "20261204_christmas_star:assetSpecs.share"
       ]
     },
     {
@@ -2940,7 +2958,8 @@
         "20261111_survival_spin:skins.survival.images.soundOff",
         "20261118_blind_box:images.soundOff",
         "20261118_card_pack:images.soundOff",
-        "20261202_sweet_kingdom:images.soundOff"
+        "20261202_sweet_kingdom:images.soundOff",
+        "20261204_christmas_star:images.soundOff"
       ]
     },
     {
@@ -2961,7 +2980,8 @@
         "20261111_survival_spin:skins.survival.images.soundOn",
         "20261118_blind_box:images.soundOn",
         "20261118_card_pack:images.soundOn",
-        "20261202_sweet_kingdom:images.soundOn"
+        "20261202_sweet_kingdom:images.soundOn",
+        "20261204_christmas_star:images.soundOn"
       ]
     },
     {
@@ -4294,6 +4314,477 @@
       "status": "已交付",
       "bytes": 126468,
       "sha256": "ed2bf10fa6855cf1a7b9083c40e00c0d911e78f69ce50eed35e618db459eaa88"
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG040",
+      "category": "images",
+      "path": "assets/images/icons/christmas_star_IMG040_gift.webp",
+      "purpose": "樹上禮物獎項外觀",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 42402,
+      "sha256": "18009ee3db5e04aaa38e44edd392b18605592b800a521a3f61c704d527f2b699",
+      "slots": [
+        "images.gift"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG035",
+      "category": "images",
+      "path": "assets/images/mall/christmas_star_IMG035_mall-single.webp",
+      "purpose": "商城單抽主題宣傳圖",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "status": "已交付",
+      "bytes": 122334,
+      "sha256": "776d76381ec88fba7d3588d380cdd744b7e72acc490ab3d8c9798645a8c73031",
+      "slots": [
+        "mallProducts.single"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG036",
+      "category": "images",
+      "path": "assets/images/mall/christmas_star_IMG036_mall-ten.webp",
+      "purpose": "商城多抽主題宣傳圖",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "status": "已交付",
+      "bytes": 143676,
+      "sha256": "50d5f4631c86a9b6e85e70af79ef36fd065b4c080fdad03a4bae9d5dd4a2fe2f",
+      "slots": [
+        "mallProducts.ten"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG037",
+      "category": "images",
+      "path": "assets/images/mall/christmas_star_IMG037_mall-value.webp",
+      "purpose": "商城超值主題宣傳圖",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "status": "已交付",
+      "bytes": 158792,
+      "sha256": "86e60ff0395fd7482b5bb56b041f4760565989ae777df0462f7222b0ad92aa83",
+      "slots": [
+        "mallProducts.value"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG038",
+      "category": "images",
+      "path": "assets/images/mall/christmas_star_IMG038_mall-vip.webp",
+      "purpose": "商城 VIP 主題宣傳圖",
+      "width": 768,
+      "height": 512,
+      "frames": 1,
+      "transparency": "不透明",
+      "status": "已交付",
+      "bytes": 143436,
+      "sha256": "7d5d7deeb0121182ce3a5a55e274e8b9c3621b2ea03036acb4550c9fee0edd1e",
+      "slots": [
+        "mallProducts.vip"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG019",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG019_poster.webp",
+      "purpose": "全動作共用角色基準幀",
+      "width": 400,
+      "height": 500,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 97790,
+      "sha256": "bf98db42d5221092f56ab99cddee09704d3488e7ab1a66f357a26bf9ff4b9940",
+      "slots": [
+        "mascot.poster"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG045",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp",
+      "purpose": "待機一：呼吸微笑與眨眼，24 原生姿勢圖集",
+      "width": 1200,
+      "height": 1000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 537654,
+      "sha256": "013cde7b443c9cf042779ad22c76c0bba2de7347a3dc316afc0192301a8db0e1",
+      "animationFrames": 24,
+      "animationFps": 12,
+      "durationMs": 2000,
+      "tileWidth": 200,
+      "tileHeight": 250,
+      "sourceCanvas": [
+        400,
+        500
+      ],
+      "slots": [
+        "mascot.idle.0"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG046",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp",
+      "purpose": "待機二：揮手，24 原生姿勢圖集",
+      "width": 1200,
+      "height": 1000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 381528,
+      "sha256": "bceec834f14604a4d232df8b588e612e82b919504f175cfc2e2a930f01846730",
+      "animationFrames": 24,
+      "animationFps": 12,
+      "durationMs": 2000,
+      "tileWidth": 200,
+      "tileHeight": 250,
+      "sourceCanvas": [
+        400,
+        500
+      ],
+      "slots": [
+        "mascot.idle.1"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG047",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp",
+      "purpose": "待機三：歪頭，24 原生姿勢圖集",
+      "width": 1200,
+      "height": 1000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 368314,
+      "sha256": "68c15627229aa8083dffe4d0fc1a82ba1ff423fd614a3bf0aa9af7b1db5505a4",
+      "animationFrames": 24,
+      "animationFps": 12,
+      "durationMs": 2000,
+      "tileWidth": 200,
+      "tileHeight": 250,
+      "sourceCanvas": [
+        400,
+        500
+      ],
+      "slots": [
+        "mascot.idle.2",
+        "mascot.lose"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG048",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp",
+      "purpose": "開獎期待，24 原生姿勢圖集",
+      "width": 1200,
+      "height": 1000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 387770,
+      "sha256": "e5c3afa112cf795a2b2cf14fa9e93d38c51690e3101505bbee67ec833931e63c",
+      "animationFrames": 24,
+      "animationFps": 12,
+      "durationMs": 2000,
+      "tileWidth": 200,
+      "tileHeight": 250,
+      "sourceCanvas": [
+        400,
+        500
+      ],
+      "slots": [
+        "mascot.spinning"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG049",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp",
+      "purpose": "中獎一：拍手，24 原生姿勢圖集",
+      "width": 1200,
+      "height": 1000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 389800,
+      "sha256": "f8e72589a767edc128e76b6b449ffd8c3dc6d7891e9fa0c032c7cccd3ba9e4f4",
+      "animationFrames": 24,
+      "animationFps": 12,
+      "durationMs": 2000,
+      "tileWidth": 200,
+      "tileHeight": 250,
+      "sourceCanvas": [
+        400,
+        500
+      ],
+      "slots": [
+        "mascot.result.0"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG050",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp",
+      "purpose": "中獎二：比心眨眼，24 原生姿勢圖集",
+      "width": 1200,
+      "height": 1000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 378478,
+      "sha256": "4254504036b65dd13a8a30b9228a840c60c0ebd3da0e380fb70a2087c4da2e88",
+      "animationFrames": 24,
+      "animationFps": 12,
+      "durationMs": 2000,
+      "tileWidth": 200,
+      "tileHeight": 250,
+      "sourceCanvas": [
+        400,
+        500
+      ],
+      "slots": [
+        "mascot.result.1"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG051",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp",
+      "purpose": "中獎三：歡呼，24 原生姿勢圖集",
+      "width": 1200,
+      "height": 1000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 393546,
+      "sha256": "d5a75cbfdefa48cc7f66a98b08287098a8b8dc641986af4e00e8fb6a690d9dee",
+      "animationFrames": 24,
+      "animationFps": 12,
+      "durationMs": 2000,
+      "tileWidth": 200,
+      "tileHeight": 250,
+      "sourceCanvas": [
+        400,
+        500
+      ],
+      "slots": [
+        "mascot.result.2"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG026",
+      "category": "images",
+      "path": "assets/images/scene/christmas_star_IMG026_stage-bg.webp",
+      "purpose": "獨立聖誕音樂廳舞台背景",
+      "width": 750,
+      "height": 1000,
+      "frames": 1,
+      "transparency": "不透明",
+      "status": "已交付",
+      "bytes": 146004,
+      "sha256": "4d4ff7c39dc06e338512a95a26128b7ea851a47e633b7fc24196318686127aae",
+      "slots": [
+        "images.stageBg"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG039",
+      "category": "images",
+      "path": "assets/images/scene/christmas_star_IMG039_tree.webp",
+      "purpose": "三層聖誕樹，禮物與 LED 由程式獨立配置",
+      "width": 680,
+      "height": 800,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 478326,
+      "sha256": "1579e51251fbf6113f88484030dcf0ae28288a181407506e726acf104a67f3d5",
+      "slots": [
+        "images.tree"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG025",
+      "category": "images",
+      "path": "assets/images/share/christmas_star_IMG025_share-preview.jpg",
+      "purpose": "聖誕活動社群分享圖",
+      "width": 1200,
+      "height": 630,
+      "frames": 1,
+      "transparency": "不透明",
+      "status": "已交付",
+      "bytes": 269255,
+      "sha256": "6746b358de24669798e4f8354eef4ab93db43a3c6d62e687ef23ed5f0f645ec9",
+      "slots": []
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG029",
+      "category": "images",
+      "path": "assets/images/title/christmas_star_IMG029_title-en.webp",
+      "purpose": "英文立體主標",
+      "width": 690,
+      "height": 240,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 133268,
+      "sha256": "250320f8b1c7c85fa8eb39b4124966d06240eb6bfb1d0b70e68ed7e7613bbbf1",
+      "slots": [
+        "images.title.en"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG030",
+      "category": "images",
+      "path": "assets/images/title/christmas_star_IMG030_title-ko.webp",
+      "purpose": "韓文立體主標",
+      "width": 690,
+      "height": 240,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 137140,
+      "sha256": "e2705150b0847b30baad163ec2c916101dc52e27f2a36ffb26284673504f18bf",
+      "slots": [
+        "images.title.ko"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG031",
+      "category": "images",
+      "path": "assets/images/title/christmas_star_IMG031_title-th.webp",
+      "purpose": "泰文立體主標",
+      "width": 690,
+      "height": 240,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 147582,
+      "sha256": "4fe052c03f84f43d82417e5e5f9209e0d7bc22a5361bad5292789dedf897149f",
+      "slots": [
+        "images.title.th"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG002",
+      "category": "images",
+      "path": "assets/images/ui/christmas_star_IMG002_btn-primary.webp",
+      "purpose": "紅絲絨金邊共用主按鈕",
+      "width": 400,
+      "height": 110,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 41028,
+      "sha256": "78acbef98ae2623632b555d29035df8581be90281d9ff4b04a94a676adb1ecb5",
+      "slots": [
+        "images.btnGo",
+        "images.btnPrimary"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG016",
+      "category": "images",
+      "path": "assets/images/ui/christmas_star_IMG016_loading-emblem.webp",
+      "purpose": "聖誕禮物載入圖",
+      "width": 480,
+      "height": 480,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 241526,
+      "sha256": "88960cc6e988f83fe9540fdc69554a393529d0dc46337d6aa2e5a6bd8591e449",
+      "slots": [
+        "images.loadingEmblem"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG022",
+      "category": "images",
+      "path": "assets/images/ui/christmas_star_IMG022_modal-bg.webp",
+      "purpose": "角色左側獎項卡底圖",
+      "width": 600,
+      "height": 760,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 411902,
+      "sha256": "480666d493d7cf9ca4868f148c1e59c949f893723e81696482f3175ecadfab49",
+      "slots": [
+        "images.modalBg"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG023",
+      "category": "images",
+      "path": "assets/images/ui/christmas_star_IMG023_period-badge.webp",
+      "purpose": "活動日期緞帶",
+      "width": 480,
+      "height": 64,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 28396,
+      "sha256": "84808c01cdf1a2a201d9804ba3d6709a9ef0edfd8bc6ecaf48249ad779bb093d",
+      "slots": [
+        "images.periodBadge"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG028",
+      "category": "images",
+      "path": "assets/images/ui/christmas_star_IMG028_ticker-bar.webp",
+      "purpose": "中獎跑馬燈框",
+      "width": 690,
+      "height": 64,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "bytes": 41262,
+      "sha256": "f65766a936195e22518f62c6ba76419bead2d2b08f832abbb135154eaf156a08",
+      "slots": [
+        "images.tickerBar"
+      ]
     }
   ],
   "sources": [
@@ -4611,6 +5102,13 @@
       "path": "source/images/sweet_kingdom_SRC004_localized-motion",
       "files": 42,
       "purpose": "Native localized logos, arrows, same-color foil and 24 direct hug poses; PNG frames timing authority."
+    },
+    {
+      "event": "20261204_christmas_star",
+      "category": "images",
+      "path": "source/images/christmas_star_SRC001_locked_art",
+      "purpose": "選定設定圖、原生角色序列、共用基準幀、無損母帶、分層場景與 UI／三語主標／商城原稿及匯出程式",
+      "files": 201
     }
   ],
   "cleanup": {
@@ -4697,6 +5195,30 @@
       "id": "CODE002",
       "path": "../shared/unbox-3d/js/atmosphere.js",
       "purpose": "Canvas 星光／風沙／花瓣環境特效"
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "CODE001",
+      "path": "assets/js/tree.js",
+      "purpose": "三層樹禮物動態配置、減速追光、批次抽獎與不遮角色的結果卡"
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "CODE002",
+      "path": "assets/js/actor.js",
+      "purpose": "12fps 原生姿勢播放器、循環邊界切換與離屏暫停"
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "CODE003",
+      "path": "assets/css/theme.css",
+      "purpose": "獨立 LED 光帶、待機與開獎追光"
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "CODE004",
+      "path": "assets/js/sound.js",
+      "purpose": "聖誕鈴聲背景樂、抽獎、揭曉與領取聲音合成"
     }
   ]
 }

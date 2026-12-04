@@ -1,0 +1,43 @@
+import asyncio,json
+from pathlib import Path
+from playwright.async_api import async_playwright
+ROOT=Path(__file__).resolve().parents[1];BASE=__import__('os').environ.get('CHECK_BASE','http://127.0.0.1:3000');reports=[]
+roots=['v1.5/site','v2/site','v2/site-mobile','v3/site','v3/site-mobile','v4/site','v5/site','v6/site']
+async def main():
+ async with async_playwright() as a:
+  b=await a.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+  for root in roots:
+   for width in [390,1440]:
+    p=await b.new_page(viewport={'width':width,'height':844});errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
+    await p.goto(f'{BASE}/{root}/christmas-star.html?lang=en',wait_until='domcontentloaded');await p.wait_for_function("document.querySelector('#luckyWheelFrame')?.contentWindow?.EventI18n")
+    f=p.frame_locator('#luckyWheelFrame');await f.locator('#loading').wait_for(state='hidden')
+    assert await f.locator('.cs-gift').count()==7
+    assert not await f.locator('html').evaluate('(el)=>el.scrollWidth>innerWidth')
+    assert await p.locator('[href*="christmas-star.html"],[data-nav-href*="christmas-star.html"]').count()>0 or root.startswith('v2/site-mobile')
+    await f.locator('#btnShop').scroll_into_view_if_needed();href=await f.locator('#btnShop').get_attribute('href');assert '/'+root+'/mall.html' in href,(root,href);assert 'event=christmas_star' in href
+    if root=='v3/site' and width==390:await p.screenshot(path='/tmp/christmas-cms-v3.png')
+    assert not errors,(root,errors)
+    reports.append({'cms':root,'viewport':[width,844],'iframeAndShop':'PASS'})
+    await p.goto(f'{BASE}/{root}/mall.html?event=christmas_star&lang=en',wait_until='domcontentloaded')
+    button=p.locator('[data-mall-event="christmas_star"]');await button.wait_for();await p.wait_for_function("document.querySelector('[data-mall-event=christmas_star]')?.getAttribute('aria-pressed')==='true'")
+    images=p.locator('.mall-promo-art img');assert await images.count()==4
+    for image in await images.all():
+     await image.scroll_into_view_if_needed();await image.evaluate('(img)=>img.decode()');assert 'christmas_star' in await image.get_attribute('src')
+    link=p.locator('[data-mall-draw-now]').first;assert 'christmas-star.html' in await link.get_attribute('href')
+    await link.click();await p.wait_for_url('**/christmas-star.html*');await p.wait_for_function("document.querySelector('#luckyWheelFrame')?.contentWindow?.EventI18n")
+    reports.append({'mall':root,'viewport':[width,844],'artAndDrawNow':'PASS'});await p.close();print('PASS',root,width,flush=True)
+  # Three-tier gift distribution supports the wheel's full 3–12 prize range without asset changes.
+  p=await b.new_page(viewport={'width':360,'height':640});await p.goto(f'{BASE}/event/20261204_christmas_star/?lang=th',wait_until='domcontentloaded');await p.locator('#loading').wait_for(state='hidden')
+  for count in range(7,13):
+   if count>7:await p.keyboard.press('Control+Alt+ArrowUp')
+   assert await p.locator('.cs-gift').count()==count
+   assert await p.locator('.cs-tier').count()==3
+  await p.screenshot(path='/tmp/christmas-th-12-prizes.png')
+  for count in range(11,2,-1):
+   await p.keyboard.press('Control+Alt+ArrowDown');assert await p.locator('.cs-gift').count()==count
+  await p.locator('.cs-gift-button').first.click();assert await p.locator('#toast').is_visible()
+  reports.append({'prizeDistribution':'3–12 across exactly 3 tiers; full name on gift activation','result':'PASS'});await p.close()
+  await b.close()
+ (ROOT/'event/20261204_christmas_star/docs/CMS_VALIDATION.json').write_text(json.dumps(reports,indent=2)+'\n')
+ print('PASS',len(reports),'CMS/mall/distribution cases')
+asyncio.run(main())

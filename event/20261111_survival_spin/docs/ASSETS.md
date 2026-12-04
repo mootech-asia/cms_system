@@ -58,9 +58,9 @@
 
 | 編號 | 檔案 | 用途 | 尺寸／時間 | 透明／格式 | 引用槽位 |
 |---|---|---|---|---|---|
-| SFX001 | [survival_spin_SFX001_click.mp3](../assets/sounds/survival_spin_SFX001_click.mp3) | 點擊音效 | 1.202 秒 | 音訊依音量配置；不得削波 · mp3 | `20261111_lucky_wheel:sounds.click`、`sounds.click` |
-| SFX002 | [survival_spin_SFX002_hover.mp3](../assets/sounds/survival_spin_SFX002_hover.mp3) | 滑過音效 | 1.045 秒 | 音訊依音量配置；不得削波 · mp3 | `20261111_lucky_wheel:sounds.hover`、`sounds.hover`、`20261118_blind_box:sounds.hover`、`20261118_card_pack:sounds.hover` |
-| SFX003 | [survival_spin_SFX003_reward-lose.mp3](../assets/sounds/survival_spin_SFX003_reward-lose.mp3) | 未中獎提示音 | 0.549 秒 | 音訊依音量配置；不得削波 · mp3 | `20261111_lucky_wheel:sounds.rewardLose`、`sounds.rewardLose` |
+| SFX001 | [survival_spin_SFX001_click.mp3](../assets/sounds/survival_spin_SFX001_click.mp3) | 點擊音效 | 1.202 秒 | 音訊依音量配置；不得削波 · mp3 | `20261111_lucky_wheel:sounds.click`、`sounds.click`、`20261204_christmas_star:sounds.click` |
+| SFX002 | [survival_spin_SFX002_hover.mp3](../assets/sounds/survival_spin_SFX002_hover.mp3) | 滑過音效 | 1.045 秒 | 音訊依音量配置；不得削波 · mp3 | `20261111_lucky_wheel:sounds.hover`、`sounds.hover`、`20261118_blind_box:sounds.hover`、`20261118_card_pack:sounds.hover`、`20261204_christmas_star:sounds.hover` |
+| SFX003 | [survival_spin_SFX003_reward-lose.mp3](../assets/sounds/survival_spin_SFX003_reward-lose.mp3) | 未中獎提示音 | 0.549 秒 | 音訊依音量配置；不得削波 · mp3 | `20261111_lucky_wheel:sounds.rewardLose`、`sounds.rewardLose`、`20261204_christmas_star:sounds.rewardLose` |
 | SFX004 | [survival_spin_SFX004_reward.mp3](../assets/sounds/survival_spin_SFX004_reward.mp3) | 得獎音效 | 1.071 秒 | 音訊依音量配置；不得削波 · mp3 | `sounds.reward` |
 
 ### 視覺特效 — `assets/effects/`

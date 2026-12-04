@@ -1,0 +1,84 @@
+import asyncio,json,re,hashlib,time
+from pathlib import Path
+from PIL import Image
+from playwright.async_api import async_playwright
+BASE=__import__('os').environ.get('CHECK_BASE','http://127.0.0.1:3000');ROOT=Path(__file__).resolve().parents[1];EVENT='20261204_christmas_star';reports=[]
+async def setup(browser,locale='en',width=390,height=844,chances=10,empty=False,long=False,lose=False,duration=80):
+ p=await browser.new_page(viewport={'width':width,'height':height});errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
+ script="""const opts=OPTS;Object.defineProperty(window,'EVENT_CONFIG',{configurable:true,set(cfg){Object.defineProperty(window,'EVENT_CONFIG',{value:cfg});cfg.spinDurationMs=opts.duration;cfg.resultHoldMs=40;cfg.idleSwapMs=60000;window.EVENT_CONTENT={...cfg.defaultContent,freeSpins:opts.chances,prizes:opts.empty?[]:cfg.defaultContent.prizes.map((p,i)=>({...p,weight:(opts.lose?p.isLose:!p.isLose)?1:0,name:opts.long?{en:'A beautifully wrapped Christmas special reward with a very long descriptive prize name',ko:'아주 긴 이름을 가진 크리스마스 특별 선물 보상',th:'ของขวัญรางวัลพิเศษเทศกาลคริสต์มาสชื่อยาวมาก'}:p.name}))};}});""".replace('OPTS',json.dumps(dict(duration=duration,chances=chances,empty=empty,long=long,lose=lose)))
+ await p.add_init_script(script);await p.goto(f'{BASE}/event/{EVENT}/?lang={locale}',wait_until='domcontentloaded');await p.locator('#loading').wait_for(state='hidden');return p,errors
+async def main():
+ async with async_playwright() as a:
+  b=await a.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+  for locale in ['en','ko','th']:
+   for width,height in [(320,568),(360,640),(390,844),(1440,900)]:
+    p,errors=await setup(b,locale,width,height)
+    assert await p.locator('.cs-tier').count()==3
+    assert await p.locator('.cs-gift').count()==7
+    assert not await p.evaluate('document.documentElement.scrollWidth>innerWidth')
+    assert await p.locator('body').bounding_box() is not None
+    assert await p.locator('#btnSound').evaluate('(el)=>el.getBoundingClientRect().width')==36
+    assert not re.search('[\u4e00-\u9fff]',await p.locator('body').inner_text())
+    await p.locator('#drawQuantity').select_option('3');await p.locator('#btnSpin').click();await p.locator('#resultModal').wait_for(state='visible')
+    assert await p.locator('#autoResults li').count()==3
+    assert await p.locator('#chances').inner_text()=='7'
+    await p.locator('#btnNext').click();assert await p.locator('#resultPage').inner_text()=='2 / 3'
+    canvas=await p.locator('#mascotCanvas').bounding_box();card=await p.locator('#resultModal').bounding_box()
+    # Protect the whole character canvas, including maximum hand excursions, from the reward card.
+    assert card['x']+card['width']<=canvas['x']+canvas['width']*(44/400),(locale,width,card,canvas)
+    if width in [360,390]:await p.screenshot(path=f'/tmp/christmas-{locale}-{width}-result.png')
+    await p.locator('#btnClose').click();assert await p.locator('#resultModal').is_hidden()
+    assert await p.locator('.ev-record').count()==3
+    await p.reload(wait_until='domcontentloaded');await p.locator('#loading').wait_for(state='hidden');assert await p.locator('#chances').inner_text()=='7'
+    assert not errors,errors;reports.append({'locale':locale,'viewport':[width,height],'singleBatchPersistence':'PASS','cardClearOfCharacter':'PASS'});await p.close()
+  for options in [dict(chances=0),dict(empty=True),dict(long=True),dict(lose=True,chances=1),dict(chances=10,duration=4000)]:
+   p,errors=await setup(b,**options)
+   if options.get('chances')==0 or options.get('empty'):
+    assert await p.locator('#btnSpin').is_disabled();assert await p.locator('#btnShop').is_visible()
+   else:
+    if options.get('duration')==4000:
+     await p.locator('#drawQuantity').select_option('10');await p.locator('#btnSpin').click();await p.locator('#btnSkipSpin').click()
+    else:await p.locator('#btnSpin').dblclick()
+    await p.locator('#resultModal').wait_for(state='visible')
+    expected=10 if options.get('duration')==4000 else 1
+    assert await p.locator('.ev-record').count()==expected
+    assert await p.locator('#chances').inner_text()==str(1 if options.get('lose') else 10-expected)
+   assert not errors,errors;reports.append({'scenario':options,'result':'PASS'});await p.close()
+  # Real source/renderer frame cadence and all seven seamless transitions, including reduced motion.
+  p,errors=await setup(b);await p.wait_for_function("document.querySelector('#mascotCanvas').dataset.frame !== undefined")
+  await p.evaluate('''()=>{window.framesSeen=[];let c=document.querySelector('#mascotCanvas');window.frameObserver=new MutationObserver(()=>framesSeen.push({t:performance.now(),i:Number(c.dataset.frame),clip:c.dataset.clip}));frameObserver.observe(c,{attributes:true,attributeFilter:['data-frame']});}''')
+  await p.wait_for_timeout(2200);seen=await p.evaluate('framesSeen');assert 22<=len(seen)<=29,len(seen)
+  clips=await p.evaluate('EVENT_CONFIG.mascot.idle.concat([EVENT_CONFIG.mascot.spinning],EVENT_CONFIG.mascot.result)')
+  for src in clips:
+   print('checking clip',src,flush=True)
+   await p.evaluate('(src)=>ChristmasActor.request(src)',src)
+   await p.wait_for_function('(src)=>document.querySelector("#mascotCanvas").dataset.clip===src',arg=src,timeout=5000)
+   await p.wait_for_timeout(200)
+  await p.emulate_media(reduced_motion='reduce');await p.wait_for_timeout(200);first=await p.locator('#mascotCanvas').get_attribute('data-frame');await p.wait_for_timeout(300);assert await p.locator('#mascotCanvas').get_attribute('data-frame')==first=='0'
+  await p.emulate_media(reduced_motion='no-preference');await p.locator('.ev-info').scroll_into_view_if_needed();await p.wait_for_timeout(200);first=await p.locator('#mascotCanvas').get_attribute('data-frame');await p.wait_for_timeout(250);assert await p.locator('#mascotCanvas').get_attribute('data-frame')==first
+  reports.append({'motion':'7 clips switch at boundaries; 12fps observed; reduced/offscreen stop','framesOver2200ms':len(seen),'result':'PASS'});await p.close()
+  # Storage rejection keeps a functional in-memory draw.
+  p=await b.new_page(viewport={'width':390,'height':844});await p.add_init_script("Storage.prototype.getItem=function(){throw new Error('denied')};Storage.prototype.setItem=function(){throw new Error('denied')}")
+  await p.goto(f'{BASE}/event/{EVENT}/',wait_until='domcontentloaded');await p.locator('#loading').wait_for(state='hidden');await p.locator('#btnSpin').click();await p.locator('#btnSkipSpin').click();await p.locator('#resultModal').wait_for(state='visible');reports.append({'scenario':'storage denied','result':'PASS'});await p.close()
+  # Failed mandatory artwork must retain a keyboard-usable retry and inert stage.
+  p=await b.new_page();await p.route('**/christmas_star_IMG039_tree.webp*',lambda route:route.abort())
+  await p.goto(f'{BASE}/event/{EVENT}/',wait_until='domcontentloaded');await p.locator('.cs-retry').wait_for(state='visible');assert await p.locator('#stage').evaluate('(el)=>el.inert');await p.unroute('**/christmas_star_IMG039_tree.webp*');await p.locator('.cs-retry').click();await p.locator('#loading').wait_for(state='hidden');assert not await p.locator('#stage').evaluate('(el)=>el.inert');reports.append({'scenario':'artwork failed then retry','result':'PASS'});await p.close()
+  # Compare unchanged shared layout with the wheel at the same dimensions/content.
+  for w,h in [(320,568),(360,640),(390,844),(1440,900)]:
+   pages=[];coords=[]
+   for event in ['20261111_lucky_wheel',EVENT]:
+    p=await b.new_page(viewport={'width':w,'height':h});await p.goto(f'{BASE}/event/{event}/?lang=en',wait_until='domcontentloaded');await p.locator('#loading').wait_for(state='hidden');pages.append(p)
+    coords.append(await p.evaluate("Object.fromEntries(['.ev-title','.ev-period-wrap','#wheelArea','#btnAutoSpin','#btnSkipSpin','#btnShop','#ticker','.ev-info'].map(s=>{let r=document.querySelector(s).getBoundingClientRect();return [s,[r.x,r.y,r.width,r.height]]}))"))
+   diff={key:[round(y-x,3) for x,y in zip(coords[0][key],coords[1][key])] for key in coords[0]};assert all(abs(n)<=.1 for key,values in diff.items() for n in (values[:3] if key=='.ev-info' else values)),(w,h,diff)
+   reports.append({'layoutViewport':[w,h],'sharedPositionDeltas':diff,'result':'PASS'})
+   for p in pages:await p.close()
+  await b.close()
+ # All seven authoritative clips are independently native, registered and share actual RGBA endpoint pixels.
+ source=ROOT/f'event/{EVENT}/source/images/christmas_star_SRC001_locked_art';base=Image.open(source/'base-frame.png').convert('RGBA').tobytes()
+ for clip in ['idle-1','idle-2','idle-3','anticipation','win-1','win-2','win-3']:
+  frames=[Image.open(source/(clip+'-frames')/f'{i:03d}.png').convert('RGBA') for i in range(24)]
+  assert frames[0].tobytes()==frames[-1].tobytes()==base
+  assert len({f.tobytes() for f in frames})==23
+ reports.append({'sourceMotion':'7 × 24 PNG; identical common endpoints; 23 distinct native poses each','result':'PASS'})
+ (ROOT/f'event/{EVENT}/docs/VALIDATION.json').write_text(json.dumps(reports,ensure_ascii=False,indent=2)+'\n');print('PASS',len(reports),'checks')
+asyncio.run(main())

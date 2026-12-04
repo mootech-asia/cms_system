@@ -1,0 +1,262 @@
+[
+  {
+    "cms": "v1.5/site",
+    "viewport": [
+      390,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v1.5/site",
+    "viewport": [
+      390,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v1.5/site",
+    "viewport": [
+      1440,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v1.5/site",
+    "viewport": [
+      1440,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v2/site",
+    "viewport": [
+      390,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v2/site",
+    "viewport": [
+      390,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v2/site",
+    "viewport": [
+      1440,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v2/site",
+    "viewport": [
+      1440,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v2/site-mobile",
+    "viewport": [
+      390,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v2/site-mobile",
+    "viewport": [
+      390,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v2/site-mobile",
+    "viewport": [
+      1440,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v2/site-mobile",
+    "viewport": [
+      1440,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v3/site",
+    "viewport": [
+      390,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v3/site",
+    "viewport": [
+      390,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v3/site",
+    "viewport": [
+      1440,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v3/site",
+    "viewport": [
+      1440,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v3/site-mobile",
+    "viewport": [
+      390,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v3/site-mobile",
+    "viewport": [
+      390,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v3/site-mobile",
+    "viewport": [
+      1440,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v3/site-mobile",
+    "viewport": [
+      1440,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v4/site",
+    "viewport": [
+      390,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v4/site",
+    "viewport": [
+      390,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v4/site",
+    "viewport": [
+      1440,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v4/site",
+    "viewport": [
+      1440,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v5/site",
+    "viewport": [
+      390,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v5/site",
+    "viewport": [
+      390,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v5/site",
+    "viewport": [
+      1440,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v5/site",
+    "viewport": [
+      1440,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v6/site",
+    "viewport": [
+      390,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v6/site",
+    "viewport": [
+      390,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "cms": "v6/site",
+    "viewport": [
+      1440,
+      844
+    ],
+    "iframeAndShop": "PASS"
+  },
+  {
+    "mall": "v6/site",
+    "viewport": [
+      1440,
+      844
+    ],
+    "artAndDrawNow": "PASS"
+  },
+  {
+    "prizeDistribution": "3\u201312 across exactly 3 tiers; full name on gift activation",
+    "result": "PASS"
+  }
+]

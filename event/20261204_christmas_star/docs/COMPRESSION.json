@@ -1,0 +1,58 @@
+[
+  {
+    "path": "assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp",
+    "beforeBytes": 1153410,
+    "afterBytes": 537654,
+    "psnrOpaqueRgb": 37.04,
+    "alphaExact": true,
+    "applied": true
+  },
+  {
+    "path": "assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp",
+    "beforeBytes": 846930,
+    "afterBytes": 381528,
+    "psnrOpaqueRgb": 36.73,
+    "alphaExact": true,
+    "applied": true
+  },
+  {
+    "path": "assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp",
+    "beforeBytes": 832722,
+    "afterBytes": 368314,
+    "psnrOpaqueRgb": 36.52,
+    "alphaExact": true,
+    "applied": true
+  },
+  {
+    "path": "assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp",
+    "beforeBytes": 874264,
+    "afterBytes": 387770,
+    "psnrOpaqueRgb": 36.72,
+    "alphaExact": true,
+    "applied": true
+  },
+  {
+    "path": "assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp",
+    "beforeBytes": 890484,
+    "afterBytes": 389800,
+    "psnrOpaqueRgb": 36.02,
+    "alphaExact": true,
+    "applied": true
+  },
+  {
+    "path": "assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp",
+    "beforeBytes": 854058,
+    "afterBytes": 378478,
+    "psnrOpaqueRgb": 36.62,
+    "alphaExact": true,
+    "applied": true
+  },
+  {
+    "path": "assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp",
+    "beforeBytes": 883078,
+    "afterBytes": 393546,
+    "psnrOpaqueRgb": 36.85,
+    "alphaExact": true,
+    "applied": true
+  }
+]

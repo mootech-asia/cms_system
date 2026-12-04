@@ -1,0 +1,387 @@
+[
+  {
+    "locale": "en",
+    "viewport": [
+      320,
+      568
+    ],
+    "singleBatchPersistence": "PASS",
+    "cardClearOfCharacter": "PASS"
+  },
+  {
+    "locale": "en",
+    "viewport": [
+      360,
+      640
+    ],
+    "singleBatchPersistence": "PASS",
+    "cardClearOfCharacter": "PASS"
+  },
+  {
+    "locale": "en",
+    "viewport": [
+      390,
+      844
+    ],
+    "singleBatchPersistence": "PASS",
+    "cardClearOfCharacter": "PASS"
+  },
+  {
+    "locale": "en",
+    "viewport": [
+      1440,
+      900
+    ],
+    "singleBatchPersistence": "PASS",
+    "cardClearOfCharacter": "PASS"
+  },
+  {
+    "locale": "ko",
+    "viewport": [
+      320,
+      568
+    ],
+    "singleBatchPersistence": "PASS",
+    "cardClearOfCharacter": "PASS"
+  },
+  {
+    "locale": "ko",
+    "viewport": [
+      360,
+      640
+    ],
+    "singleBatchPersistence": "PASS",
+    "cardClearOfCharacter": "PASS"
+  },
+  {
+    "locale": "ko",
+    "viewport": [
+      390,
+      844
+    ],
+    "singleBatchPersistence": "PASS",
+    "cardClearOfCharacter": "PASS"
+  },
+  {
+    "locale": "ko",
+    "viewport": [
+      1440,
+      900
+    ],
+    "singleBatchPersistence": "PASS",
+    "cardClearOfCharacter": "PASS"
+  },
+  {
+    "locale": "th",
+    "viewport": [
+      320,
+      568
+    ],
+    "singleBatchPersistence": "PASS",
+    "cardClearOfCharacter": "PASS"
+  },
+  {
+    "locale": "th",
+    "viewport": [
+      360,
+      640
+    ],
+    "singleBatchPersistence": "PASS",
+    "cardClearOfCharacter": "PASS"
+  },
+  {
+    "locale": "th",
+    "viewport": [
+      390,
+      844
+    ],
+    "singleBatchPersistence": "PASS",
+    "cardClearOfCharacter": "PASS"
+  },
+  {
+    "locale": "th",
+    "viewport": [
+      1440,
+      900
+    ],
+    "singleBatchPersistence": "PASS",
+    "cardClearOfCharacter": "PASS"
+  },
+  {
+    "scenario": {
+      "chances": 0
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario": {
+      "empty": true
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario": {
+      "long": true
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario": {
+      "lose": true,
+      "chances": 1
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario": {
+      "chances": 10,
+      "duration": 4000
+    },
+    "result": "PASS"
+  },
+  {
+    "motion": "7 clips switch at boundaries; 12fps observed; reduced/offscreen stop",
+    "framesOver2200ms": 26,
+    "result": "PASS"
+  },
+  {
+    "scenario": "storage denied",
+    "result": "PASS"
+  },
+  {
+    "scenario": "artwork failed then retry",
+    "result": "PASS"
+  },
+  {
+    "layoutViewport": [
+      320,
+      568
+    ],
+    "sharedPositionDeltas": {
+      ".ev-title": [
+        0.0,
+        0,
+        0.0,
+        0.0
+      ],
+      ".ev-period-wrap": [
+        0,
+        0.0,
+        0,
+        0.0
+      ],
+      "#wheelArea": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "#btnAutoSpin": [
+        0.0,
+        0.0,
+        0.0,
+        0
+      ],
+      "#btnSkipSpin": [
+        0,
+        0.0,
+        0.0,
+        0
+      ],
+      "#btnShop": [
+        0,
+        0.0,
+        0,
+        0
+      ],
+      "#ticker": [
+        0,
+        0.0,
+        0,
+        0
+      ],
+      ".ev-info": [
+        0,
+        0.0,
+        0,
+        21.0
+      ]
+    },
+    "result": "PASS"
+  },
+  {
+    "layoutViewport": [
+      360,
+      640
+    ],
+    "sharedPositionDeltas": {
+      ".ev-title": [
+        0.0,
+        0,
+        0.0,
+        0.0
+      ],
+      ".ev-period-wrap": [
+        0,
+        0.0,
+        0,
+        0.0
+      ],
+      "#wheelArea": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "#btnAutoSpin": [
+        0.0,
+        0.0,
+        0.0,
+        0
+      ],
+      "#btnSkipSpin": [
+        0,
+        0.0,
+        0.0,
+        0
+      ],
+      "#btnShop": [
+        0,
+        0.0,
+        0,
+        0
+      ],
+      "#ticker": [
+        0,
+        0.0,
+        0,
+        0
+      ],
+      ".ev-info": [
+        0,
+        0.0,
+        0,
+        21.0
+      ]
+    },
+    "result": "PASS"
+  },
+  {
+    "layoutViewport": [
+      390,
+      844
+    ],
+    "sharedPositionDeltas": {
+      ".ev-title": [
+        0.0,
+        0,
+        0.0,
+        0.0
+      ],
+      ".ev-period-wrap": [
+        0,
+        0.0,
+        0,
+        0.0
+      ],
+      "#wheelArea": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "#btnAutoSpin": [
+        0.0,
+        0.0,
+        0.0,
+        0
+      ],
+      "#btnSkipSpin": [
+        0,
+        0.0,
+        0.0,
+        0
+      ],
+      "#btnShop": [
+        0,
+        0.0,
+        0,
+        0
+      ],
+      "#ticker": [
+        0,
+        0.0,
+        0,
+        0
+      ],
+      ".ev-info": [
+        0,
+        0.0,
+        0,
+        -21.0
+      ]
+    },
+    "result": "PASS"
+  },
+  {
+    "layoutViewport": [
+      1440,
+      900
+    ],
+    "sharedPositionDeltas": {
+      ".ev-title": [
+        0,
+        0,
+        0,
+        0.0
+      ],
+      ".ev-period-wrap": [
+        0,
+        0.0,
+        0,
+        0.0
+      ],
+      "#wheelArea": [
+        0,
+        0.0,
+        0,
+        0
+      ],
+      "#btnAutoSpin": [
+        0.0,
+        0.0,
+        0.0,
+        0
+      ],
+      "#btnSkipSpin": [
+        0,
+        0.0,
+        0.0,
+        0
+      ],
+      "#btnShop": [
+        0,
+        0.0,
+        0,
+        0
+      ],
+      "#ticker": [
+        0,
+        0.0,
+        0,
+        0
+      ],
+      ".ev-info": [
+        0,
+        0.0,
+        0,
+        0.0
+      ]
+    },
+    "result": "PASS"
+  },
+  {
+    "sourceMotion": "7 × 24 PNG; identical common endpoints; 23 distinct native poses each",
+    "result": "PASS"
+  }
+]

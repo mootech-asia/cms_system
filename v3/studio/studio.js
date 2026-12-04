@@ -135,6 +135,7 @@
     { label: 'Check-in', file: 'check-in.html' },
     { label: 'Card Pack', file: 'card-pack.html' },
     { label: 'Sweet Kingdom Drop', file: 'sweet-kingdom.html' },
+    { label: 'Christmas Star', file: 'christmas-star.html' },
     { label: 'Blind Box', file: 'blind-box.html' },
     { label: 'Survival Spin', file: 'survival-spin.html' },
     { label: 'Lucky Wheel', file: 'lucky-wheel.html' },

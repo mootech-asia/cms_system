@@ -48,7 +48,7 @@
         catch (e) { /* Cross-origin hosts use the configured or standalone storefront. */ }
         var configured = safeUrl((window.EVENT_CONFIG || {}).shopUrl);
         var target = configured || hostMall || cmsMall(document.referrer) || new URL('../../v2/site/mall.html', document.baseURI);
-        var eventMatch = location.pathname.match(/\/event\/\d{8}_(card_pack|blind_box|lucky_wheel|survival_spin|sweet_kingdom)\//);
+        var eventMatch = location.pathname.match(/\/event\/\d{8}_(card_pack|blind_box|lucky_wheel|survival_spin|sweet_kingdom|christmas_star)\//);
         if (!configured && eventMatch) target.searchParams.set('event', eventMatch[1]);
         var locale = window.EventI18n.getLocale();
         if (!target.searchParams.has('lang')) target.searchParams.set('lang', /^(en|ko|th)$/.test(locale) ? locale : 'en');

@@ -328,6 +328,7 @@
         { label: 'Daily Check-in', href: 'check-in.html', icon: 'calendarCheck' },
         { label: 'Magic Card Pack', href: 'card-pack.html', icon: 'cardPack' },
         { label: 'Sweet Kingdom Drop', href: 'sweet-kingdom.html', icon: 'cardPack' },
+        { label: 'Christmas Star', href: 'christmas-star.html', icon: 'blindBox' },
         { label: 'Genie’s Gift', href: 'blind-box.html', icon: 'blindBox' },
         { label: 'Survival Spin', href: 'survival-spin.html', icon: 'survivalWheel' },
         { label: 'Lucky Wheel', href: 'lucky-wheel.html', icon: 'wheel' }
