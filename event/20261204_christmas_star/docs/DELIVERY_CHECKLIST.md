@@ -12,13 +12,13 @@
 | ☑ | A04 | IMG037 — 商城超值主題宣傳圖 | 768×512 | `assets/images/mall/christmas_star_IMG037_mall-value.webp` | 55a389f | ☐ | P1 |
 | ☑ | A05 | IMG038 — 商城 VIP 主題宣傳圖 | 768×512 | `assets/images/mall/christmas_star_IMG038_mall-vip.webp` | 55a389f | ☐ | P1 |
 | ☑ | A06 | IMG019 — 全動作共用角色基準幀 | 600×750 | `assets/images/mascot/christmas_star_IMG019_poster.webp` | 0f5371e | ☐ | P3 |
-| ☑ | A07 | IMG045 — 待機一：呼吸微笑與眨眼，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp` | 55a389f | ☐ | P3 |
-| ☑ | A08 | IMG046 — 待機二：揮手，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp` | 55a389f | ☐ | P3 |
-| ☑ | A09 | IMG047 — 待機三：歪頭，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp` | 55a389f | ☐ | P3 |
-| ☑ | A10 | IMG048 — 開獎期待，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp` | 55a389f | ☐ | P3 |
-| ☑ | A11 | IMG049 — 中獎一：拍手，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp` | 55a389f | ☐ | P3 |
-| ☑ | A12 | IMG050 — 中獎二：比心眨眼，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp` | 55a389f | ☐ | P3 |
-| ☑ | A13 | IMG051 — 中獎三：歡呼，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp` | 55a389f | ☐ | P3 |
+| ☑ | A07 | IMG045 — 待機一：呼吸微笑與眨眼，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp` | 0f5371e | ☐ | P3 |
+| ☑ | A08 | IMG046 — 待機二：揮手，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp` | 0f5371e | ☐ | P3 |
+| ☑ | A09 | IMG047 — 待機三：歪頭，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp` | 0f5371e | ☐ | P3 |
+| ☑ | A10 | IMG048 — 開獎期待，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp` | 0f5371e | ☐ | P3 |
+| ☑ | A11 | IMG049 — 中獎一：拍手，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp` | 0f5371e | ☐ | P3 |
+| ☑ | A12 | IMG050 — 中獎二：比心眨眼，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp` | 0f5371e | ☐ | P3 |
+| ☑ | A13 | IMG051 — 中獎三：歡呼，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp` | 0f5371e | ☐ | P3 |
 | ☑ | A14 | IMG026 — 獨立聖誕音樂廳舞台背景 | 750×1000 | `assets/images/scene/christmas_star_IMG026_stage-bg.webp` | 55a389f | ☐ | P0 |
 | ☑ | A15 | IMG039 — 三層聖誕樹，禮物與 LED 由程式獨立配置 | 680×800 | `assets/images/scene/christmas_star_IMG039_tree.webp` | 55a389f | ☐ | P0 |
 | ☑ | A16 | IMG025 — 聖誕活動社群分享圖 | 1200×630 | `assets/images/share/christmas_star_IMG025_share-preview.jpg` | 55a389f | ☐ | P1 |
