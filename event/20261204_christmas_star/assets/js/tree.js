@@ -107,6 +107,7 @@
   function skipSpin() {
     if (!spinning) return;
     Sound.stopSpin();
+    window.ChristmasActor.skipAnticipation();
     if (autoResults) autoFast = true;
     if (spinFinish) spinFinish();
     if (resultFinish) resultFinish();
@@ -190,14 +191,31 @@
 
   // 中獎跑馬燈：winners 由後台提供（prize 為獎項索引或 {en,ko,th,zh} 名稱）；內容複製一份讓捲動無縫
   function renderTicker() {
-    var list = (content.winners || []).map(function (w) {
-      var prize = typeof w.prize === 'number' ? (prizes[w.prize] || {}).name : w.prize;
-      return prize ? t('ticker.item', { name: esc(w.name), prize: esc(pick(prize)) }) : '';
-    }).filter(Boolean);
-    $('ticker').hidden = false;
-    if (!list.length) { $('tickerItems').textContent = t('ticker.empty'); return; }
-    var html = list.map(function (x) { return '<span class="ev-ticker-item">' + x + '</span>'; }).join('');
-    $('tickerItems').innerHTML = html + html;
+    var rows = Array.isArray(content.winners) ? content.winners : [];
+    var sample = !rows.length;
+    if (sample) {
+      var available = prizes.filter(function (prize) { return !prize.isLose && prize.weight > 0; });
+      var names = ['Yu***07', 'Mi***28', 'Ji***16', 'Ha***52', 'Su***39', 'Bo***81'];
+      rows = available.length ? names.map(function (name, i) {
+        return { name: name, prize: available[i % available.length].name };
+      }) : [];
+    }
+    var group = document.createElement('span');
+    group.className = 'cs-ticker-group';
+    rows.forEach(function (row) {
+      if (!row) return;
+      var prize = typeof row.prize === 'number' ? (prizes[row.prize] || {}).name : row.prize;
+      if (!row.name || !prize) return;
+      var item = document.createElement('span');
+      item.className = 'ev-ticker-item';
+      item.textContent = t(sample ? 'ticker.sample' : 'ticker.item', { name: row.name, prize: pick(prize) });
+      group.append(item);
+    });
+    var track = $('tickerItems');
+    if (!group.childElementCount) { track.textContent = t('ticker.empty'); return; }
+    var copy = group.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    track.replaceChildren(group, copy);
   }
 
   function renderRecords() {
@@ -333,8 +351,6 @@
   }
 
   function pressFeedback() {
-    stopHoverMotion();
-    Sound.click();
     btnSpin.classList.add('is-pressing');
     setTimeout(function () { btnSpin.classList.remove('is-pressing'); }, 140);
     // Vibration is optional: unsupported or denied devices retain visual feedback.
@@ -373,7 +389,8 @@
       clearTimeout(spinTimer);
       finishChase(idx);
       var prize = prizes[idx];
-      if (!autoFast) { setStage('result'); setMascot(prize.isLose ? 'lose' : 'result'); }
+      if (!autoFast) setStage('result');
+      setMascot('result');
       if (!autoFast) Sound.finale(prize.isLose);
       if (prize.isLose) player.chances += 1;
       player.records.push({ name: prize.name, time: now() });
@@ -394,7 +411,7 @@
             return;
           }
         }
-        if (autoFast) { renderRecords(); setStage('result'); setMascot(prize.isLose ? 'lose' : 'result'); }
+        if (autoFast) { renderRecords(); setStage('result'); }
         openModal(prize);
         renderAutoControls();
       };
@@ -487,7 +504,20 @@
     renderAssetLabels();
   }
 
-  function stopHoverMotion() {}
+  function enabledControl(target) {
+    var control = target.closest('button, a[href], [role="button"]');
+    return control && !control.matches(':disabled, [aria-disabled="true"]') ? control : null;
+  }
+  document.addEventListener('pointerover', function (event) {
+    if (event.pointerType === 'touch') return;
+    var control = enabledControl(event.target);
+    if (control && !control.contains(event.relatedTarget)) Sound.hover();
+  });
+  // Capture before a pager disables the arrow that was just activated.
+  document.addEventListener('click', function (event) {
+    var control = enabledControl(event.target);
+    if (control && control.id !== 'btnSound') Sound.click();
+  }, true);
   $('wheelLabels').addEventListener('click', function (event) { var button = event.target.closest('.cs-gift-button'); if (button) showToast(pick(prizes[Number(button.dataset.prize)].name)); });
   $('btnPrev').addEventListener('click', function () { resultIndex--; renderModal(); });
   $('btnNext').addEventListener('click', function () { resultIndex++; renderModal(); });
@@ -499,6 +529,7 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) closeModal(); });
   $('btnSound').addEventListener('click', function () {
     Sound.setEnabled(!Sound.isEnabled());
+    if (Sound.isEnabled()) Sound.click();
     renderSound();
   });
   $('btnLabels').addEventListener('click', function () {

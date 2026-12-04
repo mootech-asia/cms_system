@@ -1,6 +1,7 @@
 (function () {
   'use strict';
-  var canvas, context, poster, current, queued, started = 0, frame = -1, raf = 0, visible = true, requestId = 0;
+  var canvas, context, poster, current, queued, started = 0, frame = -1, raf = 0, visible = true, loading = null;
+  var pending = [];
   var cfg = window.EVENT_CONFIG.mascot;
   var columns = cfg.atlas.columns, tileWidth = cfg.atlas.tileWidth, tileHeight = cfg.atlas.tileHeight;
   var partFrames = columns * cfg.atlas.rows;
@@ -24,6 +25,46 @@
     cache.delete(src); cache.set(src, pending);
     return pending;
   }
+  function activate() {
+    current = queued;
+    queued = null;
+    canvas.dataset.clip = current.src;
+    poster.hidden = true;
+    canvas.hidden = false;
+    trim(current.src);
+    current.enter();
+    prepareNext();
+  }
+  function prepareNext() {
+    if (loading || queued || !pending.length) return;
+    var next = pending.shift();
+    loading = next;
+    load(next.src).then(function (images) {
+      next.images = images;
+      if (!next.cancelled) {
+        queued = next;
+        if (!current || (stopped() && (reduced.matches || !current.cheerFrame))) {
+          activate();
+          resume();
+        }
+      }
+    }).catch(function () {
+      next.enter();
+      if (!current) { canvas.hidden = true; poster.hidden = false; }
+    }).finally(function () {
+      loading = null;
+      prepareNext();
+    });
+  }
+  function discardWaiting(predicate) {
+    pending = pending.filter(function (item) {
+      if (!predicate(item)) return true;
+      item.enter();
+      return false;
+    });
+    if (loading && predicate(loading)) { loading.cancelled = true; loading.enter(); }
+    if (queued && predicate(queued)) { queued.enter(); queued = null; }
+  }
   function stopped() { return document.hidden || !visible || reduced.matches; }
   function draw(i) {
     if ((i === 0 || i === current.frameCount - 1) && poster.complete && poster.naturalWidth) context.drawImage(poster, 0, 0, 600, 750);
@@ -32,6 +73,10 @@
       context.drawImage(current.images[Math.floor(i / partFrames)], local % columns * tileWidth, Math.floor(local / columns) * tileHeight, tileWidth, tileHeight, 0, 0, 600, 750);
     }
     canvas.dataset.frame = String(i);
+    if (!current.voiced && i >= current.cheerFrame && !document.hidden && visible) {
+      current.voiced = true;
+      window.EventSound.cheer();
+    }
   }
   function tick(time) {
     raf = 0;
@@ -48,10 +93,7 @@
           raf = requestAnimationFrame(tick);
           return;
         }
-        current = queued;
-        queued = null;
-        canvas.dataset.clip = current.src;
-        trim(current.src);
+        activate();
         elapsed = 0;
         frame = -1;
       } else {
@@ -65,7 +107,7 @@
   }
   function resume() {
     cancelAnimationFrame(raf); raf = 0; started = 0; frame = -1;
-    if (current) draw(0);
+    if (current) draw(reduced.matches && current.cheerFrame ? current.cheerFrame : 0);
     if (!stopped() && current) raf = requestAnimationFrame(tick);
   }
   window.ChristmasActor = {
@@ -85,22 +127,20 @@
       document.addEventListener('visibilitychange', resume);
       reduced.addEventListener('change', resume);
     },
-    request: async function (src) {
-      var token = ++requestId;
-      queued = null;
-      try {
-        var images = await load(src);
-        if (token !== requestId) return;
-        var metadata = clip(src);
-        var next = { src: src, images: images, frameCount: metadata.frameCount, durationMs: metadata.durationMs };
-        trim(src);
-        poster.hidden = true; canvas.hidden = false;
-        if (!current || stopped()) { current = next; queued = null; canvas.dataset.clip = src; resume(); }
-        else queued = next;
-        trim(src);
-      } catch (error) {
-        if (!current) { canvas.hidden = true; poster.hidden = false; }
-      }
+    skipAnticipation: function () {
+      discardWaiting(function (item) { return item.src === cfg.spinning; });
+      prepareNext();
+    },
+    request: function (src) {
+      // Idle is replaceable. Each settled draw owns a full celebration, even
+      // when Collect or the next draw arrives while the atlas is decoding.
+      discardWaiting(function (item) { return cfg.idle.includes(item.src); });
+      var spec = clip(src);
+      return new Promise(function (entered) {
+        pending.push({ src: src, frameCount: spec.frameCount, durationMs: spec.durationMs,
+          cheerFrame: spec.cheerFrame, voiced: false, enter: entered });
+        prepareNext();
+      });
     }
   };
 })();

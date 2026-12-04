@@ -62,6 +62,7 @@ window.EventI18n = (function () {
     'share.text': { en: 'Spin the Lucky Wheel and win prizes!', ko: '행운의 룰렛을 돌리고 상품을 받아 가세요!', th: 'หมุนวงล้อนำโชคแล้วรับรางวัลกันเลย!', zh: '來轉幸運大轉盤贏獎品！' },
     'rotate.hint': { en: 'Please turn your phone upright to play.', ko: '휴대폰을 세로로 돌려서 플레이해 주세요.', th: 'กรุณาหมุนโทรศัพท์เป็นแนวตั้งเพื่อเล่น', zh: '請將手機轉為直向再遊玩' },
     'ticker.label': { en: 'Winners', ko: '당첨자', th: 'ผู้โชคดี', zh: '中獎名單' },
+    'ticker.sample': { en: 'Demo · {name} won {prize}', ko: '예시 · {name}님 {prize} 당첨', th: 'ตัวอย่าง · {name} ได้รับ {prize}', zh: '示範 · {name} 抽中 {prize}' },
     'ticker.item': { en: '{name} won {prize}', ko: '{name}님 {prize} 당첨', th: '{name} ได้รับ {prize}', zh: '{name} 抽中 {prize}' },
     'modal.win': { en: 'Congratulations!', ko: '축하합니다!', th: 'ยินดีด้วย!', zh: '恭喜中獎' },
     'modal.lose': { en: 'One more spin!', ko: '스핀 1회 추가!', th: 'ได้รับสิทธิ์หมุนเพิ่ม 1 ครั้ง!', zh: '多一次轉盤機會！' },

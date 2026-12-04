@@ -15,7 +15,7 @@ window.EventSound = (function () {
   var noiseBuf = null;
   var sfxBus = null;
   var uiBus = null;
-  var lastHover = -Infinity;
+
   var bgmBus = null;
   var enabled = true;
   var clickUntil = 0;
@@ -209,7 +209,7 @@ window.EventSound = (function () {
     });
   }
   function prepareResult() {
-    ['reward', 'rewardLose'].forEach(function (key) {
+    ['reward', 'rewardLose', 'cheer'].forEach(function (key) {
       if (cfg.sounds[key]) loadClip(cfg.sounds[key]).bytes.catch(function () {});
     });
   }
@@ -476,14 +476,19 @@ window.EventSound = (function () {
     if (bgm.timer) clearInterval(bgm.timer);
     bgm.timer = null;
     if (bgm.file) { try { bgm.file.pause(); } catch (e) { /* 已停止 */ } bgm.file = null; }
+    if (bgm.media) { bgm.media.disconnect(); bgm.media = null; }
     bgm.started = false;
   }
 
   function bgmStart() {
     if (!enabled || bgm.started) return;
     if (cfg.sounds.bgm) {
-      bgm.file = playFile(cfg.sounds.bgm, true);
-      bgm.file.volume = 0.5;
+      if (!ensure()) return;
+      bgm.file = new Audio(cfg.sounds.bgm);
+      bgm.file.loop = true;
+      bgm.media = ctx.createMediaElementSource(bgm.file);
+      bgm.media.connect(bgmBus);
+      bgm.file.play().catch(function () { /* Playback can resume on the next gesture. */ });
       bgm.started = true;
       return;
     }
@@ -510,7 +515,6 @@ window.EventSound = (function () {
   }
 
   function bgmDuck(on) {
-    if (bgm.file) { bgm.file.volume = on ? 0.15 : 0.5; return; }
     if (!bgmBus) return;
     var t = ctx.currentTime;
     bgmBus.gain.cancelScheduledValues(t);
@@ -555,8 +559,6 @@ window.EventSound = (function () {
     // Hover cannot unlock browser audio; first pointerdown/keydown handles that.
     if (!enabled || !ctx || ctx.state !== 'running') return;
     var t = ctx.currentTime;
-    if (t - lastHover < 0.18) return;
-    lastHover = t;
     if (cfg.sounds.hover) {
       playClip(cfg.sounds.hover, 'interaction', (cfg.feedbackLevels || {}).hover);
       return;
@@ -570,9 +572,6 @@ window.EventSound = (function () {
       if (!ensure()) return;
       var t = ctx.currentTime + 0.005;
       clickUntil = t + 0.12;
-      bgmDuck(true);
-      stopReward();
-      prepareResult();
       if (cfg.sounds.click) {
         playClip(cfg.sounds.click, 'interaction', (cfg.feedbackLevels || {}).click);
         return;
@@ -592,6 +591,8 @@ window.EventSound = (function () {
 
   function drumroll(ms) {
     if (!enabled) return;
+    prepareResult();
+    stopReward();
     bgmDuck(true);
     stopSpin();
     var before = new Set(playing);
@@ -624,6 +625,7 @@ window.EventSound = (function () {
 
   function stopAll() {
     stopClip('interaction');
+    stopClip('cheer');
     stopReward();
     bgmStop();
     playing.forEach(function (n) {
@@ -643,6 +645,9 @@ window.EventSound = (function () {
     stopReward: stopReward,
     hover: hover,
     click: click,
+    cheer: function () {
+      if (!document.hidden) playClip(cfg.sounds.cheer, 'cheer', 1.25);
+    },
     drumroll: drumroll,
     stopSpin: stopSpin,
     finale: finale,

@@ -107,3 +107,17 @@ body[data-event-controls="christmas"] #btnShare > svg {
   margin: auto;
   color: var(--ev-control-ink);
 }
+
+.ev-ticker-items { gap: 0; }
+.cs-ticker-group { display: inline-flex; flex: none; gap: var(--ev-space-8); padding-inline-end: var(--ev-space-8); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  :is(button, a.ev-btn, [role="button"]):not(:disabled, [aria-disabled="true"]):hover {
+    animation: cs-button-jelly 360ms ease-out;
+  }
+}
+@keyframes cs-button-jelly {
+  0%, 100% { scale: 1; }
+  26% { scale: 1.055 .91; }
+  53% { scale: .97 1.055; }
+  76% { scale: 1.017 .98; }
+}
