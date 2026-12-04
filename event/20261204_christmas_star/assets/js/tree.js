@@ -462,7 +462,7 @@
     btnSpin.removeAttribute('aria-busy');
     modal.hidden = false;
     stage.classList.add('has-reward');
-    modal.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+    modal.scrollIntoView({ block: 'nearest', behavior: 'auto' });
     renderAutoControls();
     Sound.reward(autoResults ? !autoResults.some(function (result) { return !result.isLose; }) : prize.isLose);
     $('btnClose').focus({ preventScroll: true });

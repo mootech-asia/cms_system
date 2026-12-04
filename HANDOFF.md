@@ -209,9 +209,11 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
 
 - 2026-12-04／Codex：Christmas Star新模組已實作並完成本機瀏覽器驗證。基準main `6e18d9c`，目前main；新增`event/20261204_christmas_star`與八個`christmas-star.html`入口、Event選單／三語及商城選項、四方案宣傳圖。原輪盤保留。
   - 視覺與動態：約1:3成年韓系K-pop角色、三層禮物樹／獨立LED、數量選擇、左側獎項卡；角色固定站位。7×24原生RGBA PNG／12fps／2000ms，共用首尾與無損poster；網頁用新編號WebP圖集及canvas播放器，離屏／減少動態停在共同基準。保留多視圖、分層原稿、無損母帶與壓縮證據，沒有GLB冒充骨架模型。24新正式素材，其餘通用圖示／框飾／輔助按鈕與操作音效直接引用。
-  - 驗證：`verify-christmas-star.py`25項、`verify-christmas-star-cms.py`33項PASS；含三語×320/360/390/1440、批次／Skip／防重複扣次／返次／保存、空／零／長文、儲存拒絕、失敗重試、七段切換／12fps／減少動態／離屏、原轉盤共用元件座標。八個CMS×390/1440的內嵌、Shop／商城馬上抽、四商品圖與3–12獎項配置通過。原兩輪盤Auto與結果圖失敗回歸、四活動Shop跨八入口回歸PASS。根素材／event素材／結構／素材工具測試、npm build與diff check通過。
+  - 驗證：`verify-christmas-star.py`25項、`verify-christmas-star-cms.py`34項PASS；含三語×320/360/390/1440、批次／Skip／防重複扣次／返次／保存、空／零／長文、儲存拒絕、失敗重試、七段切換／12fps／減少動態／離屏、原轉盤共用元件座標。八個CMS×390/1440的內嵌、Shop／商城馬上抽、四商品圖與3–12獎項配置通過。原兩輪盤Auto與結果圖失敗回歸、四活動Shop跨八入口回歸PASS。根素材／event素材／結構／素材工具測試、npm build與diff check通過。
   - 效能／聲音：Chromium390×844、CPU6x、冷快取1.6Mbps/150ms模擬，約14.8秒可操作、初始2.80MB，角色開獎期間未消失；2秒idle主執行緒約718ms，開獎與揭曉約2110ms。BGM與SFX分開量測有訊號，靜音輸出0；數據不是實機保證。完整證據位於新活動docs/*VALIDATION.json／PERFORMANCE.json。
   - 已修正：短螢幕結果卡收下按鈕擋分頁、半透明底、錯誤緞帶比例、媒體偏好停幀與原生素材錨點；新模組主邏輯為tree.js，不沿用輪盤旋轉。
   - 限制：資料沿既有mock，未串正式資格／發獎／付款；未測實體手機，實際美術待使用者終審。Pages發布與commit以本次Git／Actions為準；確認前不宣稱已上線。
 
   - Christmas Star程式／素材提交：`55a389f`。24個新正式素材的提交欄據此填寫，使用者審核欄不改；下一提交只補交付追蹤。尚未推送或確認Pages結論。
+
+  - 初版已推main `d05f964`，Pages run47262556104與素材run47262556070均success。補做iPhone UA時發現本次新增的v2/site入口錯誤沿用甜點王國手機轉址，修正為`../site-mobile/christmas-star.html`；新增真實UA的Chromium模擬回歸，CMS／商城檢查更新為34項PASS（不是實體Safari驗證）。結果卡捲動改標準`auto`以維持瀏覽器相容。修正版提交與部署以最新Git／Actions為準。

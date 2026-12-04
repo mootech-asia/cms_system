@@ -256,6 +256,11 @@
     "artAndDrawNow": "PASS"
   },
   {
+    "mobileUserAgent": "iPhone Safari UA, Chromium emulation",
+    "v2Redirect": "christmas-star.html stays on Christmas activity",
+    "result": "PASS"
+  },
+  {
     "prizeDistribution": "3\u201312 across exactly 3 tiers; full name on gift activation",
     "result": "PASS"
   }

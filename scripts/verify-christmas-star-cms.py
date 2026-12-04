@@ -26,6 +26,12 @@ async def main():
     link=p.locator('[data-mall-draw-now]').first;assert 'christmas-star.html' in await link.get_attribute('href')
     await link.click();await p.wait_for_url('**/christmas-star.html*');await p.wait_for_function("document.querySelector('#luckyWheelFrame')?.contentWindow?.EventI18n")
     reports.append({'mall':root,'viewport':[width,844],'artAndDrawNow':'PASS'});await p.close();print('PASS',root,width,flush=True)
+  # Actual mobile UA must keep the new activity when v2 redirects to its mobile storefront.
+  p=await b.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,user_agent='Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 Version/17.0 Mobile/15E148 Safari/604.1')
+  await p.goto(f'{BASE}/v2/site/christmas-star.html?lang=en',wait_until='domcontentloaded');await p.wait_for_url('**/v2/site-mobile/christmas-star.html*')
+  f=p.frame_locator('#luckyWheelFrame');await f.locator('#loading').wait_for(state='hidden');assert await f.locator('.cs-gift').count()==7
+  await f.locator('#btnShop').scroll_into_view_if_needed();assert '/v2/site-mobile/mall.html' in await f.locator('#btnShop').get_attribute('href')
+  reports.append({'mobileUserAgent':'iPhone Safari UA, Chromium emulation','v2Redirect':'christmas-star.html stays on Christmas activity','result':'PASS'});await p.close()
   # Three-tier gift distribution supports the wheel's full 3–12 prize range without asset changes.
   p=await b.new_page(viewport={'width':360,'height':640});await p.goto(f'{BASE}/event/20261204_christmas_star/?lang=th',wait_until='domcontentloaded');await p.locator('#loading').wait_for(state='hidden')
   for count in range(7,13):
