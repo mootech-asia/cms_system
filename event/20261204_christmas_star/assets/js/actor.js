@@ -33,7 +33,17 @@
     canvas.hidden = false;
     trim(current.src);
     current.enter();
+    queueNextAtFinalLoop();
     prepareNext();
+  }
+  // Preload the following idle during the last loop. A draw can replace it at
+  // any time and always takes the next shared neutral pose.
+  function queueNextAtFinalLoop() {
+    if (!stopped() && current.loopsLeft === 1 && current.onLastLoop) {
+      var callback = current.onLastLoop;
+      current.onLastLoop = null;
+      callback();
+    }
   }
   function prepareNext() {
     if (loading || queued || !pending.length) return;
@@ -94,6 +104,7 @@
         frame = -1;
       } else {
         elapsed %= current.durationMs;
+        if (current.loopsLeft > 1) { current.loopsLeft--; queueNextAtFinalLoop(); }
       }
       started = time - elapsed;
     }
@@ -104,7 +115,7 @@
   function resume() {
     cancelAnimationFrame(raf); raf = 0; started = 0; frame = -1;
     if (current) draw(reduced.matches && current.celebrationPoseFrame ? current.celebrationPoseFrame : 0);
-    if (!stopped() && current) raf = requestAnimationFrame(tick);
+    if (!stopped() && current) { queueNextAtFinalLoop(); raf = requestAnimationFrame(tick); }
   }
   window.ChristmasActor = {
     load: load,
@@ -127,13 +138,14 @@
       discardWaiting(function (item) { return item.src === cfg.spinning; });
       prepareNext();
     },
-    request: function (src) {
+    request: function (src, loops, onLastLoop) {
       // Idle is replaceable. Each settled draw owns a full celebration, even
       // when Collect or the next draw arrives while the atlas is decoding.
       discardWaiting(function (item) { return cfg.idle.includes(item.src); });
       var spec = clip(src);
       return new Promise(function (entered) {
         pending.push({ src: src, frameCount: spec.frameCount, durationMs: spec.durationMs,
+          loopsLeft: loops, onLastLoop: onLastLoop,
           celebrationPoseFrame: spec.celebrationPoseFrame, enter: entered });
         prepareNext();
       });

@@ -16,7 +16,7 @@
 | IMG037 | [christmas_star_IMG037_mall-value.webp](../assets/images/mall/christmas_star_IMG037_mall-value.webp) | 商城超值主題宣傳圖 | 768×512 | 不透明 · webp | `mallProducts.value` |
 | IMG038 | [christmas_star_IMG038_mall-vip.webp](../assets/images/mall/christmas_star_IMG038_mall-vip.webp) | 商城 VIP 主題宣傳圖 | 768×512 | 不透明 · webp | `mallProducts.vip` |
 | IMG019 | [christmas_star_IMG019_poster.webp](../assets/images/mascot/christmas_star_IMG019_poster.webp) | 全動作共用角色基準幀 | 600×750 | 保留 alpha · webp | `mascot.poster` |
-| IMG045 | [christmas_star_IMG045_idle-1-atlas.webp](../assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp) | idle-1 第一版平滑微動圖集，第1/3段 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp?v=20261204-motion3-split.images.0` |
+| IMG045 | [christmas_star_IMG045_idle-1-atlas.webp](../assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp) | idle-1 第一版平滑微動圖集，第1/3段 | 2400×3000 | 保留 alpha · webp | `mascot.idle.0`、`mascot.clips.assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp?v=20261204-motion3-split.images.0` |
 | IMG046 | [christmas_star_IMG046_idle-2-atlas.webp](../assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp) | idle-2 第一版平滑微動圖集，第1/3段 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp?v=20261204-motion3-split.images.0` |
 | IMG047 | [christmas_star_IMG047_idle-3-atlas.webp](../assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp) | idle-3 第一版平滑微動圖集，第1/3段 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-motion3-split.images.0` |
 | IMG048 | [christmas_star_IMG048_anticipation-atlas.webp](../assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp) | anticipation 第一版平滑微動圖集，第1/3段 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp?v=20261204-motion3-split.images.0` |
@@ -52,13 +52,14 @@
 | IMG068 | [christmas_star_IMG068_win-2-atlas-3.webp](../assets/images/mascot/christmas_star_IMG068_win-2-atlas-3.webp) | win-2 第一版平滑微動圖集，第3/3段 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp?v=20261204-motion3-split.images.2` |
 | IMG062 | [christmas_star_IMG062_win-3-atlas-2.webp](../assets/images/mascot/christmas_star_IMG062_win-3-atlas-2.webp) | win-3 第一版平滑微動圖集，第2/3段 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion3-split.images.1` |
 | IMG069 | [christmas_star_IMG069_win-3-atlas-3.webp](../assets/images/mascot/christmas_star_IMG069_win-3-atlas-3.webp) | win-3 第一版平滑微動圖集，第3/3段 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion3-split.images.2` |
-| IMG070 | [christmas_star_IMG070_cheer-jump.webp](../assets/images/mascot/christmas_star_IMG070_cheer-jump.webp) | 中獎歡呼小跳，髮尾隨落地回擺 | 2400×3000 | 保留 alpha · webp | `mascot.result.0`、`mascot.clips.assets/images/mascot/christmas_star_IMG070_cheer-jump.webp?v=20261204-hair-jump-seam2.images.0` |
-| IMG071 | [christmas_star_IMG071_idle-wave.webp](../assets/images/mascot/christmas_star_IMG071_idle-wave.webp) | 待機朝觀眾揮手 | 2400×3000 | 保留 alpha · webp | `mascot.idle.0`、`mascot.clips.assets/images/mascot/christmas_star_IMG071_idle-wave.webp?v=host-native1.images.0` |
-| IMG072 | [christmas_star_IMG072_idle-tree.webp](../assets/images/mascot/christmas_star_IMG072_idle-tree.webp) | 待機向樹攤掌介紹 | 2400×3000 | 保留 alpha · webp | `mascot.idle.1`、`mascot.clips.assets/images/mascot/christmas_star_IMG072_idle-tree.webp?v=host-native1.images.0` |
-| IMG073 | [christmas_star_IMG073_idle-beat.webp](../assets/images/mascot/christmas_star_IMG073_idle-beat.webp) | 待機左右踏步帶拍 | 2400×3000 | 保留 alpha · webp | `mascot.idle.2`、`mascot.lose`、`mascot.clips.assets/images/mascot/christmas_star_IMG073_idle-beat.webp?v=host-native1.images.0` |
+| IMG070 | [christmas_star_IMG070_cheer-jump.webp](../assets/images/mascot/christmas_star_IMG070_cheer-jump.webp) | 中獎歡呼小跳，髮尾隨落地回擺 | 2400×3000 | 保留 alpha · webp | `mascot.result.1`、`mascot.clips.assets/images/mascot/christmas_star_IMG070_cheer-jump.webp?v=20261204-hair-jump-seam2.images.0` |
+| IMG071 | [christmas_star_IMG071_idle-wave.webp](../assets/images/mascot/christmas_star_IMG071_idle-wave.webp) | 待機朝觀眾揮手 | 2400×3000 | 保留 alpha · webp | `mascot.idle.1`、`mascot.clips.assets/images/mascot/christmas_star_IMG071_idle-wave.webp?v=host-native1.images.0` |
+| IMG072 | [christmas_star_IMG072_idle-tree.webp](../assets/images/mascot/christmas_star_IMG072_idle-tree.webp) | 待機向樹攤掌介紹 | 2400×3000 | 保留 alpha · webp | `mascot.idle.2`、`mascot.clips.assets/images/mascot/christmas_star_IMG072_idle-tree.webp?v=host-native1.images.0` |
+| IMG073 | [christmas_star_IMG073_idle-beat.webp](../assets/images/mascot/christmas_star_IMG073_idle-beat.webp) | 待機左右踏步帶拍 | 2400×3000 | 保留 alpha · webp | `mascot.idle.3`、`mascot.lose`、`mascot.clips.assets/images/mascot/christmas_star_IMG073_idle-beat.webp?v=host-native1.images.0` |
 | IMG074 | [christmas_star_IMG074_anticipation.webp](../assets/images/mascot/christmas_star_IMG074_anticipation.webp) | 抽獎握拳緊張期待 | 2400×3000 | 保留 alpha · webp | `mascot.spinning`、`mascot.clips.assets/images/mascot/christmas_star_IMG074_anticipation.webp?v=host-native1.images.0` |
-| IMG075 | [christmas_star_IMG075_win-clap.webp](../assets/images/mascot/christmas_star_IMG075_win-clap.webp) | 開獎笑著拍手 | 2400×3000 | 保留 alpha · webp | `mascot.result.1`、`mascot.clips.assets/images/mascot/christmas_star_IMG075_win-clap.webp?v=host-native1.images.0` |
-| IMG076 | [christmas_star_IMG076_win-arms.webp](../assets/images/mascot/christmas_star_IMG076_win-arms.webp) | 開獎向樹高舉雙臂歡呼 | 2400×3000 | 保留 alpha · webp | `mascot.result.2`、`mascot.clips.assets/images/mascot/christmas_star_IMG076_win-arms.webp?v=host-native1.images.0` |
+| IMG075 | [christmas_star_IMG075_win-clap.webp](../assets/images/mascot/christmas_star_IMG075_win-clap.webp) | 開獎笑著拍手 | 2400×3000 | 保留 alpha · webp | `mascot.result.2`、`mascot.clips.assets/images/mascot/christmas_star_IMG075_win-clap.webp?v=host-native1.images.0` |
+| IMG076 | [christmas_star_IMG076_win-arms.webp](../assets/images/mascot/christmas_star_IMG076_win-arms.webp) | 開獎向樹高舉雙臂歡呼 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG076_win-arms.webp?v=host-native1.images.0` |
+| IMG077 | [christmas_star_IMG077_raised-palms.webp](../assets/images/mascot/christmas_star_IMG077_raised-palms.webp) | 揭曉後張開五指高舉雙手，面向觀眾歡呼 | 2400×3000 | 保留 alpha · webp | `mascot.result.0`、`mascot.clips.assets/images/mascot/christmas_star_IMG077_raised-palms.webp?v=winter-palms1.images.0` |
 
 ### 背景音樂 — `assets/music/`
 
@@ -95,7 +96,7 @@
 |---|---|---|
 | CODE001 | [assets/js/tree.js](../assets/js/tree.js) | 三層樹禮物動態配置、減速追光、批次抽獎與不遮角色的結果卡 |
 | CODE002 | [assets/js/actor.js](../assets/js/actor.js) | 12fps高清姿勢圖集播放器、循環邊界切換、有限圖集快取與離屏暫停 |
-| CODE003 | [assets/css/theme.css](../assets/css/theme.css) | 獨立 LED 光帶、待機與開獎追光 |
+| CODE003 | [assets/css/theme.css](../assets/css/theme.css) | 三層 LED 流光、分相閃爍燈珠、微風飄雪與減少動態顯示 |
 | CODE004 | [assets/js/sound.js](../assets/js/sound.js) | 聖誕鈴聲背景樂、抽獎、揭曉與領取聲音合成 |
 | CODE005 | [index.html](../index.html) | 補充樹底中央金屬掛鉤，配合3–12禮物與既有鉤子座標；掛環與鉤心對位 |
 
@@ -111,7 +112,7 @@
 | 圖片 | [source/images/christmas_star_SRC004_red_controls](../source/images/christmas_star_SRC004_red_controls) | 與主按鈕相同紅絲絨及金色立體邊框的音效開關與左右箭頭原稿／輸出配方 | 3 |
 | 圖片 | [source/images/christmas_star_SRC005_cheer_jump](../source/images/christmas_star_SRC005_cheer_jump) | 中獎歡呼小跳與髮尾擺動繪稿、原生連續圖 | 35 |
 | 背景音樂 | [source/music/christmas_star_SRC006_seal-audio](../source/music/christmas_star_SRC006_seal-audio) | Seal Online /bgm/34.mp3 原曲 | 1 |
-| 圖片 | [source/images/christmas_star_SRC007_host_performance](../source/images/christmas_star_SRC007_host_performance) | 主持人六段全身逐格原畫、透明序列與匯出器 | 105 |
+| 圖片 | [source/images/christmas_star_SRC007_host_performance](../source/images/christmas_star_SRC007_host_performance) | 主持人七段全身逐格原畫、透明序列與匯出器 | 122 |
 | 音效 | [source/sounds/christmas_star_SRC008_host-voice.wav](../source/sounds/christmas_star_SRC008_host-voice.wav) | 先前試用的主持人女聲原檔，已退出活動播放 | 1 |
 
 ## 製作／替換驗收

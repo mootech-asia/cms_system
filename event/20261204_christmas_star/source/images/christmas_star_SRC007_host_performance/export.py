@@ -17,7 +17,7 @@ SPEC.loader.exec_module(material)
 material.CROWN = {}
 material.REGISTER = {1: .90, 2: .45, 3: .10, 12: .10, 13: .46, 14: .90}
 ACTIONS = {'idle-wave':71, 'idle-tree':72, 'idle-beat':73, 'anticipation':74,
-           'win-clap':75, 'win-arms':76}
+           'win-clap':75, 'win-arms':76, 'raised-palms':77}
 NEUTRAL = ROOT.parent / 'christmas_star_SRC003_continuous_motion/base-frame.png'
 
 

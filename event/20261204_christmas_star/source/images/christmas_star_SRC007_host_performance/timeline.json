@@ -62,6 +62,12 @@
       "nativeSheet": "win-arms.png",
       "frames": "win-arms-frames",
       "atlasId": "IMG076"
+    },
+    "raised-palms": {
+      "nativeSheet": "raised-palms.png",
+      "frames": "raised-palms-frames",
+      "atlasId": "IMG077",
+      "celebrationPoseFrame": 9
     }
   },
   "additionalCheer": "SRC005 / IMG070",

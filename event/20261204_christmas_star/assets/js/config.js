@@ -6,8 +6,8 @@ window.EVENT_CONFIG = {
     "vip": "assets/images/mall/christmas_star_IMG038_mall-vip.webp?v=20261204-art1"
   },
   "spinDurationMs": 4000,
-  "idleSwapMs": 6000,
-  "resultHoldMs": 2200,
+  "idleBreathingLoops": 5,
+  "resultHoldMs": 450,
   "prizeLimits": {
     "min": 3,
     "max": 12
@@ -55,18 +55,25 @@ window.EVENT_CONFIG = {
       "tileHeight": 750
     },
     "idle": [
+      "assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp?v=20261204-motion3-split",
       "assets/images/mascot/christmas_star_IMG071_idle-wave.webp?v=host-native1",
       "assets/images/mascot/christmas_star_IMG072_idle-tree.webp?v=host-native1",
       "assets/images/mascot/christmas_star_IMG073_idle-beat.webp?v=host-native1"
     ],
     "spinning": "assets/images/mascot/christmas_star_IMG074_anticipation.webp?v=host-native1",
     "result": [
+      "assets/images/mascot/christmas_star_IMG077_raised-palms.webp?v=winter-palms1",
       "assets/images/mascot/christmas_star_IMG070_cheer-jump.webp?v=20261204-hair-jump-seam2",
-      "assets/images/mascot/christmas_star_IMG075_win-clap.webp?v=host-native1",
-      "assets/images/mascot/christmas_star_IMG076_win-arms.webp?v=host-native1"
+      "assets/images/mascot/christmas_star_IMG075_win-clap.webp?v=host-native1"
     ],
     "lose": "assets/images/mascot/christmas_star_IMG073_idle-beat.webp?v=host-native1",
     "clips": {
+      "assets/images/mascot/christmas_star_IMG077_raised-palms.webp?v=winter-palms1": {
+        "frameCount": 16,
+        "durationMs": 1333.3333333333333,
+        "celebrationPoseFrame": 9,
+        "images": ["assets/images/mascot/christmas_star_IMG077_raised-palms.webp?v=winter-palms1"]
+      },
       "assets/images/mascot/christmas_star_IMG071_idle-wave.webp?v=host-native1": {
         "frameCount": 16,
         "durationMs": 1333.3333333333333,

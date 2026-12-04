@@ -26,7 +26,7 @@
   var recordPager = window.createRecordPager($('recordList'), t, renderRecords);
   var spinning = false;
   var toastTimer = null;
-  var idleTimer = null;
+  var performanceGeneration = 0;
   var idleIndex = 0;
   var mascotState = 'idle';
   var lastPrize = null;
@@ -157,27 +157,76 @@
     });
   }
 
-  function renderTree() { renderGiftLabels(); }
+  // Hook coordinates in the 680 × 800 tree art. The bottom centre hook is
+  // painted separately so its loop sits in front of the LED cable.
+  var hooks = [[230,289], [339,291], [441,289], [167,450], [280,473], [405,473], [511,450],
+    [109,645], [249,675], [340,687], [451,675], [576,645]];
+  var hanging = [];
+  var prizePool = prizes.slice();
+  function tierOf(slot) { return slot < 3 ? 0 : slot < 7 ? 1 : 2; }
+  function choose(items) { return items[Math.floor(Math.random() * items.length)]; }
+  function resizeTree(count) {
+    while (hanging.length !== count) {
+      var occupied = hanging.map(function (gift) { return gift.slot; });
+      var tiers = [0, 0, 0];
+      occupied.forEach(function (slot) { tiers[tierOf(slot)]++; });
+      if (hanging.length < count) {
+        var free = hooks.map(function (_, i) { return i; }).filter(function (slot) { return !occupied.includes(slot); });
+        var emptyTiers = free.filter(function (slot) { return tiers[tierOf(slot)] === 0; });
+        var id = prizePool.findIndex(function (_, i) { return !hanging.some(function (gift) { return gift.id === i; }); });
+        hanging.push({ id: id, slot: choose(emptyTiers.length ? emptyTiers : free) });
+      } else {
+        var positive = hanging.filter(function (gift) { return prizePool[gift.id].weight > 0; });
+        var removable = hanging.filter(function (gift) { return positive.length > 1 || gift !== positive[0]; });
+        var spare = removable.filter(function (gift) { return tiers[tierOf(gift.slot)] > 1; });
+        hanging.splice(hanging.indexOf(choose(spare.length ? spare : removable)), 1);
+      }
+    }
+    hanging.sort(function (a, b) { return a.id - b.id; });
+    prizes = hanging.map(function (gift) { return prizePool[gift.id]; });
+    n = prizes.length;
+  }
 
+  function lightStage() {
+    var bulbs = document.querySelector('.cs-bulbs');
+    document.querySelectorAll('.cs-led-rim path').forEach(function (wire, tier) {
+      var count = 7 + tier * 4;
+      for (var i = 0; i < count; i++) {
+        var point = wire.getPointAtLength(wire.getTotalLength() * (i + .5) / count);
+        var lamp = document.createElementNS(bulbs.namespaceURI, 'g');
+        lamp.setAttribute('transform', 'translate(' + point.x + ' ' + point.y + ')');
+        lamp.style.animationDelay = -(i * .71 + tier * 1.3) + 's';
+        lamp.innerHTML = '<circle class="halo" r="12"/><circle class="lens" r="6.8"/><circle class="filament" r="3"/>';
+        bulbs.append(lamp);
+      }
+    });
+    var snow = $('stageSnow');
+    for (var i = 0; i < 24; i++) {
+      var flake = document.createElement('i');
+      var size = 1 + Math.random() * 2.2;
+      var duration = 7 + Math.random() * 7;
+      flake.style.width = flake.style.height = size + 'px';
+      flake.style.left = (i / 24 * 105 - 6) + '%';
+      flake.style.setProperty('--snow-opacity', .30 + (size - 1) * .17);
+      flake.style.animationDuration = duration + 's';
+      flake.style.animationDelay = -Math.random() * duration + 's';
+      snow.append(flake);
+    }
+  }
+
+  function renderTree() { renderGiftLabels(); }
   function renderGiftLabels() {
     var groups = [[], [], []];
     $('wheelLabels').classList.toggle('is-dense', n > 9);
-    var counts = { 3: [1, 1, 1], 4: [1, 1, 2], 5: [1, 2, 2], 6: [2, 2, 2], 7: [2, 2, 3], 8: [2, 3, 3], 9: [3, 3, 3], 10: [3, 3, 4], 11: [3, 4, 4], 12: [3, 4, 5] };
-    var count = counts[n];
-    // Coordinates are the actual metal hook curls in the 680×800 tree artwork.
-    var hooks = [[[230, 289], [339, 291], [441, 289]], [[167, 450], [280, 473], [405, 473], [511, 450]], [[109, 645], [249, 675], [340, 687], [451, 675], [576, 645]]];
-    var index = 0;
-    count.forEach(function (amount, tier) {
-      for (var j = 0; j < amount; j++) {
-        var prize = prizes[index], name = String(pick(prize.name));
-        var hook = hooks[tier][amount === 1 ? 1 : j];
-        var x = hook[0] / 680 * 100, y = hook[1] / 800 * 100;
-        groups[tier].push('<li class="cs-gift" data-prize="' + index + '" data-hook="' + hook.join(',') + '" style="left:' + x + '%;top:' + y + '%;--gift-size:15%" title="' + esc(name) + '"><button type="button" class="cs-gift-button" data-prize="' + index + '" aria-label="' + esc(name) + '"><img src="' + esc(cfg.images.gift) + '" alt=""/><span class="cs-gift-number">' + (index + 1) + '</span></button><span class="cs-gift-name">' + esc(name) + '</span></li>');
-        index++;
-      }
+    hanging.forEach(function (gift, index) {
+      var name = String(pick(prizes[index].name));
+      var hook = hooks[gift.slot];
+      var x = hook[0] / 680 * 100, y = hook[1] / 800 * 100;
+      groups[tierOf(gift.slot)].push('<li class="cs-gift" data-prize="' + index + '" data-hook="' + hook.join(',') + '" style="left:' + x + '%;top:' + y + '%;--gift-size:15%" title="' + esc(name) + '"><button type="button" class="cs-gift-button" data-prize="' + index + '" aria-label="' + esc(name) + '"><img src="' + esc(cfg.images.gift) + '" alt=""/><span class="cs-gift-number">' + (gift.id + 1) + '</span></button><span class="cs-gift-name">' + esc(name) + '</span></li>');
     });
     $('wheelLabels').innerHTML = groups.map(function (items, i) { return '<li class="cs-tier" data-tier="' + i + '"><ol>' + items.join('') + '</ol></li>'; }).join('');
-    $('extraTreeHook').toggleAttribute('hidden', count[2] < 3);
+    $('extraTreeHook').toggleAttribute('hidden', !hanging.some(function (gift) { return gift.slot === 9; }));
+    if (stage.classList.contains('is-result')) finishChase(Number(stage.dataset.winner));
   }
 
   function renderContent() {
@@ -204,7 +253,7 @@
     group.className = 'cs-ticker-group';
     rows.forEach(function (row) {
       if (!row) return;
-      var prize = typeof row.prize === 'number' ? (prizes[row.prize] || {}).name : row.prize;
+      var prize = typeof row.prize === 'number' ? (content.prizes[row.prize] || {}).name : row.prize;
       if (!row.name || !prize) return;
       var item = document.createElement('span');
       item.className = 'ev-ticker-item';
@@ -262,11 +311,8 @@
     $('labelsState').textContent = t(on ? 'mock.on' : 'mock.off');
   }
 
-  // 所有吉祥物 GIF 都從同一張基準幀開始、回到同一張結束，且每段長度相同（cfg.mascot.loopMs），
-  // 所以切換時等目前這段播完一輪（剛好回到基準幀）再換，畫面不會跳；第一次顯示則立即換。
-
-  // Keep the current frame visible until the requested animation loads successfully.
-  // 第一段動畫可用後再依序預載其他動作；省流量模式／2G 改為按需載入。
+  // Warm the other atlases after the first performance. On limited connections
+  // the player decodes only the clips it actually needs.
   function preloadMascots() {
     var net = navigator.connection || {};
     if (net.saveData || /2g/.test(net.effectiveType || '')) return;
@@ -277,27 +323,27 @@
     (function next(i) { if (i < list.length) fetch(list[i], { cache: 'force-cache' }).then(function (response) { return response.arrayBuffer(); }).catch(function () {}).then(function () { next(i + 1); }); })(0);
   }
 
-  function showMascot(src, state) {
-    mascotState = state;
-    window.ChristmasActor.request(src);
-    renderAssetLabels();
-  }
-
   function setMascot(state) {
-    clearTimeout(idleTimer);
+    var generation = ++performanceGeneration;
+    mascotState = state;
+    renderAssetLabels();
     if (state === 'idle') {
-      var i = idleIndex % cfg.mascot.idle.length;
-      var src = cfg.mascot.idle[i];
-      showMascot(src, src.split('/').pop().replace(/\.[a-z]+$/, ''));
-      idleTimer = setTimeout(function () {
-        idleIndex++;
-        setMascot('idle');
-      }, cfg.idleSwapMs);
+      var idle = cfg.mascot.idle;
+      function schedule(breathing) {
+        if (generation !== performanceGeneration) return;
+        var src = breathing ? idle[0] : idle[1 + idleIndex++ % (idle.length - 1)];
+        window.ChristmasActor.request(src, breathing ? cfg.idleBreathingLoops : 1, function () {
+          schedule(!breathing);
+        });
+      }
+      schedule(true);
     } else {
-      // 「失望」動作還沒交付時先用「慶祝」那段
-      var key = state === 'lose' && !cfg.mascot.lose ? 'result' : state;
-      var clip = key === 'result' ? cfg.mascot.result[winIndex++ % cfg.mascot.result.length] : cfg.mascot[key];
-      showMascot(clip, state);
+      var clip = state === 'result' ? cfg.mascot.result[winIndex++ % cfg.mascot.result.length] : cfg.mascot[state];
+      if (state === 'result') {
+        window.ChristmasActor.request(clip, 1, function () {
+          if (generation === performanceGeneration) window.ChristmasActor.request(cfg.mascot.idle[0]);
+        });
+      } else window.ChristmasActor.request(clip);
     }
   }
 
@@ -549,30 +595,51 @@
   });
   // 獎項數量預覽（內部用）：獎項本來就由後台決定、扇區由程式依數量畫出；這裡只在本分頁暫時增減，
   // 方便看 3～12 項時盤面的樣子。快捷鍵 Ctrl+Alt+↑／↓（Mac：Control+Option+↑／↓），內部面板也有按鈕。
-  // 減少＝取前 N 項；增加＝補上「Prize N」假獎項（圖示沿用現有獎項輪流）。不會寫回後台。
   var PRIZE_PREVIEW_KEY = 'event-christmas-star-prize-preview';
-  var basePrizes = prizes.slice();
-  function previewPrizes(count) {
-    var list = basePrizes.slice(0, count);
-    for (var k = list.length; k < count; k++) {
-      var src = basePrizes[k % basePrizes.length] || {};
-      list.push({ name: I18n.all('mock.prize', { n: k + 1 }), icon: src.icon, weight: 10, isLose: false, preview: true });
+  var layoutKey = PRIZE_PREVIEW_KEY + '-hooks';
+  var contentKey = JSON.stringify([content.updatedAt, content.prizes]);
+  var configuredCount = n;
+  if (configuredCount) {
+    for (var k = configuredCount; k < cfg.prizeLimits.max; k++) {
+      prizePool.push({ name: I18n.all('mock.prize', { n: k + 1 }), icon: prizes[k % configuredCount].icon,
+        weight: 10, isLose: false, preview: true });
     }
-    return list;
+    var initialCount = configuredCount;
+    try {
+      var saved = JSON.parse(sessionStorage.getItem(layoutKey));
+      if (saved && saved.version === contentKey && Array.isArray(saved.gifts)) {
+        var entries = saved.gifts;
+        if (entries.length >= cfg.prizeLimits.min && entries.length <= cfg.prizeLimits.max &&
+            entries.every(function (entry) { return entry && Number.isInteger(entry.slot) && hooks[entry.slot] && Number.isInteger(entry.id) && prizePool[entry.id]; }) &&
+            new Set(entries.map(function (entry) { return entry.slot; })).size === entries.length &&
+            new Set(entries.map(function (entry) { return entry.id; })).size === entries.length &&
+            entries.some(function (entry) { return prizePool[entry.id].weight > 0; })) {
+          hanging = entries; initialCount = hanging.length;
+        }
+      } else if (!saved) {
+        var legacyCount = Number(sessionStorage.getItem(PRIZE_PREVIEW_KEY));
+        if (Number.isInteger(legacyCount) && legacyCount >= cfg.prizeLimits.min && legacyCount <= cfg.prizeLimits.max) initialCount = legacyCount;
+      }
+    } catch (e) { /* Storage is optional. */ }
+    if (!hanging.length) resizeTree(configuredCount);
+    resizeTree(initialCount);
+    rememberLayout();
+  }
+  function rememberLayout() {
+    try { sessionStorage.setItem(layoutKey, JSON.stringify({ version: contentKey, gifts: hanging })); } catch (e) { /* In-memory preview. */ }
   }
   function setPrizeCount(count, silent) {
-    if (!basePrizes.length || spinning || resultPending || !modal.hidden) return;
+    if (!configuredCount || spinning || resultPending || !modal.hidden) return;
     var lim = cfg.prizeLimits;
     if (count < lim.min || count > lim.max) {
       if (!silent) showToast(t('toast.prizeLimit', { min: lim.min, max: lim.max }));
       return;
     }
-    prizes = previewPrizes(count);
-    n = prizes.length;
+    resizeTree(count);
+    rememberLayout();
     renderTree();
     renderTicker();
     $('panelPrizeCount').textContent = n;
-    try { sessionStorage.setItem(PRIZE_PREVIEW_KEY, String(n)); } catch (e) { /* 只在本次頁面生效 */ }
     if (!silent) showToast(t('toast.prizes', { n: n }));
   }
   document.addEventListener('keydown', function (e) {
@@ -608,11 +675,6 @@
   $('panelPrizeMore').addEventListener('click', function () { setPrizeCount(n + 1); });
   $('panelPrizeLess').addEventListener('click', function () { setPrizeCount(n - 1); });
   $('panelPrizeClose').addEventListener('click', function () { setPanel(false); });
-  try {
-    var savedCount = Number(sessionStorage.getItem(PRIZE_PREVIEW_KEY));
-    if (savedCount && savedCount !== n) setPrizeCount(savedCount, true);
-  } catch (e) { /* 預設用後台數量 */ }
-
   document.addEventListener('ev:locale', renderLocale);
   document.addEventListener('ev:skin', function () { if (n) renderTree(); });
   window.EventShare.init(showToast);
@@ -684,6 +746,7 @@
   } catch (e) { /* 不支援 */ }
 
   document.body.classList.toggle('show-asset-labels', labelsOn());
+  lightStage();
   I18n.renderSwitcher($('langSwitch'));
   if (n) renderTree();
   else $('wheelEmpty').hidden = false;
