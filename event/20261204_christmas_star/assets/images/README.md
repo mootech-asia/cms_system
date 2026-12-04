@@ -8,13 +8,13 @@
 - `IMG037` — `christmas_star_IMG037_mall-value.webp`：商城超值主題宣傳圖；768×512。
 - `IMG038` — `christmas_star_IMG038_mall-vip.webp`：商城 VIP 主題宣傳圖；768×512。
 - `IMG019` — `christmas_star_IMG019_poster.webp`：全動作共用角色基準幀；600×750。
-- `IMG045` — `christmas_star_IMG045_idle-1-atlas.webp`：待機一：呼吸微笑與眨眼，6關鍵姿勢經DIS補間的24幀高清圖集；3600×3000。
-- `IMG046` — `christmas_star_IMG046_idle-2-atlas.webp`：待機二：揮手，6關鍵姿勢經DIS補間的24幀高清圖集；3600×3000。
-- `IMG047` — `christmas_star_IMG047_idle-3-atlas.webp`：待機三：歪頭，6關鍵姿勢經DIS補間的24幀高清圖集；3600×3000。
-- `IMG048` — `christmas_star_IMG048_anticipation-atlas.webp`：開獎期待，6關鍵姿勢經DIS補間的24幀高清圖集；3600×3000。
-- `IMG049` — `christmas_star_IMG049_win-1-atlas.webp`：中獎一：拍手，6關鍵姿勢經DIS補間的24幀高清圖集；3600×3000。
-- `IMG050` — `christmas_star_IMG050_win-2-atlas.webp`：中獎二：比心眨眼，6關鍵姿勢經DIS補間的24幀高清圖集；3600×3000。
-- `IMG051` — `christmas_star_IMG051_win-3-atlas.webp`：中獎三：歡呼，6關鍵姿勢經DIS補間的24幀高清圖集；3600×3000。
+- `IMG045` — `christmas_star_IMG045_idle-1-atlas.webp`：idle-1 第一版平滑微動圖集，第1/3段；2400×3000。
+- `IMG046` — `christmas_star_IMG046_idle-2-atlas.webp`：idle-2 第一版平滑微動圖集，第1/3段；2400×3000。
+- `IMG047` — `christmas_star_IMG047_idle-3-atlas.webp`：idle-3 第一版平滑微動圖集，第1/3段；2400×3000。
+- `IMG048` — `christmas_star_IMG048_anticipation-atlas.webp`：anticipation 第一版平滑微動圖集，第1/3段；2400×3000。
+- `IMG049` — `christmas_star_IMG049_win-1-atlas.webp`：win-1 第一版平滑微動圖集，第1/3段；2400×3000。
+- `IMG050` — `christmas_star_IMG050_win-2-atlas.webp`：win-2 第一版平滑微動圖集，第1/3段；2400×3000。
+- `IMG051` — `christmas_star_IMG051_win-3-atlas.webp`：win-3 第一版平滑微動圖集，第1/3段；2400×3000。
 - `IMG026` — `christmas_star_IMG026_stage-bg.webp`：獨立聖誕音樂廳舞台背景；750×1000。
 - `IMG039` — `christmas_star_IMG039_tree.webp`：三層聖誕樹，禮物與 LED 由程式獨立配置；680×800。
 - `IMG025` — `christmas_star_IMG025_share-preview.jpg`：聖誕活動社群分享圖；1200×630。
@@ -27,3 +27,20 @@
 - `IMG023` — `christmas_star_IMG023_period-badge.webp`：活動日期緞帶；480×64。
 - `IMG028` — `christmas_star_IMG028_ticker-bar.webp`：中獎跑馬燈框；690×64。
 - `IMG052` — `christmas_star_IMG052_rope.webp`：一體式完整長繩，單次貼圖、不重複拼接，末端接入木牌繩結；64×1536。
+- `IMG053` — `christmas_star_IMG053_sound-on.webp`：紅絲絨金框音效開啟；128×128。
+- `IMG054` — `christmas_star_IMG054_sound-off.webp`：紅絲絨金框音效關閉；128×128。
+- `IMG055` — `christmas_star_IMG055_arrow-frame.webp`：紅絲絨金框左右切換底圖；128×128。
+- `IMG056` — `christmas_star_IMG056_idle-1-atlas-2.webp`：idle-1 第一版平滑微動圖集，第2/3段；2400×3000。
+- `IMG063` — `christmas_star_IMG063_idle-1-atlas-3.webp`：idle-1 第一版平滑微動圖集，第3/3段；2400×3000。
+- `IMG057` — `christmas_star_IMG057_idle-2-atlas-2.webp`：idle-2 第一版平滑微動圖集，第2/3段；2400×3000。
+- `IMG064` — `christmas_star_IMG064_idle-2-atlas-3.webp`：idle-2 第一版平滑微動圖集，第3/3段；2400×3000。
+- `IMG058` — `christmas_star_IMG058_idle-3-atlas-2.webp`：idle-3 第一版平滑微動圖集，第2/3段；2400×3000。
+- `IMG065` — `christmas_star_IMG065_idle-3-atlas-3.webp`：idle-3 第一版平滑微動圖集，第3/3段；2400×3000。
+- `IMG059` — `christmas_star_IMG059_anticipation-atlas-2.webp`：anticipation 第一版平滑微動圖集，第2/3段；2400×3000。
+- `IMG066` — `christmas_star_IMG066_anticipation-atlas-3.webp`：anticipation 第一版平滑微動圖集，第3/3段；2400×3000。
+- `IMG060` — `christmas_star_IMG060_win-1-atlas-2.webp`：win-1 第一版平滑微動圖集，第2/3段；2400×3000。
+- `IMG067` — `christmas_star_IMG067_win-1-atlas-3.webp`：win-1 第一版平滑微動圖集，第3/3段；2400×3000。
+- `IMG061` — `christmas_star_IMG061_win-2-atlas-2.webp`：win-2 第一版平滑微動圖集，第2/3段；2400×3000。
+- `IMG068` — `christmas_star_IMG068_win-2-atlas-3.webp`：win-2 第一版平滑微動圖集，第3/3段；2400×3000。
+- `IMG062` — `christmas_star_IMG062_win-3-atlas-2.webp`：win-3 第一版平滑微動圖集，第2/3段；2400×3000。
+- `IMG069` — `christmas_star_IMG069_win-3-atlas-3.webp`：win-3 第一版平滑微動圖集，第3/3段；2400×3000。

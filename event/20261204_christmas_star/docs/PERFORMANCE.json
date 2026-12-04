@@ -234,5 +234,6 @@
       "bytes": 16892,
       "duration": 447
     }
-  ]
+  ],
+  "reportStatus": "Historical 12fps revision; not evidence for the current 24fps split-atlas release. Oversized 48-frame atlas failed the new CPU6x simulation; split-atlas retest remains pending after the explicitly authorized first release."
 }

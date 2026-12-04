@@ -140,8 +140,8 @@
     "result": "PASS"
   },
   {
-    "motion": "7 clips switch at boundaries; 12fps observed; reduced/offscreen stop",
-    "framesOver2200ms": 27,
+    "motion": "7 clips switch at boundaries; 24fps observed; reduced/offscreen stop",
+    "framesOver2200ms": 53,
     "result": "PASS"
   },
   {
@@ -175,36 +175,6 @@
         0.0,
         0.0,
         0.0
-      ],
-      "#btnAutoSpin": [
-        0.0,
-        0.0,
-        0.0,
-        0
-      ],
-      "#btnSkipSpin": [
-        0,
-        0.0,
-        0.0,
-        0
-      ],
-      "#btnShop": [
-        0,
-        0.0,
-        0,
-        0
-      ],
-      "#ticker": [
-        0,
-        0.0,
-        0,
-        0
-      ],
-      ".ev-info": [
-        0,
-        0.0,
-        0,
-        21.0
       ]
     },
     "result": "PASS"
@@ -232,36 +202,6 @@
         0.0,
         0.0,
         0.0
-      ],
-      "#btnAutoSpin": [
-        0.0,
-        0.0,
-        0.0,
-        0
-      ],
-      "#btnSkipSpin": [
-        0,
-        0.0,
-        0.0,
-        0
-      ],
-      "#btnShop": [
-        0,
-        0.0,
-        0,
-        0
-      ],
-      "#ticker": [
-        0,
-        0.0,
-        0,
-        0
-      ],
-      ".ev-info": [
-        0,
-        0.0,
-        0,
-        21.0
       ]
     },
     "result": "PASS"
@@ -289,36 +229,6 @@
         0.0,
         0.0,
         0.0
-      ],
-      "#btnAutoSpin": [
-        0.0,
-        0.0,
-        0.0,
-        0
-      ],
-      "#btnSkipSpin": [
-        0,
-        0.0,
-        0.0,
-        0
-      ],
-      "#btnShop": [
-        0,
-        0.0,
-        0,
-        0
-      ],
-      "#ticker": [
-        0,
-        0.0,
-        0,
-        0
-      ],
-      ".ev-info": [
-        0,
-        0.0,
-        0,
-        -21.0
       ]
     },
     "result": "PASS"
@@ -346,42 +256,12 @@
         0.0,
         0,
         0
-      ],
-      "#btnAutoSpin": [
-        0.0,
-        0.0,
-        0.0,
-        0
-      ],
-      "#btnSkipSpin": [
-        0,
-        0.0,
-        0.0,
-        0
-      ],
-      "#btnShop": [
-        0,
-        0.0,
-        0,
-        0
-      ],
-      "#ticker": [
-        0,
-        0.0,
-        0,
-        0
-      ],
-      ".ev-info": [
-        0,
-        0.0,
-        0,
-        0.0
       ]
     },
     "result": "PASS"
   },
   {
-    "sourceMotion": "7 × 24 PNG; identical common endpoints; 6 keys / HD texture → 23 distinct flowed poses each",
+    "sourceMotion": "7 ×48 PNG /24fps; identical common endpoints; one retained HD texture / continuous deformation →47 distinct frames each; first smooth revision",
     "result": "PASS"
   }
 ]

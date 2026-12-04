@@ -249,3 +249,12 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
   - 音效：已找到Git共91個音訊；Seal Online在 `docs/audio-audition/seal-online/audio` 有25候選，甜點王國亦獲准依需求選用。尚未套新聲音；人物完成後再做，不新增試聽網站。
   - 控制區新要求：剩餘次數獨立第一排；DRAW／Auto／Skip／Shop Now四顆於下方兩列、等寬對齊。明確等人物完成再修；未開始這項重排。
   - 工作樹另有前次已授權的紅金音效／箭頭素材、人物右移20px、Winners避星與各版Event日期排序；尚未提交／發布。局部九情境（en/ko/th×320/360/390）紅圖切換、Auto→Skip→結果翻頁、Winners字不壓星通過；CMS排序原34情境已驗。這些不得混寫成角色完成。
+
+- 2026-12-04／Codex：依使用者連續明確指示「上一輪先上正式，再回頭修動態」，先發布上一輪紅金音效／分頁按鈕、人物右移20px、Winners避星、各版Event日期排序，以及已預覽且流暢度獲肯定的SRC003第一版24fps微動。新大幅揮手試作被使用者指出閃爍、未通過，留在工作區，不替換正式。
+  - 控制區：剩餘次數獨立一整排；DRAW／Auto、Skip／Shop兩列四顆等寬等高，保留操作ID及既有商城返回路由。
+  - 角色：七段各48格／2000ms、600×750，首尾共用SRC003基準；本次是明確授權的先行平滑修正版，不冒稱新的兔比大幅展演。source003恢復48格PNG／無損母帶並保留可重建匯出器。
+  - 超大單張3600×6000圖集在CPU6x模擬嚴重掉幀，已拆為每段三張2400×3000（16格／張），保留每格600×750，RGB有損quality92、alpha逐格相同；播放器依每段frameCount／durationMs切換，共同首尾不再依賴每段等長。首屏只等高清poster，動畫下載完成前保留人物；decoded clip cache上限2，背景僅預取壓縮回應。
+  - 使用者最新釐清：秒數依演出，不固定2／3秒，要求只有任意動作無縫串聯與製作品質；已同步兔比SOP／CLAUDE／event-workflow。第一版既有微動仍為兩秒，並非後續硬限制。
+  - 驗證：分圖前活動功能／三語四尺寸與2×2排列25項、CMS／商城／排序34項、根1192素材／event299素材及49原稿、build與diff check通過。分圖後正式發布smoke另見RELEASE_VALIDATION.json。舊PERFORMANCE.json明確標歷史12fps，不能當本輪低階效能通過證據；使用者授權先發布，分圖後CPU6x重測放在後續動態工作。
+  - 新揮手中段預覽／workspace/deliverables/christmas-star/host-wave-cycle-24fps.mp4 已在對話貼出；使用者「有閃爍。不通過」，須修製作一致性，不准重貼為合格。暫存完整姿勢與試算在／tmp/christmas-wholepose，未套正式。音效選用仍在人物之後。
+  - 發布狀態：本段待本次commit／push／Pages結論與正式站抽驗補記，不提前宣稱已上線。

@@ -1,0 +1,16 @@
+{
+  "normalBrowser": "PASS",
+  "samplesOver2200ms": 48,
+  "all7SplitClips": "PASS",
+  "autoSkipAndPaging": "PASS",
+  "consoleErrors": [],
+  "sourceFrameSize": [
+    600,
+    750
+  ],
+  "partsPerClip": 3,
+  "partImageSize": [
+    2400,
+    3000
+  ]
+}

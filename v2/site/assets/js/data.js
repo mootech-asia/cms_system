@@ -325,13 +325,13 @@
     groups: [
       { title: 'Menu', items: ['index.html', 'hot-games.html', 'mini-games.html', 'slot.html', 'sport.html', 'live.html', 'fish.html', 'promotion.html'].map(navItem).concat([{ label: 'Mall', href: 'mall.html', icon: 'cart' }]) },
       { title: 'Event', items: [
-        { label: 'Daily Check-in', href: 'check-in.html', icon: 'calendarCheck' },
-        { label: 'Magic Card Pack', href: 'card-pack.html', icon: 'cardPack' },
-        { label: 'Sweet Kingdom Drop', href: 'sweet-kingdom.html', icon: 'cardPack' },
         { label: 'Christmas Star', href: 'christmas-star.html', icon: 'blindBox' },
+        { label: 'Sweet Kingdom Drop', href: 'sweet-kingdom.html', icon: 'cardPack' },
+        { label: 'Magic Card Pack', href: 'card-pack.html', icon: 'cardPack' },
         { label: 'Genie’s Gift', href: 'blind-box.html', icon: 'blindBox' },
         { label: 'Survival Spin', href: 'survival-spin.html', icon: 'survivalWheel' },
-        { label: 'Lucky Wheel', href: 'lucky-wheel.html', icon: 'wheel' }
+        { label: 'Lucky Wheel', href: 'lucky-wheel.html', icon: 'wheel' },
+        { label: 'Daily Check-in', href: 'check-in.html', icon: 'calendarCheck' },
       ] },
       { title: 'My Account', items: [
         { label: 'Account Overview', href: 'account.html', icon: 'grid' },

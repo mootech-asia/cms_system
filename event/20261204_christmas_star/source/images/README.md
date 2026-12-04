@@ -4,3 +4,5 @@
 
 - `christmas_star_SRC001_locked_art`：選定設定圖、原生角色序列、共用基準幀、無損母帶、分層場景與 UI／三語主標／商城原稿及匯出程式。
 - `christmas_star_SRC002_motion_flow`：1536px高清角色與512px六關鍵姿勢、600×750全身DIS序列／母帶／圖集、木牌長繩原稿及可重建配方。
+- `christmas_star_SRC003_continuous_motion`：第一版24fps平滑微動修正：單一高清紋理、七段48格PNG／母帶／配方；依使用者指示先發布，動作幅度與差異性另依兔比流程重做。
+- `christmas_star_SRC004_red_controls`：與主按鈕相同紅絲絨及金色立體邊框的音效開關與左右箭頭原稿／輸出配方。

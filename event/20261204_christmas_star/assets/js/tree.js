@@ -248,31 +248,13 @@
   // 所以切換時等目前這段播完一輪（剛好回到基準幀）再換，畫面不會跳；第一次顯示則立即換。
 
   // Keep the current frame visible until the requested animation loads successfully.
-  var mascotCache = {};
-  function loadMascot(src, done) {
-    if (!src) { if (done) done(false); return; }
-    var entry = mascotCache[src];
-    if (!entry || entry.failed) {
-      entry = mascotCache[src] = { ready: false, failed: false, cbs: [] };
-      var img = new Image();
-      img.decoding = 'async';
-      img.fetchPriority = 'low';
-      function settle(ok) {
-        entry.ready = ok;
-        entry.failed = !ok;
-        entry.cbs.splice(0).forEach(function (cb) { cb(ok); });
-      }
-      img.onload = function () { settle(true); };
-      img.onerror = function () { settle(false); };
-      img.src = src;
-    }
-    if (done) { if (entry.ready) done(true); else entry.cbs.push(done); }
-  }
   // 第一段動畫可用後再依序預載其他動作；省流量模式／2G 改為按需載入。
   function preloadMascots() {
     var net = navigator.connection || {};
     if (net.saveData || /2g/.test(net.effectiveType || '')) return;
-    var list = [cfg.mascot.spinning].concat(cfg.mascot.result, cfg.mascot.idle).filter(Boolean);
+    var list = [];
+    [cfg.mascot.spinning].concat(cfg.mascot.result, cfg.mascot.idle).filter(Boolean).forEach(function (src) { list = list.concat(cfg.mascot.clips[src].images); });
+    list = list.filter(function (url, i) { return list.indexOf(url) === i; });
     // Warm compressed responses; decoding every HD atlas competes with the visible performance.
     (function next(i) { if (i < list.length) fetch(list[i], { cache: 'force-cache' }).then(function (response) { return response.arrayBuffer(); }).catch(function () {}).then(function () { next(i + 1); }); })(0);
   }
@@ -614,7 +596,6 @@
     function add(src) { if (typeof src === 'string' && src) urls[new URL(src, document.baseURI).href] = true; }
     keys.forEach(function (key) { add(pick(cfg.images[key])); });
     add(cfg.mascot.poster);
-    add(cfg.mascot.idle[0]);
     prizes.forEach(function (p) { add(p.icon); });
     var list = Object.keys(urls);
     var done = 0;
@@ -642,10 +623,10 @@
       else setTimeout(Sound.preloadFeedback, 500);
       // Start the first animation after the stage is usable, then warm later states serially.
       setMascot('idle');
-      loadMascot(cfg.mascot.idle[0], function () {
+      window.ChristmasActor.load(cfg.mascot.idle[0]).then(function () {
         if (window.requestIdleCallback) requestIdleCallback(preloadMascots, { timeout: 4000 });
         else setTimeout(preloadMascots, 1000);
-      });
+      }).catch(function () {});
     }
     if (!overlay) { setMascot('idle'); return; }
     document.body.classList.add('is-loading');

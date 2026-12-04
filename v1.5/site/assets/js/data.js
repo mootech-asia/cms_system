@@ -1430,13 +1430,13 @@
       { id: 'mall', tKey: 'nav.Mall', url: 'mall.html', iconPath: 'pointmall.svg' }
     ] },
     { tKey: 'nav.Event', items: [
-      { id: 'dailyCheckin', tKey: 'nav.Check-in', url: 'check-in.html', icon: 'date.svg' },
-      { id: 'cardPack', tKey: 'nav.CardPack', url: 'card-pack.html', icon: 'card-pack.svg' },
-      { id: 'sweetKingdom', tKey: 'nav.SweetKingdom', url: 'sweet-kingdom.html', icon: 'card-pack.svg' },
       { id: 'christmasStar', tKey: 'nav.ChristmasStar', url: 'christmas-star.html', icon: 'blind-box.svg' },
+      { id: 'sweetKingdom', tKey: 'nav.SweetKingdom', url: 'sweet-kingdom.html', icon: 'card-pack.svg' },
+      { id: 'cardPack', tKey: 'nav.CardPack', url: 'card-pack.html', icon: 'card-pack.svg' },
       { id: 'blindBox', tKey: 'nav.BlindBox', url: 'blind-box.html', icon: 'blind-box.svg' },
       { id: 'survivalSpin', tKey: 'nav.SurvivalSpin', url: 'survival-spin.html', icon: 'survival-wheel.svg' },
-      { id: 'luckyWheel', tKey: 'nav.LuckyWheel', url: 'lucky-wheel.html', icon: 'wheel.svg' }
+      { id: 'luckyWheel', tKey: 'nav.LuckyWheel', url: 'lucky-wheel.html', icon: 'wheel.svg' },
+      { id: 'dailyCheckin', tKey: 'nav.Check-in', url: 'check-in.html', icon: 'date.svg' },
     ] },
     { tKey: 'userCenter.sidebar.myAccountTitle', items: [
       { id: 'accountOverview', tKey: 'userCenter.sidebar.accountOverview', url: 'account.html', icon: 'dashboard.svg' },

@@ -30,8 +30,9 @@ window.EVENT_CONFIG = {
     "btnPrimary": "assets/images/ui/christmas_star_IMG002_btn-primary.webp?v=20261204-art1",
     "rewardRope": "assets/images/ui/christmas_star_IMG052_rope.webp?v=20261204-rope3",
     "modalBg": "assets/images/ui/christmas_star_IMG022_modal-bg.webp?v=20261204-rope3",
-    "soundOn": "../shared/assets/images/shared_IMG004_icon-sound-on.webp",
-    "soundOff": "../shared/assets/images/shared_IMG003_icon-sound-off.webp",
+    "arrowFrame": "assets/images/ui/christmas_star_IMG055_arrow-frame.webp?v=20261204-red-controls",
+    "soundOn": "assets/images/ui/christmas_star_IMG053_sound-on.webp?v=20261204-red-controls",
+    "soundOff": "assets/images/ui/christmas_star_IMG054_sound-off.webp?v=20261204-red-controls",
     "share": "../shared/assets/images/shared_IMG002_icon-share.webp",
     "periodBadge": "assets/images/ui/christmas_star_IMG023_period-badge.webp?v=20261204-art1",
     "chancesBadge": "../20261111_lucky_wheel/assets/images/ui/lucky_wheel_IMG005_chances-badge.webp?v=20261118-perf1",
@@ -44,27 +45,92 @@ window.EVENT_CONFIG = {
     "gift": "assets/images/icons/christmas_star_IMG040_gift.webp?v=20261204-art1"
   },
   "mascot": {
-    "poster": "assets/images/mascot/christmas_star_IMG019_poster.webp?v=20261204-motion2",
+    "poster": "assets/images/mascot/christmas_star_IMG019_poster.webp?v=20261204-motion3-split",
     "loopMs": 2000,
-    "fps": 12,
+    "fps": 24,
     "atlas": {
-      "columns": 6,
+      "columns": 4,
       "rows": 4,
       "tileWidth": 600,
       "tileHeight": 750
     },
     "idle": [
-      "assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp?v=20261204-motion2",
-      "assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp?v=20261204-motion2",
-      "assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-motion2"
+      "assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp?v=20261204-motion3-split",
+      "assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp?v=20261204-motion3-split",
+      "assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-motion3-split"
     ],
-    "spinning": "assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp?v=20261204-motion2",
+    "spinning": "assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp?v=20261204-motion3-split",
     "result": [
-      "assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp?v=20261204-motion2",
-      "assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp?v=20261204-motion2",
-      "assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion2"
+      "assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp?v=20261204-motion3-split",
+      "assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp?v=20261204-motion3-split",
+      "assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion3-split"
     ],
-    "lose": "assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-motion2"
+    "lose": "assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-motion3-split",
+    "clips": {
+      "assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp?v=20261204-motion3-split": {
+        "frameCount": 48,
+        "durationMs": 2000,
+        "images": [
+          "assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp?v=20261204-motion3-split",
+          "assets/images/mascot/christmas_star_IMG056_idle-1-atlas-2.webp?v=20261204-motion3-split",
+          "assets/images/mascot/christmas_star_IMG063_idle-1-atlas-3.webp?v=20261204-motion3-split"
+        ]
+      },
+      "assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp?v=20261204-motion3-split": {
+        "frameCount": 48,
+        "durationMs": 2000,
+        "images": [
+          "assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp?v=20261204-motion3-split",
+          "assets/images/mascot/christmas_star_IMG057_idle-2-atlas-2.webp?v=20261204-motion3-split",
+          "assets/images/mascot/christmas_star_IMG064_idle-2-atlas-3.webp?v=20261204-motion3-split"
+        ]
+      },
+      "assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-motion3-split": {
+        "frameCount": 48,
+        "durationMs": 2000,
+        "images": [
+          "assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-motion3-split",
+          "assets/images/mascot/christmas_star_IMG058_idle-3-atlas-2.webp?v=20261204-motion3-split",
+          "assets/images/mascot/christmas_star_IMG065_idle-3-atlas-3.webp?v=20261204-motion3-split"
+        ]
+      },
+      "assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp?v=20261204-motion3-split": {
+        "frameCount": 48,
+        "durationMs": 2000,
+        "images": [
+          "assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp?v=20261204-motion3-split",
+          "assets/images/mascot/christmas_star_IMG059_anticipation-atlas-2.webp?v=20261204-motion3-split",
+          "assets/images/mascot/christmas_star_IMG066_anticipation-atlas-3.webp?v=20261204-motion3-split"
+        ]
+      },
+      "assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp?v=20261204-motion3-split": {
+        "frameCount": 48,
+        "durationMs": 2000,
+        "images": [
+          "assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp?v=20261204-motion3-split",
+          "assets/images/mascot/christmas_star_IMG060_win-1-atlas-2.webp?v=20261204-motion3-split",
+          "assets/images/mascot/christmas_star_IMG067_win-1-atlas-3.webp?v=20261204-motion3-split"
+        ]
+      },
+      "assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp?v=20261204-motion3-split": {
+        "frameCount": 48,
+        "durationMs": 2000,
+        "images": [
+          "assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp?v=20261204-motion3-split",
+          "assets/images/mascot/christmas_star_IMG061_win-2-atlas-2.webp?v=20261204-motion3-split",
+          "assets/images/mascot/christmas_star_IMG068_win-2-atlas-3.webp?v=20261204-motion3-split"
+        ]
+      },
+      "assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion3-split": {
+        "frameCount": 48,
+        "durationMs": 2000,
+        "images": [
+          "assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion3-split",
+          "assets/images/mascot/christmas_star_IMG062_win-3-atlas-2.webp?v=20261204-motion3-split",
+          "assets/images/mascot/christmas_star_IMG069_win-3-atlas-3.webp?v=20261204-motion3-split"
+        ]
+      }
+    }
   },
   "feedbackLevels": {
     "hover": 0.7,
@@ -95,11 +161,12 @@ window.EVENT_CONFIG = {
     "btnPrimary": "btn-primary · 400×110",
     "footerDeco": "footer-deco · 750×160",
     "title": "title-{locale} · 690×240",
-    "btnGo": "btn-go · 200×200",
-    "mascot": "6 keys / DIS full-pose flow · 24 frames · 12fps · 2000ms · HD 600×750 runtime tiles",
+    "btnGo": "btn-primary · 400×110",
+    "mascot": "First smooth revision · one HD texture · 48 frames /24fps · 3 atlas parts /600×750 tiles",
     "modalBg": "modal-bg · 600×760",
     "rewardRope": "continuous rope · 64×1536",
-    "sound": "icon-sound-on/off · 64×64",
+    "sound": "icon-sound-on/off · 128×128",
+    "arrowFrame": "arrow-frame · 128×128",
     "sharePreview": "share-preview.jpg · 1200×630 (og:image)",
     "rotateHint": "icon-rotate · 160×160",
     "tree": "tree · 680×800",

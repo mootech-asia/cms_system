@@ -12,12 +12,18 @@ async def main():
     await p.goto(f'{BASE}/{root}/christmas-star.html?lang=en',wait_until='domcontentloaded');await p.wait_for_function("document.querySelector('#luckyWheelFrame')?.contentWindow?.EventI18n")
     f=p.frame_locator('#luckyWheelFrame');await f.locator('#loading').wait_for(state='hidden')
     assert await f.locator('.cs-gift').count()==7
+    if root=='v2/site-mobile':
+     await p.evaluate('window.__v2mOpenMenuDrawer()');await p.locator('[data-drawer-panel]').wait_for(state='visible')
+    order=await p.evaluate("""()=>{let expected=['christmas-star.html','sweet-kingdom.html','card-pack.html','blind-box.html','survival-spin.html','lucky-wheel.html','check-in.html'];let file=el=>{let value=el.getAttribute('data-nav-href')||el.getAttribute('href');try{return new URL(value,location.href).pathname.split('/').pop()}catch{return ''}};for(let start of document.querySelectorAll('[href],[data-nav-href]')){if(file(start)!=='christmas-star.html')continue;for(let parent=start.parentElement;parent;parent=parent.parentElement){let names=[...parent.querySelectorAll('[href],[data-nav-href]')].map(file).filter(x=>expected.includes(x));if(new Set(names).size===7)return [...new Set(names)]}}return []}""")
+    assert order==['christmas-star.html','sweet-kingdom.html','card-pack.html','blind-box.html','survival-spin.html','lucky-wheel.html','check-in.html'],(root,order)
+    if root=='v2/site-mobile':
+     await p.locator('button[data-drawer-close]').click();await p.locator('[data-drawer-panel]').wait_for(state='hidden')
     assert not await f.locator('html').evaluate('(el)=>el.scrollWidth>innerWidth')
     assert await p.locator('[href*="christmas-star.html"],[data-nav-href*="christmas-star.html"]').count()>0 or root.startswith('v2/site-mobile')
     await f.locator('#btnShop').scroll_into_view_if_needed();href=await f.locator('#btnShop').get_attribute('href');assert '/'+root+'/mall.html' in href,(root,href);assert 'event=christmas_star' in href
     if root=='v3/site' and width==390:await p.screenshot(path='/tmp/christmas-cms-v3.png')
     assert not errors,(root,errors)
-    reports.append({'cms':root,'viewport':[width,844],'iframeAndShop':'PASS'})
+    reports.append({'cms':root,'viewport':[width,844],'iframeAndShop':'PASS','eventOrder':order})
     await p.goto(f'{BASE}/{root}/mall.html?event=christmas_star&lang=en',wait_until='domcontentloaded')
     button=p.locator('[data-mall-event="christmas_star"]');await button.wait_for();await p.wait_for_function("document.querySelector('[data-mall-event=christmas_star]')?.getAttribute('aria-pressed')==='true'")
     images=p.locator('.mall-promo-art img');assert await images.count()==4

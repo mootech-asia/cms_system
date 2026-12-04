@@ -1,5 +1,5 @@
 {
-  "conditions": "Chromium; 320×568,360×640,390×844,1440×900; browser simulation, no physical-device claim",
+  "conditions": "Chromium; 320\u00d7568,360\u00d7640,390\u00d7844,1440\u00d7900; browser simulation, no physical-device claim",
   "layout": [
     {
       "viewport": [
@@ -560,7 +560,7 @@
   "motion": [
     {
       "clip": "idle-1",
-      "source": "6 complete torso keys + HD head/hair/boots / DIS →24 samples",
+      "source": "6 complete torso keys + HD head/hair/boots / DIS \u219224 samples",
       "nativeTexture": [
         1024,
         1536
@@ -575,7 +575,7 @@
     },
     {
       "clip": "idle-2",
-      "source": "6 complete torso keys + HD head/hair/boots / DIS →24 samples",
+      "source": "6 complete torso keys + HD head/hair/boots / DIS \u219224 samples",
       "nativeTexture": [
         1024,
         1536
@@ -590,7 +590,7 @@
     },
     {
       "clip": "idle-3",
-      "source": "6 complete torso keys + HD head/hair/boots / DIS →24 samples",
+      "source": "6 complete torso keys + HD head/hair/boots / DIS \u219224 samples",
       "nativeTexture": [
         1024,
         1536
@@ -605,7 +605,7 @@
     },
     {
       "clip": "anticipation",
-      "source": "6 complete torso keys + HD head/hair/boots / DIS →24 samples",
+      "source": "6 complete torso keys + HD head/hair/boots / DIS \u219224 samples",
       "nativeTexture": [
         1024,
         1536
@@ -620,7 +620,7 @@
     },
     {
       "clip": "win-1",
-      "source": "6 complete torso keys + HD head/hair/boots / DIS →24 samples",
+      "source": "6 complete torso keys + HD head/hair/boots / DIS \u219224 samples",
       "nativeTexture": [
         1024,
         1536
@@ -635,7 +635,7 @@
     },
     {
       "clip": "win-2",
-      "source": "6 complete torso keys + HD head/hair/boots / DIS →24 samples",
+      "source": "6 complete torso keys + HD head/hair/boots / DIS \u219224 samples",
       "nativeTexture": [
         1024,
         1536
@@ -650,7 +650,7 @@
     },
     {
       "clip": "win-3",
-      "source": "6 complete torso keys + HD head/hair/boots / DIS →24 samples",
+      "source": "6 complete torso keys + HD head/hair/boots / DIS \u219224 samples",
       "nativeTexture": [
         1024,
         1536
@@ -664,5 +664,142 @@
       "bootTextureMaxMAE": 1.22
     }
   ],
-  "playbackEvidence": "/tmp/christmas-quality-playback.mp4"
+  "playbackEvidence": "/tmp/christmas-quality-playback.mp4",
+  "redControlsAndTickerRevision": [
+    {
+      "lang": "en",
+      "viewport": [
+        320,
+        568
+      ],
+      "soundToggle": "PASS",
+      "newRedControls": "IMG053/IMG054/IMG055",
+      "paging": "PASS",
+      "tickerStarGapPx": 12.03,
+      "overflow": false
+    },
+    {
+      "lang": "en",
+      "viewport": [
+        360,
+        640
+      ],
+      "soundToggle": "PASS",
+      "newRedControls": "IMG053/IMG054/IMG055",
+      "paging": "PASS",
+      "tickerStarGapPx": 12.01,
+      "overflow": false
+    },
+    {
+      "lang": "en",
+      "viewport": [
+        390,
+        844
+      ],
+      "soundToggle": "PASS",
+      "newRedControls": "IMG053/IMG054/IMG055",
+      "paging": "PASS",
+      "tickerStarGapPx": 11.99,
+      "overflow": false
+    },
+    {
+      "lang": "ko",
+      "viewport": [
+        320,
+        568
+      ],
+      "soundToggle": "PASS",
+      "newRedControls": "IMG053/IMG054/IMG055",
+      "paging": "PASS",
+      "tickerStarGapPx": 12.03,
+      "overflow": false
+    },
+    {
+      "lang": "ko",
+      "viewport": [
+        360,
+        640
+      ],
+      "soundToggle": "PASS",
+      "newRedControls": "IMG053/IMG054/IMG055",
+      "paging": "PASS",
+      "tickerStarGapPx": 12.01,
+      "overflow": false
+    },
+    {
+      "lang": "ko",
+      "viewport": [
+        390,
+        844
+      ],
+      "soundToggle": "PASS",
+      "newRedControls": "IMG053/IMG054/IMG055",
+      "paging": "PASS",
+      "tickerStarGapPx": 11.99,
+      "overflow": false
+    },
+    {
+      "lang": "th",
+      "viewport": [
+        320,
+        568
+      ],
+      "soundToggle": "PASS",
+      "newRedControls": "IMG053/IMG054/IMG055",
+      "paging": "PASS",
+      "tickerStarGapPx": 12.03,
+      "overflow": false
+    },
+    {
+      "lang": "th",
+      "viewport": [
+        360,
+        640
+      ],
+      "soundToggle": "PASS",
+      "newRedControls": "IMG053/IMG054/IMG055",
+      "paging": "PASS",
+      "tickerStarGapPx": 12.01,
+      "overflow": false
+    },
+    {
+      "lang": "th",
+      "viewport": [
+        390,
+        844
+      ],
+      "soundToggle": "PASS",
+      "newRedControls": "IMG053/IMG054/IMG055",
+      "paging": "PASS",
+      "tickerStarGapPx": 11.99,
+      "overflow": false
+    }
+  ],
+  "firstSmoothRelease": {
+    "status": "local validation before publication",
+    "source": "SRC003 one retained HD texture / continuous UV deformation; not the larger Rabbit workflow redesign",
+    "fps": 24,
+    "frames": 48,
+    "loopMs": 2000,
+    "tile": [
+      600,
+      750
+    ],
+    "atlas": [
+      2400,
+      3000
+    ],
+    "decodedCacheLimit": 2,
+    "layout": "full-width chances badge, then DRAW/Auto and Skip/Shop in equal 2-column grid",
+    "functionalEvidence": "VALIDATION.json:25 cases; CMS_VALIDATION.json pending rerun",
+    "visualEvidence": [
+      "/tmp/christmas-en-390-result.png",
+      "/tmp/christmas-ko-360-result.png",
+      "/tmp/christmas-th-390-result.png"
+    ],
+    "partsPerClip": 3,
+    "framesPerPart": 16,
+    "normalValidation": "25 functional/layout cases passed before splitting; release smoke validates new split renderer",
+    "lowEndSimulation": "previous oversized atlas failed; split renderer low-end retest postponed until after authorized release"
+  }
 }

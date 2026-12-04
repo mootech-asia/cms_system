@@ -5,7 +5,16 @@
       390,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v1.5/site",
@@ -21,7 +30,16 @@
       1440,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v1.5/site",
@@ -37,7 +55,16 @@
       390,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v2/site",
@@ -53,7 +80,16 @@
       1440,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v2/site",
@@ -69,7 +105,16 @@
       390,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v2/site-mobile",
@@ -85,7 +130,16 @@
       1440,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v2/site-mobile",
@@ -101,7 +155,16 @@
       390,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v3/site",
@@ -117,7 +180,16 @@
       1440,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v3/site",
@@ -133,7 +205,16 @@
       390,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v3/site-mobile",
@@ -149,7 +230,16 @@
       1440,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v3/site-mobile",
@@ -165,7 +255,16 @@
       390,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v4/site",
@@ -181,7 +280,16 @@
       1440,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v4/site",
@@ -197,7 +305,16 @@
       390,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v5/site",
@@ -213,7 +330,16 @@
       1440,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v5/site",
@@ -229,7 +355,16 @@
       390,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v6/site",
@@ -245,7 +380,16 @@
       1440,
       844
     ],
-    "iframeAndShop": "PASS"
+    "iframeAndShop": "PASS",
+    "eventOrder": [
+      "christmas-star.html",
+      "sweet-kingdom.html",
+      "card-pack.html",
+      "blind-box.html",
+      "survival-spin.html",
+      "lucky-wheel.html",
+      "check-in.html"
+    ]
   },
   {
     "mall": "v6/site",

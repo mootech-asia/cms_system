@@ -20,11 +20,20 @@ async def main():
     assert await p.locator('#btnSound').evaluate('(el)=>el.getBoundingClientRect().width')==36
     assert not re.search('[\u4e00-\u9fff]',await p.locator('body').inner_text())
     assert await p.locator('#drawQuantity').count()==0
+    layout=await p.evaluate("""()=>{let sels=['.ev-chances','#btnSpin','#btnAutoSpin','#btnSkipSpin','#btnShop'];return sels.map(s=>{let r=document.querySelector(s).getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height,bottom:r.bottom}})}""")
+    badge,draw,auto,skip,shop=layout
+    assert max(x['w']for x in layout[1:])-min(x['w']for x in layout[1:])<.2,layout
+    assert max(x['h']for x in layout[1:])-min(x['h']for x in layout[1:])<.2,layout
+    assert all(x['h']>=44 for x in layout[1:]),layout
+    assert abs(draw['y']-auto['y'])<.2 and abs(skip['y']-shop['y'])<.2,layout
+    assert abs(draw['x']-skip['x'])<.2 and abs(auto['x']-shop['x'])<.2,layout
+    assert badge['bottom']<draw['y']<skip['y'] and abs(badge['x']-draw['x'])<.2,layout
+    assert abs(badge['w']-(shop['x']+shop['w']-draw['x']))<.2,layout
     await p.locator('#btnAutoSpin').click();await p.locator('#resultModal').wait_for(state='visible')
     assert await p.locator('#autoResults li').count()==10
     assert await p.locator('#chances').inner_text()=='0'
     await p.locator('#btnNext').click();assert await p.locator('#resultPage').inner_text()=='2 / 10'
-    canvas=await p.locator('#mascotCanvas').bounding_box();card=await p.locator('#resultModal').bounding_box()
+    canvas=await p.locator('.cs-host').bounding_box();card=await p.locator('#resultModal').bounding_box()
     # Protect the whole character canvas, including maximum hand excursions, from the reward card.
     assert card['x']+card['width']<=canvas['x']+canvas['width']*(140/600),(locale,width,card,canvas)
     if width in [360,390]:await p.screenshot(path=f'/tmp/christmas-{locale}-{width}-result.png')
@@ -48,7 +57,9 @@ async def main():
   # Real source/renderer frame cadence and all seven seamless transitions, including reduced motion.
   p,errors=await setup(b);await p.wait_for_function("document.querySelector('#mascotCanvas').dataset.frame !== undefined")
   await p.evaluate('''()=>{window.framesSeen=[];let c=document.querySelector('#mascotCanvas');window.frameObserver=new MutationObserver(()=>framesSeen.push({t:performance.now(),i:Number(c.dataset.frame),clip:c.dataset.clip}));frameObserver.observe(c,{attributes:true,attributeFilter:['data-frame']});}''')
-  await p.wait_for_timeout(2200);seen=await p.evaluate('framesSeen');assert 22<=len(seen)<=29,len(seen)
+  await p.wait_for_timeout(2200);seen=await p.evaluate('framesSeen');assert 45<=len(seen)<=60,len(seen)
+  assert max(x["i"]for x in seen)>=40,seen
+  cadence=sorted(b["t"]-a["t"]for a,b in zip(seen,seen[1:])if b["i"]!=a["i"]);assert 30<=cadence[len(cadence)//2]<=55,cadence
   clips=await p.evaluate('EVENT_CONFIG.mascot.idle.concat([EVENT_CONFIG.mascot.spinning],EVENT_CONFIG.mascot.result)')
   for src in clips:
    print('checking clip',src,flush=True)
@@ -57,7 +68,7 @@ async def main():
    await p.wait_for_timeout(200)
   await p.emulate_media(reduced_motion='reduce');await p.wait_for_timeout(200);first=await p.locator('#mascotCanvas').get_attribute('data-frame');await p.wait_for_timeout(300);assert await p.locator('#mascotCanvas').get_attribute('data-frame')==first=='0'
   await p.emulate_media(reduced_motion='no-preference');await p.locator('.ev-info').scroll_into_view_if_needed();await p.wait_for_timeout(200);first=await p.locator('#mascotCanvas').get_attribute('data-frame');await p.wait_for_timeout(250);assert await p.locator('#mascotCanvas').get_attribute('data-frame')==first
-  reports.append({'motion':'7 clips switch at boundaries; 12fps observed; reduced/offscreen stop','framesOver2200ms':len(seen),'result':'PASS'});await p.close()
+  reports.append({'motion':'7 clips switch at boundaries; 24fps observed; reduced/offscreen stop','framesOver2200ms':len(seen),'result':'PASS'});await p.close()
   # Storage rejection keeps a functional in-memory draw.
   p=await b.new_page(viewport={'width':390,'height':844});await p.add_init_script("Storage.prototype.getItem=function(){throw new Error('denied')};Storage.prototype.setItem=function(){throw new Error('denied')}")
   await p.goto(f'{BASE}/event/{EVENT}/',wait_until='domcontentloaded');await p.locator('#loading').wait_for(state='hidden');await p.locator('#btnSpin').click();await p.locator('#btnSkipSpin').click();await p.locator('#resultModal').wait_for(state='visible');reports.append({'scenario':'storage denied','result':'PASS'});await p.close()
@@ -69,17 +80,17 @@ async def main():
    pages=[];coords=[]
    for event in ['20261111_lucky_wheel',EVENT]:
     p=await b.new_page(viewport={'width':w,'height':h});await p.goto(f'{BASE}/event/{event}/?lang=en',wait_until='domcontentloaded');await p.locator('#loading').wait_for(state='hidden');pages.append(p)
-    coords.append(await p.evaluate("Object.fromEntries(['.ev-title','.ev-period-wrap','#wheelArea','#btnAutoSpin','#btnSkipSpin','#btnShop','#ticker','.ev-info'].map(s=>{let r=document.querySelector(s).getBoundingClientRect();return [s,[r.x,r.y,r.width,r.height]]}))"))
+    coords.append(await p.evaluate("Object.fromEntries(['.ev-title','.ev-period-wrap','#wheelArea'].map(s=>{let r=document.querySelector(s).getBoundingClientRect();return [s,[r.x,r.y,r.width,r.height]]}))"))
    diff={key:[round(y-x,3) for x,y in zip(coords[0][key],coords[1][key])] for key in coords[0]};assert all(abs(n)<=.1 for key,values in diff.items() for n in (values[:3] if key=='.ev-info' else values)),(w,h,diff)
    reports.append({'layoutViewport':[w,h],'sharedPositionDeltas':diff,'result':'PASS'})
    for p in pages:await p.close()
   await b.close()
  # All seven authoritative clips use six key poses and registered full-pose flow and share actual RGBA endpoint pixels.
- source=ROOT/f'event/{EVENT}/source/images/christmas_star_SRC002_motion_flow';base=Image.open(source/'base-frame.png').convert('RGBA').tobytes()
+ source=ROOT/f'event/{EVENT}/source/images/christmas_star_SRC003_continuous_motion';base=Image.open(source/'base-frame.png').convert('RGBA').tobytes()
  for clip in ['idle-1','idle-2','idle-3','anticipation','win-1','win-2','win-3']:
-  frames=[Image.open(source/(clip+'-frames')/f'{i:03d}.png').convert('RGBA') for i in range(24)]
+  frames=[Image.open(source/(clip+'-frames')/f'{i:03d}.png').convert('RGBA') for i in range(48)]
   assert frames[0].tobytes()==frames[-1].tobytes()==base
-  assert len({f.tobytes() for f in frames})==23
- reports.append({'sourceMotion':'7 × 24 PNG; identical common endpoints; 6 keys / HD texture → 23 distinct flowed poses each','result':'PASS'})
+  assert len({f.tobytes() for f in frames})==47
+ reports.append({'sourceMotion':'7 ×48 PNG /24fps; identical common endpoints; one retained HD texture / continuous deformation →47 distinct frames each; first smooth revision','result':'PASS'})
  (ROOT/f'event/{EVENT}/docs/VALIDATION.json').write_text(json.dumps(reports,ensure_ascii=False,indent=2)+'\n');print('PASS',len(reports),'checks')
 asyncio.run(main())

@@ -2958,8 +2958,7 @@
         "20261111_survival_spin:skins.survival.images.soundOff",
         "20261118_blind_box:images.soundOff",
         "20261118_card_pack:images.soundOff",
-        "20261202_sweet_kingdom:images.soundOff",
-        "20261204_christmas_star:images.soundOff"
+        "20261202_sweet_kingdom:images.soundOff"
       ]
     },
     {
@@ -2980,8 +2979,7 @@
         "20261111_survival_spin:skins.survival.images.soundOn",
         "20261118_blind_box:images.soundOn",
         "20261118_card_pack:images.soundOn",
-        "20261202_sweet_kingdom:images.soundOn",
-        "20261204_christmas_star:images.soundOn"
+        "20261202_sweet_kingdom:images.soundOn"
       ]
     },
     {
@@ -4411,8 +4409,8 @@
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 212294,
-      "sha256": "f6439c491c8305cd0b2b46793d5e3146d11066e692e91b5b81ece24998f7223f",
+      "bytes": 223742,
+      "sha256": "01e9fbdb9f59a92378dbebe781057d9699f6c3d888d597191dbb472eb665a700",
       "slots": [
         "mascot.poster"
       ]
@@ -4422,17 +4420,17 @@
       "id": "IMG045",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp",
-      "purpose": "待機一：呼吸微笑與眨眼，6關鍵姿勢經DIS補間的24幀高清圖集",
-      "width": 3600,
+      "purpose": "idle-1 第一版平滑微動圖集，第1/3段",
+      "width": 2400,
       "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 1594014,
-      "sha256": "d49613028e77d3b4872b02483a16a0a7c290aa1d4df677ec37dfd3cc8f51f112",
-      "animationFrames": 24,
-      "animationFps": 12,
-      "durationMs": 2000,
+      "bytes": 1192284,
+      "sha256": "0cc1043ef9ee9f5bbeb253c0547f65ee0f070d7389a6d4286377975212d2c484",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 667,
       "tileWidth": 600,
       "tileHeight": 750,
       "sourceCanvas": [
@@ -4440,26 +4438,33 @@
         750
       ],
       "slots": [
-        "mascot.idle.0"
+        "mascot.idle.0",
+        "mascot.clips.assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp?v=20261204-motion3-split.images.0"
       ],
-      "sourceMethod": "6 ×512px key poses +1024×1536 stable texture →24 RGBA frames; full-pose DIS with head rigid stabilization and shared color/alpha correspondence"
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "frameRange": [
+        0,
+        15
+      ]
     },
     {
       "event": "20261204_christmas_star",
       "id": "IMG046",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp",
-      "purpose": "待機二：揮手，6關鍵姿勢經DIS補間的24幀高清圖集",
-      "width": 3600,
+      "purpose": "idle-2 第一版平滑微動圖集，第1/3段",
+      "width": 2400,
       "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 1623418,
-      "sha256": "57ecbbec37173073c5cf5aac38276dc5a46f736595583dd44f8a3b9b32e338db",
-      "animationFrames": 24,
-      "animationFps": 12,
-      "durationMs": 2000,
+      "bytes": 1225768,
+      "sha256": "0415d3dedd8d2d61a301b11190faddd95131c16d5f4e1175d3dc83e590a4a035",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 667,
       "tileWidth": 600,
       "tileHeight": 750,
       "sourceCanvas": [
@@ -4467,26 +4472,33 @@
         750
       ],
       "slots": [
-        "mascot.idle.1"
+        "mascot.idle.1",
+        "mascot.clips.assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp?v=20261204-motion3-split.images.0"
       ],
-      "sourceMethod": "6 ×512px key poses +1024×1536 stable texture →24 RGBA frames; full-pose DIS with head rigid stabilization and shared color/alpha correspondence"
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "frameRange": [
+        0,
+        15
+      ]
     },
     {
       "event": "20261204_christmas_star",
       "id": "IMG047",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp",
-      "purpose": "待機三：歪頭，6關鍵姿勢經DIS補間的24幀高清圖集",
-      "width": 3600,
+      "purpose": "idle-3 第一版平滑微動圖集，第1/3段",
+      "width": 2400,
       "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 1634768,
-      "sha256": "d29ce11282b73e13e29ef3a4b5800822b38b0b5fee014e2105646f0a25d6dd29",
-      "animationFrames": 24,
-      "animationFps": 12,
-      "durationMs": 2000,
+      "bytes": 1200032,
+      "sha256": "82412106d8e34e55398c7df578fcace4e85d6d89d9b368971314975161803526",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 667,
       "tileWidth": 600,
       "tileHeight": 750,
       "sourceCanvas": [
@@ -4495,26 +4507,33 @@
       ],
       "slots": [
         "mascot.idle.2",
-        "mascot.lose"
+        "mascot.lose",
+        "mascot.clips.assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-motion3-split.images.0"
       ],
-      "sourceMethod": "6 ×512px key poses +1024×1536 stable texture →24 RGBA frames; full-pose DIS with head rigid stabilization and shared color/alpha correspondence"
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "frameRange": [
+        0,
+        15
+      ]
     },
     {
       "event": "20261204_christmas_star",
       "id": "IMG048",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp",
-      "purpose": "開獎期待，6關鍵姿勢經DIS補間的24幀高清圖集",
-      "width": 3600,
+      "purpose": "anticipation 第一版平滑微動圖集，第1/3段",
+      "width": 2400,
       "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 1634242,
-      "sha256": "45c1645a7c5605dbfadf56cb8637f5f436eca0ee36bd52d310be32c9471618ac",
-      "animationFrames": 24,
-      "animationFps": 12,
-      "durationMs": 2000,
+      "bytes": 1214640,
+      "sha256": "f0d8cdf48696002b325d8a0afc2caa535e415311e217f31b29493de8f0837527",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 667,
       "tileWidth": 600,
       "tileHeight": 750,
       "sourceCanvas": [
@@ -4522,26 +4541,33 @@
         750
       ],
       "slots": [
-        "mascot.spinning"
+        "mascot.spinning",
+        "mascot.clips.assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp?v=20261204-motion3-split.images.0"
       ],
-      "sourceMethod": "6 ×512px key poses +1024×1536 stable texture →24 RGBA frames; full-pose DIS with head rigid stabilization and shared color/alpha correspondence"
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "frameRange": [
+        0,
+        15
+      ]
     },
     {
       "event": "20261204_christmas_star",
       "id": "IMG049",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp",
-      "purpose": "中獎一：拍手，6關鍵姿勢經DIS補間的24幀高清圖集",
-      "width": 3600,
+      "purpose": "win-1 第一版平滑微動圖集，第1/3段",
+      "width": 2400,
       "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 1605744,
-      "sha256": "2403f0e5025eeed4832cfec90bf6ace344c54ee3e119f82236711644654cd4fc",
-      "animationFrames": 24,
-      "animationFps": 12,
-      "durationMs": 2000,
+      "bytes": 1199270,
+      "sha256": "d09643ad5c6635a678de9ace29e4e0da51dff868a6720aba14923b88273a18f4",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 667,
       "tileWidth": 600,
       "tileHeight": 750,
       "sourceCanvas": [
@@ -4549,26 +4575,33 @@
         750
       ],
       "slots": [
-        "mascot.result.0"
+        "mascot.result.0",
+        "mascot.clips.assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp?v=20261204-motion3-split.images.0"
       ],
-      "sourceMethod": "6 ×512px key poses +1024×1536 stable texture →24 RGBA frames; full-pose DIS with head rigid stabilization and shared color/alpha correspondence"
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "frameRange": [
+        0,
+        15
+      ]
     },
     {
       "event": "20261204_christmas_star",
       "id": "IMG050",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp",
-      "purpose": "中獎二：比心眨眼，6關鍵姿勢經DIS補間的24幀高清圖集",
-      "width": 3600,
+      "purpose": "win-2 第一版平滑微動圖集，第1/3段",
+      "width": 2400,
       "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 1605898,
-      "sha256": "466fe5473c6fd64bdbb4ba25c4c1cff8d956fb827ab14091263f14af2418e40c",
-      "animationFrames": 24,
-      "animationFps": 12,
-      "durationMs": 2000,
+      "bytes": 1214970,
+      "sha256": "f671cab3957c1260cb76ad4e60d93cdb99d99108bbed8a531b6564c947863f9e",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 667,
       "tileWidth": 600,
       "tileHeight": 750,
       "sourceCanvas": [
@@ -4576,26 +4609,33 @@
         750
       ],
       "slots": [
-        "mascot.result.1"
+        "mascot.result.1",
+        "mascot.clips.assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp?v=20261204-motion3-split.images.0"
       ],
-      "sourceMethod": "6 ×512px key poses +1024×1536 stable texture →24 RGBA frames; full-pose DIS with head rigid stabilization and shared color/alpha correspondence"
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "frameRange": [
+        0,
+        15
+      ]
     },
     {
       "event": "20261204_christmas_star",
       "id": "IMG051",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp",
-      "purpose": "中獎三：歡呼，6關鍵姿勢經DIS補間的24幀高清圖集",
-      "width": 3600,
+      "purpose": "win-3 第一版平滑微動圖集，第1/3段",
+      "width": 2400,
       "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 1613250,
-      "sha256": "7230c5134c3f54251dc22f8a11c19df79e7df56cb309e427274dd063c8d0f896",
-      "animationFrames": 24,
-      "animationFps": 12,
-      "durationMs": 2000,
+      "bytes": 1244010,
+      "sha256": "527d6675e72b5a766a5db2f966560f9c7082007a5a897084dea2bd5822809b1c",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 667,
       "tileWidth": 600,
       "tileHeight": 750,
       "sourceCanvas": [
@@ -4603,9 +4643,16 @@
         750
       ],
       "slots": [
-        "mascot.result.2"
+        "mascot.result.2",
+        "mascot.clips.assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion3-split.images.0"
       ],
-      "sourceMethod": "6 ×512px key poses +1024×1536 stable texture →24 RGBA frames; full-pose DIS with head rigid stabilization and shared color/alpha correspondence"
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "frameRange": [
+        0,
+        15
+      ]
     },
     {
       "event": "20261204_christmas_star",
@@ -4809,6 +4856,519 @@
       ],
       "bytes": 178658,
       "sha256": "4d29fc84f9a3db2158dd9503ec0e1676a58e9a08a9d14c0793e4eade3ddf1562"
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG053",
+      "category": "images",
+      "path": "assets/images/ui/christmas_star_IMG053_sound-on.webp",
+      "purpose": "紅絲絨金框音效開啟",
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "slots": [
+        "images.soundOn"
+      ],
+      "bytes": 19940,
+      "sha256": "ad3f6b8752ae6fd83d3bd26eb6a70b501e8d161c5a1e19f2cbab36249d4b6deb"
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG054",
+      "category": "images",
+      "path": "assets/images/ui/christmas_star_IMG054_sound-off.webp",
+      "purpose": "紅絲絨金框音效關閉",
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "slots": [
+        "images.soundOff"
+      ],
+      "bytes": 20406,
+      "sha256": "3a85cf60e011cbd4b6c0d6bb54513ce279683db1554f8539fadd346d9bdf1dc6"
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG055",
+      "category": "images",
+      "path": "assets/images/ui/christmas_star_IMG055_arrow-frame.webp",
+      "purpose": "紅絲絨金框左右切換底圖",
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "slots": [
+        "images.arrowFrame"
+      ],
+      "bytes": 18982,
+      "sha256": "29dddb5f5a210449d3fb01f95b7f766afd3cb34fb81513d8fe1a0cb29ed8e1cf"
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG056",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG056_idle-1-atlas-2.webp",
+      "bytes": 1216342,
+      "sha256": "6e5b644be505a6114179f4134910a70e39abe8812c8460ac546e7b750ea43067",
+      "purpose": "idle-1 第一版平滑微動圖集，第2/3段",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 666,
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "sourceCanvas": [
+        600,
+        750
+      ],
+      "frameRange": [
+        16,
+        31
+      ],
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp?v=20261204-motion3-split.images.1"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG063",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG063_idle-1-atlas-3.webp",
+      "bytes": 1196920,
+      "sha256": "c377feb245cf351a266a4d9ee21a129714c4edab99e12a7ff39bce10b7b40535",
+      "purpose": "idle-1 第一版平滑微動圖集，第3/3段",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 667,
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "sourceCanvas": [
+        600,
+        750
+      ],
+      "frameRange": [
+        32,
+        47
+      ],
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp?v=20261204-motion3-split.images.2"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG057",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG057_idle-2-atlas-2.webp",
+      "bytes": 1254148,
+      "sha256": "dc9f38c2208cad8386e3d60b8ebf1b052832e7f88bd58be1857ac3d559d53795",
+      "purpose": "idle-2 第一版平滑微動圖集，第2/3段",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 666,
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "sourceCanvas": [
+        600,
+        750
+      ],
+      "frameRange": [
+        16,
+        31
+      ],
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp?v=20261204-motion3-split.images.1"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG064",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG064_idle-2-atlas-3.webp",
+      "bytes": 1228502,
+      "sha256": "7431eb9be96659482b8bc7e953ec89cc5434714771037c1c1558d632edd2bbdc",
+      "purpose": "idle-2 第一版平滑微動圖集，第3/3段",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 667,
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "sourceCanvas": [
+        600,
+        750
+      ],
+      "frameRange": [
+        32,
+        47
+      ],
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp?v=20261204-motion3-split.images.2"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG058",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG058_idle-3-atlas-2.webp",
+      "bytes": 1215720,
+      "sha256": "341df317e997fa295a963dbf67ecef9b690b8bb73ad6830a548682f811b58ebf",
+      "purpose": "idle-3 第一版平滑微動圖集，第2/3段",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 666,
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "sourceCanvas": [
+        600,
+        750
+      ],
+      "frameRange": [
+        16,
+        31
+      ],
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-motion3-split.images.1"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG065",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG065_idle-3-atlas-3.webp",
+      "bytes": 1203464,
+      "sha256": "33d234ee4dd1501a57e0e1c6092e38a4dd5724d43d286739b7c7c01349cdc806",
+      "purpose": "idle-3 第一版平滑微動圖集，第3/3段",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 667,
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "sourceCanvas": [
+        600,
+        750
+      ],
+      "frameRange": [
+        32,
+        47
+      ],
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-motion3-split.images.2"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG059",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG059_anticipation-atlas-2.webp",
+      "bytes": 1224746,
+      "sha256": "1dfd5cab22108eccfb3204548fb2c0a06bb9fd95976604e1af7c143997205cec",
+      "purpose": "anticipation 第一版平滑微動圖集，第2/3段",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 666,
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "sourceCanvas": [
+        600,
+        750
+      ],
+      "frameRange": [
+        16,
+        31
+      ],
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp?v=20261204-motion3-split.images.1"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG066",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG066_anticipation-atlas-3.webp",
+      "bytes": 1221594,
+      "sha256": "4a3490756e2b4b7451fa6b31885d9b2ae0b462d0d0c260c18c3514a9714592be",
+      "purpose": "anticipation 第一版平滑微動圖集，第3/3段",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 667,
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "sourceCanvas": [
+        600,
+        750
+      ],
+      "frameRange": [
+        32,
+        47
+      ],
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp?v=20261204-motion3-split.images.2"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG060",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG060_win-1-atlas-2.webp",
+      "bytes": 1202038,
+      "sha256": "2e1b598096a6c75d6adef5e7134b7af35da0471ab31e46361db8f723244af179",
+      "purpose": "win-1 第一版平滑微動圖集，第2/3段",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 666,
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "sourceCanvas": [
+        600,
+        750
+      ],
+      "frameRange": [
+        16,
+        31
+      ],
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp?v=20261204-motion3-split.images.1"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG067",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG067_win-1-atlas-3.webp",
+      "bytes": 1204002,
+      "sha256": "dc9831a732b814ce757641506b250b9fff3dc191d4211d4a45c72f041f5ac1ad",
+      "purpose": "win-1 第一版平滑微動圖集，第3/3段",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 667,
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "sourceCanvas": [
+        600,
+        750
+      ],
+      "frameRange": [
+        32,
+        47
+      ],
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp?v=20261204-motion3-split.images.2"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG061",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG061_win-2-atlas-2.webp",
+      "bytes": 1219974,
+      "sha256": "15c111f9a783057d6753b0c59c3e575b4d088cfe6fe038522b125e894bc11941",
+      "purpose": "win-2 第一版平滑微動圖集，第2/3段",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 666,
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "sourceCanvas": [
+        600,
+        750
+      ],
+      "frameRange": [
+        16,
+        31
+      ],
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp?v=20261204-motion3-split.images.1"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG068",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG068_win-2-atlas-3.webp",
+      "bytes": 1219468,
+      "sha256": "8bc95d72ca740c583dbf29ab74f8852159a00eaf8dd3057b18fe217cf767d7b9",
+      "purpose": "win-2 第一版平滑微動圖集，第3/3段",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 667,
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "sourceCanvas": [
+        600,
+        750
+      ],
+      "frameRange": [
+        32,
+        47
+      ],
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp?v=20261204-motion3-split.images.2"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG062",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG062_win-3-atlas-2.webp",
+      "bytes": 1260472,
+      "sha256": "652863d3a8fbbcdc90cf27b5589b085a1e09c6b8d7d45f559fdbbe7dfd240776",
+      "purpose": "win-3 第一版平滑微動圖集，第2/3段",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 666,
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "sourceCanvas": [
+        600,
+        750
+      ],
+      "frameRange": [
+        16,
+        31
+      ],
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion3-split.images.1"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG069",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG069_win-3-atlas-3.webp",
+      "bytes": 1244742,
+      "sha256": "3641e0b5d886c7f1bd91a3b8994f4b253be19b922d00452361fbe6f357da0fbf",
+      "purpose": "win-3 第一版平滑微動圖集，第3/3段",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "animationFrames": 16,
+      "animationFps": 24,
+      "durationMs": 667,
+      "clipFrames": 48,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "sourceCanvas": [
+        600,
+        750
+      ],
+      "frameRange": [
+        32,
+        47
+      ],
+      "sourceMethod": "Single retained HD texture / continuous UV deformation; authorized first smooth revision, not the later whole-pose redesign",
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion3-split.images.2"
+      ]
     }
   ],
   "sources": [
@@ -5140,6 +5700,20 @@
       "path": "source/images/christmas_star_SRC002_motion_flow",
       "purpose": "1536px高清角色與512px六關鍵姿勢、600×750全身DIS序列／母帶／圖集、木牌長繩原稿及可重建配方",
       "files": 195
+    },
+    {
+      "event": "20261204_christmas_star",
+      "category": "images",
+      "path": "source/images/christmas_star_SRC003_continuous_motion",
+      "purpose": "第一版24fps平滑微動修正：單一高清紋理、七段48格PNG／母帶／配方；依使用者指示先發布，動作幅度與差異性另依兔比流程重做",
+      "files": 355
+    },
+    {
+      "event": "20261204_christmas_star",
+      "category": "images",
+      "path": "source/images/christmas_star_SRC004_red_controls",
+      "purpose": "與主按鈕相同紅絲絨及金色立體邊框的音效開關與左右箭頭原稿／輸出配方",
+      "files": 3
     }
   ],
   "cleanup": {
