@@ -140,8 +140,8 @@
     "result": "PASS"
   },
   {
-    "motion": "7 clips switch at boundaries; 24fps observed; reduced/offscreen stop",
-    "framesOver2200ms": 53,
+    "motion": "7 clips switch at boundaries; 12fps idle observed; reduced/offscreen stop",
+    "framesOver2200ms": 25,
     "result": "PASS"
   },
   {
@@ -261,7 +261,7 @@
     "result": "PASS"
   },
   {
-    "sourceMotion": "7 ×48 PNG /24fps; identical common endpoints; one retained HD texture / continuous deformation →47 distinct frames each; first smooth revision",
+    "sourceMotion": "7 native full-pose clips at 12fps, 16 frames per clip; exact common RGBA seam and lossless tiles",
     "result": "PASS"
   }
 ]

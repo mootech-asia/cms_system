@@ -60,18 +60,18 @@ async def main():
   # Real source/renderer frame cadence and all configured clip transitions, including reduced motion.
   p,errors=await setup(b);await p.wait_for_function("document.querySelector('#mascotCanvas').dataset.frame !== undefined")
   await p.evaluate('''()=>{window.framesSeen=[];let c=document.querySelector('#mascotCanvas');window.frameObserver=new MutationObserver(()=>framesSeen.push({t:performance.now(),i:Number(c.dataset.frame),clip:c.dataset.clip}));frameObserver.observe(c,{attributes:true,attributeFilter:['data-frame']});}''')
-  await p.wait_for_timeout(2200);seen=await p.evaluate('framesSeen');assert 45<=len(seen)<=60,len(seen)
-  assert max(x["i"]for x in seen)>=40,seen
-  cadence=sorted(b["t"]-a["t"]for a,b in zip(seen,seen[1:])if b["i"]!=a["i"]);assert 30<=cadence[len(cadence)//2]<=55,cadence
+  await p.wait_for_timeout(2200);seen=await p.evaluate('framesSeen');assert 20<=len(seen)<=30,len(seen)
+  assert max(x["i"]for x in seen)>=14,seen
+  cadence=sorted(b["t"]-a["t"]for a,b in zip(seen,seen[1:])if b["i"]!=a["i"]);assert 65<=cadence[len(cadence)//2]<=100,cadence
   clips=await p.evaluate('EVENT_CONFIG.mascot.idle.concat([EVENT_CONFIG.mascot.spinning],EVENT_CONFIG.mascot.result)')
   for src in clips:
    print('checking clip',src,flush=True)
    await p.evaluate('(src)=>ChristmasActor.request(src)',src)
    await p.wait_for_function('(src)=>document.querySelector("#mascotCanvas").dataset.clip===src',arg=src,timeout=5000)
    await p.wait_for_timeout(200)
-  await p.emulate_media(reduced_motion='reduce');await p.wait_for_timeout(200);first=await p.locator('#mascotCanvas').get_attribute('data-frame');await p.wait_for_timeout(300);assert await p.locator('#mascotCanvas').get_attribute('data-frame')==first=='0'
+  await p.emulate_media(reduced_motion='reduce');await p.wait_for_timeout(200);first=await p.locator('#mascotCanvas').get_attribute('data-frame');await p.wait_for_timeout(300);assert await p.locator('#mascotCanvas').get_attribute('data-frame')==first and int(first) in (0,5,6)
   await p.emulate_media(reduced_motion='no-preference');await p.locator('.ev-info').scroll_into_view_if_needed();await p.wait_for_timeout(200);first=await p.locator('#mascotCanvas').get_attribute('data-frame');await p.wait_for_timeout(250);assert await p.locator('#mascotCanvas').get_attribute('data-frame')==first
-  reports.append({'motion':f'{len(clips)} clips switch at boundaries; 24fps idle observed; reduced/offscreen stop','framesOver2200ms':len(seen),'result':'PASS'});await p.close()
+  reports.append({'motion':f'{len(clips)} clips switch at boundaries; 12fps idle observed; reduced/offscreen stop','framesOver2200ms':len(seen),'result':'PASS'});await p.close()
   # Storage rejection keeps a functional in-memory draw.
   p=await b.new_page(viewport={'width':390,'height':844});await p.add_init_script("Storage.prototype.getItem=function(){throw new Error('denied')};Storage.prototype.setItem=function(){throw new Error('denied')}")
   await p.goto(f'{BASE}/event/{EVENT}/',wait_until='domcontentloaded');await p.locator('#loading').wait_for(state='hidden');await p.locator('#btnSpin').click();await p.locator('#btnSkipSpin').click();await p.locator('#resultModal').wait_for(state='visible');reports.append({'scenario':'storage denied','result':'PASS'});await p.close()
@@ -90,20 +90,23 @@ async def main():
   await b.close()
  # All released clips share the same RGBA endpoint pixels.
  source=ROOT/f'event/{EVENT}/source/images/christmas_star_SRC003_continuous_motion';base=Image.open(source/'base-frame.png').convert('RGBA').tobytes()
- for clip in ['idle-1','idle-2','idle-3','anticipation','win-1','win-2','win-3']:
-  frames=[Image.open(source/(clip+'-frames')/f'{i:03d}.png').convert('RGBA') for i in range(48)]
-  assert frames[0].tobytes()==frames[-1].tobytes()==base
-  assert len({f.tobytes() for f in frames})==47
- jump_dir = ROOT/f'event/{EVENT}/source/images/christmas_star_SRC005_cheer_jump/finished'
- jump = sorted(jump_dir.glob('*.png'))
- assert len(jump) == 16
- assert Image.open(jump[0]).convert('RGBA').tobytes() == Image.open(jump[-1]).convert('RGBA').tobytes() == base
- atlas = Image.open(ROOT/f'event/{EVENT}/assets/images/mascot/christmas_star_IMG070_cheer-jump.webp')
- for i, path in enumerate(jump):
-  x, y = i % 4 * 600, i // 4 * 750
-  tile = atlas.crop((x, y, x + 600, y + 750))
-  assert tile.tobytes() == Image.open(path).convert('RGBA').tobytes(), path
- reports.append({'sourceMotion':'16-frame native cheer jump / 12 fps; common idle endpoints','result':'PASS'})
- reports.append({'sourceMotion':'7 ×48 PNG /24fps; identical common endpoints; one retained HD texture / continuous deformation →47 distinct frames each; first smooth revision','result':'PASS'})
+ event = ROOT/'event'/EVENT
+ sources = event/'source/images'
+ sets = [(70, sources/'christmas_star_SRC005_cheer_jump/finished')]
+ for number, name in enumerate(('idle-wave','idle-tree','idle-beat','anticipation','win-clap','win-arms'),71):
+  sets.append((number, sources/'christmas_star_SRC007_host_performance'/(name+'-frames')))
+ for number, folder in sets:
+  atlas = Image.open(next((event/'assets/images/mascot').glob(f'*IMG{number:03}_*.webp')))
+  frames = sorted(folder.glob('*.png'))
+  assert len(frames)==16
+  hashes = set()
+  for i,path in enumerate(frames):
+   pixels=Image.open(path).convert('RGBA').tobytes()
+   x,y=i%4*600,i//4*750
+   assert atlas.crop((x,y,x+600,y+750)).tobytes()==pixels, path
+   if i in (0,15): assert pixels==base,path
+   hashes.add(hashlib.sha256(pixels).digest())
+  assert len(hashes)==15,folder
+ reports.append({'sourceMotion':'7 native full-pose clips at 12fps, 16 frames per clip; exact common RGBA seam and lossless tiles','result':'PASS'})
  (ROOT/f'event/{EVENT}/docs/VALIDATION.json').write_text(json.dumps(reports,ensure_ascii=False,indent=2)+'\n');print('PASS',len(reports),'checks')
 asyncio.run(main())

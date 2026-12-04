@@ -45,3 +45,9 @@
 - `IMG062` — `christmas_star_IMG062_win-3-atlas-2.webp`：win-3 第一版平滑微動圖集，第2/3段；2400×3000。
 - `IMG069` — `christmas_star_IMG069_win-3-atlas-3.webp`：win-3 第一版平滑微動圖集，第3/3段；2400×3000。
 - `IMG070` — `christmas_star_IMG070_cheer-jump.webp`：中獎歡呼小跳，髮尾隨落地回擺；2400×3000。
+- `IMG071` — `christmas_star_IMG071_idle-wave.webp`：待機朝觀眾揮手；2400×3000。
+- `IMG072` — `christmas_star_IMG072_idle-tree.webp`：待機向樹攤掌介紹；2400×3000。
+- `IMG073` — `christmas_star_IMG073_idle-beat.webp`：待機左右踏步帶拍；2400×3000。
+- `IMG074` — `christmas_star_IMG074_anticipation.webp`：抽獎握拳緊張期待；2400×3000。
+- `IMG075` — `christmas_star_IMG075_win-clap.webp`：開獎笑著拍手；2400×3000。
+- `IMG076` — `christmas_star_IMG076_win-arms.webp`：開獎向樹高舉雙臂歡呼；2400×3000。
