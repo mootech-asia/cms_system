@@ -1,121 +1,123 @@
 {
   "conditions": "Chromium 390\u00d7844 touch; CPU6x; cold cache; 1.6Mbps,150ms; simulation, not a physical-device guarantee",
-  "usableMs": 14764,
-  "initialEncodedBytes": 2803306,
-  "idleTaskMsOver2s": 718,
-  "drawAndRevealTaskMs": 2110,
+  "usableMs": 19174,
+  "initialEncodedBytes": 3342326,
+  "idleTaskMsOver2s": 406,
+  "idleFrameSamplesOver2s": 24,
+  "idleFrameIntervalMedianMs": 83.4,
+  "drawAndRevealTaskMs": 2028,
   "characterRemainedVisible": true,
   "errors": [],
   "resources": [
     {
       "name": "/event/20261204_christmas_star/assets/images/scene/christmas_star_IMG026_stage-bg.webp",
       "bytes": 146004,
-      "duration": 3182
+      "duration": 3644
     },
     {
       "name": "/event/20261204_christmas_star/assets/images/mascot/christmas_star_IMG019_poster.webp",
-      "bytes": 97790,
-      "duration": 2394
+      "bytes": 212294,
+      "duration": 5674
     },
     {
       "name": "/event/20261204_christmas_star/assets/css/event.css",
       "bytes": 34828,
-      "duration": 946
+      "duration": 889
     },
     {
       "name": "/event/20261204_christmas_star/assets/css/theme.css",
-      "bytes": 7165,
-      "duration": 354
-    },
-    {
-      "name": "/event/shared/css/desktop-scrollbars.css",
-      "bytes": 398,
-      "duration": 206
-    },
-    {
-      "name": "/event/shared/loading/loading.css",
-      "bytes": 8966,
-      "duration": 421
+      "bytes": 7926,
+      "duration": 327
     },
     {
       "name": "/event/20261204_christmas_star/assets/images/ui/christmas_star_IMG016_loading-emblem.webp",
       "bytes": 241526,
-      "duration": 6362
+      "duration": 6244
+    },
+    {
+      "name": "/event/shared/loading/loading.css",
+      "bytes": 8966,
+      "duration": 349
+    },
+    {
+      "name": "/event/shared/css/desktop-scrollbars.css",
+      "bytes": 398,
+      "duration": 184
     },
     {
       "name": "/event/shared/buttons/buttons.css",
       "bytes": 4588,
-      "duration": 483
+      "duration": 288
     },
     {
       "name": "/event/shared/records/pager.css",
       "bytes": 684,
-      "duration": 527
+      "duration": 190
     },
     {
       "name": "/event/shared/event-runtime.js",
       "bytes": 4434,
-      "duration": 792
+      "duration": 640
     },
     {
       "name": "/event/shared/records/pager.js",
       "bytes": 1522,
-      "duration": 752
+      "duration": 587
+    },
+    {
+      "name": "/event/20261204_christmas_star/assets/js/config.js",
+      "bytes": 9114,
+      "duration": 985
     },
     {
       "name": "/event/20261204_christmas_star/assets/js/skin.js",
       "bytes": 1155,
-      "duration": 976
-    },
-    {
-      "name": "/event/20261204_christmas_star/assets/js/config.js",
-      "bytes": 8932,
-      "duration": 1133
+      "duration": 835
     },
     {
       "name": "/event/20261204_christmas_star/assets/js/i18n.js",
-      "bytes": 18384,
-      "duration": 1576
+      "bytes": 18174,
+      "duration": 1480
     },
     {
       "name": "/event/20261204_christmas_star/assets/js/store.js",
       "bytes": 2239,
-      "duration": 1209
+      "duration": 1112
     },
     {
       "name": "/event/20261204_christmas_star/assets/js/share.js",
       "bytes": 4051,
-      "duration": 1741
+      "duration": 1756
     },
     {
       "name": "/event/20261204_christmas_star/assets/js/sound.js",
       "bytes": 24275,
-      "duration": 1996
+      "duration": 1795
     },
     {
       "name": "/event/20261204_christmas_star/assets/js/actor.js",
-      "bytes": 3037,
-      "duration": 1845
+      "bytes": 3460,
+      "duration": 1772
     },
     {
       "name": "/event/20261204_christmas_star/assets/js/tree.js",
-      "bytes": 29952,
-      "duration": 2504
+      "bytes": 30015,
+      "duration": 2537
     },
     {
       "name": "/event/shared/assets/images/shared_IMG004_icon-sound-on.webp",
       "bytes": 6408,
-      "duration": 517
+      "duration": 570
     },
     {
       "name": "/event/20261204_christmas_star/assets/images/icons/christmas_star_IMG040_gift.webp",
       "bytes": 42402,
-      "duration": 1342
+      "duration": 1379
     },
     {
       "name": "/event/shared/assets/images/shared_IMG002_icon-share.webp",
       "bytes": 6372,
-      "duration": 358
+      "duration": 367
     },
     {
       "name": "/event/20261204_christmas_star/assets/images/title/christmas_star_IMG029_title-en.webp",
@@ -125,102 +127,112 @@
     {
       "name": "/event/20261204_christmas_star/assets/images/scene/christmas_star_IMG039_tree.webp",
       "bytes": 478326,
-      "duration": 10938
+      "duration": 7601
     },
     {
       "name": "/event/20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG012_icon-rotate.webp",
       "bytes": 6638,
-      "duration": 2635
-    },
-    {
-      "name": "/event/20261111_lucky_wheel/assets/images/ui/lucky_wheel_IMG005_chances-badge.webp",
-      "bytes": 4442,
-      "duration": 1664
+      "duration": 3768
     },
     {
       "name": "/event/20261204_christmas_star/assets/images/ui/christmas_star_IMG002_btn-primary.webp",
       "bytes": 41028,
-      "duration": 1844
+      "duration": 3105
     },
     {
       "name": "/event/20261204_christmas_star/assets/images/ui/christmas_star_IMG023_period-badge.webp",
       "bytes": 28396,
-      "duration": 2271
+      "duration": 3833
+    },
+    {
+      "name": "/event/20261111_lucky_wheel/assets/images/ui/lucky_wheel_IMG005_chances-badge.webp",
+      "bytes": 4442,
+      "duration": 3427
     },
     {
       "name": "/event/20261204_christmas_star/assets/images/ui/christmas_star_IMG028_ticker-bar.webp",
       "bytes": 41262,
-      "duration": 2939
+      "duration": 2969
     },
     {
       "name": "/event/20261204_christmas_star/assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp",
-      "bytes": 537654,
-      "duration": 11796
-    },
-    {
-      "name": "/event/20261204_christmas_star/assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp",
-      "bytes": 387770,
-      "duration": 11029
-    },
-    {
-      "name": "/event/20261204_christmas_star/assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp",
-      "bytes": 389800,
-      "duration": 11162
+      "bytes": 1594014,
+      "duration": 13746
     },
     {
       "name": "/event/20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG008_icon-cash.svg",
       "bytes": 1834,
-      "duration": 3985
+      "duration": 3837
     },
     {
       "name": "/event/20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG013_icon-spin.svg",
       "bytes": 1747,
-      "duration": 4021
+      "duration": 3956
     },
     {
       "name": "/event/20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG007_icon-bonus.svg",
       "bytes": 1642,
-      "duration": 4209
+      "duration": 3985
     },
     {
       "name": "/event/20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG011_icon-points.svg",
       "bytes": 1611,
-      "duration": 4253
+      "duration": 4037
     },
     {
       "name": "/event/20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG009_icon-coin.svg",
       "bytes": 1896,
-      "duration": 4433
+      "duration": 4043
     },
     {
       "name": "/event/20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG010_icon-gift.svg",
       "bytes": 1662,
-      "duration": 4486
+      "duration": 4148
     },
     {
       "name": "/event/20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG014_icon-thanks.svg",
       "bytes": 1718,
-      "duration": 4658
+      "duration": 4176
     },
     {
       "name": "/event/20261111_lucky_wheel/assets/images/scene/lucky_wheel_IMG015_info-bg.webp",
       "bytes": 14802,
-      "duration": 883
+      "duration": 1540
     },
     {
       "name": "/event/20261111_lucky_wheel/assets/images/ui/lucky_wheel_IMG003_card-frame.webp",
       "bytes": 6402,
-      "duration": 1258
+      "duration": 1675
     },
     {
       "name": "/event/20261111_lucky_wheel/assets/images/ui/lucky_wheel_IMG004_card-title.webp",
       "bytes": 9454,
-      "duration": 2268
+      "duration": 3442
     },
     {
       "name": "/event/20261111_lucky_wheel/assets/images/scene/lucky_wheel_IMG006_footer-deco.webp",
       "bytes": 16842,
-      "duration": 5056
+      "duration": 4405
+    },
+    {
+      "name": "/favicon.ico",
+      "bytes": 335,
+      "duration": 159
+    },
+    {
+      "name": "/event/20261204_christmas_star/assets/images/ui/christmas_star_IMG022_modal-bg.webp",
+      "bytes": 120988,
+      "duration": 1364
+    },
+    {
+      "name": "/event/20261111_survival_spin/assets/sounds/survival_spin_SFX002_hover.mp3",
+      "bytes": 6292,
+      "duration": 255
+    },
+    {
+      "name": "/event/20261111_survival_spin/assets/sounds/survival_spin_SFX001_click.mp3",
+      "bytes": 16892,
+      "duration": 365
     }
   ]
 }

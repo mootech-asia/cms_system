@@ -31,7 +31,6 @@
   var mascotState = 'idle';
   var lastPrize = null;
   var resultIndex = 0, winIndex = 0, chaseTimer = 0, chaseStarted = 0;
-  var quantity = 1;
   window.ChristmasActor.init();
   var autoResults = null;
   var autoRemaining = 0;
@@ -81,18 +80,12 @@
     });
   }
 
-  function autoCount() { return Math.min(quantity, 10, Math.max(0, Math.trunc(player.chances))); }
+  function autoCount() { return Math.min(10, Math.max(0, Math.trunc(player.chances))); }
 
   function renderAutoControls() {
-    var select = $('drawQuantity');
     var maximum = Math.min(10, Math.max(0, Math.trunc(player.chances)));
-    quantity = Math.min(quantity, Math.max(1, maximum));
-    select.replaceChildren();
-    for (var q = 1; q <= Math.max(1, maximum); q++) { var option = new Option(String(q), String(q)); select.add(option); }
-    select.value = String(quantity);
-    select.disabled = spinning || resultPending || !modal.hidden || !maximum || !n;
     btnSpin.disabled = spinning || resultPending || !modal.hidden || !maximum || !n;
-    btnSpin.textContent = t('draw.button', { n: quantity });
+    btnSpin.textContent = t('spin.text');
     btnSpin.classList.toggle('is-disabled', resultPending || player.chances <= 0 || !n);
     $('btnAutoSpin').disabled = spinning || resultPending || !modal.hidden || player.chances <= 0 || !n;
     $('btnAutoSpin').textContent = autoResults && spinning
@@ -168,21 +161,22 @@
   function renderGiftLabels() {
     var groups = [[], [], []];
     $('wheelLabels').classList.toggle('is-dense', n > 9);
-    // Fill all three tiers, then spread additional ornaments toward the wider lower tiers.
-    var count = [Math.max(1, Math.floor(n / 4)), Math.max(1, Math.floor(n / 3)), 0];
-    count[2] = n - count[0] - count[1];
+    var counts = { 3: [1, 1, 1], 4: [1, 1, 2], 5: [1, 2, 2], 6: [2, 2, 2], 7: [2, 2, 3], 8: [2, 3, 3], 9: [3, 3, 3], 10: [3, 3, 4], 11: [3, 4, 4], 12: [3, 4, 5] };
+    var count = counts[n];
+    // Coordinates are the actual metal hook curls in the 680×800 tree artwork.
+    var hooks = [[[230, 289], [339, 291], [441, 289]], [[167, 450], [280, 473], [405, 473], [511, 450]], [[109, 645], [249, 675], [340, 687], [451, 675], [576, 645]]];
     var index = 0;
     count.forEach(function (amount, tier) {
       for (var j = 0; j < amount; j++) {
         var prize = prizes[index], name = String(pick(prize.name));
-        var span = [28, 52, 74][tier];
-        var x = amount === 1 ? 50 : 50 - span / 2 + span * j / (amount - 1);
-        var y = [29, 51, 75][tier];
-        groups[tier].push('<li class="cs-gift" data-prize="' + index + '" style="left:' + x + '%;top:' + y + '%;--gift-size:' + (amount > 4 ? 15 : 20) + '%" title="' + esc(name) + '"><button type="button" class="cs-gift-button" data-prize="' + index + '" aria-label="' + esc(name) + '"><img src="' + esc(cfg.images.gift) + '" alt=""/><span class="cs-gift-number">' + (index + 1) + '</span></button><span class="cs-gift-name">' + esc(name) + '</span></li>');
+        var hook = hooks[tier][amount === 1 ? 1 : j];
+        var x = hook[0] / 680 * 100, y = hook[1] / 800 * 100;
+        groups[tier].push('<li class="cs-gift" data-prize="' + index + '" data-hook="' + hook.join(',') + '" style="left:' + x + '%;top:' + y + '%;--gift-size:15%" title="' + esc(name) + '"><button type="button" class="cs-gift-button" data-prize="' + index + '" aria-label="' + esc(name) + '"><img src="' + esc(cfg.images.gift) + '" alt=""/><span class="cs-gift-number">' + (index + 1) + '</span></button><span class="cs-gift-name">' + esc(name) + '</span></li>');
         index++;
       }
     });
     $('wheelLabels').innerHTML = groups.map(function (items, i) { return '<li class="cs-tier" data-tier="' + i + '"><ol>' + items.join('') + '</ol></li>'; }).join('');
+    $('extraTreeHook').toggleAttribute('hidden', count[2] < 3);
   }
 
   function renderContent() {
@@ -279,7 +273,8 @@
     var net = navigator.connection || {};
     if (net.saveData || /2g/.test(net.effectiveType || '')) return;
     var list = [cfg.mascot.spinning].concat(cfg.mascot.result, cfg.mascot.idle).filter(Boolean);
-    (function next(i) { if (i < list.length) window.ChristmasActor.load(list[i]).then(function () { next(i + 1); }, function () { next(i + 1); }); })(0);
+    // Warm compressed responses; decoding every HD atlas competes with the visible performance.
+    (function next(i) { if (i < list.length) fetch(list[i], { cache: 'force-cache' }).then(function (response) { return response.arrayBuffer(); }).catch(function () {}).then(function () { next(i + 1); }); })(0);
   }
 
   function showMascot(src, state) {
@@ -449,6 +444,12 @@
     $('btnNext').disabled = resultIndex === results.length - 1;
   }
 
+  function syncRewardRopes() {
+    if (modal.hidden) return;
+    modal.style.setProperty('--cs-rope-length', Math.max(0, modal.getBoundingClientRect().top - stage.getBoundingClientRect().top) + 'px');
+  }
+  window.addEventListener('resize', syncRewardRopes);
+
   async function openModal(prize) {
     resultPending = true;
     btnSpin.setAttribute('aria-busy', 'true');
@@ -461,6 +462,7 @@
     resultPending = false;
     btnSpin.removeAttribute('aria-busy');
     modal.hidden = false;
+    syncRewardRopes();
     stage.classList.add('has-reward');
     modal.scrollIntoView({ block: 'nearest', behavior: 'auto' });
     renderAutoControls();
@@ -505,10 +507,9 @@
 
   function stopHoverMotion() {}
   $('wheelLabels').addEventListener('click', function (event) { var button = event.target.closest('.cs-gift-button'); if (button) showToast(pick(prizes[Number(button.dataset.prize)].name)); });
-  $('drawQuantity').addEventListener('change', function () { quantity = Number(this.value); renderAutoControls(); });
   $('btnPrev').addEventListener('click', function () { resultIndex--; renderModal(); });
   $('btnNext').addEventListener('click', function () { resultIndex++; renderModal(); });
-  btnSpin.addEventListener('click', function () { if (quantity > 1) autoSpin(); else spin(); });
+  btnSpin.addEventListener('click', function () { spin(); });
   $('btnAutoSpin').addEventListener('click', autoSpin);
   $('btnSkipSpin').addEventListener('click', skipSpin);
   $('btnClose').addEventListener('click', closeModal);
@@ -614,8 +615,6 @@
     keys.forEach(function (key) { add(pick(cfg.images[key])); });
     add(cfg.mascot.poster);
     add(cfg.mascot.idle[0]);
-    add(cfg.mascot.spinning);
-    add(cfg.mascot.result[0]);
     prizes.forEach(function (p) { add(p.icon); });
     var list = Object.keys(urls);
     var done = 0;

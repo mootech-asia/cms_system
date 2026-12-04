@@ -141,7 +141,7 @@
   },
   {
     "motion": "7 clips switch at boundaries; 12fps observed; reduced/offscreen stop",
-    "framesOver2200ms": 26,
+    "framesOver2200ms": 27,
     "result": "PASS"
   },
   {
@@ -381,7 +381,7 @@
     "result": "PASS"
   },
   {
-    "sourceMotion": "7 × 24 PNG; identical common endpoints; 23 distinct native poses each",
+    "sourceMotion": "7 × 24 PNG; identical common endpoints; 6 keys / HD texture → 23 distinct flowed poses each",
     "result": "PASS"
   }
 ]

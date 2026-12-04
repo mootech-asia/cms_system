@@ -19,17 +19,18 @@ async def main():
     assert await p.locator('body').bounding_box() is not None
     assert await p.locator('#btnSound').evaluate('(el)=>el.getBoundingClientRect().width')==36
     assert not re.search('[\u4e00-\u9fff]',await p.locator('body').inner_text())
-    await p.locator('#drawQuantity').select_option('3');await p.locator('#btnSpin').click();await p.locator('#resultModal').wait_for(state='visible')
-    assert await p.locator('#autoResults li').count()==3
-    assert await p.locator('#chances').inner_text()=='7'
-    await p.locator('#btnNext').click();assert await p.locator('#resultPage').inner_text()=='2 / 3'
+    assert await p.locator('#drawQuantity').count()==0
+    await p.locator('#btnAutoSpin').click();await p.locator('#resultModal').wait_for(state='visible')
+    assert await p.locator('#autoResults li').count()==10
+    assert await p.locator('#chances').inner_text()=='0'
+    await p.locator('#btnNext').click();assert await p.locator('#resultPage').inner_text()=='2 / 10'
     canvas=await p.locator('#mascotCanvas').bounding_box();card=await p.locator('#resultModal').bounding_box()
     # Protect the whole character canvas, including maximum hand excursions, from the reward card.
-    assert card['x']+card['width']<=canvas['x']+canvas['width']*(44/400),(locale,width,card,canvas)
+    assert card['x']+card['width']<=canvas['x']+canvas['width']*(140/600),(locale,width,card,canvas)
     if width in [360,390]:await p.screenshot(path=f'/tmp/christmas-{locale}-{width}-result.png')
     await p.locator('#btnClose').click();assert await p.locator('#resultModal').is_hidden()
-    assert await p.locator('.ev-record').count()==3
-    await p.reload(wait_until='domcontentloaded');await p.locator('#loading').wait_for(state='hidden');assert await p.locator('#chances').inner_text()=='7'
+    assert await p.locator('.ev-record').count()==10
+    await p.reload(wait_until='domcontentloaded');await p.locator('#loading').wait_for(state='hidden');assert await p.locator('#chances').inner_text()=='0'
     assert not errors,errors;reports.append({'locale':locale,'viewport':[width,height],'singleBatchPersistence':'PASS','cardClearOfCharacter':'PASS'});await p.close()
   for options in [dict(chances=0),dict(empty=True),dict(long=True),dict(lose=True,chances=1),dict(chances=10,duration=4000)]:
    p,errors=await setup(b,**options)
@@ -37,7 +38,7 @@ async def main():
     assert await p.locator('#btnSpin').is_disabled();assert await p.locator('#btnShop').is_visible()
    else:
     if options.get('duration')==4000:
-     await p.locator('#drawQuantity').select_option('10');await p.locator('#btnSpin').click();await p.locator('#btnSkipSpin').click()
+     await p.locator('#btnAutoSpin').click();await p.locator('#btnSkipSpin').click()
     else:await p.locator('#btnSpin').dblclick()
     await p.locator('#resultModal').wait_for(state='visible')
     expected=10 if options.get('duration')==4000 else 1
@@ -73,12 +74,12 @@ async def main():
    reports.append({'layoutViewport':[w,h],'sharedPositionDeltas':diff,'result':'PASS'})
    for p in pages:await p.close()
   await b.close()
- # All seven authoritative clips are independently native, registered and share actual RGBA endpoint pixels.
- source=ROOT/f'event/{EVENT}/source/images/christmas_star_SRC001_locked_art';base=Image.open(source/'base-frame.png').convert('RGBA').tobytes()
+ # All seven authoritative clips use six key poses and registered full-pose flow and share actual RGBA endpoint pixels.
+ source=ROOT/f'event/{EVENT}/source/images/christmas_star_SRC002_motion_flow';base=Image.open(source/'base-frame.png').convert('RGBA').tobytes()
  for clip in ['idle-1','idle-2','idle-3','anticipation','win-1','win-2','win-3']:
   frames=[Image.open(source/(clip+'-frames')/f'{i:03d}.png').convert('RGBA') for i in range(24)]
   assert frames[0].tobytes()==frames[-1].tobytes()==base
   assert len({f.tobytes() for f in frames})==23
- reports.append({'sourceMotion':'7 × 24 PNG; identical common endpoints; 23 distinct native poses each','result':'PASS'})
+ reports.append({'sourceMotion':'7 × 24 PNG; identical common endpoints; 6 keys / HD texture → 23 distinct flowed poses each','result':'PASS'})
  (ROOT/f'event/{EVENT}/docs/VALIDATION.json').write_text(json.dumps(reports,ensure_ascii=False,indent=2)+'\n');print('PASS',len(reports),'checks')
 asyncio.run(main())

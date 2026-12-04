@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "implemented-browser-validated-art-review-pending",
+  "status": "implemented-quality-validated-art-review-pending",
   "baseline": {
     "event": "20261111_lucky_wheel",
     "commit": "6e18d9c",
@@ -10,7 +10,8 @@
     "approved": "christmas-star-h5-concept",
     "characterStyle": "adult Korean K-pop idol; chibi-realistic 3D; approximately 1:3",
     "treeTiers": 3,
-    "prizes": "dynamically attached gift ornaments; no baked names or probabilities"
+    "prizes": "Gift ring centers locked to native tree hook pixels; 3–12 ornaments across3tiers, supplemental central bottom hook",
+    "treeSizing": "Centered; user red-frame revision: height rises to below title, width min(102% stage, (stage+70px)*.85), original aspect ratio and base anchored"
   },
   "layout": {
     "maxWidthCssPx": 480,
@@ -31,13 +32,14 @@
       "rules and records sections"
     ],
     "authorizedChanges": [
-      "wheel to three-tier Christmas gift tree",
-      "draw quantity selection",
-      "foreground female character",
-      "result card inside stage, outside full motion silhouette"
+      "center and enlarge three-tier Christmas gift tree",
+      "remove quantity selector; single draw + existing Auto up to10",
+      "move larger HD female character right",
+      "wooden reward sign drops from above; two long ropes anchored at stage top; no overlap with full character silhouette"
     ],
     "character": "Fixed right-front position; canvas sized for visibility on360px short screens; reward card outside all >16alpha native pose bounds",
-    "allowedContentHeightVariation": "Rules/records grow with translated content; start positions retain original layout."
+    "allowedContentHeightVariation": "Rules/records grow with translated content; start positions retain original layout.",
+    "rewardRopes": "Dedicated64×1536 continuous rope; no repeats; clean panel has no vertical stubs; rope extends behind knot at13% panel height"
   },
   "animation": {
     "fps": 12,
@@ -78,24 +80,24 @@
       "scale",
       "root",
       "feet anchor",
-      "lighting"
+      "lighting",
+      "rigid head correspondence, common HD face/hair/boots; complete articulated torso keys"
     ],
-    "authority": "native RGBA PNG sequences",
-    "web": "WebP pose atlases + canvas at 12fps; animated lossless WebP masters retained in source",
+    "authority": "6 native512×512 complete key poses per clip +1536px HD head/hair/boot texture; DIS full-pose correspondence →24 RGBA samples; complete torso keys preserve hand/cloth occlusion",
+    "web": "WebP pose atlas 600×750 per tile; shared lossless poster at frames0/23; lossless animated master and RGBA PNG source",
     "preview": "GIF only",
     "forbidden": [
-      "optical flow between distant poses",
-      "crossfades between poses",
+      "unaligned pose crossfades",
       "repeated frames to fill duration",
       "global character zoom"
     ],
     "runtimeAtlas": {
-      "width": 1200,
-      "height": 1000,
+      "width": 3600,
+      "height": 3000,
       "columns": 6,
       "rows": 4,
-      "tileWidth": 200,
-      "tileHeight": 250,
+      "tileWidth": 600,
+      "tileHeight": 750,
       "ids": [
         "IMG045",
         "IMG046",
@@ -107,7 +109,8 @@
       ]
     },
     "commonDisplayEndpoints": "Always paint one shared lossless poster at frames 0 and 23, including across lossy runtime atlases.",
-    "newModulePlayback": "Dedicated new renderer; preserves 400×500 source canvas and exact 2000ms loop, does not reuse or resize the wheel GIF slot."
+    "newModulePlayback": "600×750 HD canvas; 24 samples at12fps/2000ms; switch at boundary; decoded atlas cache bounded to3",
+    "sourceReference": "Existing Lucky Wheel SRC004 and Survival Spin SRC001 six-key full-pose DIS workflow; latest explicit user instruction supersedes earlier native24-pose prohibition."
   },
   "locales": {
     "public": [

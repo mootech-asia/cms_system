@@ -220,3 +220,12 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
 
   - 最終功能版`bdfa886`已在origin/main；Pages [47262956088](https://github.com/mootech-asia/cms_system/actions/runs/47262956088)與素材 [47262955953](https://github.com/mootech-asia/cms_system/actions/runs/47262955953)均success。正式站抽驗5項PASS：EN／KO／TH各選3抽→Skip→結果三筆、v3內嵌與Shop返回v3聖誕商城、iPhone UA下v2正確進入聖誕手機版（Chromium模擬，非實體Safari）。詳見`docs/LIVE_VALIDATION.json`。`pre-report-check.sh`三項PASS：乾淨工作樹、HEAD在origin/main、重建Tailwind無差異。
   - 正式入口：[v3聖誕星願](https://mootech-asia.github.io/cms_system/v3/site/christmas-star.html)、[獨立活動](https://mootech-asia.github.io/cms_system/event/20261204_christmas_star/)。本次最後僅補發布／交付紀錄，不再改runtime。美術仍待使用者終審，mock／實機限制同上；無功能阻塞。
+
+- 2026-12-04／Codex：Christmas Star 品質精修（本輪尚待最終提交／Pages確認）。使用者指出人物動畫嚴重閃爍，指定沿用現役 Lucky Wheel／Survival Spin 六關鍵姿勢全身光流；同時要求樹置中按紅框加大、人物右移放大並提高清晰度、移除Quantity、上方長繩木牌落至定點且不擋人物、禮物綁在鉤子、在對話直接預覽動態。
+  - 角色改為6×512px完整姿勢／DIS／24幀12fps2秒，600×750 PNG與網頁格（原200×250）；使用1024×1536高清頭髮／臉／鞋靴，頭部剛性對應保細節，完整上身姿勢避免將手部中立底圖拉成殘影；source002可重建。中途發現手後衣料殘影，已調整遮擋配方後重輸出；早先功能PASS不得當成這段美術已驗收。
+  - 樹保持比例與原底座位置、置中加大到標題下；右側角色不影響原Auto／Skip／Shop／跑馬燈座標。Quantity DOM／邏輯移除，主按鈕單抽，Auto依剩餘次數最多10抽。木牌去除舊直繩、用整張64×1536繩索延伸到頂端並藏入繩結，無repeat；整組由上方落到固定左側位置。禮物掛環鎖定樹圖鉤心，底層中央補金屬鉤，預設2／2／3配置。
+  - 播放以HTTP快取預載壓縮回應、按需解碼，避免一次解碼所有HD圖集搶主執行緒；decoded atlas持有上限3。曾以CPU6x冷1.6Mbps/150ms模擬量到2秒24次換幀／中位83.2ms、idle Task391ms，最終素材仍需重測並以PERFORMANCE.json為準。未測實體手機。
+  - 對話已附修正後idle-1 GIF；全七段近景MP4與實際頁面MP4由verify-christmas-star-quality.py輸出。最終證據、提交、部署狀態以本輪後續記錄為準。獎項／發獎仍為mock；使用者美術終審保持待審。
+
+  - 最終重輸出後：功能／版型25項、CMS／商城／鉤位34項、品質整合（四尺寸前後座標、樹置中加大、木牌不擋人物、長繩無repeat、實際落下與定點、七段首尾／母帶／播放）PASS；根素材／活動素材／結構、2項素材工具測試與npm build PASS。新增docs/QUALITY_REVISION.md對應使用者原話與證據。七段影片28秒600×840、12fps，每段2秒重播2次；頁面實錄與影片已直接嵌入對話。
+  - 最終獨立效能模擬：冷1.6Mbps／150ms、CPU6x，約19.2秒可操作，初始3.34MB；idle2秒Task406ms、24次換幀中位83.4ms；抽獎＋揭曉Task2028ms。一次與其他瀏覽器／PNG回歸重疊的量測曾僅2次換幀，停止並獨立重測後恢復24次；報告以獨立條件為準，不是實機保證。將腳本加入換幀數斷言避免未來低幀數卻回報PASS。

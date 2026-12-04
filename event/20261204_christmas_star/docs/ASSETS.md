@@ -15,14 +15,14 @@
 | IMG036 | [christmas_star_IMG036_mall-ten.webp](../assets/images/mall/christmas_star_IMG036_mall-ten.webp) | 商城多抽主題宣傳圖 | 768×512 | 不透明 · webp | `mallProducts.ten` |
 | IMG037 | [christmas_star_IMG037_mall-value.webp](../assets/images/mall/christmas_star_IMG037_mall-value.webp) | 商城超值主題宣傳圖 | 768×512 | 不透明 · webp | `mallProducts.value` |
 | IMG038 | [christmas_star_IMG038_mall-vip.webp](../assets/images/mall/christmas_star_IMG038_mall-vip.webp) | 商城 VIP 主題宣傳圖 | 768×512 | 不透明 · webp | `mallProducts.vip` |
-| IMG019 | [christmas_star_IMG019_poster.webp](../assets/images/mascot/christmas_star_IMG019_poster.webp) | 全動作共用角色基準幀 | 400×500 | 保留 alpha · webp | `mascot.poster` |
-| IMG045 | [christmas_star_IMG045_idle-1-atlas.webp](../assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp) | 待機一：呼吸微笑與眨眼，24 原生姿勢圖集 | 1200×1000 | 保留 alpha · webp | `mascot.idle.0` |
-| IMG046 | [christmas_star_IMG046_idle-2-atlas.webp](../assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp) | 待機二：揮手，24 原生姿勢圖集 | 1200×1000 | 保留 alpha · webp | `mascot.idle.1` |
-| IMG047 | [christmas_star_IMG047_idle-3-atlas.webp](../assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp) | 待機三：歪頭，24 原生姿勢圖集 | 1200×1000 | 保留 alpha · webp | `mascot.idle.2`、`mascot.lose` |
-| IMG048 | [christmas_star_IMG048_anticipation-atlas.webp](../assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp) | 開獎期待，24 原生姿勢圖集 | 1200×1000 | 保留 alpha · webp | `mascot.spinning` |
-| IMG049 | [christmas_star_IMG049_win-1-atlas.webp](../assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp) | 中獎一：拍手，24 原生姿勢圖集 | 1200×1000 | 保留 alpha · webp | `mascot.result.0` |
-| IMG050 | [christmas_star_IMG050_win-2-atlas.webp](../assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp) | 中獎二：比心眨眼，24 原生姿勢圖集 | 1200×1000 | 保留 alpha · webp | `mascot.result.1` |
-| IMG051 | [christmas_star_IMG051_win-3-atlas.webp](../assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp) | 中獎三：歡呼，24 原生姿勢圖集 | 1200×1000 | 保留 alpha · webp | `mascot.result.2` |
+| IMG019 | [christmas_star_IMG019_poster.webp](../assets/images/mascot/christmas_star_IMG019_poster.webp) | 全動作共用角色基準幀 | 600×750 | 保留 alpha · webp | `mascot.poster` |
+| IMG045 | [christmas_star_IMG045_idle-1-atlas.webp](../assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp) | 待機一：呼吸微笑與眨眼，6關鍵姿勢經DIS補間的24幀高清圖集 | 3600×3000 | 保留 alpha · webp | `mascot.idle.0` |
+| IMG046 | [christmas_star_IMG046_idle-2-atlas.webp](../assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp) | 待機二：揮手，6關鍵姿勢經DIS補間的24幀高清圖集 | 3600×3000 | 保留 alpha · webp | `mascot.idle.1` |
+| IMG047 | [christmas_star_IMG047_idle-3-atlas.webp](../assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp) | 待機三：歪頭，6關鍵姿勢經DIS補間的24幀高清圖集 | 3600×3000 | 保留 alpha · webp | `mascot.idle.2`、`mascot.lose` |
+| IMG048 | [christmas_star_IMG048_anticipation-atlas.webp](../assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp) | 開獎期待，6關鍵姿勢經DIS補間的24幀高清圖集 | 3600×3000 | 保留 alpha · webp | `mascot.spinning` |
+| IMG049 | [christmas_star_IMG049_win-1-atlas.webp](../assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp) | 中獎一：拍手，6關鍵姿勢經DIS補間的24幀高清圖集 | 3600×3000 | 保留 alpha · webp | `mascot.result.0` |
+| IMG050 | [christmas_star_IMG050_win-2-atlas.webp](../assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp) | 中獎二：比心眨眼，6關鍵姿勢經DIS補間的24幀高清圖集 | 3600×3000 | 保留 alpha · webp | `mascot.result.1` |
+| IMG051 | [christmas_star_IMG051_win-3-atlas.webp](../assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp) | 中獎三：歡呼，6關鍵姿勢經DIS補間的24幀高清圖集 | 3600×3000 | 保留 alpha · webp | `mascot.result.2` |
 | IMG026 | [christmas_star_IMG026_stage-bg.webp](../assets/images/scene/christmas_star_IMG026_stage-bg.webp) | 獨立聖誕音樂廳舞台背景 | 750×1000 | 不透明 · webp | `images.stageBg` |
 | IMG039 | [christmas_star_IMG039_tree.webp](../assets/images/scene/christmas_star_IMG039_tree.webp) | 三層聖誕樹，禮物與 LED 由程式獨立配置 | 680×800 | 保留 alpha · webp | `images.tree` |
 | IMG025 | [christmas_star_IMG025_share-preview.jpg](../assets/images/share/christmas_star_IMG025_share-preview.jpg) | 聖誕活動社群分享圖 | 1200×630 | 不透明 · jpg | 共用 CSS／社群 metadata 引用 |
@@ -31,9 +31,10 @@
 | IMG031 | [christmas_star_IMG031_title-th.webp](../assets/images/title/christmas_star_IMG031_title-th.webp) | 泰文立體主標 | 690×240 | 保留 alpha · webp | `images.title.th` |
 | IMG002 | [christmas_star_IMG002_btn-primary.webp](../assets/images/ui/christmas_star_IMG002_btn-primary.webp) | 紅絲絨金邊共用主按鈕 | 400×110 | 保留 alpha · webp | `images.btnGo`、`images.btnPrimary` |
 | IMG016 | [christmas_star_IMG016_loading-emblem.webp](../assets/images/ui/christmas_star_IMG016_loading-emblem.webp) | 聖誕禮物載入圖 | 480×480 | 保留 alpha · webp | `images.loadingEmblem` |
-| IMG022 | [christmas_star_IMG022_modal-bg.webp](../assets/images/ui/christmas_star_IMG022_modal-bg.webp) | 角色左側獎項卡底圖 | 600×760 | 保留 alpha · webp | `images.modalBg` |
+| IMG022 | [christmas_star_IMG022_modal-bg.webp](../assets/images/ui/christmas_star_IMG022_modal-bg.webp) | 由頂端長繩懸掛的木質結果吊牌 | 600×760 | 保留 alpha · webp | `images.modalBg` |
 | IMG023 | [christmas_star_IMG023_period-badge.webp](../assets/images/ui/christmas_star_IMG023_period-badge.webp) | 活動日期緞帶 | 480×64 | 保留 alpha · webp | `images.periodBadge` |
 | IMG028 | [christmas_star_IMG028_ticker-bar.webp](../assets/images/ui/christmas_star_IMG028_ticker-bar.webp) | 中獎跑馬燈框 | 690×64 | 保留 alpha · webp | `images.tickerBar` |
+| IMG052 | [christmas_star_IMG052_rope.webp](../assets/images/ui/christmas_star_IMG052_rope.webp) | 一體式完整長繩，單次貼圖、不重複拼接，末端接入木牌繩結 | 64×1536 | 保留 alpha · webp | `images.rewardRope` |
 
 ### 背景音樂 — `assets/music/`
 
@@ -70,9 +71,10 @@
 | 編號 | 程式來源 | 用途 |
 |---|---|---|
 | CODE001 | [assets/js/tree.js](../assets/js/tree.js) | 三層樹禮物動態配置、減速追光、批次抽獎與不遮角色的結果卡 |
-| CODE002 | [assets/js/actor.js](../assets/js/actor.js) | 12fps 原生姿勢播放器、循環邊界切換與離屏暫停 |
+| CODE002 | [assets/js/actor.js](../assets/js/actor.js) | 12fps高清姿勢圖集播放器、循環邊界切換、有限圖集快取與離屏暫停 |
 | CODE003 | [assets/css/theme.css](../assets/css/theme.css) | 獨立 LED 光帶、待機與開獎追光 |
 | CODE004 | [assets/js/sound.js](../assets/js/sound.js) | 聖誕鈴聲背景樂、抽獎、揭曉與領取聲音合成 |
+| CODE005 | [index.html](../index.html) | 補充樹底中央金屬掛鉤，配合3–12禮物與既有鉤子座標；掛環與鉤心對位 |
 
 ## 製作原稿
 
@@ -80,7 +82,8 @@
 
 | 分類 | 原稿包 | 用途 | 檔案數 |
 |---|---|---|---|
-| 圖片 | [source/images/christmas_star_SRC001_locked_art](../source/images/christmas_star_SRC001_locked_art) | 選定設定圖、原生角色序列、共用基準幀、無損母帶、分層場景與 UI／三語主標／商城原稿及匯出程式 | 201 |
+| 圖片 | [source/images/christmas_star_SRC001_locked_art](../source/images/christmas_star_SRC001_locked_art) | 選定設定圖、原生角色序列、共用基準幀、無損母帶、分層場景與 UI／三語主標／商城原稿及匯出程式 | 11 |
+| 圖片 | [source/images/christmas_star_SRC002_motion_flow](../source/images/christmas_star_SRC002_motion_flow) | 1536px高清角色與512px六關鍵姿勢、600×750全身DIS序列／母帶／圖集、木牌長繩原稿及可重建配方 | 195 |
 
 ## 製作／替換驗收
 

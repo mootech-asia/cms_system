@@ -28,7 +28,8 @@ window.EVENT_CONFIG = {
     },
     "btnGo": "assets/images/ui/christmas_star_IMG002_btn-primary.webp?v=20261204-art1",
     "btnPrimary": "assets/images/ui/christmas_star_IMG002_btn-primary.webp?v=20261204-art1",
-    "modalBg": "assets/images/ui/christmas_star_IMG022_modal-bg.webp?v=20261204-art1",
+    "rewardRope": "assets/images/ui/christmas_star_IMG052_rope.webp?v=20261204-rope3",
+    "modalBg": "assets/images/ui/christmas_star_IMG022_modal-bg.webp?v=20261204-rope3",
     "soundOn": "../shared/assets/images/shared_IMG004_icon-sound-on.webp",
     "soundOff": "../shared/assets/images/shared_IMG003_icon-sound-off.webp",
     "share": "../shared/assets/images/shared_IMG002_icon-share.webp",
@@ -43,27 +44,27 @@ window.EVENT_CONFIG = {
     "gift": "assets/images/icons/christmas_star_IMG040_gift.webp?v=20261204-art1"
   },
   "mascot": {
-    "poster": "assets/images/mascot/christmas_star_IMG019_poster.webp?v=20261204-art1",
+    "poster": "assets/images/mascot/christmas_star_IMG019_poster.webp?v=20261204-motion2",
     "loopMs": 2000,
     "fps": 12,
     "atlas": {
       "columns": 6,
       "rows": 4,
-      "tileWidth": 200,
-      "tileHeight": 250
+      "tileWidth": 600,
+      "tileHeight": 750
     },
     "idle": [
-      "assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp?v=20261204-art1",
-      "assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp?v=20261204-art1",
-      "assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-art1"
+      "assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp?v=20261204-motion2",
+      "assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp?v=20261204-motion2",
+      "assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-motion2"
     ],
-    "spinning": "assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp?v=20261204-art1",
+    "spinning": "assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp?v=20261204-motion2",
     "result": [
-      "assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp?v=20261204-art1",
-      "assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp?v=20261204-art1",
-      "assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-art1"
+      "assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp?v=20261204-motion2",
+      "assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp?v=20261204-motion2",
+      "assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion2"
     ],
-    "lose": "assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-art1"
+    "lose": "assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-motion2"
   },
   "feedbackLevels": {
     "hover": 0.7,
@@ -95,8 +96,9 @@ window.EVENT_CONFIG = {
     "footerDeco": "footer-deco · 750×160",
     "title": "title-{locale} · 690×240",
     "btnGo": "btn-go · 200×200",
-    "mascot": "native 24 poses · 12fps · 2000ms · 400×500 source / atlas playback",
+    "mascot": "6 keys / DIS full-pose flow · 24 frames · 12fps · 2000ms · HD 600×750 runtime tiles",
     "modalBg": "modal-bg · 600×760",
+    "rewardRope": "continuous rope · 64×1536",
     "sound": "icon-sound-on/off · 64×64",
     "sharePreview": "share-preview.jpg · 1200×630 (og:image)",
     "rotateHint": "icon-rotate · 160×160",

@@ -38,6 +38,8 @@ async def main():
    if count>7:await p.keyboard.press('Control+Alt+ArrowUp')
    assert await p.locator('.cs-gift').count()==count
    assert await p.locator('.cs-tier').count()==3
+   errors=await p.locator('.cs-gift').evaluate_all('els=>els.map(el=>{let t=document.querySelector("#wheelDisc").getBoundingClientRect(),g=el.getBoundingClientRect(),h=el.dataset.hook.split(",").map(Number);return Math.max(Math.abs(g.x+g.width/2-t.x-t.width*h[0]/680),Math.abs(g.y+g.height*.1-t.y-t.height*h[1]/800))})')
+   assert max(errors)<.2,(count,errors)
   await p.screenshot(path='/tmp/christmas-th-12-prizes.png')
   for count in range(11,2,-1):
    await p.keyboard.press('Control+Alt+ArrowDown');assert await p.locator('.cs-gift').count()==count

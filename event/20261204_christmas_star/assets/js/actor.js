@@ -3,20 +3,25 @@
   var canvas, context, poster, current, queued, started = 0, frame = -1, raf = 0, visible = true, requestId = 0, base;
   var cache = new Map();
   var reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  function trim(keep) {
+    cache.forEach(function (_, key) { if (cache.size > 3 && key !== keep && (!current || key !== current.src) && (!queued || key !== queued.src)) cache.delete(key); });
+  }
   function load(src) {
     if (!cache.has(src)) cache.set(src, new Promise(function (resolve, reject) {
       var image = new Image();
       image.onload = function () { image.decode().then(function () { resolve(image); }, reject); };
       image.onerror = reject;
       image.src = src;
-    }).catch(function (error) { cache.delete(src); throw error; }));
-    return cache.get(src);
+    }).then(function (image) { trim(src); return image; }).catch(function (error) { cache.delete(src); throw error; }));
+    var pending = cache.get(src);
+    cache.delete(src); cache.set(src, pending);
+    return pending;
   }
   function stopped() { return document.hidden || !visible || reduced.matches; }
   function draw(image, i) {
-    context.clearRect(0, 0, 400, 500);
-    if ((i === 0 || i === 23) && base && base.complete && base.naturalWidth) { context.drawImage(base, 0, 0, 400, 500); canvas.dataset.frame = String(i); return; }
-    context.drawImage(image, i % 6 * 200, Math.floor(i / 6) * 250, 200, 250, 0, 0, 400, 500);
+    context.clearRect(0, 0, 600, 750);
+    if ((i === 0 || i === 23) && base && base.complete && base.naturalWidth) { context.drawImage(base, 0, 0, 600, 750); canvas.dataset.frame = String(i); return; }
+    context.drawImage(image, i % 6 * 600, Math.floor(i / 6) * 750, 600, 750, 0, 0, 600, 750);
     canvas.dataset.frame = String(i);
   }
   function tick(time) {
@@ -55,6 +60,8 @@
         var image = await load(src);
         if (token !== requestId) return;
         var next = { src: src, image: image };
+        // Bound decoded atlas memory while retaining current and queued clips.
+        trim(src);
         poster.hidden = true; canvas.hidden = false;
         if (!current || stopped()) { current = next; queued = null; canvas.dataset.clip = src; resume(); }
         else queued = next;

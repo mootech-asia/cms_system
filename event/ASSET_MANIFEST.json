@@ -4406,13 +4406,13 @@
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG019_poster.webp",
       "purpose": "全動作共用角色基準幀",
-      "width": 400,
-      "height": 500,
+      "width": 600,
+      "height": 750,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 97790,
-      "sha256": "bf98db42d5221092f56ab99cddee09704d3488e7ab1a66f357a26bf9ff4b9940",
+      "bytes": 212294,
+      "sha256": "f6439c491c8305cd0b2b46793d5e3146d11066e692e91b5b81ece24998f7223f",
       "slots": [
         "mascot.poster"
       ]
@@ -4422,183 +4422,190 @@
       "id": "IMG045",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp",
-      "purpose": "待機一：呼吸微笑與眨眼，24 原生姿勢圖集",
-      "width": 1200,
-      "height": 1000,
+      "purpose": "待機一：呼吸微笑與眨眼，6關鍵姿勢經DIS補間的24幀高清圖集",
+      "width": 3600,
+      "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 537654,
-      "sha256": "013cde7b443c9cf042779ad22c76c0bba2de7347a3dc316afc0192301a8db0e1",
+      "bytes": 1594014,
+      "sha256": "d49613028e77d3b4872b02483a16a0a7c290aa1d4df677ec37dfd3cc8f51f112",
       "animationFrames": 24,
       "animationFps": 12,
       "durationMs": 2000,
-      "tileWidth": 200,
-      "tileHeight": 250,
+      "tileWidth": 600,
+      "tileHeight": 750,
       "sourceCanvas": [
-        400,
-        500
+        600,
+        750
       ],
       "slots": [
         "mascot.idle.0"
-      ]
+      ],
+      "sourceMethod": "6 ×512px key poses +1024×1536 stable texture →24 RGBA frames; full-pose DIS with head rigid stabilization and shared color/alpha correspondence"
     },
     {
       "event": "20261204_christmas_star",
       "id": "IMG046",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp",
-      "purpose": "待機二：揮手，24 原生姿勢圖集",
-      "width": 1200,
-      "height": 1000,
+      "purpose": "待機二：揮手，6關鍵姿勢經DIS補間的24幀高清圖集",
+      "width": 3600,
+      "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 381528,
-      "sha256": "bceec834f14604a4d232df8b588e612e82b919504f175cfc2e2a930f01846730",
+      "bytes": 1623418,
+      "sha256": "57ecbbec37173073c5cf5aac38276dc5a46f736595583dd44f8a3b9b32e338db",
       "animationFrames": 24,
       "animationFps": 12,
       "durationMs": 2000,
-      "tileWidth": 200,
-      "tileHeight": 250,
+      "tileWidth": 600,
+      "tileHeight": 750,
       "sourceCanvas": [
-        400,
-        500
+        600,
+        750
       ],
       "slots": [
         "mascot.idle.1"
-      ]
+      ],
+      "sourceMethod": "6 ×512px key poses +1024×1536 stable texture →24 RGBA frames; full-pose DIS with head rigid stabilization and shared color/alpha correspondence"
     },
     {
       "event": "20261204_christmas_star",
       "id": "IMG047",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp",
-      "purpose": "待機三：歪頭，24 原生姿勢圖集",
-      "width": 1200,
-      "height": 1000,
+      "purpose": "待機三：歪頭，6關鍵姿勢經DIS補間的24幀高清圖集",
+      "width": 3600,
+      "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 368314,
-      "sha256": "68c15627229aa8083dffe4d0fc1a82ba1ff423fd614a3bf0aa9af7b1db5505a4",
+      "bytes": 1634768,
+      "sha256": "d29ce11282b73e13e29ef3a4b5800822b38b0b5fee014e2105646f0a25d6dd29",
       "animationFrames": 24,
       "animationFps": 12,
       "durationMs": 2000,
-      "tileWidth": 200,
-      "tileHeight": 250,
+      "tileWidth": 600,
+      "tileHeight": 750,
       "sourceCanvas": [
-        400,
-        500
+        600,
+        750
       ],
       "slots": [
         "mascot.idle.2",
         "mascot.lose"
-      ]
+      ],
+      "sourceMethod": "6 ×512px key poses +1024×1536 stable texture →24 RGBA frames; full-pose DIS with head rigid stabilization and shared color/alpha correspondence"
     },
     {
       "event": "20261204_christmas_star",
       "id": "IMG048",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp",
-      "purpose": "開獎期待，24 原生姿勢圖集",
-      "width": 1200,
-      "height": 1000,
+      "purpose": "開獎期待，6關鍵姿勢經DIS補間的24幀高清圖集",
+      "width": 3600,
+      "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 387770,
-      "sha256": "e5c3afa112cf795a2b2cf14fa9e93d38c51690e3101505bbee67ec833931e63c",
+      "bytes": 1634242,
+      "sha256": "45c1645a7c5605dbfadf56cb8637f5f436eca0ee36bd52d310be32c9471618ac",
       "animationFrames": 24,
       "animationFps": 12,
       "durationMs": 2000,
-      "tileWidth": 200,
-      "tileHeight": 250,
+      "tileWidth": 600,
+      "tileHeight": 750,
       "sourceCanvas": [
-        400,
-        500
+        600,
+        750
       ],
       "slots": [
         "mascot.spinning"
-      ]
+      ],
+      "sourceMethod": "6 ×512px key poses +1024×1536 stable texture →24 RGBA frames; full-pose DIS with head rigid stabilization and shared color/alpha correspondence"
     },
     {
       "event": "20261204_christmas_star",
       "id": "IMG049",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp",
-      "purpose": "中獎一：拍手，24 原生姿勢圖集",
-      "width": 1200,
-      "height": 1000,
+      "purpose": "中獎一：拍手，6關鍵姿勢經DIS補間的24幀高清圖集",
+      "width": 3600,
+      "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 389800,
-      "sha256": "f8e72589a767edc128e76b6b449ffd8c3dc6d7891e9fa0c032c7cccd3ba9e4f4",
+      "bytes": 1605744,
+      "sha256": "2403f0e5025eeed4832cfec90bf6ace344c54ee3e119f82236711644654cd4fc",
       "animationFrames": 24,
       "animationFps": 12,
       "durationMs": 2000,
-      "tileWidth": 200,
-      "tileHeight": 250,
+      "tileWidth": 600,
+      "tileHeight": 750,
       "sourceCanvas": [
-        400,
-        500
+        600,
+        750
       ],
       "slots": [
         "mascot.result.0"
-      ]
+      ],
+      "sourceMethod": "6 ×512px key poses +1024×1536 stable texture →24 RGBA frames; full-pose DIS with head rigid stabilization and shared color/alpha correspondence"
     },
     {
       "event": "20261204_christmas_star",
       "id": "IMG050",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp",
-      "purpose": "中獎二：比心眨眼，24 原生姿勢圖集",
-      "width": 1200,
-      "height": 1000,
+      "purpose": "中獎二：比心眨眼，6關鍵姿勢經DIS補間的24幀高清圖集",
+      "width": 3600,
+      "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 378478,
-      "sha256": "4254504036b65dd13a8a30b9228a840c60c0ebd3da0e380fb70a2087c4da2e88",
+      "bytes": 1605898,
+      "sha256": "466fe5473c6fd64bdbb4ba25c4c1cff8d956fb827ab14091263f14af2418e40c",
       "animationFrames": 24,
       "animationFps": 12,
       "durationMs": 2000,
-      "tileWidth": 200,
-      "tileHeight": 250,
+      "tileWidth": 600,
+      "tileHeight": 750,
       "sourceCanvas": [
-        400,
-        500
+        600,
+        750
       ],
       "slots": [
         "mascot.result.1"
-      ]
+      ],
+      "sourceMethod": "6 ×512px key poses +1024×1536 stable texture →24 RGBA frames; full-pose DIS with head rigid stabilization and shared color/alpha correspondence"
     },
     {
       "event": "20261204_christmas_star",
       "id": "IMG051",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp",
-      "purpose": "中獎三：歡呼，24 原生姿勢圖集",
-      "width": 1200,
-      "height": 1000,
+      "purpose": "中獎三：歡呼，6關鍵姿勢經DIS補間的24幀高清圖集",
+      "width": 3600,
+      "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 393546,
-      "sha256": "d5a75cbfdefa48cc7f66a98b08287098a8b8dc641986af4e00e8fb6a690d9dee",
+      "bytes": 1613250,
+      "sha256": "7230c5134c3f54251dc22f8a11c19df79e7df56cb309e427274dd063c8d0f896",
       "animationFrames": 24,
       "animationFps": 12,
       "durationMs": 2000,
-      "tileWidth": 200,
-      "tileHeight": 250,
+      "tileWidth": 600,
+      "tileHeight": 750,
       "sourceCanvas": [
-        400,
-        500
+        600,
+        750
       ],
       "slots": [
         "mascot.result.2"
-      ]
+      ],
+      "sourceMethod": "6 ×512px key poses +1024×1536 stable texture →24 RGBA frames; full-pose DIS with head rigid stabilization and shared color/alpha correspondence"
     },
     {
       "event": "20261204_christmas_star",
@@ -4740,14 +4747,14 @@
       "id": "IMG022",
       "category": "images",
       "path": "assets/images/ui/christmas_star_IMG022_modal-bg.webp",
-      "purpose": "角色左側獎項卡底圖",
+      "purpose": "由頂端長繩懸掛的木質結果吊牌",
       "width": 600,
       "height": 760,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 411902,
-      "sha256": "480666d493d7cf9ca4868f148c1e59c949f893723e81696482f3175ecadfab49",
+      "bytes": 120988,
+      "sha256": "2811ffd8c6149a896f81e680daf1a4b933ac5ae8f358eaa87ce478f512f2a95e",
       "slots": [
         "images.modalBg"
       ]
@@ -4785,6 +4792,23 @@
       "slots": [
         "images.tickerBar"
       ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG052",
+      "category": "images",
+      "path": "assets/images/ui/christmas_star_IMG052_rope.webp",
+      "purpose": "一體式完整長繩，單次貼圖、不重複拼接，末端接入木牌繩結",
+      "width": 64,
+      "height": 1536,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "slots": [
+        "images.rewardRope"
+      ],
+      "bytes": 178658,
+      "sha256": "4d29fc84f9a3db2158dd9503ec0e1676a58e9a08a9d14c0793e4eade3ddf1562"
     }
   ],
   "sources": [
@@ -5108,7 +5132,14 @@
       "category": "images",
       "path": "source/images/christmas_star_SRC001_locked_art",
       "purpose": "選定設定圖、原生角色序列、共用基準幀、無損母帶、分層場景與 UI／三語主標／商城原稿及匯出程式",
-      "files": 201
+      "files": 11
+    },
+    {
+      "event": "20261204_christmas_star",
+      "category": "images",
+      "path": "source/images/christmas_star_SRC002_motion_flow",
+      "purpose": "1536px高清角色與512px六關鍵姿勢、600×750全身DIS序列／母帶／圖集、木牌長繩原稿及可重建配方",
+      "files": 195
     }
   ],
   "cleanup": {
@@ -5206,7 +5237,7 @@
       "event": "20261204_christmas_star",
       "id": "CODE002",
       "path": "assets/js/actor.js",
-      "purpose": "12fps 原生姿勢播放器、循環邊界切換與離屏暫停"
+      "purpose": "12fps高清姿勢圖集播放器、循環邊界切換、有限圖集快取與離屏暫停"
     },
     {
       "event": "20261204_christmas_star",
@@ -5219,6 +5250,12 @@
       "id": "CODE004",
       "path": "assets/js/sound.js",
       "purpose": "聖誕鈴聲背景樂、抽獎、揭曉與領取聲音合成"
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "CODE005",
+      "path": "index.html",
+      "purpose": "補充樹底中央金屬掛鉤，配合3–12禮物與既有鉤子座標；掛環與鉤心對位"
     }
   ]
 }

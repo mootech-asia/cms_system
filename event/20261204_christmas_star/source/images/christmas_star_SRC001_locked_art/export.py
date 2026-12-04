@@ -1,4 +1,4 @@
-"""Export registered native poses and size-preserving UI from the retained artwork."""
+"""Export only the retained static stage, props and UI artwork."""
 from pathlib import Path
 import json
 from PIL import Image, ImageOps
@@ -6,53 +6,6 @@ from PIL import Image, ImageOps
 SOURCE = Path(__file__).resolve().parent
 ROOT = SOURCE.parents[2]
 DURATIONS = [83, 83, 84] * 8
-MOTIONS = ['idle-1', 'idle-2', 'idle-3', 'anticipation', 'win-1', 'win-2', 'win-3']
-
-def normalized(tile):
-    # Reject a matte instead of treating a studio background as transparent.
-    assert tile.getpixel((0, 0))[3] < 12, 'Nontransparent cell background'
-    alpha = tile.getchannel('A').point(lambda a: 0 if a < 8 else a)
-    tile.putalpha(alpha)
-    boots = [(x, y) for y in range(200, 256) for x in range(35, 246)
-             if (lambda c: c[3] > 190 and c[0] > c[1] * 1.3 and c[0] > c[2] * 1.15)(tile.getpixel((x, y)))]
-    assert boots
-    center = (min(x for x, y in boots) + max(x for x, y in boots)) / 2
-    bottom = max(y for x, y in boots)
-    result = Image.new('RGBA', (400, 500))
-    result.alpha_composite(tile.resize((461, 461), Image.Resampling.LANCZOS),
-                           (round(200 - center * 1.8), round(460 - bottom * 1.8)))
-    return result
-
-def export_motion():
-    base = Image.open(SOURCE / 'base-frame.png').convert('RGBA')
-    base.putalpha(base.getchannel('A').point(lambda a: 0 if a < 8 else a))
-    base.save(SOURCE / 'base-frame.png')
-    base.save(ROOT / 'assets/images/mascot/christmas_star_IMG019_poster.webp', lossless=True)
-    info = []
-    for k, name in enumerate(MOTIONS):
-        sheet = Image.open(SOURCE / (name + '.png')).convert('RGBA')
-        frames = [normalized(sheet.crop((i % 6 * 256, i // 6 * 256, i % 6 * 256 + 256, i // 6 * 256 + 256))) for i in range(24)]
-        frames[0] = base.copy()
-        frames[-1] = base.copy()
-        directory = SOURCE / (name + '-frames')
-        directory.mkdir(exist_ok=True)
-        atlas = Image.new('RGBA', (1200, 1000))
-        for i, frame in enumerate(frames):
-            frame.save(directory / f'{i:03d}.png')
-            atlas.alpha_composite(frame.resize((200, 250), Image.Resampling.LANCZOS), ((i % 6) * 200, (i // 6) * 250))
-        path = ROOT / f'assets/images/mascot/christmas_star_IMG{45+k:03d}_{name}-atlas.webp'
-        atlas.save(path, lossless=True, method=6)
-        frames[0].save(SOURCE / (name + '.webp'), save_all=True, append_images=frames[1:], duration=DURATIONS, loop=0, lossless=True, method=6)
-        bounds = [f.getchannel('A').point(lambda a: 255 if a > 16 else 0).getbbox() for f in frames]
-        assert all(b and b[0] >= 8 and b[1] >= 8 and b[2] <= 392 and b[3] <= 492 for b in bounds), (name, bounds)
-        info.append({'name': name, 'frames': 24, 'fps': 12, 'durationMs': sum(DURATIONS),
-                     'frameDurationsMs': DURATIONS, 'sameEndpoints': frames[0].tobytes() == frames[-1].tobytes(),
-                     'distinctFrames': len({f.tobytes() for f in frames}), 'sourceCanvas': [400, 500],
-                     'runtimeTile': [200, 250], 'runtimeAtlas': [1200, 1000], 'bytes': path.stat().st_size,
-                     'registration': 'translation by boot soles, one fixed scale for every frame; no optical flow or blending'})
-    (ROOT / 'docs/MOTION_EXPORTS.json').write_text(json.dumps(info, indent=2) + '\n')
-    return info
-
 def export_ui():
     image = Image.open(SOURCE / 'ui.png').convert('RGBA')
     specs = [((25, 45, 1510, 400), 'IMG002_btn-primary', (400, 110)),
@@ -73,7 +26,6 @@ def export_ui():
 def export_static():
     props = Image.open(SOURCE / 'props.png').convert('RGBA')
     specs = [((0, 0, 515, 580), 'scene/IMG039_tree', (680, 800)),
-             ((1040, 0, 1536, 590), 'ui/IMG022_modal-bg', (600, 760)),
              ((530, 20, 1020, 555), 'ui/IMG016_loading-emblem', (480, 480))]
     for crop, name, size in specs:
         art = props.crop(crop)
@@ -110,4 +62,4 @@ def export_static():
 if __name__ == '__main__':
     export_static()
     export_ui()
-    print(json.dumps(export_motion(), indent=2))
+    print("Static art only. Current motion and reward panel: ../christmas_star_SRC002_motion_flow/export.py")
