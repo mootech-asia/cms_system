@@ -1,42 +1,68 @@
 {
-  "checkedAt": "2026-12-04T12:01:52.022463+08:00",
-  "codeCommit": "bdfa886",
-  "pagesRun": 47262956088,
-  "assetRun": 47262955953,
+  "runtimeCommit": "0f5371e",
+  "deployedSource": "e328159",
+  "pagesRun": 47271649807,
+  "assetsRun": 47271649822,
   "checks": [
     {
-      "url": "https://mootech-asia.github.io/cms_system/event/20261204_christmas_star/?lang=en",
-      "locale": "en",
-      "version": "tree.js final2",
-      "threeTierAndSevenGifts": true,
-      "select3AndSkipAndReward": "PASS",
-      "errors": []
+      "publicLocale": "en",
+      "viewport": [
+        390,
+        844
+      ],
+      "hdCanvas": [
+        600,
+        750
+      ],
+      "frameSamplesOver2s": 24,
+      "hooks": 7,
+      "quantityRemoved": true,
+      "ropeNoRepeat": true,
+      "drawAndResult": "PASS",
+      "cardClearOfActor": "PASS"
     },
     {
-      "url": "https://mootech-asia.github.io/cms_system/event/20261204_christmas_star/?lang=ko",
-      "locale": "ko",
-      "version": "tree.js final2",
-      "threeTierAndSevenGifts": true,
-      "select3AndSkipAndReward": "PASS",
-      "errors": []
+      "publicLocale": "ko",
+      "viewport": [
+        390,
+        844
+      ],
+      "hdCanvas": [
+        600,
+        750
+      ],
+      "frameSamplesOver2s": 24,
+      "hooks": 7,
+      "quantityRemoved": true,
+      "ropeNoRepeat": true,
+      "drawAndResult": "PASS",
+      "cardClearOfActor": "PASS"
     },
     {
-      "url": "https://mootech-asia.github.io/cms_system/event/20261204_christmas_star/?lang=th",
-      "locale": "th",
-      "version": "tree.js final2",
-      "threeTierAndSevenGifts": true,
-      "select3AndSkipAndReward": "PASS",
-      "errors": []
+      "publicLocale": "th",
+      "viewport": [
+        390,
+        844
+      ],
+      "hdCanvas": [
+        600,
+        750
+      ],
+      "frameSamplesOver2s": 24,
+      "hooks": 7,
+      "quantityRemoved": true,
+      "ropeNoRepeat": true,
+      "drawAndResult": "PASS",
+      "cardClearOfActor": "PASS"
     },
     {
-      "url": "https://mootech-asia.github.io/cms_system/v3/site/christmas-star.html?lang=en",
-      "iframe": "PASS",
-      "shopReturnsV3Christmas": "PASS"
-    },
-    {
-      "url": "https://mootech-asia.github.io/cms_system/v2/site-mobile/christmas-star.html?lang=en",
-      "mobileUserAgent": "iPhone UA via Chromium; not physical Safari",
-      "correctChristmasRedirect": "PASS"
+      "publicCMS": "v3/site/christmas-star.html",
+      "hdModuleAndShop": "PASS"
     }
+  ],
+  "limitations": [
+    "Chromium emulation, not physical device",
+    "Mock reward data, no production payout backend",
+    "Art approval remains with user"
   ]
 }

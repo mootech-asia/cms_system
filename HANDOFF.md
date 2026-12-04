@@ -233,3 +233,6 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
   - 精修程式／25個現行新素材／source002已提交`0f5371e`；提交欄據此更新，使用者審核欄保持待審。尚待推送、Pages成功與正式站抽驗。
 
   - 換幀斷言加入後再次獨立重測PASS：19.8秒可操作、初始3.34MB，idle2秒24次／83.3ms、Task412ms；開獎至揭曉Task2352ms。最終效能／聲音報告已更新。
+
+  - 精修正式來源`e328159`（runtime／素材`0f5371e`）已在origin/main；Pages run47271649807與素材run47271649822均success。正式站EN／KO／TH的600×750角色、12fps實際換幀、Quantity移除、7個掛環／長繩／單抽結果／人物不遮擋，以及v3內嵌／Shop共4項PASS，見新LIVE_VALIDATION.json。pre-report-check三項PASS（乾淨工作樹、HEAD在origin/main、重建無差異）；交付33/33 PASS。後續只補這份正式抽驗紀錄，不改runtime。
+  - 對話內影片：/workspace/deliverables/christmas-star/character-seven-clips.mp4（28秒／12fps七段各重播兩次）、page-performance.mp4（頁面實錄），已直接附在本對話。實體手機、使用者美術終審與正式發獎後端仍未涵蓋。

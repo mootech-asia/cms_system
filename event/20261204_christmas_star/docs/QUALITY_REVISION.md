@@ -21,3 +21,5 @@
 發布狀態以Git／Actions及LIVE_VALIDATION.json為準；原活動與八個CMS入口皆透過共用新模組載入，未改下單、資格或正式發獎後端。
 
 效能補註：曾與其他回歸同時量測得到2秒2次換幀；停止其他工作後獨立重測為24次／83.4ms。PERFORMANCE.json保留獨立量測，腳本新增幀率斷言；此數字不代表背景同時執行其他重度作業或實機保證。
+
+正式抽驗：`e328159`，Pages47271649807／素材47271649822 success；EN／KO／TH與v3嵌入共4項PASS（LIVE_VALIDATION.json）。交付33/33、pre-report三項PASS；最後僅補文件。
