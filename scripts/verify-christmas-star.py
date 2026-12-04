@@ -94,10 +94,15 @@ async def main():
   frames=[Image.open(source/(clip+'-frames')/f'{i:03d}.png').convert('RGBA') for i in range(48)]
   assert frames[0].tobytes()==frames[-1].tobytes()==base
   assert len({f.tobytes() for f in frames})==47
- jump_dir = ROOT/f'event/{EVENT}/source/images/christmas_star_SRC005_cheer_jump/frames'
+ jump_dir = ROOT/f'event/{EVENT}/source/images/christmas_star_SRC005_cheer_jump/finished'
  jump = sorted(jump_dir.glob('*.png'))
  assert len(jump) == 16
  assert Image.open(jump[0]).convert('RGBA').tobytes() == Image.open(jump[-1]).convert('RGBA').tobytes() == base
+ atlas = Image.open(ROOT/f'event/{EVENT}/assets/images/mascot/christmas_star_IMG070_cheer-jump.webp')
+ for i, path in enumerate(jump):
+  x, y = i % 4 * 600, i // 4 * 750
+  tile = atlas.crop((x, y, x + 600, y + 750))
+  assert tile.tobytes() == Image.open(path).convert('RGBA').tobytes(), path
  reports.append({'sourceMotion':'16-frame native cheer jump / 12 fps; common idle endpoints','result':'PASS'})
  reports.append({'sourceMotion':'7 ×48 PNG /24fps; identical common endpoints; one retained HD texture / continuous deformation →47 distinct frames each; first smooth revision','result':'PASS'})
  (ROOT/f'event/{EVENT}/docs/VALIDATION.json').write_text(json.dumps(reports,ensure_ascii=False,indent=2)+'\n');print('PASS',len(reports),'checks')

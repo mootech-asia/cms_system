@@ -5375,8 +5375,8 @@
       "id": "IMG070",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG070_cheer-jump.webp",
-      "bytes": 3164488,
-      "sha256": "bd4cf43dacfd30873cecab1aca421f274c764e06aad3d3b2c436c43330b2b602",
+      "bytes": 3358218,
+      "sha256": "fb1d168940b22dc54b1e9ecf21b62e65ebc8d6b81b288fbc4b3c92ebf8597a8f",
       "width": 2400,
       "height": 3000,
       "frames": 1,
@@ -5395,7 +5395,7 @@
       ],
       "slots": [
         "mascot.result.0",
-        "mascot.clips.assets/images/mascot/christmas_star_IMG070_cheer-jump.webp?v=20261204-hair-jump.images.0"
+        "mascot.clips.assets/images/mascot/christmas_star_IMG070_cheer-jump.webp?v=20261204-hair-jump-seam2.images.0"
       ]
     }
   ],
@@ -5748,7 +5748,7 @@
       "category": "images",
       "path": "source/images/christmas_star_SRC005_cheer_jump",
       "purpose": "中獎歡呼小跳與髮尾擺動繪稿、原生連續圖",
-      "files": 18
+      "files": 35
     }
   ],
   "cleanup": {

@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  var canvas, context, poster, current, queued, started = 0, frame = -1, raf = 0, visible = true, requestId = 0, base;
+  var canvas, context, poster, current, queued, started = 0, frame = -1, raf = 0, visible = true, requestId = 0;
   var cfg = window.EVENT_CONFIG.mascot;
   var columns = cfg.atlas.columns, tileWidth = cfg.atlas.tileWidth, tileHeight = cfg.atlas.tileHeight;
   var partFrames = columns * cfg.atlas.rows;
@@ -26,8 +26,7 @@
   }
   function stopped() { return document.hidden || !visible || reduced.matches; }
   function draw(i) {
-    context.clearRect(0, 0, 600, 750);
-    if ((i === 0 || i === current.frameCount - 1) && base && base.complete && base.naturalWidth) context.drawImage(base, 0, 0, 600, 750);
+    if ((i === 0 || i === current.frameCount - 1) && poster.complete && poster.naturalWidth) context.drawImage(poster, 0, 0, 600, 750);
     else {
       var local = i % partFrames;
       context.drawImage(current.images[Math.floor(i / partFrames)], local % columns * tileWidth, Math.floor(local / columns) * tileHeight, tileWidth, tileHeight, 0, 0, 600, 750);
@@ -40,9 +39,24 @@
     if (!started) started = time;
     var elapsed = time - started;
     if (elapsed >= current.durationMs) {
-      var remainder = elapsed % current.durationMs;
-      if (queued) { current = queued; queued = null; canvas.dataset.clip = current.src; trim(current.src); }
-      elapsed = remainder % current.durationMs;
+      if (queued) {
+        // A late animation callback can jump past the outgoing anchor. Paint it
+        // before starting the next clock, even after a long main-thread stall.
+        if (frame !== current.frameCount - 1) {
+          frame = current.frameCount - 1;
+          draw(frame);
+          raf = requestAnimationFrame(tick);
+          return;
+        }
+        current = queued;
+        queued = null;
+        canvas.dataset.clip = current.src;
+        trim(current.src);
+        elapsed = 0;
+        frame = -1;
+      } else {
+        elapsed %= current.durationMs;
+      }
       started = time - elapsed;
     }
     var i = Math.min(current.frameCount - 1, Math.floor(elapsed * current.frameCount / current.durationMs));
@@ -59,13 +73,21 @@
     init: function () {
       canvas = document.getElementById('mascotCanvas'); context = canvas.getContext('2d');
       poster = document.getElementById('mascot');
-      base = new Image(); base.src = cfg.poster;
-      new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting && entries[0].intersectionRatio >= .3; resume(); }, { threshold: [0, .3] }).observe(canvas);
+      // Every tile covers the whole canvas. Copy its color and alpha together.
+      context.globalCompositeOperation = 'copy';
+      new IntersectionObserver(function (entries) {
+        var inView = entries[0].isIntersecting && entries[0].intersectionRatio >= .3;
+        if (visible !== inView) {
+          visible = inView;
+          resume();
+        }
+      }, { threshold: [0, .3] }).observe(canvas);
       document.addEventListener('visibilitychange', resume);
       reduced.addEventListener('change', resume);
     },
     request: async function (src) {
       var token = ++requestId;
+      queued = null;
       try {
         var images = await load(src);
         if (token !== requestId) return;
