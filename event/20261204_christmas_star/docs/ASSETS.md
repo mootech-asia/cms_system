@@ -20,9 +20,9 @@
 | IMG046 | [christmas_star_IMG046_idle-2-atlas.webp](../assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp) | idle-2 第一版平滑微動圖集，第1/3段 | 2400×3000 | 保留 alpha · webp | `mascot.idle.1`、`mascot.clips.assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp?v=20261204-motion3-split.images.0` |
 | IMG047 | [christmas_star_IMG047_idle-3-atlas.webp](../assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp) | idle-3 第一版平滑微動圖集，第1/3段 | 2400×3000 | 保留 alpha · webp | `mascot.idle.2`、`mascot.lose`、`mascot.clips.assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp?v=20261204-motion3-split.images.0` |
 | IMG048 | [christmas_star_IMG048_anticipation-atlas.webp](../assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp) | anticipation 第一版平滑微動圖集，第1/3段 | 2400×3000 | 保留 alpha · webp | `mascot.spinning`、`mascot.clips.assets/images/mascot/christmas_star_IMG048_anticipation-atlas.webp?v=20261204-motion3-split.images.0` |
-| IMG049 | [christmas_star_IMG049_win-1-atlas.webp](../assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp) | win-1 第一版平滑微動圖集，第1/3段 | 2400×3000 | 保留 alpha · webp | `mascot.result.0`、`mascot.clips.assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp?v=20261204-motion3-split.images.0` |
-| IMG050 | [christmas_star_IMG050_win-2-atlas.webp](../assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp) | win-2 第一版平滑微動圖集，第1/3段 | 2400×3000 | 保留 alpha · webp | `mascot.result.1`、`mascot.clips.assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp?v=20261204-motion3-split.images.0` |
-| IMG051 | [christmas_star_IMG051_win-3-atlas.webp](../assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp) | win-3 第一版平滑微動圖集，第1/3段 | 2400×3000 | 保留 alpha · webp | `mascot.result.2`、`mascot.clips.assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion3-split.images.0` |
+| IMG049 | [christmas_star_IMG049_win-1-atlas.webp](../assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp) | win-1 第一版平滑微動圖集，第1/3段 | 2400×3000 | 保留 alpha · webp | `mascot.result.1`、`mascot.clips.assets/images/mascot/christmas_star_IMG049_win-1-atlas.webp?v=20261204-motion3-split.images.0` |
+| IMG050 | [christmas_star_IMG050_win-2-atlas.webp](../assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp) | win-2 第一版平滑微動圖集，第1/3段 | 2400×3000 | 保留 alpha · webp | `mascot.result.2`、`mascot.clips.assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp?v=20261204-motion3-split.images.0` |
+| IMG051 | [christmas_star_IMG051_win-3-atlas.webp](../assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp) | win-3 第一版平滑微動圖集，第1/3段 | 2400×3000 | 保留 alpha · webp | `mascot.result.3`、`mascot.clips.assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion3-split.images.0` |
 | IMG026 | [christmas_star_IMG026_stage-bg.webp](../assets/images/scene/christmas_star_IMG026_stage-bg.webp) | 獨立聖誕音樂廳舞台背景 | 750×1000 | 不透明 · webp | `images.stageBg` |
 | IMG039 | [christmas_star_IMG039_tree.webp](../assets/images/scene/christmas_star_IMG039_tree.webp) | 三層聖誕樹，禮物與 LED 由程式獨立配置 | 680×800 | 保留 alpha · webp | `images.tree` |
 | IMG025 | [christmas_star_IMG025_share-preview.jpg](../assets/images/share/christmas_star_IMG025_share-preview.jpg) | 聖誕活動社群分享圖 | 1200×630 | 不透明 · jpg | 共用 CSS／社群 metadata 引用 |
@@ -52,6 +52,7 @@
 | IMG068 | [christmas_star_IMG068_win-2-atlas-3.webp](../assets/images/mascot/christmas_star_IMG068_win-2-atlas-3.webp) | win-2 第一版平滑微動圖集，第3/3段 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG050_win-2-atlas.webp?v=20261204-motion3-split.images.2` |
 | IMG062 | [christmas_star_IMG062_win-3-atlas-2.webp](../assets/images/mascot/christmas_star_IMG062_win-3-atlas-2.webp) | win-3 第一版平滑微動圖集，第2/3段 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion3-split.images.1` |
 | IMG069 | [christmas_star_IMG069_win-3-atlas-3.webp](../assets/images/mascot/christmas_star_IMG069_win-3-atlas-3.webp) | win-3 第一版平滑微動圖集，第3/3段 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG051_win-3-atlas.webp?v=20261204-motion3-split.images.2` |
+| IMG070 | [christmas_star_IMG070_cheer-jump.webp](../assets/images/mascot/christmas_star_IMG070_cheer-jump.webp) | 中獎歡呼小跳，髮尾隨落地回擺 | 2400×3000 | 保留 alpha · webp | `mascot.result.0`、`mascot.clips.assets/images/mascot/christmas_star_IMG070_cheer-jump.webp?v=20261204-hair-jump.images.0` |
 
 ### 背景音樂 — `assets/music/`
 
@@ -103,6 +104,7 @@
 | 圖片 | [source/images/christmas_star_SRC002_motion_flow](../source/images/christmas_star_SRC002_motion_flow) | 1536px高清角色與512px六關鍵姿勢、600×750全身DIS序列／母帶／圖集、木牌長繩原稿及可重建配方 | 195 |
 | 圖片 | [source/images/christmas_star_SRC003_continuous_motion](../source/images/christmas_star_SRC003_continuous_motion) | 第一版24fps平滑微動修正：單一高清紋理、七段48格PNG／母帶／配方；依使用者指示先發布，動作幅度與差異性另依兔比流程重做 | 355 |
 | 圖片 | [source/images/christmas_star_SRC004_red_controls](../source/images/christmas_star_SRC004_red_controls) | 與主按鈕相同紅絲絨及金色立體邊框的音效開關與左右箭頭原稿／輸出配方 | 3 |
+| 圖片 | [source/images/christmas_star_SRC005_cheer_jump](../source/images/christmas_star_SRC005_cheer_jump) | 中獎歡呼小跳與髮尾擺動繪稿、原生連續圖 | 18 |
 
 ## 製作／替換驗收
 

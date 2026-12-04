@@ -44,3 +44,4 @@
 - `IMG068` — `christmas_star_IMG068_win-2-atlas-3.webp`：win-2 第一版平滑微動圖集，第3/3段；2400×3000。
 - `IMG062` — `christmas_star_IMG062_win-3-atlas-2.webp`：win-3 第一版平滑微動圖集，第2/3段；2400×3000。
 - `IMG069` — `christmas_star_IMG069_win-3-atlas-3.webp`：win-3 第一版平滑微動圖集，第3/3段；2400×3000。
+- `IMG070` — `christmas_star_IMG070_cheer-jump.webp`：中獎歡呼小跳，髮尾隨落地回擺；2400×3000。

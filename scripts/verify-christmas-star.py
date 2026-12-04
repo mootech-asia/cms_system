@@ -57,7 +57,7 @@ async def main():
     assert await p.locator('.ev-record').count()==expected
     assert await p.locator('#chances').inner_text()==str(1 if options.get('lose') else 10-expected)
    assert not errors,errors;reports.append({'scenario':options,'result':'PASS'});await p.close()
-  # Real source/renderer frame cadence and all seven seamless transitions, including reduced motion.
+  # Real source/renderer frame cadence and all configured clip transitions, including reduced motion.
   p,errors=await setup(b);await p.wait_for_function("document.querySelector('#mascotCanvas').dataset.frame !== undefined")
   await p.evaluate('''()=>{window.framesSeen=[];let c=document.querySelector('#mascotCanvas');window.frameObserver=new MutationObserver(()=>framesSeen.push({t:performance.now(),i:Number(c.dataset.frame),clip:c.dataset.clip}));frameObserver.observe(c,{attributes:true,attributeFilter:['data-frame']});}''')
   await p.wait_for_timeout(2200);seen=await p.evaluate('framesSeen');assert 45<=len(seen)<=60,len(seen)
@@ -71,7 +71,7 @@ async def main():
    await p.wait_for_timeout(200)
   await p.emulate_media(reduced_motion='reduce');await p.wait_for_timeout(200);first=await p.locator('#mascotCanvas').get_attribute('data-frame');await p.wait_for_timeout(300);assert await p.locator('#mascotCanvas').get_attribute('data-frame')==first=='0'
   await p.emulate_media(reduced_motion='no-preference');await p.locator('.ev-info').scroll_into_view_if_needed();await p.wait_for_timeout(200);first=await p.locator('#mascotCanvas').get_attribute('data-frame');await p.wait_for_timeout(250);assert await p.locator('#mascotCanvas').get_attribute('data-frame')==first
-  reports.append({'motion':'7 clips switch at boundaries; 24fps observed; reduced/offscreen stop','framesOver2200ms':len(seen),'result':'PASS'});await p.close()
+  reports.append({'motion':f'{len(clips)} clips switch at boundaries; 24fps idle observed; reduced/offscreen stop','framesOver2200ms':len(seen),'result':'PASS'});await p.close()
   # Storage rejection keeps a functional in-memory draw.
   p=await b.new_page(viewport={'width':390,'height':844});await p.add_init_script("Storage.prototype.getItem=function(){throw new Error('denied')};Storage.prototype.setItem=function(){throw new Error('denied')}")
   await p.goto(f'{BASE}/event/{EVENT}/',wait_until='domcontentloaded');await p.locator('#loading').wait_for(state='hidden');await p.locator('#btnSpin').click();await p.locator('#btnSkipSpin').click();await p.locator('#resultModal').wait_for(state='visible');reports.append({'scenario':'storage denied','result':'PASS'});await p.close()
@@ -88,12 +88,17 @@ async def main():
    reports.append({'layoutViewport':[w,h],'sharedPositionDeltas':diff,'result':'PASS'})
    for p in pages:await p.close()
   await b.close()
- # All seven authoritative clips use six key poses and registered full-pose flow and share actual RGBA endpoint pixels.
+ # All released clips share the same RGBA endpoint pixels.
  source=ROOT/f'event/{EVENT}/source/images/christmas_star_SRC003_continuous_motion';base=Image.open(source/'base-frame.png').convert('RGBA').tobytes()
  for clip in ['idle-1','idle-2','idle-3','anticipation','win-1','win-2','win-3']:
   frames=[Image.open(source/(clip+'-frames')/f'{i:03d}.png').convert('RGBA') for i in range(48)]
   assert frames[0].tobytes()==frames[-1].tobytes()==base
   assert len({f.tobytes() for f in frames})==47
+ jump_dir = ROOT/f'event/{EVENT}/source/images/christmas_star_SRC005_cheer_jump/frames'
+ jump = sorted(jump_dir.glob('*.png'))
+ assert len(jump) == 16
+ assert Image.open(jump[0]).convert('RGBA').tobytes() == Image.open(jump[-1]).convert('RGBA').tobytes() == base
+ reports.append({'sourceMotion':'16-frame native cheer jump / 12 fps; common idle endpoints','result':'PASS'})
  reports.append({'sourceMotion':'7 ×48 PNG /24fps; identical common endpoints; one retained HD texture / continuous deformation →47 distinct frames each; first smooth revision','result':'PASS'})
  (ROOT/f'event/{EVENT}/docs/VALIDATION.json').write_text(json.dumps(reports,ensure_ascii=False,indent=2)+'\n');print('PASS',len(reports),'checks')
 asyncio.run(main())
