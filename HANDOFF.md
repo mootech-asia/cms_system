@@ -257,4 +257,4 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
   - 使用者最新釐清：秒數依演出，不固定2／3秒，要求只有任意動作無縫串聯與製作品質；已同步兔比SOP／CLAUDE／event-workflow。第一版既有微動仍為兩秒，並非後續硬限制。
   - 驗證：分圖前活動功能／三語四尺寸與2×2排列25項、CMS／商城／排序34項、根1192素材／event299素材及49原稿、build與diff check通過。分圖後正式發布smoke另見RELEASE_VALIDATION.json。舊PERFORMANCE.json明確標歷史12fps，不能當本輪低階效能通過證據；使用者授權先發布，分圖後CPU6x重測放在後續動態工作。
   - 新揮手中段預覽／workspace/deliverables/christmas-star/host-wave-cycle-24fps.mp4 已在對話貼出；使用者「有閃爍。不通過」，須修製作一致性，不准重貼為合格。暫存完整姿勢與試算在／tmp/christmas-wholepose，未套正式。音效選用仍在人物之後。
-  - 發布狀態：本段待本次commit／push／Pages結論與正式站抽驗補記，不提前宣稱已上線。
+  - 版本 3cd75ca 已於台北時間 16:19 上正式。GitHub Pages 47295913957 與素材檢查 47295914105 均通過。從正式 v3 入口驗到新版 iframe、抽數首列與四顆等寬按鈕，並操作 Auto、Skip、結果翻頁及音量切換；正式檔案比對與測量見活動 docs/RELEASE_VALIDATION.json。
