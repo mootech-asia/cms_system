@@ -258,3 +258,5 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
   - 驗證：分圖前活動功能／三語四尺寸與2×2排列25項、CMS／商城／排序34項、根1192素材／event299素材及49原稿、build與diff check通過。分圖後正式發布smoke另見RELEASE_VALIDATION.json。舊PERFORMANCE.json明確標歷史12fps，不能當本輪低階效能通過證據；使用者授權先發布，分圖後CPU6x重測放在後續動態工作。
   - 新揮手中段預覽／workspace/deliverables/christmas-star/host-wave-cycle-24fps.mp4 已在對話貼出；使用者「有閃爍。不通過」，須修製作一致性，不准重貼為合格。暫存完整姿勢與試算在／tmp/christmas-wholepose，未套正式。音效選用仍在人物之後。
   - 版本 3cd75ca 已於台北時間 16:19 上正式。GitHub Pages 47295913957 與素材檢查 47295914105 均通過。從正式 v3 入口驗到新版 iframe、抽數首列與四顆等寬按鈕，並操作 Auto、Skip、結果翻頁及音量切換；正式檔案比對與測量見活動 docs/RELEASE_VALIDATION.json。
+
+- 2026-12-04／Christmas Star 輔助按鈕補正。往下捲入活動說明時，shared runtime 產生的「回到頂端」箭頭仍是棕金圖。聖誕頁改用獨立的控制項主題，返回頂端與左右箭頭共用 IMG055；分享鍵沿用同款底框配獨立圖示，音量兩態維持 IMG053／054。著色與 hover 由主題變數控制，保留既有功能與點擊區。八個 CMS 入口同步更新活動版號，360／390／1440 的 v3 入口已實測捲動返回、自動抽獎／跳過、左右翻頁及音量切換。

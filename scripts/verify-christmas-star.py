@@ -18,6 +18,9 @@ async def main():
     assert not await p.evaluate('document.documentElement.scrollWidth>innerWidth')
     assert await p.locator('body').bounding_box() is not None
     assert await p.locator('#btnSound').evaluate('(el)=>el.getBoundingClientRect().width')==36
+    for arrow in ('#btnPrev', '#btnNext', '#btnBackTop'):
+     background = await p.locator(arrow).evaluate("(el) => getComputedStyle(el, '::before').backgroundImage")
+     assert 'christmas_star_IMG055_arrow-frame.webp' in background, (arrow, background)
     assert not re.search('[\u4e00-\u9fff]',await p.locator('body').inner_text())
     assert await p.locator('#drawQuantity').count()==0
     layout=await p.evaluate("""()=>{let sels=['.ev-chances','#btnSpin','#btnAutoSpin','#btnSkipSpin','#btnShop'];return sels.map(s=>{let r=document.querySelector(s).getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height,bottom:r.bottom}})}""")

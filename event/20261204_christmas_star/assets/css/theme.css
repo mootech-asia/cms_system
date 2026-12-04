@@ -90,8 +90,20 @@
 .ev-modal-wrap::before { left: 16.7%; }
 .ev-modal-wrap::after { left: 83.3%; }
 
-body[data-event-controls] #btnSound { --ev-control-art: var(--ev-img-soundOn); }
-body[data-event-controls] #btnSound[aria-pressed="false"] { --ev-control-art: var(--ev-img-soundOff); }
-body[data-event-controls] :is(#btnPrev, #btnNext) { --ev-control-art: var(--ev-img-arrowFrame); --ev-control-ink: var(--ev-color-on-primary); }
-body[data-event-controls] :is(#btnSound, #btnPrev, #btnNext)::before { filter: none; }
-@media (hover: hover) { body[data-event-controls] :is(#btnSound, #btnPrev, #btnNext):hover::before { filter: brightness(1.14); } }
+body[data-event-controls="christmas"] {
+  --ev-control-ink: var(--ev-color-on-primary);
+  --ev-control-tint: brightness(1);
+}
+body[data-event-controls="christmas"] #btnSound { --ev-control-art: var(--ev-img-soundOn); }
+body[data-event-controls="christmas"] #btnSound[aria-pressed="false"] { --ev-control-art: var(--ev-img-soundOff); }
+body[data-event-controls="christmas"] :is(#btnPrev, #btnNext, #btnBackTop, #btnShare) {
+  --ev-control-art: var(--ev-img-arrowFrame);
+}
+body[data-event-controls="christmas"] #btnShare > svg {
+  position: relative;
+  display: block;
+  width: 18px;
+  height: 18px;
+  margin: auto;
+  color: var(--ev-control-ink);
+}
