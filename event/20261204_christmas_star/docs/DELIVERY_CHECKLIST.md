@@ -11,7 +11,7 @@
 | ☑ | A03 | IMG036 — 商城多抽主題宣傳圖 | 768×512 | `assets/images/mall/christmas_star_IMG036_mall-ten.webp` | 55a389f | ☐ | P1 |
 | ☑ | A04 | IMG037 — 商城超值主題宣傳圖 | 768×512 | `assets/images/mall/christmas_star_IMG037_mall-value.webp` | 55a389f | ☐ | P1 |
 | ☑ | A05 | IMG038 — 商城 VIP 主題宣傳圖 | 768×512 | `assets/images/mall/christmas_star_IMG038_mall-vip.webp` | 55a389f | ☐ | P1 |
-| ☑ | A06 | IMG019 — 全動作共用角色基準幀 | 600×750 | `assets/images/mascot/christmas_star_IMG019_poster.webp` | pending | ☐ | P3 |
+| ☑ | A06 | IMG019 — 全動作共用角色基準幀 | 600×750 | `assets/images/mascot/christmas_star_IMG019_poster.webp` | 0f5371e | ☐ | P3 |
 | ☑ | A07 | IMG045 — 待機一：呼吸微笑與眨眼，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG045_idle-1-atlas.webp` | 55a389f | ☐ | P3 |
 | ☑ | A08 | IMG046 — 待機二：揮手，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG046_idle-2-atlas.webp` | 55a389f | ☐ | P3 |
 | ☑ | A09 | IMG047 — 待機三：歪頭，6關鍵姿勢／DIS24幀高清圖集 | 3600×3000 | `assets/images/mascot/christmas_star_IMG047_idle-3-atlas.webp` | 55a389f | ☐ | P3 |
@@ -27,24 +27,24 @@
 | ☑ | A19 | IMG031 — 泰文立體主標 | 690×240 | `assets/images/title/christmas_star_IMG031_title-th.webp` | 55a389f | ☐ | P0 |
 | ☑ | A20 | IMG002 — 紅絲絨金邊共用主按鈕 | 400×110 | `assets/images/ui/christmas_star_IMG002_btn-primary.webp` | 55a389f | ☐ | P1 |
 | ☑ | A21 | IMG016 — 聖誕禮物載入圖 | 480×480 | `assets/images/ui/christmas_star_IMG016_loading-emblem.webp` | 55a389f | ☐ | P1 |
-| ☑ | A22 | IMG022 — 長繩懸掛木質結果牌 | 600×760 | `assets/images/ui/christmas_star_IMG022_modal-bg.webp` | pending | ☐ | P1 |
+| ☑ | A22 | IMG022 — 長繩懸掛木質結果牌 | 600×760 | `assets/images/ui/christmas_star_IMG022_modal-bg.webp` | 0f5371e | ☐ | P1 |
 | ☑ | A23 | IMG023 — 活動日期緞帶 | 480×64 | `assets/images/ui/christmas_star_IMG023_period-badge.webp` | 55a389f | ☐ | P1 |
 | ☑ | A24 | IMG028 — 中獎跑馬燈框 | 690×64 | `assets/images/ui/christmas_star_IMG028_ticker-bar.webp` | 55a389f | ☐ | P1 |
 
-| ☑ | A25 | IMG052 — 一體式完整長繩 | 64×1536 | `assets/images/ui/christmas_star_IMG052_rope.webp` | pending | ☐ | P1 |
+| ☑ | A25 | IMG052 — 一體式完整長繩 | 64×1536 | `assets/images/ui/christmas_star_IMG052_rope.webp` | 0f5371e | ☐ | P1 |
 
 ## 動作序列權威
 
 | 提交 | # | 檔名 | 尺寸 | 交付路徑 | commit | 審核 | 優先 |
 |---|---|---|---|---|---|---|---|
-| ☑ | D00 | 共用基準幀 | 600×750 | `source/images/christmas_star_SRC002_motion_flow/base-frame.png` | pending | ☐ | P3 |
-| ☑ | D01 | idle-1 PNG序列 | 600×750 frames≥24 | `source/images/christmas_star_SRC002_motion_flow/idle-1-frames/` | pending | ☐ | P3 |
-| ☑ | D02 | idle-2 PNG序列 | 600×750 frames≥24 | `source/images/christmas_star_SRC002_motion_flow/idle-2-frames/` | pending | ☐ | P3 |
-| ☑ | D03 | idle-3 PNG序列 | 600×750 frames≥24 | `source/images/christmas_star_SRC002_motion_flow/idle-3-frames/` | pending | ☐ | P3 |
-| ☑ | D04 | anticipation PNG序列 | 600×750 frames≥24 | `source/images/christmas_star_SRC002_motion_flow/anticipation-frames/` | pending | ☐ | P3 |
-| ☑ | D05 | win-1 PNG序列 | 600×750 frames≥24 | `source/images/christmas_star_SRC002_motion_flow/win-1-frames/` | pending | ☐ | P3 |
-| ☑ | D06 | win-2 PNG序列 | 600×750 frames≥24 | `source/images/christmas_star_SRC002_motion_flow/win-2-frames/` | pending | ☐ | P3 |
-| ☑ | D07 | win-3 PNG序列 | 600×750 frames≥24 | `source/images/christmas_star_SRC002_motion_flow/win-3-frames/` | pending | ☐ | P3 |
+| ☑ | D00 | 共用基準幀 | 600×750 | `source/images/christmas_star_SRC002_motion_flow/base-frame.png` | 0f5371e | ☐ | P3 |
+| ☑ | D01 | idle-1 PNG序列 | 600×750 frames≥24 | `source/images/christmas_star_SRC002_motion_flow/idle-1-frames/` | 0f5371e | ☐ | P3 |
+| ☑ | D02 | idle-2 PNG序列 | 600×750 frames≥24 | `source/images/christmas_star_SRC002_motion_flow/idle-2-frames/` | 0f5371e | ☐ | P3 |
+| ☑ | D03 | idle-3 PNG序列 | 600×750 frames≥24 | `source/images/christmas_star_SRC002_motion_flow/idle-3-frames/` | 0f5371e | ☐ | P3 |
+| ☑ | D04 | anticipation PNG序列 | 600×750 frames≥24 | `source/images/christmas_star_SRC002_motion_flow/anticipation-frames/` | 0f5371e | ☐ | P3 |
+| ☑ | D05 | win-1 PNG序列 | 600×750 frames≥24 | `source/images/christmas_star_SRC002_motion_flow/win-1-frames/` | 0f5371e | ☐ | P3 |
+| ☑ | D06 | win-2 PNG序列 | 600×750 frames≥24 | `source/images/christmas_star_SRC002_motion_flow/win-2-frames/` | 0f5371e | ☐ | P3 |
+| ☑ | D07 | win-3 PNG序列 | 600×750 frames≥24 | `source/images/christmas_star_SRC002_motion_flow/win-3-frames/` | 0f5371e | ☐ | P3 |
 
 ## 功能／動態驗證
 
