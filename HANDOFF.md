@@ -308,3 +308,5 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
 
 - 聖誕主持人 09 側踏握拳歡呼已按原畫逐格清除腰側灰白色和袖下亮點，保留紅絨布、白毛與金色裙襬。IMG079 為 16 格、12 fps，首尾共用原站姿。活動 docs/previews 有全身原速、放大前後對照及 390px 舞台錄影。
 - 2026-12-07／Claude：新增 Figma 修改單 `docs/handover/figma-changes-20261207.md`＋截圖包 `figma-handover-20261207.zip`（100 張，JPEG q88，約 22MB）。範圍：CMS（接 11/23 交接，main 6b799d43：商城八入口改版、商城紀錄頁、側欄、四款活動共用變更、Sweet Kingdom Drop、Christmas Star）、官網（接 FIGMA_SYNC_2026-11-25，87fe148＝正式站 D 版）、BO（接 11/23，afd1c17：商城購買紀錄分頁、用戶列表操作下拉）；INFA 本期無提交。截圖以本機最新版拍攝，八商城入口、六活動頁、官網 D 三種寬度逐區塊、BO 兩畫面皆無 pageerror。純文件，未改 runtime。
+
+- 聖誕主持人全 11 段共 286 格複查。IMG071/072/073/075 改由當格原畫保留動作中的手與袖口，各 16 格。IMG082–085 重新輸出兩段期待的全身雙向 DIS，修正座標圖邊界取樣造成的游離亮線。兩段中央畫面修前後逐像素一致，四邊透明。播放時所有片段延遲後逐格續播、離開畫面返回時接續原姿勢。verify-christmas-star.py 實測 11 段的 220 ms 延遲、揮手捲出再捲回、抽獎銜接與期待透明邊界，28 項通過；CMS 34 項通過。逐段 WebP、MP4 與手機舞台錄影在活動 docs/previews/action-review/。

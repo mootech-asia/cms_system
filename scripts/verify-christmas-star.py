@@ -74,14 +74,43 @@ async def main():
   spinning=await p.evaluate("EVENT_CONFIG.mascot.spinning.map(url => url.match(/IMG[0-9]+/)[0])")
   assert spinning==['IMG084','IMG082'],spinning
   clips=await p.evaluate('EVENT_CONFIG.mascot.idle.concat(EVENT_CONFIG.mascot.spinning,EVENT_CONFIG.mascot.result)')
-  for src in clips:
+  # Exercise a delayed paint in every clip on the actual canvas. Start with a
+  # different idle so the initial breath cannot be mistaken for the requested one.
+  for src in clips[1:]+clips[:1]:
    print('checking clip',src,flush=True)
-   await p.evaluate('(src)=>ChristmasActor.request(src)',src)
-   await p.wait_for_function('(src)=>document.querySelector("#mascotCanvas").dataset.clip===src',arg=src,timeout=5000)
-   await p.wait_for_timeout(200)
+   await p.evaluate("""src=>{
+     framesSeen.length=0;
+     const canvas=document.querySelector('#mascotCanvas');
+     const stall=new MutationObserver(()=>{
+       if(canvas.dataset.clip!==src || Number(canvas.dataset.frame)!==3)return;
+       stall.disconnect();
+       const until=performance.now()+220;
+       while(performance.now()<until){}
+     });
+     stall.observe(canvas,{attributes:true,attributeFilter:['data-frame']});
+     return ChristmasActor.request(src);
+   }""",src)
+   count=await p.evaluate('src=>EVENT_CONFIG.mascot.clips[src].frameCount',src)
+   await p.wait_for_function('([src,last])=>framesSeen.some(f=>f.clip===src&&f.i===last)',arg=[src,count-1],timeout=6000)
+   sequence=await p.evaluate('src=>framesSeen.filter(f=>f.clip===src).map(f=>f.i)',src)
+   assert sequence[:count]==list(range(count)),(src,sequence)
+  wave=clips[2]
+  await p.evaluate('(src)=>ChristmasActor.request(src)',wave)
+  await p.wait_for_function("Number(document.querySelector('#mascotCanvas').dataset.frame)===4")
+  await p.locator('.ev-info').evaluate("el=>el.scrollIntoView({block:'center',behavior:'instant'})")
+  await p.wait_for_timeout(160)
+  frozen=int(await p.locator('#mascotCanvas').get_attribute('data-frame'))
+  assert 4<=frozen<=7,frozen
+  await p.wait_for_timeout(220)
+  assert int(await p.locator('#mascotCanvas').get_attribute('data-frame'))==frozen
+  await p.evaluate('framesSeen.length=0')
+  await p.locator('#mascotCanvas').evaluate("el=>el.scrollIntoView({block:'center',behavior:'instant'})")
+  await p.wait_for_function('framesSeen.length>=2')
+  resumed=await p.evaluate('framesSeen.slice(0,2).map(x=>x.i)')
+  assert resumed==[frozen+1,frozen+2],(frozen,resumed)
   await p.emulate_media(reduced_motion='reduce');await p.wait_for_timeout(200);first=await p.locator('#mascotCanvas').get_attribute('data-frame');await p.wait_for_timeout(300);assert await p.locator('#mascotCanvas').get_attribute('data-frame')==first and int(first) in (0,5,6,9,12)
   await p.emulate_media(reduced_motion='no-preference');await p.locator('.ev-info').scroll_into_view_if_needed();await p.wait_for_timeout(200);first=await p.locator('#mascotCanvas').get_attribute('data-frame');await p.wait_for_timeout(250);assert await p.locator('#mascotCanvas').get_attribute('data-frame')==first
-  reports.append({'motion':f'{len(clips)} clips switch at boundaries; 24fps breathing observed; reduced/offscreen stop','framesOver2200ms':len(seen),'result':'PASS'});await p.close()
+  reports.append({'motion':f'{len(clips)} active clips show every frame in sequence under a 220ms main-thread stall; 24fps breathing observed; reduced/offscreen stop','framesOver2200ms':len(seen),'result':'PASS'});await p.close()
   # Adding/removing one gift preserves every surviving hook, label and source prize.
   p,errors=await setup(b)
   async def hooks():
@@ -203,6 +232,11 @@ async def main():
      x,y=i%4*width,i//4*height
      frame=atlas.crop((x,y,x+width,y+height))
      assert hashlib.sha256(frame.tobytes()).hexdigest()==checksums[name][first+i],(name,first+i)
+     if name in ('eyes','wish'):
+      # The camera has a transparent gutter on all four sides in these poses.
+      alpha=frame.getchannel('A')
+      for gutter in ((0,0,12,height),(width-12,0,width,height),(0,0,width,6),(0,height-6,width,height)):
+       assert alpha.crop(gutter).getextrema()==(0,0),(name,first+i,gutter)
      if name=='eyes':
       # Exposed star and both pairs of buttons must stay registered even at native key poses.
       for cx,cy in [(389,357),(373,420),(406,420),(373,443),(406,443)]:

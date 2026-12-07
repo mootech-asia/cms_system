@@ -5417,8 +5417,8 @@
       "id": "IMG071",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG071_idle-wave.webp",
-      "bytes": 3640792,
-      "sha256": "e1d11de853b9d400dfe38bbdcba54684c3c55359218e4ecc7c2a8d438d325a32",
+      "bytes": 3630862,
+      "sha256": "d7f317964c38ce4a3dca66b6bb50cd57a78efdebbbe4c452854b615ad95a95cf",
       "width": 2400,
       "height": 3000,
       "frames": 1,
@@ -5437,7 +5437,7 @@
       ],
       "slots": [
         "mascot.idle.2",
-        "mascot.clips.assets/images/mascot/christmas_star_IMG071_idle-wave.webp?v=host-native1.images.0"
+        "mascot.clips.assets/images/mascot/christmas_star_IMG071_idle-wave.webp?v=gesture-audit1.images.0"
       ]
     },
     {
@@ -5445,8 +5445,8 @@
       "id": "IMG072",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG072_idle-tree.webp",
-      "bytes": 3563096,
-      "sha256": "c013109664995b802c1da28f5b80008d4156a000eed4e54d16c84d3f68f4feab",
+      "bytes": 3556778,
+      "sha256": "85fcb4abeb7e520d7a031279ee500e3a97d1ccd018822b76c335a4f2ad44d9bc",
       "width": 2400,
       "height": 3000,
       "frames": 1,
@@ -5465,7 +5465,7 @@
       ],
       "slots": [
         "mascot.idle.4",
-        "mascot.clips.assets/images/mascot/christmas_star_IMG072_idle-tree.webp?v=host-native1.images.0"
+        "mascot.clips.assets/images/mascot/christmas_star_IMG072_idle-tree.webp?v=gesture-audit1.images.0"
       ]
     },
     {
@@ -5473,8 +5473,8 @@
       "id": "IMG073",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG073_idle-beat.webp",
-      "bytes": 3688566,
-      "sha256": "2dbb288f748313fc73c461033e8b05ed9163b890b79aec312bd0c44a37088209",
+      "bytes": 3690894,
+      "sha256": "012f4b56c0b364f55d7733fc10cfe3de1cf0fdd29faf8d28ffc6ebf039201b7b",
       "width": 2400,
       "height": 3000,
       "frames": 1,
@@ -5494,7 +5494,7 @@
       "slots": [
         "mascot.idle.5",
         "mascot.lose",
-        "mascot.clips.assets/images/mascot/christmas_star_IMG073_idle-beat.webp?v=host-native1.images.0"
+        "mascot.clips.assets/images/mascot/christmas_star_IMG073_idle-beat.webp?v=gesture-audit1.images.0"
       ]
     },
     {
@@ -5529,8 +5529,8 @@
       "id": "IMG075",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG075_win-clap.webp",
-      "bytes": 3444758,
-      "sha256": "b066abde3ba1011989f5e70b0c79920aad3bb774dbd51d6c1834e2be9cf9c3cb",
+      "bytes": 3440094,
+      "sha256": "cfb37517e7928e93a8e7f066d60585e9e6ab56883ac4a59d111063256819c8e4",
       "width": 2400,
       "height": 3000,
       "frames": 1,
@@ -5549,7 +5549,7 @@
       ],
       "slots": [
         "mascot.result.2",
-        "mascot.clips.assets/images/mascot/christmas_star_IMG075_win-clap.webp?v=host-native1.images.0"
+        "mascot.clips.assets/images/mascot/christmas_star_IMG075_win-clap.webp?v=gesture-audit1.images.0"
       ]
     },
     {
@@ -5693,8 +5693,8 @@
       "id": "IMG082",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp",
-      "bytes": 6346476,
-      "sha256": "a7000fa60ed38d7316a00028842e0c3386695e8a5a27b69dd0c41cb34ad80500",
+      "bytes": 6333476,
+      "sha256": "861999b6a3f7e8ed0c4671f66f22bb9f1187022a6a56e01a36a5ff1bf6d695f9",
       "width": 3072,
       "height": 3840,
       "frames": 1,
@@ -5713,7 +5713,7 @@
       ],
       "slots": [
         "mascot.spinning.1",
-        "mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp?v=rabbit-poses1.images.0"
+        "mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp?v=gesture-audit1.images.0"
       ]
     },
     {
@@ -5721,8 +5721,8 @@
       "id": "IMG083",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG083_anticipation-wish-2.webp",
-      "bytes": 2322496,
-      "sha256": "1be65016d07fd166292ed0ac31cecc75078ca82adc9848c130d4441285e95a86",
+      "bytes": 2316916,
+      "sha256": "29b505114ae14ceb225fc74168ea135f39a071dca3ae19c622931ae61c9e3a51",
       "width": 3072,
       "height": 1920,
       "frames": 1,
@@ -5740,7 +5740,7 @@
         21
       ],
       "slots": [
-        "mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp?v=rabbit-poses1.images.1"
+        "mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp?v=gesture-audit1.images.1"
       ]
     },
     {
@@ -5748,8 +5748,8 @@
       "id": "IMG084",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp",
-      "bytes": 5862110,
-      "sha256": "5af69bdaf4ac103361f50e381b072a48a2011fc8c2bc305004e4fc07a4120664",
+      "bytes": 5842050,
+      "sha256": "913e68ae77de6a2470922496f421ea724a73a012baa9280653fd83241b5c4952",
       "width": 3072,
       "height": 3840,
       "frames": 1,
@@ -5768,7 +5768,7 @@
       ],
       "slots": [
         "mascot.spinning.0",
-        "mascot.clips.assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=fists-bodice1.images.0"
+        "mascot.clips.assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=gesture-audit1.images.0"
       ]
     },
     {
@@ -5776,8 +5776,8 @@
       "id": "IMG085",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG085_anticipation-eyes-2.webp",
-      "bytes": 2777782,
-      "sha256": "bee27348473ea1eebf7e458a54dc2850133c0315701428e73dfd7d28dcb63fa6",
+      "bytes": 2767576,
+      "sha256": "b7aa869abe61fd2fa2ef2e048a22689d226a8d0e71328b7071de0345b3770652",
       "width": 3072,
       "height": 1920,
       "frames": 1,
@@ -5795,7 +5795,7 @@
         23
       ],
       "slots": [
-        "mascot.clips.assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=fists-bodice1.images.1"
+        "mascot.clips.assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=gesture-audit1.images.1"
       ]
     }
   ],

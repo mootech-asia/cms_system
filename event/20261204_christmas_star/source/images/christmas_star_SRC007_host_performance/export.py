@@ -172,6 +172,16 @@ def export(name):
                 above = np.clip((288 - material.Y) / 36, 0, 1)
                 below = np.clip((material.Y - 480) / 38, 0, 1)
                 registration_weight = np.maximum(above, below)[:, :, None]
+            if name in ('idle-wave', 'idle-tree', 'idle-beat', 'win-clap'):
+                # The moving hands leave the neutral silhouette. Registering
+                # the rest-pose cuff here erases the fingers on lift-off.
+                # Keep the native arm(s) from shoulder to waist on both passes.
+                upper = np.clip((295 - material.Y) / 45, 0, 1)
+                lower = np.clip((material.Y - 476) / 38, 0, 1)
+                band = np.maximum(upper, lower)
+                if name in ('idle-wave', 'idle-tree'):
+                    band = np.maximum(band, np.clip((material.X - 283) / 35, 0, 1))
+                registration_weight = band[:, :, None]
             detail_weight = 1
             if name == 'win-yes':
                 repaired = cv2.remap(repaired_regions[i], coords.astype('float32'), None, cv2.INTER_LINEAR)

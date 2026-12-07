@@ -92,7 +92,11 @@ def segment(a, b, grid, fractions, left, right, name, index, masks, clean, bodic
         ca = inverse_coordinates(forward, grid, fraction)
         cb = inverse_coordinates(backward, grid, 1 - fraction)
         # Compose the registration and flow before reading the original RGBA texture.
-        ua, ub = remap(map_a, ca), remap(map_b, cb)
+        # A coordinate map stores pixel addresses. Zero padding it blends a
+        # border address with (0, 0) and reads opaque pixels from mid-frame.
+        # Clamp addresses at the border; RGBA sampling still pads with transparency.
+        ua = cv2.remap(map_a, ca, None, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+        ub = cv2.remap(map_b, cb, None, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
         la, rb = remap(a, ua), remap(b, ub)
         # Near occlusions, prefer the side whose correspondence survives a round trip.
         fail_a = np.linalg.norm(forward + remap(backward, grid + forward), axis=2)

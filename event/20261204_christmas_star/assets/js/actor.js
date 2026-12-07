@@ -56,7 +56,7 @@
       next.images = images;
       if (!next.cancelled) {
         queued = next;
-        if (!current || (stopped() && (reduced.matches || (!current.celebrationPoseFrame && !current.playOnce)))) {
+        if (!current || (stopped() && (reduced.matches || frame === current.frameCount - 1))) {
           activate();
           resume();
         }
@@ -101,7 +101,7 @@
     if (!started) { started = time - resumeElapsed; resumeElapsed = 0; }
     // First-use texture uploads can delay a callback on phones. Give each new
     // drawing a turn on screen instead of jumping over part of the gesture.
-    if (current.preserveFrames && previousTick) {
+    if (previousTick) {
       started += Math.max(0, time - previousTick - current.durationMs / current.frameCount);
     }
     previousTick = time;
@@ -137,7 +137,7 @@
     raf = 0;
     started = 0;
     previousTick = 0;
-    if (current && current.playOnce && !reduced.matches) {
+    if (current && frame >= 0 && !reduced.matches) {
       // Resume the displayed drawing after a scroll or tab switch.
       resumeElapsed = (Math.max(0, frame) + 0.5) * current.durationMs / current.frameCount;
     } else {
@@ -180,7 +180,7 @@
       return new Promise(function (entered) {
         pending.push({ src: src, frameCount: spec.frameCount, durationMs: spec.durationMs,
           tileWidth: spec.tileWidth || cfg.atlas.tileWidth, tileHeight: spec.tileHeight || cfg.atlas.tileHeight,
-          playOnce: spec.playOnce, preserveFrames: spec.preserveFrames, loopsLeft: loops, onLastLoop: onLastLoop,
+          playOnce: spec.playOnce, loopsLeft: loops, onLastLoop: onLastLoop,
           celebrationPoseFrame: spec.celebrationPoseFrame, enter: entered });
         prepareNext();
       });
