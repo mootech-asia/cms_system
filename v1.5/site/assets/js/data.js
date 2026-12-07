@@ -1430,7 +1430,7 @@
       { id: 'mall', tKey: 'nav.Mall', url: 'mall.html', iconPath: 'pointmall.svg' }
     ] },
     { tKey: 'nav.Event', items: [
-      { id: 'christmasStar', tKey: 'nav.ChristmasStar', url: 'christmas-star.html', icon: 'blind-box.svg' },
+      { id: 'christmasStar', tKey: 'nav.ChristmasStar', url: 'christmas-star.html', icon: 'cms_system_IMG1152_christmas-star-tree.svg' },
       { id: 'sweetKingdom', tKey: 'nav.SweetKingdom', url: 'sweet-kingdom.html', icon: 'card-pack.svg' },
       { id: 'cardPack', tKey: 'nav.CardPack', url: 'card-pack.html', icon: 'card-pack.svg' },
       { id: 'blindBox', tKey: 'nav.BlindBox', url: 'blind-box.html', icon: 'blind-box.svg' },

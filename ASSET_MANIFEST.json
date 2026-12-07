@@ -21037,6 +21037,22 @@
       "status": "delivered",
       "pathPolicy": "contract",
       "preserveReason": "字型 CSS／map.json 與分段字集的既有檔名契約，避免改名造成缺字"
+    },
+    {
+      "category": "images",
+      "id": "IMG1152",
+      "usage": "runtime",
+      "purpose": "Christmas Star 活動選單的三層星頂樹圖示；v1.5 用於側欄遮罩，其他 CMS 入口按各版格式內嵌同一輪廓。",
+      "prefix": "cms_system",
+      "path": "v1.5/site/assets/images/icon/usercenter/cms_system_IMG1152_christmas-star-tree.svg",
+      "format": "svg",
+      "bytes": 452,
+      "sha256": "317e39a9b1b9976a293164e741e3e1673138335768fc1abd6a7f381deacac440",
+      "status": "delivered",
+      "width": 24,
+      "height": 24,
+      "transparency": "保留向量透明區",
+      "pathPolicy": "standard"
     }
   ],
   "delegates": [

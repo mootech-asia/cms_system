@@ -1159,6 +1159,7 @@
 | IMG1149 | 網站顯示素材：v6/site/assets/mock/live-02.webp（runtime） | [v6/site/assets/mock/live-02.webp](../v6/site/assets/mock/live-02.webp) | 720×720；不透明 | 相容路徑：獨立版本、既有公開路徑或動態檔名依賴；新增素材採新規格 |
 | IMG1150 | 網站顯示素材：v6/site/assets/mock/live-04.webp（runtime） | [v6/site/assets/mock/live-04.webp](../v6/site/assets/mock/live-04.webp) | 720×720；不透明 | 相容路徑：獨立版本、既有公開路徑或動態檔名依賴；新增素材採新規格 |
 | IMG1151 | 網站顯示素材：v6/site/assets/mock/live-05.webp（runtime） | [v6/site/assets/mock/live-05.webp](../v6/site/assets/mock/live-05.webp) | 720×720；不透明 | 相容路徑：獨立版本、既有公開路徑或動態檔名依賴；新增素材採新規格 |
+| IMG1152 | Christmas Star 活動選單的三層星頂樹圖示；v1.5 用於側欄遮罩，其他 CMS 入口按各版格式內嵌同一輪廓。（runtime） | [v1.5/site/assets/images/icon/usercenter/cms_system_IMG1152_christmas-star-tree.svg](../v1.5/site/assets/images/icon/usercenter/cms_system_IMG1152_christmas-star-tree.svg) | 24×24；保留向量透明區 | 標準前綴編號 |
 
 ## 背景音樂
 

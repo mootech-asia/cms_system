@@ -712,7 +712,7 @@
       { href: 'mall.html', key: 'nav.Mall', fb: '商城', icon: '<circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>' },
       ] },
       { key: 'nav.Event', fb: '活動', items: [
-      { href: 'christmas-star.html', key: 'nav.ChristmasStar', fb: 'Christmas Star', icon: '<rect x="3" y="7" width="18" height="4" rx="1"></rect><path d="M5 11v9h14v-9M12 7v13"></path><path d="M12 7H8.5a2.5 2.5 0 1 1 2.2-3.7L12 7Zm0 0h3.5a2.5 2.5 0 1 0-2.2-3.7L12 7Z"></path>' },
+      { href: 'christmas-star.html', key: 'nav.ChristmasStar', fb: 'Christmas Star', icon: '<path fill="currentColor" stroke="none" d="m12 .7 1.15 2.35 2.6.38-1.88 1.83.44 2.59L12 6.63l-2.31 1.22.44-2.59-1.88-1.83 2.6-.38z"></path><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="m9.55 8.7-3.1 3.65h2.8l-4.2 4.1H8l-4.35 4.1h16.7L16 16.45h2.95l-4.2-4.1h2.8l-3.1-3.65M12 20.55v2.3"></path>' },
       { href: 'sweet-kingdom.html', key: 'nav.SweetKingdom', fb: 'Sweet Kingdom Drop', icon: '<rect x="4" y="3" width="11" height="16" rx="2"></rect><path d="M8 21h9a2 2 0 0 0 2-2V7"></path><path d="M9.5 8l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"></path>' },
       { href: 'card-pack.html', key: 'nav.CardPack', fb: 'Magic Card Pack', icon: '<rect x="4" y="3" width="11" height="16" rx="2"></rect><path d="M8 21h9a2 2 0 0 0 2-2V7"></path><path d="M9.5 8l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"></path>' },
       { href: 'blind-box.html', key: 'nav.BlindBox', fb: 'Genie’s Gift', icon: '<rect x="3" y="7" width="18" height="4" rx="1"></rect><path d="M5 11v9h14v-9"></path><path d="M10 14.2a2 2 0 1 1 2.6 1.9c-.4.1-.6.5-.6.9v.3"></path><path d="M12 19.2h.01"></path>' },

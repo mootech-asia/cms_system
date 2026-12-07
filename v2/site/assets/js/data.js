@@ -65,6 +65,7 @@
     clipboardList: '<rect x="8" y="2" width="8" height="4" rx="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="M12 11h4"></path><path d="M12 16h4"></path><path d="M8 11h.01"></path><path d="M8 16h.01"></path>',
     trend: '<path d="M16 7h6v6"></path><path d="m22 7-8.5 8.5-5-5L2 17"></path>',
     cardPack: '<rect x="4" y="3" width="11" height="16" rx="2"></rect><path d="M8 21h9a2 2 0 0 0 2-2V7"></path><path d="M9.5 8l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"></path>',
+    christmasStar: '<path fill="currentColor" stroke="none" d="m12 .7 1.15 2.35 2.6.38-1.88 1.83.44 2.59L12 6.63l-2.31 1.22.44-2.59-1.88-1.83 2.6-.38z"></path><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="m9.55 8.7-3.1 3.65h2.8l-4.2 4.1H8l-4.35 4.1h16.7L16 16.45h2.95l-4.2-4.1h2.8l-3.1-3.65M12 20.55v2.3"></path>',
     blindBox: '<rect x="3" y="7" width="18" height="4" rx="1"></rect><path d="M5 11v9h14v-9"></path><path d="M10 14.2a2 2 0 1 1 2.6 1.9c-.4.1-.6.5-.6.9v.3"></path><path d="M12 19.2h.01"></path>',
     survivalWheel: '<circle cx="12" cy="13" r="8"></circle><circle cx="12" cy="13" r="2"></circle><path d="M12 5v6M12 15v6M4 13h6M14 13h6M9.5 1.5h5L12 4.5z"></path>',
     wheel: '<circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="2.5"></circle><path d="M12 3v6.5M12 14.5V21M3 12h6.5M14.5 12H21M5.6 5.6l4.6 4.6M13.8 13.8l4.6 4.6M18.4 5.6l-4.6 4.6M10.2 13.8l-4.6 4.6"></path>',
@@ -325,7 +326,7 @@
     groups: [
       { title: 'Menu', items: ['index.html', 'hot-games.html', 'mini-games.html', 'slot.html', 'sport.html', 'live.html', 'fish.html', 'promotion.html'].map(navItem).concat([{ label: 'Mall', href: 'mall.html', icon: 'cart' }]) },
       { title: 'Event', items: [
-        { label: 'Christmas Star', href: 'christmas-star.html', icon: 'blindBox' },
+        { label: 'Christmas Star', href: 'christmas-star.html', icon: 'christmasStar' },
         { label: 'Sweet Kingdom Drop', href: 'sweet-kingdom.html', icon: 'cardPack' },
         { label: 'Magic Card Pack', href: 'card-pack.html', icon: 'cardPack' },
         { label: 'Genie’s Gift', href: 'blind-box.html', icon: 'blindBox' },
