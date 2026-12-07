@@ -305,3 +305,4 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
 
 - 2026-12-07 聖誕首抽「抬眼、胸前握拳」在原畫對齊胸針及上下兩排金扣後重算全身雙向光流。IMG084–085 共 24 格、12 fps、768×960，首末接回原站姿。逐格比對衣飾位置，並以舞台檢查握拳→歡呼→慢呼吸及 12 個掛位。正式活動 README 含原速動圖、胸口特寫與舞台錄影。
 - 2026-12-07／Claude：修正八個商城頁「剩餘抽獎次數」卡出現 3 顆「馬上抽」。新增 Sweet Kingdom（dad73bd6）與 Christmas Star（55a389f5）時，入口腳本在每個 `href="card-pack.html"` 後補新活動連結，誤複製了同樣連到 card-pack.html 的 `[data-mall-draw-now]`；移除兩顆多餘按鈕，保留一顆（連結本由 mall-products.js 依選中活動設定）。驗證：八入口選 christmas_star 時僅 1 顆可見、指向 christmas-star.html、無溢出與 JS 錯誤。日後新增活動的入口腳本需排除 data-mall-draw-now。
+- 2026-12-07／Claude：新增 Figma 修改單 `docs/handover/figma-changes-20261207.md`＋截圖包 `figma-handover-20261207.zip`（100 張，JPEG q88，約 22MB）。範圍：CMS（接 11/23 交接，main 6b799d43：商城八入口改版、商城紀錄頁、側欄、四款活動共用變更、Sweet Kingdom Drop、Christmas Star）、官網（接 FIGMA_SYNC_2026-11-25，87fe148＝正式站 D 版）、BO（接 11/23，afd1c17：商城購買紀錄分頁、用戶列表操作下拉）；INFA 本期無提交。截圖以本機最新版拍攝，八商城入口、六活動頁、官網 D 三種寬度逐區塊、BO 兩畫面皆無 pageerror。純文件，未改 runtime。
