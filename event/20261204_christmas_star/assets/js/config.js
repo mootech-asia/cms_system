@@ -64,7 +64,6 @@ window.EVENT_CONFIG = {
     ],
     "spinning": [
       "assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=rabbit-poses1",
-      "assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp?v=rabbit-poses1",
       "assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp?v=rabbit-poses1"
     ],
     "result": [

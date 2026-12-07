@@ -5653,7 +5653,6 @@
         15
       ],
       "slots": [
-        "mascot.spinning.1",
         "mascot.clips.assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp?v=rabbit-poses1.images.0"
       ]
     },
@@ -5708,7 +5707,7 @@
         15
       ],
       "slots": [
-        "mascot.spinning.2",
+        "mascot.spinning.1",
         "mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp?v=rabbit-poses1.images.0"
       ]
     },

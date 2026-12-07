@@ -140,7 +140,7 @@
     "result": "PASS"
   },
   {
-    "motion": "12 clips switch at boundaries; 24fps breathing observed; reduced/offscreen stop",
+    "motion": "11 clips switch at boundaries; 24fps breathing observed; reduced/offscreen stop",
     "framesOver2200ms": 48,
     "result": "PASS"
   },

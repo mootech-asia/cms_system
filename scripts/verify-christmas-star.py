@@ -63,6 +63,8 @@ async def main():
   await p.wait_for_timeout(2200);seen=await p.evaluate('framesSeen');assert 40<=len(seen)<=58,len(seen)
   assert max(x["i"]for x in seen)>=38,seen
   cadence=sorted(b["t"]-a["t"]for a,b in zip(seen,seen[1:])if b["i"]!=a["i"]);assert 30<=cadence[len(cadence)//2]<=56,cadence
+  spinning=await p.evaluate("EVENT_CONFIG.mascot.spinning.map(url => url.match(/IMG[0-9]+/)[0])")
+  assert spinning==['IMG084','IMG082'],spinning
   clips=await p.evaluate('EVENT_CONFIG.mascot.idle.concat(EVENT_CONFIG.mascot.spinning,EVENT_CONFIG.mascot.result)')
   for src in clips:
    print('checking clip',src,flush=True)
