@@ -4,6 +4,8 @@ import cv2
 import numpy as np
 from scipy.spatial import Delaunay
 
+from bodice import aligned_points
+
 # In each hand: fist/fingertip, wrist and cuff centre, in screen order.
 HANDS = {
     "eyes": [
@@ -23,6 +25,9 @@ HANDS = {
         [(386, 350), (371, 413), (347, 429), (392, 350), (405, 413), (426, 429)],
     ],
 }
+
+# The hand and cuff seeds follow the same registration as their native drawing.
+HANDS["eyes"] = [aligned_points(points, i) for i, points in enumerate(HANDS["eyes"])]
 
 
 def pose_slot(name, index):
@@ -47,14 +52,12 @@ def landmarks(name, image, index):
     k = pose_slot(name, index)
     points.extend(HANDS[name][k])
     if name == "eyes":
-        mx, my, cx, cy, bx, by = [
-            (388, 273, 388, 305, 389, 357),
-            (389, 251, 389, 291, 387, 348),
-            (375, 259, 376, 297, 384, 350),
-            (368, 255, 369, 292, 381, 348),
-            (391, 269, 391, 301, 389, 351),
-            (387, 274, 388, 308, 387, 356),
+        mx, my, cx, cy = [
+            (388, 273, 388, 305), (389, 251, 389, 291),
+            (375, 259, 376, 297), (368, 255, 369, 292),
+            (391, 269, 391, 301), (387, 274, 388, 308),
         ][k]
+        bx, by = 389, 357
     else:
         mx, my, cx, cy, bx, by = [
             (388, 273, 388, 305, 389, 357),

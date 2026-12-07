@@ -63,7 +63,7 @@ window.EVENT_CONFIG = {
       "assets/images/mascot/christmas_star_IMG073_idle-beat.webp?v=host-native1"
     ],
     "spinning": [
-      "assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=rabbit-poses1",
+      "assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=fists-bodice1",
       "assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp?v=rabbit-poses1"
     ],
     "result": [
@@ -73,7 +73,7 @@ window.EVENT_CONFIG = {
     ],
     "lose": "assets/images/mascot/christmas_star_IMG073_idle-beat.webp?v=host-native1",
     "clips": {
-      "assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=rabbit-poses1": {
+      "assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=fists-bodice1": {
         "tileWidth": 768,
         "tileHeight": 960,
         "frameCount": 24,
@@ -81,8 +81,8 @@ window.EVENT_CONFIG = {
         "playOnce": true,
         "preserveFrames": true,
         "images": [
-          "assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=rabbit-poses1",
-          "assets/images/mascot/christmas_star_IMG085_anticipation-eyes-2.webp?v=rabbit-poses1"
+          "assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=fists-bodice1",
+          "assets/images/mascot/christmas_star_IMG085_anticipation-eyes-2.webp?v=fists-bodice1"
         ]
       },
       "assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp?v=rabbit-poses1": {

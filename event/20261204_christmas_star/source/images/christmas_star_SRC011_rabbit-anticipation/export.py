@@ -9,9 +9,10 @@ from pathlib import Path
 import cv2
 import numpy as np
 from PIL import Image
+from bodice import align_pose
 from registration import coordinate_maps, landmarks, leg_maps
 from scipy.interpolate import CubicHermiteSpline, PchipInterpolator
-from visibility import costume, hands, repair, visibility_prior
+from visibility import costume, eyes_bodice, stabilize_bodice, hands, repair, visibility_prior
 
 ROOT = Path(__file__).resolve().parent
 MOTION = json.loads((ROOT / "motion.json").read_text())
@@ -27,6 +28,8 @@ def key_poses(name):
     keys = []
     for i in MOTION["actions"][name]["poses"]:
         im = source["stage_pose"](poses[i], anchor)
+        if i and name == "eyes":
+            im = align_pose(im, len(keys))
         if i and name == "stamp":
             alpha = np.array(im.getchannel("A"))
             distance = cv2.distanceTransform(np.uint8(alpha < 165), cv2.DIST_L2, 5)
@@ -64,7 +67,7 @@ def remap(image, coords):
     )
 
 
-def segment(a, b, grid, fractions, left, right, name, index, masks, clean):
+def segment(a, b, grid, fractions, left, right, name, index, masks, clean, bodice):
     dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
     dis.setFinestScale(0)
     for fraction in fractions:
@@ -154,11 +157,9 @@ def segment(a, b, grid, fractions, left, right, name, index, masks, clean):
                 (fa + fb)[:, :, None], 1e-6
             )
             ordinary = la * (1 - mix) + rb * mix
-            draw = (
-                ordinary * (1 - coverage[:, :, None])
-                + foreground * coverage[:, :, None]
-            )
+            draw = ordinary * (1 - coverage[:, :, None]) + foreground * coverage[:, :, None]
             draw = repair(draw, clean, coverage, name, index, fraction, grid)
+            draw = stabilize_bodice(draw, bodice, coverage)
         else:
             draw = la * (1 - mix) + rb * mix
         np.divide(draw[:, :, :3], np.maximum(draw[:, :, 3:], 1e-6), out=draw[:, :, :3])
@@ -185,15 +186,27 @@ def export(name, output):
         else None
     )
     clean = costume(layers, name, grid) if masks is not None else None
+    bodice = eyes_bodice(layers[0], grid) if name == "eyes" else None
     directory = output / name
     directory.mkdir(parents=True, exist_ok=True)
     for i, (start, end) in enumerate(pairwise(ticks)):
-        keys[i].save(directory / f"{start:02}.png")
+        image = keys[i]
+        if name == "eyes" and i:
+            # Native drawings and their in-betweens share the same chest surface.
+            # Composite the original hand and cuff back over it at each contact.
+            corrected = stabilize_bodice(layers[i], bodice, masks[i])
+            # The repair touches only opaque cloth. Preserve the original straight
+            # RGBA values, including subpixel hair edges, everywhere else.
+            pixels = np.array(image)
+            region = bodice[1][:, :, 0] > 0
+            pixels[region] = np.uint8(np.clip(corrected[region] * 255 + .5, 0, 255))
+            image = Image.fromarray(pixels)
+        image.save(directory / f"{start:02}.png")
         fractions = [float(progress(k) - i) for k in range(start + 1, end)]
         a, b = layers[i : i + 2]
         left = landmarks(name, a, i) if masks is not None else None
         right = landmarks(name, b, i + 1) if masks is not None else None
-        frames = segment(a, b, grid, fractions, left, right, name, i, masks, clean)
+        frames = segment(a, b, grid, fractions, left, right, name, i, masks, clean, bodice)
         for tick, frame in enumerate(frames, start + 1):
             frame.save(directory / f"{tick:02}.png")
     keys[-1].save(directory / f"{ticks[-1]:02}.png")

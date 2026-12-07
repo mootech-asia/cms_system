@@ -5,7 +5,7 @@ import numpy as np
 from registration import HANDS, pose_slot
 
 BOW = {
-    "eyes": [(389, 357), (387, 348), (384, 350), (381, 348), (389, 351), (387, 356)],
+    "eyes": [(389, 357)] * 6,
     "wish": [(389, 357), (388, 345), (388, 348), (388, 348), (388, 348), (388, 348)],
 }
 
@@ -68,6 +68,25 @@ def costume(keys, name, grid):
     uncovered = cv2.remap(keys[raised], maps, None, cv2.INTER_LINEAR)
     low = np.clip((grid[:, :, 1] - 419) / 39, 0, 1)[:, :, None]
     return keys[0] * (1 - low) + uncovered * low
+
+
+def eyes_bodice(neutral, grid):
+    """One reference for the ribbon and four buttons throughout the hand lift."""
+    x, y = grid[:, :, 0], grid[:, :, 1]
+    # Follow the bow's broad outline, narrowing below it to the velvet placket.
+    # The neutral sleeves and hands outside this area must never become fabric.
+    width = np.interp(y[:, 0], [315, 339, 390, 417, 448, 464],
+                      [44, 68, 67, 40, 32, 28])[:, None]
+    weight = (np.clip((width - np.abs(x - 389)) / 10, 0, 1)
+              * np.clip((y - 315) / 14, 0, 1)
+              * np.clip((464 - y) / 12, 0, 1))
+    return neutral, weight[:, :, None]
+
+
+def stabilize_bodice(draw, bodice, coverage):
+    cloth, region = bodice
+    weight = region * (1 - coverage[:, :, None])
+    return draw * (1 - weight) + cloth * weight
 
 
 def repair(draw, clean, coverage, name, i, t, grid):

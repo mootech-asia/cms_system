@@ -1,6 +1,6 @@
 import asyncio,json,re,hashlib,time
 from pathlib import Path
-from PIL import Image
+from PIL import Image, ImageChops
 from playwright.async_api import async_playwright
 BASE=__import__('os').environ.get('CHECK_BASE','http://127.0.0.1:3000');ROOT=Path(__file__).resolve().parents[1];EVENT='20261204_christmas_star';reports=[]
 async def setup(browser,locale='en',width=390,height=844,chances=10,empty=False,long=False,lose=False,duration=80):
@@ -195,6 +195,12 @@ async def main():
      x,y=i%4*width,i//4*height
      frame=atlas.crop((x,y,x+width,y+height))
      assert hashlib.sha256(frame.tobytes()).hexdigest()==checksums[name][first+i],(name,first+i)
+     if name=='eyes':
+      # Exposed star and both pairs of buttons must stay registered even at native key poses.
+      for cx,cy in [(389,357),(373,420),(406,420),(373,443),(406,443)]:
+       box=(cx-2,cy-2,cx+3,cy+3)
+       delta=ImageChops.difference(frame.crop(box),anchor.crop(box)).getextrema()
+       assert max(high for _,high in delta)<=4,(name,first+i,box,delta)
  reports.append({'anticipationAtlas':'Three whole-pose DIS clips with six source poses each at 12 fps, lossless 768×960 playback and common endpoints','result':'PASS'})
  (ROOT/f'event/{EVENT}/docs/VALIDATION.json').write_text(json.dumps(reports,ensure_ascii=False,indent=2)+'\n');print('PASS',len(reports),'checks')
 asyncio.run(main())
