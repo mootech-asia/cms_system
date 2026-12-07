@@ -5611,8 +5611,8 @@
       "id": "IMG079",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG079_win-yes.webp",
-      "bytes": 3369980,
-      "sha256": "cbbc9decc82565e83866164d811e7fa2f803e38a5defb7afc718bd1c204a57ad",
+      "bytes": 3359246,
+      "sha256": "bbe8ae6fcbaf674517bc7b1031983bc78695cf8f53976712c617ba3661f88d58",
       "width": 2400,
       "height": 3000,
       "frames": 1,
@@ -5631,7 +5631,7 @@
       ],
       "slots": [
         "mascot.result.0",
-        "mascot.clips.assets/images/mascot/christmas_star_IMG079_win-yes.webp?v=listen-yes1.images.0"
+        "mascot.clips.assets/images/mascot/christmas_star_IMG079_win-yes.webp?v=cheer09-clean1.images.0"
       ]
     },
     {
@@ -6162,7 +6162,7 @@
       "category": "images",
       "path": "source/images/christmas_star_SRC007_host_performance",
       "purpose": "主持人九段全身逐格原畫、透明序列與匯出器",
-      "files": 157
+      "files": 158
     },
     {
       "event": "20261204_christmas_star",

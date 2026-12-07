@@ -305,3 +305,5 @@ Playwright 腳本需 npm 相依套件與 Chromium；以腳本內指定的瀏覽�
 
 - 2026-12-07 聖誕首抽「抬眼、胸前握拳」在原畫對齊胸針及上下兩排金扣後重算全身雙向光流。IMG084–085 共 24 格、12 fps、768×960，首末接回原站姿。逐格比對衣飾位置，並以舞台檢查握拳→歡呼→慢呼吸及 12 個掛位。正式活動 README 含原速動圖、胸口特寫與舞台錄影。
 - 2026-12-07／Claude：修正八個商城頁「剩餘抽獎次數」卡出現 3 顆「馬上抽」。新增 Sweet Kingdom（dad73bd6）與 Christmas Star（55a389f5）時，入口腳本在每個 `href="card-pack.html"` 後補新活動連結，誤複製了同樣連到 card-pack.html 的 `[data-mall-draw-now]`；移除兩顆多餘按鈕，保留一顆（連結本由 mall-products.js 依選中活動設定）。驗證：八入口選 christmas_star 時僅 1 顆可見、指向 christmas-star.html、無溢出與 JS 錯誤。日後新增活動的入口腳本需排除 data-mall-draw-now。
+
+- 聖誕主持人 09 側踏握拳歡呼已按原畫逐格清除腰側灰白色和袖下亮點，保留紅絨布、白毛與金色裙襬。IMG079 為 16 格、12 fps，首尾共用原站姿。活動 docs/previews 有全身原速、放大前後對照及 390px 舞台錄影。

@@ -168,6 +168,14 @@ async def main():
    x,y=i%4*600,i//4*750
    assert atlas.crop((x,y,x+600,y+750)).tobytes()==pixels, path
    if i in (0,15): assert pixels==base,path
+   if number==79 and 4<=i<=11:
+    # An exposed patch under the raised elbow stays red velvet in each pose.
+    cx,cy=[(333,355),(312,353),(316,357),(304,380),(311,371),(315,373),(332,370),(338,370)][i-4]
+    patch=atlas.crop((x+cx-2,y+cy-2,x+cx+3,y+cy+3))
+    for u in range(patch.width):
+     for v in range(patch.height):
+      r,g,b,a=patch.getpixel((u,v))
+      assert a>=248 and g<.32*r and b<.40*r,path
    hashes.add(hashlib.sha256(pixels).digest())
   assert len(hashes)==15,folder
  reports.append({'sourceMotion':'10 archived and active native full-pose clips at 12fps, 16 frames per clip; exact common RGBA seam and lossless tiles','result':'PASS'})
