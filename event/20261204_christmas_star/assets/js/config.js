@@ -60,7 +60,10 @@ window.EVENT_CONFIG = {
       "assets/images/mascot/christmas_star_IMG072_idle-tree.webp?v=host-native1",
       "assets/images/mascot/christmas_star_IMG073_idle-beat.webp?v=host-native1"
     ],
-    "spinning": "assets/images/mascot/christmas_star_IMG078_listen.webp?v=listen-yes1",
+    "spinning": [
+      "assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp",
+      "assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp"
+    ],
     "result": [
       "assets/images/mascot/christmas_star_IMG079_win-yes.webp?v=listen-yes1",
       "assets/images/mascot/christmas_star_IMG070_cheer-jump.webp?v=20261204-hair-jump-seam2",
@@ -68,6 +71,26 @@ window.EVENT_CONFIG = {
     ],
     "lose": "assets/images/mascot/christmas_star_IMG073_idle-beat.webp?v=host-native1",
     "clips": {
+      "assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp": {
+        "frameCount": 32,
+        "durationMs": 2666.6666666666665,
+        "playOnce": true,
+        "preserveFrames": true,
+        "images": [
+          "assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp",
+          "assets/images/mascot/christmas_star_IMG081_anticipation-stamp-2.webp"
+        ]
+      },
+      "assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp": {
+        "frameCount": 32,
+        "durationMs": 2666.6666666666665,
+        "playOnce": true,
+        "preserveFrames": true,
+        "images": [
+          "assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp",
+          "assets/images/mascot/christmas_star_IMG083_anticipation-wish-2.webp"
+        ]
+      },
       "assets/images/mascot/christmas_star_IMG078_listen.webp?v=listen-yes1": {
         "frameCount": 16,
         "durationMs": 1333.3333333333333,

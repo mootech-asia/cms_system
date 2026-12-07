@@ -54,3 +54,7 @@
 - `IMG077` — `christmas_star_IMG077_raised-palms.webp`：揭曉後張開五指高舉雙手，面向觀眾歡呼；2400×3000。
 - `IMG078` — `christmas_star_IMG078_listen.webp`：開獎中面向禮物側耳傾聽，燈停後收手；2400×3000。
 - `IMG079` — `christmas_star_IMG079_win-yes.webp`：揭曉時側踏握拳收肘，朝觀眾微笑歡呼；2400×3000。
+- `IMG080` — `christmas_star_IMG080_anticipation-stamp-1.webp`：原地交替跺腳期待揭曉，第 0–15 格；2400×3000。
+- `IMG081` — `christmas_star_IMG081_anticipation-stamp-2.webp`：原地交替跺腳期待揭曉，第 16–31 格；2400×3000。
+- `IMG082` — `christmas_star_IMG082_anticipation-wish-1.webp`：朝聖誕樹合掌期待揭曉，第 0–15 格；2400×3000。
+- `IMG083` — `christmas_star_IMG083_anticipation-wish-2.webp`：朝聖誕樹合掌期待揭曉，第 16–31 格；2400×3000。

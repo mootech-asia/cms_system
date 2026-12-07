@@ -30,6 +30,7 @@
   var idleIndex = 0;
   var mascotState = 'idle';
   var lastPrize = null;
+  var anticipationIndex = 0;
   var resultIndex = 0, winIndex = 0, chaseTimer = 0, chaseStarted = 0;
   window.ChristmasActor.init();
   var autoResults = null;
@@ -317,7 +318,7 @@
     var net = navigator.connection || {};
     if (net.saveData || /2g/.test(net.effectiveType || '')) return;
     var list = [];
-    [cfg.mascot.spinning].concat(cfg.mascot.result, cfg.mascot.idle).filter(Boolean).forEach(function (src) { list = list.concat(cfg.mascot.clips[src].images); });
+    cfg.mascot.spinning.concat(cfg.mascot.result, cfg.mascot.idle).filter(Boolean).forEach(function (src) { list = list.concat(cfg.mascot.clips[src].images); });
     list = list.filter(function (url, i) { return list.indexOf(url) === i; });
     // Warm compressed responses; decoding every HD atlas competes with the visible performance.
     (function next(i) { if (i < list.length) fetch(list[i], { cache: 'force-cache' }).then(function (response) { return response.arrayBuffer(); }).catch(function () {}).then(function () { next(i + 1); }); })(0);
@@ -338,7 +339,9 @@
       }
       schedule(true);
     } else {
-      var clip = state === 'result' ? cfg.mascot.result[winIndex++ % cfg.mascot.result.length] : cfg.mascot[state];
+      var clip = cfg.mascot[state];
+      if (state === 'spinning') clip = clip[anticipationIndex++ % clip.length];
+      if (state === 'result') clip = clip[winIndex++ % clip.length];
       if (state === 'result') {
         window.ChristmasActor.request(clip, 1, function () {
           if (generation === performanceGeneration) window.ChristmasActor.request(cfg.mascot.idle[0]);

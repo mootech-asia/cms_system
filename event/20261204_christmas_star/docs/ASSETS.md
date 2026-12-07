@@ -60,8 +60,12 @@
 | IMG075 | [christmas_star_IMG075_win-clap.webp](../assets/images/mascot/christmas_star_IMG075_win-clap.webp) | 開獎笑著拍手 | 2400×3000 | 保留 alpha · webp | `mascot.result.2`、`mascot.clips.assets/images/mascot/christmas_star_IMG075_win-clap.webp?v=host-native1.images.0` |
 | IMG076 | [christmas_star_IMG076_win-arms.webp](../assets/images/mascot/christmas_star_IMG076_win-arms.webp) | 開獎向樹高舉雙臂歡呼 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG076_win-arms.webp?v=host-native1.images.0` |
 | IMG077 | [christmas_star_IMG077_raised-palms.webp](../assets/images/mascot/christmas_star_IMG077_raised-palms.webp) | 揭曉後張開五指高舉雙手，面向觀眾歡呼 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG077_raised-palms.webp?v=winter-palms1.images.0` |
-| IMG078 | [christmas_star_IMG078_listen.webp](../assets/images/mascot/christmas_star_IMG078_listen.webp) | 開獎中面向禮物側耳傾聽，燈停後收手 | 2400×3000 | 保留 alpha · webp | `mascot.spinning`、`mascot.clips.assets/images/mascot/christmas_star_IMG078_listen.webp?v=listen-yes1.images.0` |
+| IMG078 | [christmas_star_IMG078_listen.webp](../assets/images/mascot/christmas_star_IMG078_listen.webp) | 開獎中面向禮物側耳傾聽，燈停後收手 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG078_listen.webp?v=listen-yes1.images.0` |
 | IMG079 | [christmas_star_IMG079_win-yes.webp](../assets/images/mascot/christmas_star_IMG079_win-yes.webp) | 揭曉時側踏握拳收肘，朝觀眾微笑歡呼 | 2400×3000 | 保留 alpha · webp | `mascot.result.0`、`mascot.clips.assets/images/mascot/christmas_star_IMG079_win-yes.webp?v=listen-yes1.images.0` |
+| IMG080 | [christmas_star_IMG080_anticipation-stamp-1.webp](../assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp) | 原地交替跺腳期待揭曉，第 0–15 格 | 2400×3000 | 保留 alpha · webp | `mascot.spinning.0`、`mascot.clips.assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp.images.0` |
+| IMG081 | [christmas_star_IMG081_anticipation-stamp-2.webp](../assets/images/mascot/christmas_star_IMG081_anticipation-stamp-2.webp) | 原地交替跺腳期待揭曉，第 16–31 格 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp.images.1` |
+| IMG082 | [christmas_star_IMG082_anticipation-wish-1.webp](../assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp) | 朝聖誕樹合掌期待揭曉，第 0–15 格 | 2400×3000 | 保留 alpha · webp | `mascot.spinning.1`、`mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp.images.0` |
+| IMG083 | [christmas_star_IMG083_anticipation-wish-2.webp](../assets/images/mascot/christmas_star_IMG083_anticipation-wish-2.webp) | 朝聖誕樹合掌期待揭曉，第 16–31 格 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp.images.1` |
 
 ### 背景音樂 — `assets/music/`
 
@@ -116,6 +120,7 @@
 | 背景音樂 | [source/music/christmas_star_SRC006_seal-audio](../source/music/christmas_star_SRC006_seal-audio) | Seal Online /bgm/34.mp3 原曲 | 1 |
 | 圖片 | [source/images/christmas_star_SRC007_host_performance](../source/images/christmas_star_SRC007_host_performance) | 主持人九段全身逐格原畫、透明序列與匯出器 | 156 |
 | 音效 | [source/sounds/christmas_star_SRC008_host-voice.wav](../source/sounds/christmas_star_SRC008_host-voice.wav) | 先前試用的主持人女聲原檔，已退出活動播放 | 1 |
+| 圖片 | [source/images/christmas_star_SRC009_draw-anticipation](../source/images/christmas_star_SRC009_draw-anticipation) | 兩個期待動作的連續原畫、32格透明交付與時間軸 | 67 |
 
 ## 製作／替換驗收
 

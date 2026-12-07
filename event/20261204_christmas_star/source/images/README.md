@@ -8,3 +8,4 @@
 - `christmas_star_SRC004_red_controls`：與主按鈕相同紅絲絨及金色立體邊框的音效開關與左右箭頭原稿／輸出配方。
 - `christmas_star_SRC005_cheer_jump`：中獎歡呼小跳與髮尾擺動繪稿、原生連續圖。
 - `christmas_star_SRC007_host_performance`：主持人九段全身逐格原畫、透明序列與匯出器。
+- `christmas_star_SRC009_draw-anticipation`：兩個期待動作的連續原畫、32格透明交付與時間軸。

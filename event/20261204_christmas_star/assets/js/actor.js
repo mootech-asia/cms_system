@@ -131,6 +131,9 @@
         activate();
         elapsed = 0;
         frame = -1;
+      } else if (current.playOnce) {
+        // Hold the shared anchor while the next atlas decodes.
+        elapsed = current.durationMs;
       } else {
         elapsed %= current.durationMs;
         if (current.loopsLeft > 1) { current.loopsLeft--; queueNextAtFinalLoop(); }
@@ -165,7 +168,7 @@
       reduced.addEventListener('change', resume);
     },
     skipAnticipation: function () {
-      discardWaiting(function (item) { return item.src === cfg.spinning; });
+      discardWaiting(function (item) { return cfg.spinning.includes(item.src); });
       prepareNext();
     },
     request: function (src, loops, onLastLoop) {
@@ -175,7 +178,7 @@
       var spec = clip(src);
       return new Promise(function (entered) {
         pending.push({ src: src, frameCount: spec.frameCount, durationMs: spec.durationMs,
-          preserveFrames: spec.preserveFrames, sustainFrames: spec.sustainFrames, loopsLeft: loops, onLastLoop: onLastLoop,
+          playOnce: spec.playOnce, preserveFrames: spec.preserveFrames, sustainFrames: spec.sustainFrames, loopsLeft: loops, onLastLoop: onLastLoop,
           celebrationPoseFrame: spec.celebrationPoseFrame, enter: entered });
         prepareNext();
       });

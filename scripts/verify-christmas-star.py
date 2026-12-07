@@ -63,7 +63,7 @@ async def main():
   await p.wait_for_timeout(2200);seen=await p.evaluate('framesSeen');assert 40<=len(seen)<=58,len(seen)
   assert max(x["i"]for x in seen)>=38,seen
   cadence=sorted(b["t"]-a["t"]for a,b in zip(seen,seen[1:])if b["i"]!=a["i"]);assert 30<=cadence[len(cadence)//2]<=56,cadence
-  clips=await p.evaluate('EVENT_CONFIG.mascot.idle.concat([EVENT_CONFIG.mascot.spinning],EVENT_CONFIG.mascot.result)')
+  clips=await p.evaluate('EVENT_CONFIG.mascot.idle.concat(EVENT_CONFIG.mascot.spinning,EVENT_CONFIG.mascot.result)')
   for src in clips:
    print('checking clip',src,flush=True)
    await p.evaluate('(src)=>ChristmasActor.request(src)',src)
@@ -108,15 +108,15 @@ async def main():
     }).observe(c,{attributes:true,attributeFilter:['data-frame']});}""")
   await p.locator('#btnSpin').click()
   await p.wait_for_function("Object.values(poses).length>=3 && document.querySelector('#mascotCanvas').dataset.clip===EVENT_CONFIG.mascot.idle[0] && poses[EVENT_CONFIG.mascot.result[0]]?.includes(15)")
-  traces=await p.evaluate("()=>[poses[EVENT_CONFIG.mascot.spinning],poses[EVENT_CONFIG.mascot.result[0]]]")
+  traces=await p.evaluate("()=>[poses[EVENT_CONFIG.mascot.spinning[0]],poses[EVENT_CONFIG.mascot.result[0]]]")
   wait,cheer=traces
-  assert set(wait)==set(range(16)) and wait[-1]==15 and wait.count(8)>1,wait
+  assert wait==list(range(32)),wait
   assert cheer==list(range(16)),cheer
   assert await p.locator('.cs-star-points circle').count()==5
   await p.emulate_media(reduced_motion='reduce')
   assert await p.locator('.cs-star-filament').evaluate("e=>getComputedStyle(e).animationName")=='none'
   assert not errors,errors
-  reports.append({'reveal':'listening sustain, then one full side-step cheer under a delayed callback, return to breath','star':'five LED tips and reduced motion','result':'PASS'})
+  reports.append({'reveal':'one forward stamp, then one full side-step cheer under a delayed callback, return to breath','star':'five LED tips and reduced motion','result':'PASS'})
   await p.close()
   # Storage rejection keeps a functional in-memory draw.
   p=await b.new_page(viewport={'width':390,'height':844});await p.add_init_script("Storage.prototype.getItem=function(){throw new Error('denied')};Storage.prototype.setItem=function(){throw new Error('denied')}")

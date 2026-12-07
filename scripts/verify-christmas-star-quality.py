@@ -73,7 +73,7 @@ async def main():
         assert samples[0]['y']<0 and samples[-1]['y']>0,samples
         assert abs(samples[-1]['y']-208.046875)<1,samples
         report['rope'].append({'actualDropSamples':samples,'settledAtFixedPoint':'PASS'})
-        clips=await page.evaluate('EVENT_CONFIG.mascot.idle.concat([EVENT_CONFIG.mascot.spinning],EVENT_CONFIG.mascot.result)')
+        clips=await page.evaluate('EVENT_CONFIG.mascot.idle.concat(EVENT_CONFIG.mascot.spinning,EVENT_CONFIG.mascot.result)')
         for index,src in enumerate(clips):
             await page.evaluate('(src)=>ChristmasActor.request(src)',src)
             await page.wait_for_function('src=>document.querySelector("#mascotCanvas").dataset.clip===src',arg=src)
