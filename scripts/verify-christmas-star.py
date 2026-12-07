@@ -15,6 +15,14 @@ async def main():
     p,errors=await setup(b,locale,width,height)
     assert await p.locator('.cs-tier').count()==3
     assert await p.locator('.cs-gift').count()==12
+    # Include the whole host canvas in hit-testing, even transparent pixels and later celebration poses.
+    gifts_visible=await p.evaluate("""()=>{const host=document.querySelector('.cs-host');host.style.pointerEvents='auto';
+     try{return Array.from(document.querySelectorAll('.cs-gift-button')).every(gift=>{
+      const r=gift.getBoundingClientRect();
+      return [[.25,.35],[.75,.35],[.5,.65],[.25,.8],[.75,.8]].every(([x,y])=>
+       gift.contains(document.elementFromPoint(r.left+r.width*x,r.top+r.height*y)));
+     })}finally{host.style.removeProperty('pointer-events')}}""")
+    assert gifts_visible,(locale,width,'gift behind the host or outside the stage')
     assert not await p.evaluate('document.documentElement.scrollWidth>innerWidth')
     assert await p.locator('body').bounding_box() is not None
     assert await p.locator('#btnSound').evaluate('(el)=>el.getBoundingClientRect().width')==36
