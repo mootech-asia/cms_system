@@ -115,6 +115,7 @@ def export(name):
         frame.save(destination/f'{i:03d}.png')
         atlas.paste(frame,(i%4*600,i//4*750))
     file=EVENT/f'assets/images/mascot/christmas_star_IMG{ACTIONS[name]:03d}_{name}.webp'
+    if name == 'listen': file = ROOT / 'listen-archived-atlas.webp'
     atlas.save(file,lossless=True,exact=True,method=4)
     print(name,w,h,file.stat().st_size,flush=True)
 

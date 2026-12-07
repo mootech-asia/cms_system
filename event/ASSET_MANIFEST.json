@@ -5601,33 +5601,6 @@
     },
     {
       "event": "20261204_christmas_star",
-      "id": "IMG078",
-      "category": "images",
-      "path": "assets/images/mascot/christmas_star_IMG078_listen.webp",
-      "bytes": 3262314,
-      "sha256": "630389b7b5fdd9c6a1c3ab2bdb0ce1a85d9eb45996ca27569683ef8bb14a921e",
-      "width": 2400,
-      "height": 3000,
-      "frames": 1,
-      "transparency": "保留 alpha",
-      "status": "已交付",
-      "purpose": "開獎中面向禮物側耳傾聽，燈停後收手",
-      "animationFps": 12,
-      "animationFrames": 16,
-      "clipFrames": 16,
-      "clipDurationMs": 1333.3333333333333,
-      "tileWidth": 600,
-      "tileHeight": 750,
-      "frameRange": [
-        0,
-        15
-      ],
-      "slots": [
-        "mascot.clips.assets/images/mascot/christmas_star_IMG078_listen.webp?v=listen-yes1.images.0"
-      ]
-    },
-    {
-      "event": "20261204_christmas_star",
       "id": "IMG079",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG079_win-yes.webp",
@@ -5659,8 +5632,8 @@
       "id": "IMG080",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp",
-      "bytes": 2788856,
-      "sha256": "fde9753d65836b97b3c3f80da8178e3e67fe55205892df68cb14b89ec698abd6",
+      "bytes": 3347768,
+      "sha256": "56243879f1f697372732706bf984c1bfdaa78a4ffbf0b5d6707f338af8021e68",
       "width": 2400,
       "height": 3000,
       "frames": 1,
@@ -5669,63 +5642,8 @@
       "purpose": "原地交替跺腳期待揭曉，第 0–15 格",
       "animationFps": 12,
       "animationFrames": 16,
-      "clipFrames": 32,
-      "clipDurationMs": 2666.6666666666665,
-      "tileWidth": 600,
-      "tileHeight": 750,
-      "frameRange": [
-        0,
-        15
-      ],
-      "slots": [
-        "mascot.spinning.0",
-        "mascot.clips.assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp.images.0"
-      ]
-    },
-    {
-      "event": "20261204_christmas_star",
-      "id": "IMG081",
-      "category": "images",
-      "path": "assets/images/mascot/christmas_star_IMG081_anticipation-stamp-2.webp",
-      "bytes": 2841172,
-      "sha256": "ae867d5e5f83bcb5c52f718891fbec05b0ba9c53e9703e4f884486485f129976",
-      "width": 2400,
-      "height": 3000,
-      "frames": 1,
-      "transparency": "保留 alpha",
-      "status": "已交付",
-      "purpose": "原地交替跺腳期待揭曉，第 16–31 格",
-      "animationFps": 12,
-      "animationFrames": 16,
-      "clipFrames": 32,
-      "clipDurationMs": 2666.6666666666665,
-      "tileWidth": 600,
-      "tileHeight": 750,
-      "frameRange": [
-        16,
-        31
-      ],
-      "slots": [
-        "mascot.clips.assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp.images.1"
-      ]
-    },
-    {
-      "event": "20261204_christmas_star",
-      "id": "IMG082",
-      "category": "images",
-      "path": "assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp",
-      "bytes": 2609974,
-      "sha256": "681c012e853693da160ace839a1bf68b7172cb449a89dd90c6ca6a85372fad9a",
-      "width": 2400,
-      "height": 3000,
-      "frames": 1,
-      "transparency": "保留 alpha",
-      "status": "已交付",
-      "purpose": "朝聖誕樹合掌期待揭曉，第 0–15 格",
-      "animationFps": 12,
-      "animationFrames": 16,
-      "clipFrames": 32,
-      "clipDurationMs": 2666.6666666666665,
+      "clipFrames": 24,
+      "clipDurationMs": 2000,
       "tileWidth": 600,
       "tileHeight": 750,
       "frameRange": [
@@ -5734,7 +5652,62 @@
       ],
       "slots": [
         "mascot.spinning.1",
-        "mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp.images.0"
+        "mascot.clips.assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp?v=contour3.images.0"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG081",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG081_anticipation-stamp-2.webp",
+      "bytes": 1640064,
+      "sha256": "4a17dbda564298a52dd0be3b35186421f3b61ed6a312b6fe92e74c77f2b3ee5f",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "purpose": "原地交替跺腳期待揭曉，第 16–23 格",
+      "animationFps": 12,
+      "animationFrames": 8,
+      "clipFrames": 24,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "frameRange": [
+        16,
+        23
+      ],
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp?v=contour3.images.1"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG082",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp",
+      "bytes": 2978584,
+      "sha256": "90f994e5d759888de5ef6ed6e6cb0df367ab60e3e5719d28b88fa2f27d5b5988",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "purpose": "朝聖誕樹合掌期待揭曉，第 0–15 格",
+      "animationFps": 12,
+      "animationFrames": 16,
+      "clipFrames": 24,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "frameRange": [
+        0,
+        15
+      ],
+      "slots": [
+        "mascot.spinning.2",
+        "mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp?v=contour3.images.0"
       ]
     },
     {
@@ -5742,26 +5715,81 @@
       "id": "IMG083",
       "category": "images",
       "path": "assets/images/mascot/christmas_star_IMG083_anticipation-wish-2.webp",
-      "bytes": 2598988,
-      "sha256": "cee2a82057a965bee773cd2a30f0152853bc98108dc45fe184fcd6a80764d8d7",
+      "bytes": 1504082,
+      "sha256": "d4e9031c365a7b3e3ddbd4f2336d3900769e6faa2c48ea4a1d4aaf829d879575",
       "width": 2400,
       "height": 3000,
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "purpose": "朝聖誕樹合掌期待揭曉，第 16–31 格",
+      "purpose": "朝聖誕樹合掌期待揭曉，第 16–23 格",
       "animationFps": 12,
-      "animationFrames": 16,
-      "clipFrames": 32,
-      "clipDurationMs": 2666.6666666666665,
+      "animationFrames": 8,
+      "clipFrames": 24,
+      "clipDurationMs": 2000,
       "tileWidth": 600,
       "tileHeight": 750,
       "frameRange": [
         16,
-        31
+        23
       ],
       "slots": [
-        "mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp.images.1"
+        "mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp?v=contour3.images.1"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG084",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp",
+      "bytes": 3038438,
+      "sha256": "1dbba843101bf5dde1641c30599e57186110c0169299c30a3b7efc25dee36e8d",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "purpose": "復刻初版睜眼抬頭、握拳期待，原畫第 0–15 格",
+      "animationFps": 12,
+      "animationFrames": 16,
+      "clipFrames": 24,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "frameRange": [
+        0,
+        15
+      ],
+      "slots": [
+        "mascot.spinning.0",
+        "mascot.clips.assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=contour3.images.0"
+      ]
+    },
+    {
+      "event": "20261204_christmas_star",
+      "id": "IMG085",
+      "category": "images",
+      "path": "assets/images/mascot/christmas_star_IMG085_anticipation-eyes-2.webp",
+      "bytes": 1504866,
+      "sha256": "fd19b03d024ce4cbbd584f459e088274da79db0f1488687142d869951aeea872",
+      "width": 2400,
+      "height": 3000,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "status": "已交付",
+      "purpose": "復刻初版睜眼抬頭、握拳期待，原畫第 16–23 格",
+      "animationFps": 12,
+      "animationFrames": 8,
+      "clipFrames": 24,
+      "clipDurationMs": 2000,
+      "tileWidth": 600,
+      "tileHeight": 750,
+      "frameRange": [
+        16,
+        23
+      ],
+      "slots": [
+        "mascot.clips.assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=contour3.images.1"
       ]
     }
   ],
@@ -6128,7 +6156,7 @@
       "category": "images",
       "path": "source/images/christmas_star_SRC007_host_performance",
       "purpose": "主持人九段全身逐格原畫、透明序列與匯出器",
-      "files": 156
+      "files": 157
     },
     {
       "event": "20261204_christmas_star",
@@ -6141,8 +6169,8 @@
       "event": "20261204_christmas_star",
       "category": "images",
       "path": "source/images/christmas_star_SRC009_draw-anticipation",
-      "purpose": "兩個期待動作的連續原畫、32格透明交付與時間軸",
-      "files": 67
+      "purpose": "初版睜眼原畫、跺腳與合掌高解析原畫、三組完整透明序列與時間軸",
+      "files": 88
     }
   ],
   "cleanup": {

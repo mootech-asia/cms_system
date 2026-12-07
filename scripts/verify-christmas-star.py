@@ -107,16 +107,20 @@ async def main():
       }
     }).observe(c,{attributes:true,attributeFilter:['data-frame']});}""")
   await p.locator('#btnSpin').click()
+  await p.wait_for_function("poses[EVENT_CONFIG.mascot.spinning[0]]?.includes(4)")
+  await p.locator('.ev-info').evaluate("el=>el.scrollIntoView({block:'end'})")
+  await p.wait_for_timeout(250)
+  await p.locator('#mascotCanvas').evaluate("el=>el.scrollIntoView({block:'center'})")
   await p.wait_for_function("Object.values(poses).length>=3 && document.querySelector('#mascotCanvas').dataset.clip===EVENT_CONFIG.mascot.idle[0] && poses[EVENT_CONFIG.mascot.result[0]]?.includes(15)")
   traces=await p.evaluate("()=>[poses[EVENT_CONFIG.mascot.spinning[0]],poses[EVENT_CONFIG.mascot.result[0]]]")
   wait,cheer=traces
-  assert wait==list(range(32)),wait
+  assert wait==list(range(24)),wait
   assert cheer==list(range(16)),cheer
   assert await p.locator('.cs-star-points circle').count()==5
   await p.emulate_media(reduced_motion='reduce')
   assert await p.locator('.cs-star-filament').evaluate("e=>getComputedStyle(e).animationName")=='none'
   assert not errors,errors
-  reports.append({'reveal':'one forward stamp, then one full side-step cheer under a delayed callback, return to breath','star':'five LED tips and reduced motion','result':'PASS'})
+  reports.append({'reveal':'one forward wide-eye anticipation, then one full side-step cheer under a delayed callback, return to breath','star':'five LED tips and reduced motion','result':'PASS'})
   await p.close()
   # Storage rejection keeps a functional in-memory draw.
   p=await b.new_page(viewport={'width':390,'height':844});await p.add_init_script("Storage.prototype.getItem=function(){throw new Error('denied')};Storage.prototype.setItem=function(){throw new Error('denied')}")
@@ -144,7 +148,8 @@ async def main():
  for number, name in [(77,'raised-palms'),(78,'listen'),(79,'win-yes')]:
   sets.append((number, sources/'christmas_star_SRC007_host_performance'/(name+'-frames')))
  for number, folder in sets:
-  atlas = Image.open(next((event/'assets/images/mascot').glob(f'*IMG{number:03}_*.webp')))
+  atlas_path = folder.parent/'listen-archived-atlas.webp' if number==78 else next((event/'assets/images/mascot').glob(f'*IMG{number:03}_*.webp'))
+  atlas = Image.open(atlas_path)
   frames = sorted(folder.glob('*.png'))
   assert len(frames)==16
   hashes = set()
