@@ -4,7 +4,7 @@
   var pending = [];
   var previousTick = 0, resumeElapsed = 0;
   var cfg = window.EVENT_CONFIG.mascot;
-  var columns = cfg.atlas.columns, tileWidth = cfg.atlas.tileWidth, tileHeight = cfg.atlas.tileHeight;
+  var columns = cfg.atlas.columns;
   var partFrames = columns * cfg.atlas.rows;
   var cache = new Map();
   var reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -80,10 +80,11 @@
   }
   function stopped() { return document.hidden || !visible || reduced.matches; }
   function draw(i) {
-    if ((i === 0 || i === current.frameCount - 1) && poster.complete && poster.naturalWidth) context.drawImage(poster, 0, 0, 600, 750);
+    var tileWidth = current.tileWidth, tileHeight = current.tileHeight;
+    if ((i === 0 || i === current.frameCount - 1) && poster.complete && poster.naturalWidth) context.drawImage(poster, 0, 0, canvas.width, canvas.height);
     else {
       var local = i % partFrames;
-      context.drawImage(current.images[Math.floor(i / partFrames)], local % columns * tileWidth, Math.floor(local / columns) * tileHeight, tileWidth, tileHeight, 0, 0, 600, 750);
+      context.drawImage(current.images[Math.floor(i / partFrames)], local % columns * tileWidth, Math.floor(local / columns) * tileHeight, tileWidth, tileHeight, 0, 0, canvas.width, canvas.height);
     }
     canvas.dataset.frame = String(i);
   }
@@ -156,6 +157,7 @@
       poster = document.getElementById('mascot');
       // Every tile covers the whole canvas. Copy its color and alpha together.
       context.globalCompositeOperation = 'copy';
+      context.imageSmoothingQuality = 'high';
       new IntersectionObserver(function (entries) {
         var inView = entries[0].isIntersecting && entries[0].intersectionRatio >= .3;
         if (visible !== inView) {
@@ -177,6 +179,7 @@
       var spec = clip(src);
       return new Promise(function (entered) {
         pending.push({ src: src, frameCount: spec.frameCount, durationMs: spec.durationMs,
+          tileWidth: spec.tileWidth || cfg.atlas.tileWidth, tileHeight: spec.tileHeight || cfg.atlas.tileHeight,
           playOnce: spec.playOnce, preserveFrames: spec.preserveFrames, loopsLeft: loops, onLastLoop: onLastLoop,
           celebrationPoseFrame: spec.celebrationPoseFrame, enter: entered });
         prepareNext();

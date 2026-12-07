@@ -161,5 +161,28 @@ async def main():
    hashes.add(hashlib.sha256(pixels).digest())
   assert len(hashes)==15,folder
  reports.append({'sourceMotion':'10 archived and active native full-pose clips at 12fps, 16 frames per clip; exact common RGBA seam and lossless tiles','result':'PASS'})
+ # Verify the HD atlases against the native full-body drawings, including the page boundary.
+ import runpy
+ exporter = runpy.run_path(str(sources/'christmas_star_SRC010_native-anticipation/export.py'))
+ timeline = exporter['TIMELINE']
+ width,height = timeline['canvas']
+ with Image.open(source/'base-frame.png') as shared:
+  anchor = shared.convert('RGBA').resize((width,height),Image.Resampling.LANCZOS)
+ for name,spec in timeline['actions'].items():
+  seen=set()
+  for first in range(0,len(spec['poses']),16):
+   number=spec['atlasId']+first//16
+   path=next((event/'assets/images/mascot').glob(f'*IMG{number:03}_*.webp'))
+   group=spec['poses'][first:first+16]
+   with Image.open(path) as atlas:
+    assert atlas.size==(4*width,((len(group)+3)//4)*height)
+    for i,pose in enumerate(group):
+     x,y=i%4*width,i//4*height
+     frame=atlas.crop((x,y,x+width,y+height))
+     assert frame.tobytes()==exporter['stage_pose'](pose,anchor).tobytes(),(name,first+i)
+     if first+i in (0,len(spec['poses'])-1):assert frame.tobytes()==anchor.tobytes()
+     seen.add(hashlib.sha256(frame.tobytes()).digest())
+  assert len(seen)==len(spec['poses'])-1,name
+ reports.append({'anticipationAtlas':'Three 768×960 full-body sequences at 12 fps, distinct interior poses, lossless native drawings and shared RGBA endpoints','result':'PASS'})
  (ROOT/f'event/{EVENT}/docs/VALIDATION.json').write_text(json.dumps(reports,ensure_ascii=False,indent=2)+'\n');print('PASS',len(reports),'checks')
 asyncio.run(main())
