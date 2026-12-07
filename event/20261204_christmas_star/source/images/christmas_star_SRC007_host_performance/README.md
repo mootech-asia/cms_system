@@ -15,3 +15,5 @@
 | win-yes | 揭曉後笑著側踏，握拳收肘，向觀眾攤開另一手 |
 
 原畫圖格為 256×384。透明序列與播放圖格統一為 600×750。每段 12 fps、16 格，共 1⅓ 秒。對位使用鞋底與髮際，局部材質參考共同站姿；每個時點只取對應的那張原畫。序列保存在各動作的 -frames/ 中，圖集在活動 assets/images/mascot/。使用 Pillow、NumPy、SciPy 和 OpenCV，以 PYTHONDONTWRITEBYTECODE=1 python export.py 重建。
+
+側踏握拳歡呼由 `win-yes-retouch.json` 記錄各張原畫的腰側與袖下遮罩。匯出時先校正紅絨布上的底色、修補袖下雜點，再繪製圖集；活動共用站姿仍是首尾格。

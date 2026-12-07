@@ -56,7 +56,7 @@ def fit_to_height(image, source_limits, target_limits):
     return sample(image, coords)
 
 
-def finish(native, neutral, index, matcher):
+def finish(native, neutral, index, matcher, registration_weight=1, detail_weight=1):
     top, sole = limits(native)
     crown = CROWN.get(index, top)
     if index in CROWN:
@@ -67,7 +67,7 @@ def finish(native, neutral, index, matcher):
         # Keep the drawn pose. Register linework near rest to the neutral model
         # in the camera coordinates of this pose, with the soles anchored.
         correction_field = matcher.calc(gray(guide), gray(native), None)
-        native = sample(native, GRID + correction * correction_field)
+        native = sample(native, GRID + correction * registration_weight * correction_field)
 
     # Transfer material detail only where the same surface is visible.
     # Reciprocal correspondence excludes changed mouth, hands and flying curls.
@@ -84,7 +84,7 @@ def finish(native, neutral, index, matcher):
     # embroidery. Near rest also correct low-frequency pigment drift.
     low = blur(change, 4)
     weight *= np.clip(1 - np.max(np.abs(low), axis=2, keepdims=True) / .33, 0, 1)
-    native[:, :, :3] += weight * (.90 * (change - low) + (.24 + .70 * (correction or 0)) * low)
+    native[:, :, :3] += weight * detail_weight * (.90 * (change - low) + (.24 + .70 * (correction or 0)) * low)
     return native
 
 

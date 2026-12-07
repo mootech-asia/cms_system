@@ -1,6 +1,7 @@
 """Pack full-pose drawings into 600 x 750 RGBA frames at 12 Hz, one drawing per time sample."""
 import argparse
 import importlib.util
+import json
 from pathlib import Path
 
 import cv2
@@ -19,6 +20,55 @@ material.REGISTER = {1: .90, 2: .45, 3: .10, 12: .10, 13: .46, 14: .90}
 ACTIONS = {'idle-wave':71, 'idle-tree':72, 'idle-beat':73, 'anticipation':74,
            'win-clap':75, 'win-arms':76, 'raised-palms':77, 'listen':78, 'win-yes':79}
 NEUTRAL = ROOT.parent / 'christmas_star_SRC003_continuous_motion/base-frame.png'
+
+
+def retouch_win_yes(cell, i, masks):
+    # Work on the original straight RGB, before matting or material transfer.
+    # The per-pose contours follow the visible velvet behind the moving fist.
+    def contour(group):
+        mask = np.zeros(cell.shape[:2], np.uint8)
+        points = masks[group].get(str(i))
+        if points:
+            cv2.fillPoly(mask, [np.rint(np.float32(points) * 16).astype('int32')],
+                         255, lineType=cv2.LINE_AA, shift=4)
+        return mask
+
+    rgb = cell[:, :, :3].astype('float32')
+    red, green, blue = rgb.transpose(2, 0, 1)
+    # Undo the pale matte contribution using the green:red ratio of adjacent velvet.
+    # The inverse blend keeps the folds and red velvet texture from this very pose.
+    spill = np.clip((green - .14 * red) / (255 * .86), 0, .70)
+    cloth = np.clip((rgb - 255 * spill[:, :, None]) / (1 - spill[:, :, None]), 0, 255)
+    strength = contour('velvet').astype('float32') / 255
+    # Preserve the distinct warm skin tones and the near-white cape/cuffs.
+    strength *= np.clip((222 - red) / 28, 0, 1) * np.clip((blue - green + 18) / 12, 0, 1)
+    corrected = np.uint8(np.rint(rgb + strength[:, :, None] * (cloth - rgb)))
+    # Reconstruct the small chalk-coloured flecks between the sleeve and the hair.
+    hole = np.uint8((contour('underarm') > 0) & (green > 60) & (green > .48 * red))
+    if hole.any():
+        corrected = cv2.inpaint(corrected, cv2.dilate(hole, np.ones((3,3), np.uint8)), 2, cv2.INPAINT_TELEA)
+    # Where a pale backing is baked into hair or velvet, extend nearby clean
+    # pigment. Retain the drawing's original coverage and the gold hem detail.
+    gap = np.zeros(cell.shape[:2], np.uint8)
+    for polygon in masks['gaps'].get(str(i), []):
+        cv2.fillPoly(gap, [np.rint(np.float32(polygon) * 16).astype('int32')],
+                     255, lineType=cv2.LINE_AA, shift=4)
+    pale = np.clip((green - .33 * red - 4) / 30, 0, 1)
+    if gap.any():
+        pigment = (red < 152) & (green < .40 * red) & (blue < .50 * red) & (cell[:, :, 3] > 232)
+        near = distance_transform_edt(~pigment, return_distances=False, return_indices=True)
+        sample = cv2.GaussianBlur(rgb[tuple(near)], (3, 3), .6)
+        gold_or_skin = np.clip((green - blue - 20) / 12, 0, 1)
+        fur = np.clip((red - 195) / 28, 0, 1) * np.clip((40 - red + green) / 15, 0, 1)
+        # The narrow left underarm gap contains only hair and shadow. On
+        # the right the same gap borders the gold embroidery on the skirt.
+        skirt_side = np.arange(cell.shape[1])[None, :] > cell.shape[1] / 2
+        weight = gap.astype('float32') / 255 * pale * (1 - gold_or_skin * skirt_side) * (1 - fur * skirt_side)
+        corrected = np.uint8(np.rint(corrected + weight[:, :, None] * (sample - corrected)))
+    touched = np.maximum(np.maximum(contour('velvet'), contour('underarm')), gap)
+    # Do not transfer fur texture from the guide back into the repaired shadow.
+    matte = cv2.GaussianBlur(cv2.dilate(touched, np.ones((3, 3), np.uint8)), (3, 3), .6)
+    return np.dstack((corrected, cell[:, :, 3])), matte.astype('float32') / 255
 
 
 def isolate(cell, action):
@@ -81,8 +131,13 @@ def registration(cell):
 def export(name):
     sheet = np.array(Image.open(ROOT / (name+'.png')).convert('RGBA'))
     h,w = sheet.shape[:2]
-    cells=[isolate(sheet[r*h//4:(r+1)*h//4,c*w//4:(c+1)*w//4], action=name)
+    raw = [sheet[r*h//4:(r+1)*h//4, c*w//4:(c+1)*w//4]
            for r in range(4) for c in range(4)]
+    if name == 'win-yes':
+        masks = json.loads((ROOT / 'win-yes-retouch.json').read_text())
+        assert masks['cell'] == [w//4, h//4]
+        raw, repaired_regions = zip(*(retouch_win_yes(cell, i, masks) for i, cell in enumerate(raw)))
+    cells = [isolate(cell, action=name) for cell in raw]
     anchors=[registration(cell) for cell in cells]
     neutral=material.read(NEUTRAL)
     matcher=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
@@ -110,7 +165,18 @@ def export(name):
             placed=cv2.remap(cell,coords.astype('f'),None,cv2.INTER_CUBIC,borderMode=cv2.BORDER_CONSTANT)
             placed=np.clip(placed,0,1)
             placed += shadow * (1-placed[:,:,3:])
-            polished=material.finish(placed,neutral,i,matcher)
+            registration_weight = 1
+            if name == 'win-yes' and i in (2, 3, 12):
+                # The neutral cuff overlaps the waist in camera space. Let the
+                # native drawing own that band as the arms separate and return.
+                above = np.clip((288 - material.Y) / 36, 0, 1)
+                below = np.clip((material.Y - 480) / 38, 0, 1)
+                registration_weight = np.maximum(above, below)[:, :, None]
+            detail_weight = 1
+            if name == 'win-yes':
+                repaired = cv2.remap(repaired_regions[i], coords.astype('float32'), None, cv2.INTER_LINEAR)
+                detail_weight = 1 - repaired[:, :, None]
+            polished=material.finish(placed,neutral,i,matcher,registration_weight,detail_weight)
             frame=material.encode(polished)
         frame.save(destination/f'{i:03d}.png')
         atlas.paste(frame,(i%4*600,i//4*750))
