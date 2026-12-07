@@ -61,12 +61,12 @@
 | IMG076 | [christmas_star_IMG076_win-arms.webp](../assets/images/mascot/christmas_star_IMG076_win-arms.webp) | 開獎向樹高舉雙臂歡呼 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG076_win-arms.webp?v=host-native1.images.0` |
 | IMG077 | [christmas_star_IMG077_raised-palms.webp](../assets/images/mascot/christmas_star_IMG077_raised-palms.webp) | 揭曉後張開五指高舉雙手，面向觀眾歡呼 | 2400×3000 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG077_raised-palms.webp?v=winter-palms1.images.0` |
 | IMG079 | [christmas_star_IMG079_win-yes.webp](../assets/images/mascot/christmas_star_IMG079_win-yes.webp) | 揭曉時側踏握拳收肘，朝觀眾微笑歡呼 | 2400×3000 | 保留 alpha · webp | `mascot.result.0`、`mascot.clips.assets/images/mascot/christmas_star_IMG079_win-yes.webp?v=listen-yes1.images.0` |
-| IMG080 | [christmas_star_IMG080_anticipation-stamp-1.webp](../assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp) | 原地交替跺腳，第 0–15 格 | 3072×3840 | 保留 alpha · webp | `mascot.spinning.1`、`mascot.clips.assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp?v=host-native-hd2.images.0` |
-| IMG081 | [christmas_star_IMG081_anticipation-stamp-2.webp](../assets/images/mascot/christmas_star_IMG081_anticipation-stamp-2.webp) | 原地交替跺腳，第 16–23 格 | 3072×1920 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp?v=host-native-hd2.images.1` |
-| IMG082 | [christmas_star_IMG082_anticipation-wish-1.webp](../assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp) | 正面合掌期待，第 0–15 格 | 3072×3840 | 保留 alpha · webp | `mascot.spinning.2`、`mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp?v=host-native-hd2.images.0` |
-| IMG083 | [christmas_star_IMG083_anticipation-wish-2.webp](../assets/images/mascot/christmas_star_IMG083_anticipation-wish-2.webp) | 正面合掌期待，第 16–21 格 | 3072×1920 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp?v=host-native-hd2.images.1` |
-| IMG084 | [christmas_star_IMG084_anticipation-eyes-1.webp](../assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp) | 抬眼、胸前握拳等待揭曉，第 0–15 格 | 3072×3840 | 保留 alpha · webp | `mascot.spinning.0`、`mascot.clips.assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=host-native-hd2.images.0` |
-| IMG085 | [christmas_star_IMG085_anticipation-eyes-2.webp](../assets/images/mascot/christmas_star_IMG085_anticipation-eyes-2.webp) | 抬眼、胸前握拳等待揭曉，第 16–23 格 | 3072×1920 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=host-native-hd2.images.1` |
+| IMG080 | [christmas_star_IMG080_anticipation-stamp-1.webp](../assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp) | 原地交替跺腳，第 0–15 格 | 3072×3840 | 保留 alpha · webp | `mascot.spinning.1`、`mascot.clips.assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp?v=rabbit-poses1.images.0` |
+| IMG081 | [christmas_star_IMG081_anticipation-stamp-2.webp](../assets/images/mascot/christmas_star_IMG081_anticipation-stamp-2.webp) | 原地交替跺腳，第 16–23 格 | 3072×1920 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG080_anticipation-stamp-1.webp?v=rabbit-poses1.images.1` |
+| IMG082 | [christmas_star_IMG082_anticipation-wish-1.webp](../assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp) | 正面合掌期待，第 0–15 格 | 3072×3840 | 保留 alpha · webp | `mascot.spinning.2`、`mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp?v=rabbit-poses1.images.0` |
+| IMG083 | [christmas_star_IMG083_anticipation-wish-2.webp](../assets/images/mascot/christmas_star_IMG083_anticipation-wish-2.webp) | 正面合掌期待，第 16–21 格 | 3072×1920 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG082_anticipation-wish-1.webp?v=rabbit-poses1.images.1` |
+| IMG084 | [christmas_star_IMG084_anticipation-eyes-1.webp](../assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp) | 抬眼、胸前握拳等待揭曉，第 0–15 格 | 3072×3840 | 保留 alpha · webp | `mascot.spinning.0`、`mascot.clips.assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=rabbit-poses1.images.0` |
+| IMG085 | [christmas_star_IMG085_anticipation-eyes-2.webp](../assets/images/mascot/christmas_star_IMG085_anticipation-eyes-2.webp) | 抬眼、胸前握拳等待揭曉，第 16–23 格 | 3072×1920 | 保留 alpha · webp | `mascot.clips.assets/images/mascot/christmas_star_IMG084_anticipation-eyes-1.webp?v=rabbit-poses1.images.1` |
 
 ### 背景音樂 — `assets/music/`
 
@@ -123,6 +123,7 @@
 | 音效 | [source/sounds/christmas_star_SRC008_host-voice.wav](../source/sounds/christmas_star_SRC008_host-voice.wav) | 先前試用的主持人女聲原檔，已退出活動播放 | 1 |
 | 圖片 | [source/images/christmas_star_SRC009_draw-anticipation](../source/images/christmas_star_SRC009_draw-anticipation) | 前版睜眼、跺腳與合掌原畫及編排紀錄 | 88 |
 | 圖片 | [source/images/christmas_star_SRC010_native-anticipation](../source/images/christmas_star_SRC010_native-anticipation) | 三段期待動作的完整人物逐格原畫、共用站姿定位與無損圖集匯出器 | 66 |
+| 圖片 | [source/images/christmas_star_SRC011_rabbit-anticipation](../source/images/christmas_star_SRC011_rabbit-anticipation) | 兔比式雙向光流開獎期待，六個完整關鍵姿勢、三段時間軸、遮擋定位與無損逐格指紋 | 5 |
 
 ## 製作／替換驗收
 

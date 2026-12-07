@@ -141,7 +141,7 @@
   },
   {
     "motion": "12 clips switch at boundaries; 24fps breathing observed; reduced/offscreen stop",
-    "framesOver2200ms": 50,
+    "framesOver2200ms": 48,
     "result": "PASS"
   },
   {
@@ -275,7 +275,7 @@
     "result": "PASS"
   },
   {
-    "anticipationAtlas": "Three 768×960 full-body sequences at 12 fps, distinct interior poses, lossless native drawings and shared RGBA endpoints",
+    "anticipationAtlas": "Three whole-pose DIS clips with six source poses each at 12 fps, lossless 768×960 playback and common endpoints",
     "result": "PASS"
   }
 ]
