@@ -4682,8 +4682,8 @@
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 478326,
-      "sha256": "1579e51251fbf6113f88484030dcf0ae28288a181407506e726acf104a67f3d5",
+      "bytes": 221132,
+      "sha256": "81ee3460f9cfedfebb5caa83b34a3c2f32511468083984d00439dcf8296bafe7",
       "slots": [
         "images.tree"
       ]
@@ -4783,8 +4783,8 @@
       "frames": 1,
       "transparency": "保留 alpha",
       "status": "已交付",
-      "bytes": 241526,
-      "sha256": "88960cc6e988f83fe9540fdc69554a393529d0dc46337d6aa2e5a6bd8591e449",
+      "bytes": 103368,
+      "sha256": "3d5ae54e04816c197ff9f1a4bd6c135d9feabacc5d02bb931bf00d34d5731645",
       "slots": [
         "images.loadingEmblem"
       ]

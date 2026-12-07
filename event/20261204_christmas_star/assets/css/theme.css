@@ -85,7 +85,7 @@
 .cs-summary { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 @keyframes cs-card-in { 0% { opacity: 0; transform: translateY(-120vh); } 72% { opacity: 1; transform: translateY(5px); } 88% { transform: translateY(-2px); } 100% { transform: translateY(0); } }
 .cs-retry { margin-top: var(--ev-space-4); border: 1px solid var(--ev-color-gold); border-radius: var(--ev-radius-pill); padding: 10px 30px; background: var(--ev-color-primary); color: var(--ev-color-on-primary); font: 700 15px var(--ev-font); cursor: pointer; }
-.is-paused *, .is-paused *::before, .is-paused *::after { animation-play-state: paused !important; }
+:is(.is-paused, .ev-stage[inert]) *, :is(.is-paused, .ev-stage[inert]) *::before, :is(.is-paused, .ev-stage[inert]) *::after { animation-play-state: paused !important; }
 @media (prefers-reduced-motion: reduce) { .cs-led-glow path, .cs-star-filament, .cs-star-points circle, .cs-bulbs g, .ev-ticker-items { animation: none; } .cs-snow { display: none; } .ev-modal-wrap { animation: none; } }
 .ev-ticker-label { color: var(--ev-color-on-primary); width: 34%; padding-left: calc(min(100vw, 480px) * .13 + 8px); text-align: left; font-size: 10px; }
 .cs-result-pager button { border: 0; padding: 0; width: 36px; height: 36px; color: var(--ev-color-on-primary); font-size: 0; position: relative; flex: 0 0 36px; }

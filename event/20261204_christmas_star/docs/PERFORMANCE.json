@@ -1,4 +1,99 @@
 {
+  "stagePerformancePass": {
+    "baselineCommit": "724d9e8",
+    "route": "event/20261204_christmas_star/?lang=en",
+    "environment": "Local HTTP, headless Chromium, 390 \u00d7 844 CSS px, DPR 2, touch, fresh browser context per visit. No physical phone test.",
+    "coldStart": {
+      "method": "1.6 Mbps download, 150 ms latency, 6x CPU. Three visits per build in alternating order. Usable when the loading overlay hides. Encoded bytes count completed resource bodies at that time, excluding the HTML document. TaskDuration is Chromium main-thread time through that checkpoint.",
+      "runs": {
+        "before": [
+          {
+            "ready": 8980,
+            "bytes": 1651434,
+            "runningUnderOverlay": 67,
+            "mainThreadMs": 5377
+          },
+          {
+            "ready": 9023,
+            "bytes": 1651434,
+            "runningUnderOverlay": 67,
+            "mainThreadMs": 5502
+          },
+          {
+            "ready": 8994,
+            "bytes": 1651434,
+            "runningUnderOverlay": 67,
+            "mainThreadMs": 5880
+          }
+        ],
+        "after": [
+          {
+            "ready": 6796,
+            "bytes": 1237672,
+            "runningUnderOverlay": 0,
+            "mainThreadMs": 2916
+          },
+          {
+            "ready": 6903,
+            "bytes": 1237672,
+            "runningUnderOverlay": 0,
+            "mainThreadMs": 3473
+          },
+          {
+            "ready": 6991,
+            "bytes": 1237672,
+            "runningUnderOverlay": 0,
+            "mainThreadMs": 4710
+          }
+        ]
+      },
+      "medians": {
+        "before": {
+          "ready": 8994,
+          "bytes": 1651434,
+          "runningUnderOverlay": 67,
+          "mainThreadMs": 5502
+        },
+        "after": {
+          "ready": 6903,
+          "bytes": 1237672,
+          "runningUnderOverlay": 0,
+          "mainThreadMs": 3473
+        }
+      }
+    },
+    "passiveCharacterTraffic": {
+      "method": "One unthrottled cold visit per build, eight seconds after the stage unlocks, no draw. Sum Resource Timing transferSize of completed motion atlas requests, including headers.",
+      "before": {
+        "distinctAtlasFiles": 19,
+        "transferredBytes": 49234990
+      },
+      "after": {
+        "distinctAtlasFiles": 5,
+        "transferredBytes": 12216672
+      }
+    },
+    "coldDraw": {
+      "method": "One cold visit per build using the cold-start network and CPU profile. Trigger DRAW just after the first visible breathing movement. Timestamp the first nonzero pose for each clip and the first visible result panel.",
+      "before": {
+        "firstBreathFromNavigationMs": 28461,
+        "drawToResultPanelMs": 4799,
+        "drawToAnticipationMs": 46909,
+        "drawToCheerMs": 80900
+      },
+      "after": {
+        "firstBreathFromNavigationMs": 26299,
+        "drawToResultPanelMs": 4974,
+        "drawToAnticipationMs": 45281,
+        "drawToCheerMs": 62342
+      }
+    },
+    "quality": {
+      "characterAtlases": "Unchanged runtime files and frame timings, 11 active clips, 286 frames.",
+      "staticStageImages": "Loading emblem and tree encoded at WebP quality 98 from the prior lossless assets. Identical dimensions and alpha, visible RGB PSNR 36.23 and 39.84 dB. Compared at 390 px in the CMS scene.",
+      "checks": "28 event checks, 34 CMS cases. Verified warm-request reuse, data-saver on-demand load and recovery after a failed speculative request."
+    }
+  },
   "conditions": "Chromium 390\u00d7844 touch; CPU6x; cold cache; 1.6Mbps,150ms; simulation, not a physical-device guarantee",
   "usableMs": 19775,
   "initialEncodedBytes": 3342326,

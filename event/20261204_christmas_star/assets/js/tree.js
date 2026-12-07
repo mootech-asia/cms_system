@@ -189,18 +189,20 @@
   }
 
   function lightStage() {
-    var bulbs = document.querySelector('.cs-bulbs');
+    var bulbs = document.createDocumentFragment();
     document.querySelectorAll('.cs-led-rim path').forEach(function (wire, tier) {
       var count = 7 + tier * 4;
+      var length = wire.getTotalLength();
       for (var i = 0; i < count; i++) {
-        var point = wire.getPointAtLength(wire.getTotalLength() * (i + .5) / count);
-        var lamp = document.createElementNS(bulbs.namespaceURI, 'g');
+        var point = wire.getPointAtLength(length * (i + .5) / count);
+        var lamp = document.createElementNS(wire.namespaceURI, 'g');
         lamp.setAttribute('transform', 'translate(' + point.x + ' ' + point.y + ')');
         lamp.style.animationDelay = -(i * .71 + tier * 1.3) + 's';
         lamp.innerHTML = '<circle class="halo" r="12"/><circle class="lens" r="6.8"/><circle class="filament" r="3"/>';
         bulbs.append(lamp);
       }
     });
+    document.querySelector('.cs-bulbs').appendChild(bulbs);
     var snow = $('stageSnow');
     for (var i = 0; i < 24; i++) {
       var flake = document.createElement('i');
@@ -312,18 +314,6 @@
     $('labelsState').textContent = t(on ? 'mock.on' : 'mock.off');
   }
 
-  // Warm the other atlases after the first performance. On limited connections
-  // the player decodes only the clips it actually needs.
-  function preloadMascots() {
-    var net = navigator.connection || {};
-    if (net.saveData || /2g/.test(net.effectiveType || '')) return;
-    var list = [];
-    cfg.mascot.spinning.concat(cfg.mascot.result, cfg.mascot.idle).filter(Boolean).forEach(function (src) { list = list.concat(cfg.mascot.clips[src].images); });
-    list = list.filter(function (url, i) { return list.indexOf(url) === i; });
-    // Warm compressed responses; decoding every HD atlas competes with the visible performance.
-    (function next(i) { if (i < list.length) fetch(list[i], { cache: 'force-cache' }).then(function (response) { return response.arrayBuffer(); }).catch(function () {}).then(function () { next(i + 1); }); })(0);
-  }
-
   function setMascot(state) {
     var generation = ++performanceGeneration;
     mascotState = state;
@@ -335,6 +325,11 @@
         var src = breathing ? idle[0] : idle[1 + idleIndex++ % (idle.length - 1)];
         window.ChristmasActor.request(src, breathing ? cfg.idleBreathingLoops : 1, function () {
           schedule(!breathing);
+        }).then(function () {
+          if (breathing && player.chances > 0 && n && generation === performanceGeneration) {
+            var next = cfg.mascot.spinning;
+            window.ChristmasActor.warm(next[anticipationIndex % next.length]);
+          }
         });
       }
       schedule(true);
@@ -346,7 +341,12 @@
         window.ChristmasActor.request(clip, 1, function () {
           if (generation === performanceGeneration) window.ChristmasActor.request(cfg.mascot.idle[0]);
         });
-      } else window.ChristmasActor.request(clip);
+      } else window.ChristmasActor.request(clip).then(function () {
+        if (generation === performanceGeneration) {
+          var results = cfg.mascot.result;
+          window.ChristmasActor.warm(results[winIndex % results.length]);
+        }
+      });
     }
   }
 
@@ -413,9 +413,9 @@
     if (!n) { showToast(t('toast.noPrizes')); return; }
     if (player.chances <= 0) { showToast(t('toast.noChances')); return; }
 
-    prepareResultArt('high');
     if (!autoFast) pressFeedback();
     var idx = pickIndex();
+    prepareResultArt('high', prizes[idx]);
     var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var duration = autoFast ? 0 : reduced ? 600 : cfg.spinDurationMs;
 
@@ -690,14 +690,11 @@
   function runLoading() {
     var overlay = $('loading');
     var urls = {};
-    var keys = ['loadingEmblem', 'stageBg', 'title', 'stageFloor', 'spotlight', 'lightPool',
-      'tree', 'gift',
-      'btnGo', 'bulbOn', 'bulbOff', 'periodBadge', 'chancesBadge', 'tickerBar',
-      'share', 'soundOn'];
+    var keys = ['loadingEmblem', 'stageBg', 'title', 'tree', 'gift', 'btnPrimary',
+      'periodBadge', 'chancesBadge', 'tickerBar', Sound.isEnabled() ? 'soundOn' : 'soundOff'];
     function add(src) { if (typeof src === 'string' && src) urls[new URL(src, document.baseURI).href] = true; }
     keys.forEach(function (key) { add(pick(cfg.images[key])); });
     add(cfg.mascot.poster);
-    prizes.forEach(function (p) { add(p.icon); });
     var list = Object.keys(urls);
     var done = 0;
     var finished = false;
@@ -722,12 +719,7 @@
       prepareResultArt('low');
       if (window.requestIdleCallback) requestIdleCallback(Sound.preloadFeedback, { timeout: 3000 });
       else setTimeout(Sound.preloadFeedback, 500);
-      // Start the first animation after the stage is usable, then warm later states serially.
       setMascot('idle');
-      window.ChristmasActor.load(cfg.mascot.idle[0]).then(function () {
-        if (window.requestIdleCallback) requestIdleCallback(preloadMascots, { timeout: 4000 });
-        else setTimeout(preloadMascots, 1000);
-      }).catch(function () {});
     }
     if (!overlay) { setMascot('idle'); return; }
     document.body.classList.add('is-loading');

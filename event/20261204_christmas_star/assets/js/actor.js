@@ -7,21 +7,38 @@
   var columns = cfg.atlas.columns;
   var partFrames = columns * cfg.atlas.rows;
   var cache = new Map();
+  var warmSrc = null, warmImages = null;
   var reduced = matchMedia('(prefers-reduced-motion: reduce)');
   function clip(src) { return cfg.clips[src]; }
   function trim(keep) {
     cache.forEach(function (_, key) { if (cache.size > 2 && key !== keep && (!current || key !== current.src) && (!queued || key !== queued.src)) cache.delete(key); });
   }
+  function imageFor(url, priority) {
+    var image = new Image();
+    image.decoding = 'async';
+    image.fetchPriority = priority;
+    image.src = url;
+    return image;
+  }
+  function warm(src) {
+    var network = navigator.connection || {};
+    if (!src || src === warmSrc || cache.has(src) || stopped() ||
+        network.saveData || /2g/.test(network.effectiveType || '')) return;
+    // Keep at most one upcoming gesture. Reuse these image requests on entry.
+    warmSrc = src;
+    warmImages = clip(src).images.map(function (url) { return imageFor(url, 'low'); });
+  }
   function load(src) {
-    if (!cache.has(src)) cache.set(src, Promise.all(clip(src).images.map(function (url) {
-      return new Promise(function (resolve, reject) {
-        var image = new Image();
-        image.decoding = 'async';
-        image.onload = function () { image.decode().then(function () { resolve(image); }, reject); };
-        image.onerror = reject;
-        image.src = url;
-      });
-    })).then(function (images) { trim(src); return images; }).catch(function (error) { cache.delete(src); throw error; }));
+    if (!cache.has(src)) {
+      var images = warmSrc === src ? warmImages : [];
+      if (src === warmSrc) { warmSrc = null; warmImages = null; }
+      cache.set(src, Promise.all(clip(src).images.map(function (url, i) {
+        var image = images[i];
+        if (!image || (image.complete && !image.naturalWidth)) image = imageFor(url, 'auto');
+        else image.fetchPriority = 'auto';
+        return image.decode().then(function () { return image; });
+      })).then(function (decoded) { trim(src); return decoded; }).catch(function (error) { cache.delete(src); throw error; }));
+    }
     var pending = cache.get(src);
     cache.delete(src); cache.set(src, pending);
     return pending;
@@ -152,6 +169,7 @@
   }
   window.ChristmasActor = {
     load: load,
+    warm: warm,
     init: function () {
       canvas = document.getElementById('mascotCanvas'); context = canvas.getContext('2d');
       poster = document.getElementById('mascot');
@@ -164,7 +182,7 @@
           visible = inView;
           resume();
         }
-      }, { threshold: [0, .3] }).observe(canvas);
+      }, { threshold: [0, .3] }).observe(canvas.parentElement);
       document.addEventListener('visibilitychange', resume);
       reduced.addEventListener('change', resume);
     },
