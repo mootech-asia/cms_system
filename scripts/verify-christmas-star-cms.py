@@ -11,7 +11,7 @@ async def main():
     p=await b.new_page(viewport={'width':width,'height':844});errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
     await p.goto(f'{BASE}/{root}/christmas-star.html?lang=en',wait_until='domcontentloaded');await p.wait_for_function("document.querySelector('#luckyWheelFrame')?.contentWindow?.EventI18n")
     f=p.frame_locator('#luckyWheelFrame');await f.locator('#loading').wait_for(state='hidden')
-    assert await f.locator('.cs-gift').count()==7
+    assert await f.locator('.cs-gift').count()==12
     if root=='v2/site-mobile':
      await p.evaluate('window.__v2mOpenMenuDrawer()');await p.locator('[data-drawer-panel]').wait_for(state='visible')
     order=await p.evaluate("""()=>{let expected=['christmas-star.html','sweet-kingdom.html','card-pack.html','blind-box.html','survival-spin.html','lucky-wheel.html','check-in.html'];let file=el=>{let value=el.getAttribute('data-nav-href')||el.getAttribute('href');try{return new URL(value,location.href).pathname.split('/').pop()}catch{return ''}};for(let start of document.querySelectorAll('[href],[data-nav-href]')){if(file(start)!=='christmas-star.html')continue;for(let parent=start.parentElement;parent;parent=parent.parentElement){let names=[...parent.querySelectorAll('[href],[data-nav-href]')].map(file).filter(x=>expected.includes(x));if(new Set(names).size===7)return [...new Set(names)]}}return []}""")
@@ -35,20 +35,18 @@ async def main():
   # Actual mobile UA must keep the new activity when v2 redirects to its mobile storefront.
   p=await b.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,user_agent='Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 Version/17.0 Mobile/15E148 Safari/604.1')
   await p.goto(f'{BASE}/v2/site/christmas-star.html?lang=en',wait_until='domcontentloaded');await p.wait_for_url('**/v2/site-mobile/christmas-star.html*')
-  f=p.frame_locator('#luckyWheelFrame');await f.locator('#loading').wait_for(state='hidden');assert await f.locator('.cs-gift').count()==7
+  f=p.frame_locator('#luckyWheelFrame');await f.locator('#loading').wait_for(state='hidden');assert await f.locator('.cs-gift').count()==12
   await f.locator('#btnShop').scroll_into_view_if_needed();assert '/v2/site-mobile/mall.html' in await f.locator('#btnShop').get_attribute('href')
   reports.append({'mobileUserAgent':'iPhone Safari UA, Chromium emulation','v2Redirect':'christmas-star.html stays on Christmas activity','result':'PASS'});await p.close()
   # Three-tier gift distribution supports the wheel's full 3–12 prize range without asset changes.
   p=await b.new_page(viewport={'width':360,'height':640});await p.goto(f'{BASE}/event/20261204_christmas_star/?lang=th',wait_until='domcontentloaded');await p.locator('#loading').wait_for(state='hidden')
-  for count in range(7,13):
-   if count>7:await p.keyboard.press('Control+Alt+ArrowUp')
+  await p.screenshot(path='/tmp/christmas-th-12-prizes.png')
+  for count in range(12,2,-1):
+   if count<12:await p.keyboard.press('Control+Alt+ArrowDown')
    assert await p.locator('.cs-gift').count()==count
    assert await p.locator('.cs-tier').count()==3
    errors=await p.locator('.cs-gift').evaluate_all('els=>els.map(el=>{let t=document.querySelector("#wheelDisc").getBoundingClientRect(),g=el.getBoundingClientRect(),h=el.dataset.hook.split(",").map(Number);return Math.max(Math.abs(g.x+g.width/2-t.x-t.width*h[0]/680),Math.abs(g.y+g.height*.1-t.y-t.height*h[1]/800))})')
    assert max(errors)<.2,(count,errors)
-  await p.screenshot(path='/tmp/christmas-th-12-prizes.png')
-  for count in range(11,2,-1):
-   await p.keyboard.press('Control+Alt+ArrowDown');assert await p.locator('.cs-gift').count()==count
   await p.locator('.cs-gift-button').first.click();assert await p.locator('#toast').is_visible()
   reports.append({'prizeDistribution':'3–12 across exactly 3 tiers; full name on gift activation','result':'PASS'});await p.close()
   await b.close()

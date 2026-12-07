@@ -361,6 +361,61 @@ window.EVENT_CONFIG = {
         "icon": "../20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG014_icon-thanks.svg",
         "weight": 25,
         "isLose": true
+      },
+      {
+        "name": {
+          "en": "Prize 8",
+          "ko": "상품 8",
+          "th": "รางวัล 8",
+          "zh": "獎項 8"
+        },
+        "icon": "../20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG008_icon-cash.svg",
+        "weight": 10,
+        "isLose": false
+      },
+      {
+        "name": {
+          "en": "Prize 9",
+          "ko": "상품 9",
+          "th": "รางวัล 9",
+          "zh": "獎項 9"
+        },
+        "icon": "../20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG013_icon-spin.svg",
+        "weight": 10,
+        "isLose": false
+      },
+      {
+        "name": {
+          "en": "Prize 10",
+          "ko": "상품 10",
+          "th": "รางวัล 10",
+          "zh": "獎項 10"
+        },
+        "icon": "../20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG007_icon-bonus.svg",
+        "weight": 10,
+        "isLose": false
+      },
+      {
+        "name": {
+          "en": "Prize 11",
+          "ko": "상품 11",
+          "th": "รางวัล 11",
+          "zh": "獎項 11"
+        },
+        "icon": "../20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG011_icon-points.svg",
+        "weight": 10,
+        "isLose": false
+      },
+      {
+        "name": {
+          "en": "Prize 12",
+          "ko": "상품 12",
+          "th": "รางวัล 12",
+          "zh": "獎項 12"
+        },
+        "icon": "../20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG009_icon-coin.svg",
+        "weight": 10,
+        "isLose": false
       }
     ],
     "winners": [],

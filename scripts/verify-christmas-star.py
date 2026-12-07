@@ -14,7 +14,7 @@ async def main():
    for width,height in [(320,568),(360,640),(390,844),(1440,900)]:
     p,errors=await setup(b,locale,width,height)
     assert await p.locator('.cs-tier').count()==3
-    assert await p.locator('.cs-gift').count()==7
+    assert await p.locator('.cs-gift').count()==12
     assert not await p.evaluate('document.documentElement.scrollWidth>innerWidth')
     assert await p.locator('body').bounding_box() is not None
     assert await p.locator('#btnSound').evaluate('(el)=>el.getBoundingClientRect().width')==36
@@ -80,7 +80,7 @@ async def main():
    return await p.locator('.cs-gift').evaluate_all("(items)=>Object.fromEntries(items.map(el=>[el.title,el.dataset.hook]))")
   original=await hooks()
   previous=original
-  for count in list(range(8,13))+list(range(11,2,-1))+list(range(4,9)):
+  for count in list(range(11,2,-1))+list(range(4,13))+[11,10]:
    await p.keyboard.press('Control+Alt+Arrow'+('Up' if count>len(previous) else 'Down'))
    current=await hooks()
    assert len(current)==len(set(current.values()))==count,(count,current)
