@@ -1,14 +1,14 @@
 ---
 name: ui-craft
-description: "在本 repo 新增或修改任何頁面的視覺呈現時使用——排版、間距、顏色、陰影、視覺層級、版面構成/變化性(不對稱分欄/留白集中/鏡子測試)、動效/轉場時長、hover微互動/scroll動效、換膚 skin 色板、無障礙(ARIA/鍵盤操作)、表單設計、多語言排版(韓文/泰文字長撐版面)、投注/交易記錄這類資料表格、新寫錯誤訊息/空狀態/通知文案、loading/骨架載入畫面、響應式斷點與流體字級(clamp/container query/觸控熱區)、感知效能與圖片字型載入(LCP/CLS/首屏圖別lazy)、儲值提款註冊這類金融頁的信任感與安全信號、深色主題深度與博弈視覺語言、3D 設計(CSS 3D 翻面傾斜/Three.js 場景/重用 unbox-3d 引擎/WebGL fallback)、質感提升(grain 顆粒/分層陰影光感/金屬光澤/避免廉價平面感)、v1.5~v3 轉 Tailwind 時挑值怎麼挑，或是被要求「這個畫面看起來很業餘/雜亂/沒重點/廉價/普通/卡頓/每個區塊都長一樣」時的診斷與修正。Triggers include: 'UI 看起來不對', '幫這個頁面/元件做設計', '視覺層級', '視覺排列/版面構成', '變化性不夠/每頁都一樣', '間距/圓角/陰影怎麼抓', '這個組件看起來很普通/AI 感很重', '動效/轉場怎麼做', '互動能力/手勢/hover效果', '無障礙/ARIA/鍵盤操作', '表單怎麼設計/驗證', '多語言版面會不會爆/文字被裁切', '記錄表格/table 怎麼設計', '錯誤訊息/空狀態文案怎麼寫', 'loading/skeleton 載入畫面怎麼做', 'improve this UI', 'visual hierarchy', 'layout composition', 'design tokens', 'diagnose UI', 'motion/transition', 'micro-interaction', 'accessibility', 'form validation', 'i18n layout', 'data table', 'ux writing', 'error message copy', 'skeleton loading', 'loading state', 'responsive', 'fluid typography', 'clamp', 'breakpoint', 'container query', 'touch target', 'performance', 'LCP', 'CLS', 'image loading', 'lazy load', 'font loading', 'fintech trust', 'payment form', 'deposit/withdrawal UX', 'security signal', 'dark theme', 'dark mode depth', 'casino/game UI', '3D', '3D 設計', '3d card/卡片翻面', 'CSS 3D transform', 'three.js/webgl', 'unbox/拆卡包/盲盒 3D', '質感', '質感提升', 'premium/texture', 'grain/noise 顆粒', '金屬光澤/metallic', '看起來很廉價/很平', '設計要有突破/新意', '設計能力迭代', '進場退場動畫/@starting-style', 'scroll-driven/view transition', '彈簧 easing/linear()', 'reduced motion', 'text-wrap/文字排版', '活動 UI 美術/遊戲 UI', '簽名形狀/視覺語言', '9-slice 框', '稀有度/色盲', 'game UI', 'HUD', '操縱性設計/dark pattern', '誘導使用者/confirmshaming', '負責任博弈/responsible gambling', '視覺動線/F-pattern', 'OKLCH 色階'。整合二十三份公開來源（第1~11項為公開 Claude skill，部分檔案照搬；第12~23項為 Utopia／Google web.dev／Material／MDN／Smashing／Chrome modern-web-guidance／遊戲 UI 業界文章／CHI 學術論文／deceptive.design／GambleAware 與 BIT 政策研究／CSS Color 4 規格／Evil Martians／Nielsen Norman Group 等公開官方文件、學術研究或口碑實務文，只取通用原則改寫、不照搬檔案、不宣稱授權），並針對本 repo「每個版本已有完整 token 系統、不得發明新任意值」與「內容逐字保留」的鐵則做了覆寫。第14項金融信任感、第15項博弈視覺語言、第21項負責任博弈查無權威統一來源，已標為自身綜合或多來源互相印證；第16項 3D 以本 repo 既有 unbox-3d 引擎為「既有優先」對象。"
+description: "在本 repo 新增或修改任何頁面的視覺呈現時使用——排版、間距、顏色、陰影、視覺層級、版面構成/變化性(不對稱分欄/留白集中/鏡子測試)、動效/轉場時長、hover微互動/scroll動效、換膚 skin 色板、無障礙(ARIA/鍵盤操作)、表單設計、多語言排版(韓文/泰文字長撐版面)、投注/交易記錄這類資料表格、新寫錯誤訊息/空狀態/通知文案、loading/骨架載入畫面、響應式斷點與流體字級(clamp/container query/觸控熱區)、感知效能與圖片字型載入(LCP/CLS/首屏圖別lazy)、儲值提款註冊這類金融頁的信任感與安全信號、深色主題深度與博弈視覺語言、3D 設計(CSS 3D 翻面傾斜/Three.js 場景/重用 unbox-3d 引擎/WebGL fallback)、質感提升(grain 顆粒/分層陰影光感/金屬光澤/避免廉價平面感)、v1.5~v3 轉 Tailwind 時挑值怎麼挑，或是被要求「這個畫面看起來很業餘/雜亂/沒重點/廉價/普通/卡頓/每個區塊都長一樣」時的診斷與修正。Triggers include: 'UI 看起來不對', '幫這個頁面/元件做設計', '視覺層級', '視覺排列/版面構成', '變化性不夠/每頁都一樣', '間距/圓角/陰影怎麼抓', '這個組件看起來很普通/AI 感很重', '動效/轉場怎麼做', '互動能力/手勢/hover效果', '無障礙/ARIA/鍵盤操作', '表單怎麼設計/驗證', '多語言版面會不會爆/文字被裁切', '記錄表格/table 怎麼設計', '錯誤訊息/空狀態文案怎麼寫', 'loading/skeleton 載入畫面怎麼做', 'improve this UI', 'visual hierarchy', 'layout composition', 'design tokens', 'diagnose UI', 'motion/transition', 'micro-interaction', 'accessibility', 'form validation', 'i18n layout', 'data table', 'ux writing', 'error message copy', 'skeleton loading', 'loading state', 'responsive', 'fluid typography', 'clamp', 'breakpoint', 'container query', 'touch target', 'performance', 'LCP', 'CLS', 'image loading', 'lazy load', 'font loading', 'fintech trust', 'payment form', 'deposit/withdrawal UX', 'security signal', 'dark theme', 'dark mode depth', 'casino/game UI', '3D', '3D 設計', '3d card/卡片翻面', 'CSS 3D transform', 'three.js/webgl', 'unbox/拆卡包/盲盒 3D', '質感', '質感提升', 'premium/texture', 'grain/noise 顆粒', '金屬光澤/metallic', '看起來很廉價/很平', '設計要有突破/新意', '設計能力迭代', '進場退場動畫/@starting-style', 'scroll-driven/view transition', '彈簧 easing/linear()', 'reduced motion', 'text-wrap/文字排版', '活動 UI 美術/遊戲 UI', '簽名形狀/視覺語言', '9-slice 框', '稀有度/色盲', 'game UI', 'HUD', '操縱性設計/dark pattern', '誘導使用者/confirmshaming', '負責任博弈/responsible gambling', '視覺動線/F-pattern', 'OKLCH 色階', '彈窗/dialog/背景跟著捲', '輪播/carousel', 'tab', 'toast 通知', '下拉/tooltip', '可橫向捲動提示', 'hover/active 狀態色推導', '對比/APCA'。整合二十五份公開來源（第1~11項為公開 Claude skill，部分檔案照搬；第12~25項為 Utopia／Google web.dev／Material／MDN／Smashing／Chrome modern-web-guidance／遊戲 UI 業界文章／CHI 學術論文／deceptive.design／GambleAware 與 BIT 政策研究／CSS Color 4 規格／Evil Martians／Nielsen Norman Group 等公開官方文件、學術研究或口碑實務文，只取通用原則改寫、不照搬檔案、不宣稱授權），並針對本 repo「每個版本已有完整 token 系統、不得發明新任意值」與「內容逐字保留」的鐵則做了覆寫。第14項金融信任感、第15項博弈視覺語言、第21項負責任博弈查無權威統一來源，已標為自身綜合或多來源互相印證；第16項 3D 以本 repo 既有 unbox-3d 引擎為「既有優先」對象。"
 ---
 
 # UI 製作與視覺突破技能
 
 ## 來源與改編說明
 
-這份技能整合二十三個外部來源，都是上網搜尋找到、口碑良好的公開分享。
-**第 1~11 項是公開的 Claude skill（多為 MIT/Apache，部分檔案照搬）；第 12~23 項
+這份技能整合二十五個外部來源，都是上網搜尋找到、口碑良好的公開分享。
+**第 1~11 項是公開的 Claude skill（多為 MIT/Apache，部分檔案照搬）；第 12~25 項
 是公開的官方文件／方法論／學術研究／口碑實務文（Utopia、Google web.dev、Google
 Material、MDN、Smashing Magazine、Chrome modern-web-guidance、遊戲 UI 業界文章、
 CHI 學術論文、deceptive.design、GambleAware／BIT 政策研究、CSS Color 4 規格、
@@ -190,6 +190,21 @@ Evil Martians、Nielsen Norman Group 等），不是 skill 檔案，只取跟框
     這句原本沒有來源佐證的斷言補上眼動追蹤研究依據：使用者在沒有強烈視覺訊號
     時預設是 F 型掃視、不會逐字讀完整頁，所以關鍵資訊要靠層級訊號往前頂，不能
     指望使用者讀到頁面下方才看到。
+
+24. **原生元件模式（[GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)
+    2026-12 npm 版，Apache-2.0）**——取 `dialog`、`prevent-page-scroll-under-modal-dialog`、
+    `light-dismiss-a-dialog`、`carousel`、`tabs`、`persistent-toast-notifications`、
+    `viewport-aware-dropdowns`、`position-aware-tooltips`、`scrollability-affordance-hints`
+    節錄改寫進 `references/native-components.md`：`<dialog>`＋`showModal()` 免手寫焦點鎖定、
+    不動 body overflow 的防背景捲動、輪播 snap 與播報、tab 初始狀態寫進 HTML、toast 不搶焦點。
+    **覆寫**：既有元件沒被要求不改寫；活動方向鍵仍用共用輔助按鈕美術；新增 polyfill 要先問。
+25. **狀態色推導與對比現況（[web.dev Color themes with Baseline CSS features](https://web.dev/articles/baseline-in-action-color-theme)
+    ＋[Adrian Roselli：WCAG3 Contrast as of April 2026](https://adrianroselli.com/2026/04/wcag3-contrast-as-of-april-2026.html)
+    ＋[W3C WCAG 3 explainer](https://www.w3.org/TR/2026/DNOTE-wcag-3.0-explainer-20260910/)）**——
+    `references/color-derivation.md` 延伸第 22 項的 OKLCH 計算法到 hover／active／淡底色：
+    從既有 token 只調 L／alpha、轉回 hex 具名寫進每套 skin；**遵守 `systems.md` 既有決定，
+    不在 CSS 混用 `oklch()`／relative color**（要改成 runtime 推導須使用者決定）。對比合規
+    仍以 WCAG 2.x 量實際渲染色，APCA 只當參考（WCAG 3 演算法 2026 年仍未定）。
 
 ## 第一層：基本功（不能先跳過）——覆寫原技能的「自建 scale」前提
 
@@ -599,6 +614,28 @@ CLAUDE.md 主題美術鐵則說「要什麼」，這層說「怎麼做」，見 
   且在使用者決定前就完整呈現（跟第十七層 Sneaking／虛假稀缺同一條界線）。
 - 不取代使用者自己對實際營運司法管轄區法規的核對。
 
+## 第十九層：原生元件模式——彈窗、輪播、tab、toast、下拉
+
+新增這類元件或修它們的 bug 時，見 `references/native-components.md`（既有元件沒被要求不改寫）：
+
+- 阻斷式彈窗用 `<dialog>`＋`showModal()`，瀏覽器已處理焦點鎖定／Esc／inert／焦點歸還，
+  不再手寫；危險確認 autofocus 放「取消」；防背景捲動用 `overscroll-behavior: contain`
+  （dialog 與 `::backdrop`），**禁止動 body/html 的 overflow 或 fixed**。
+- 選單／下拉／提示框／toast 用 `popover`，不是 dialog；下拉不亂加 `role="menu"`。
+- 輪播用原生 scroll snap＋具名按鈕＋`role="status"` 播報；目前張數不只靠顏色。
+- tab 初始狀態寫在 HTML（避免閃出全部 panel），不加 `aria-controls`，選中指示用 border。
+- toast 同一具名容器、不搶焦點、彈窗開著時延後、重要資訊別處也查得到。
+- 可橫向捲動的列要有淡出或陰影提示。
+
+## 第二十層：狀態色推導——hover／active／淡底色
+
+版本沒有對應的狀態 token 時，見 `references/color-derivation.md`：
+
+- 先查既有 token → 沒有且只是同色明暗／透明變化 → 用 OKLCH 只調 L／alpha 算出新階，
+  **轉回 hex 具名寫進 token 檔，每套 skin 各算一次** → 新色相仍回報使用者。
+- 不在 CSS 新增 `oklch()`／relative color／`color-mix()`（`systems.md` 既有決定）。
+- 對比以 WCAG 2.x 量實際渲染色（內文 4.5、UI 3）；APCA 只當參考，不寫進驗收數字。
+
 ## 驗收時的自我檢查
 
 - 記憶點是否真的體現在畫面上，還是只停留在描述？互換/瞇眼/記憶點/token 四個測試
@@ -647,6 +684,10 @@ CLAUDE.md 主題美術鐵則說「要什麼」，這層說「怎麼做」，見 
   沒有全域歸零？>5 秒自動動態有暫停鈕？彈簧只在慶祝時刻？文字元件沒固定 height？
 - 活動美術：說得出簽名形狀／材質光源／紋樣／色票索引？9-slice 角飾在三語下完整？
   稀有度在色盲模擬下分得出？文字壓美術有描邊或底板？UI 沒有回彈或震動？
+- 原生元件：新彈窗是 `<dialog>`＋`showModal()`、沒有動 body overflow？輪播／tab／toast
+  照 `references/native-components.md` 自我檢查過？沒有順手改寫沒被要求的既有元件？
+- 狀態色：新狀態色是既有 token 或 OKLCH 推導後以 hex 具名寫進每套 skin？CSS 沒混用
+  `oklch()`？對比用 WCAG 2.x 量實際渲染色？
 - Hard rules 七條有沒有踩到任何一條？
 - 操縱性設計：倒數/剩餘次數/機率/優惠條件是真實資料還是裝飾性假急迫感？
   「取消/退出」類操作有沒有刻意比「加入」類更繞？拒絕選項文案有沒有罪惡感
