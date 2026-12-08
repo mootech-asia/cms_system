@@ -160,11 +160,11 @@
 
   // Hook coordinates in the 680 × 800 tree art. The bottom centre hook is
   // painted separately so its loop sits in front of the LED cable.
-  var hooks = [[199,311], [294,313], [380,311], [99,478], [280,473], [405,473], [191,478],
-    [60,670], [249,675], [340,687], [451,675], [158,670]];
+  var hooks = [[174,311], [256,313], [339,311], [99,478], [280,473], [367,490], [191,478],
+    [60,670], [249,675], [340,687], [418,694], [158,670]];
   // Each relocated ornament has a short gold tie from the painted ring to its hanging loop.
-  var tieAnchors = { 0: [230,289], 1: [339,291], 2: [441,289], 3: [167,450],
-    6: [167,450], 7: [109,645], 11: [109,645] };
+  var tieAnchors = { 0: [230,289], 1: [230,289], 2: [339,291], 3: [167,450],
+    5: [405,473], 6: [167,450], 7: [109,645], 10: [451,675], 11: [109,645] };
   var hanging = [];
   var prizePool = prizes.slice();
   function tierOf(slot) { return slot < 3 ? 0 : slot < 7 ? 1 : 2; }

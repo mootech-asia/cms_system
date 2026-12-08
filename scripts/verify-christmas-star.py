@@ -15,6 +15,11 @@ async def main():
     p,errors=await setup(b,locale,width,height)
     assert await p.locator('.cs-tier').count()==3
     assert await p.locator('.cs-gift').count()==12
+    center_error=await p.locator('#stage').evaluate('''stage=>{
+      const center=el=>{const r=el.getBoundingClientRect();return r.left+r.width/2;};
+      return Math.abs(center(stage)-center(stage.querySelector('.cs-tree')));
+    }''')
+    assert center_error<.5,(locale,width,'tree off the stage center',center_error)
     ticker_safe=await p.locator('#ticker').evaluate("""bar=>{
      const frame=bar.getBoundingClientRect(), track=bar.querySelector('.ev-ticker-track');
      // The green interior at text height ends around x=645 on the 690px artwork.
