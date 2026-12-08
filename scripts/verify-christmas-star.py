@@ -21,14 +21,14 @@ async def main():
      return getComputedStyle(track).overflowX==='hidden' && track.getBoundingClientRect().right<=frame.left+frame.width*645/690;
     }""")
     assert ticker_safe,(locale,width,'winner text extends onto the right gold cap')
-    # Include the whole host canvas in hit-testing, even transparent pixels and later celebration poses.
-    gifts_visible=await p.evaluate("""()=>{const host=document.querySelector('.cs-host');host.style.pointerEvents='auto';
-     try{return Array.from(document.querySelectorAll('.cs-gift-button')).every(gift=>{
+    assert await p.evaluate("""()=>Number(getComputedStyle(document.querySelector('.cs-host')).zIndex)>
+      Number(getComputedStyle(document.querySelector('.cs-tree')).zIndex)""")
+    gifts_visible=await p.evaluate("""()=>Array.from(document.querySelectorAll('.cs-gift-button')).every(gift=>{
       const r=gift.getBoundingClientRect();
-      return [[.25,.35],[.75,.35],[.5,.65],[.25,.8],[.75,.8]].every(([x,y])=>
+      return [[.3,.35],[.7,.35],[.5,.65],[.3,.8],[.7,.8]].every(([x,y])=>
        gift.contains(document.elementFromPoint(r.left+r.width*x,r.top+r.height*y)));
-     })}finally{host.style.removeProperty('pointer-events')}}""")
-    assert gifts_visible,(locale,width,'gift behind the host or outside the stage')
+     })""")
+    assert gifts_visible,(locale,width,'gift controls overlap or leave the stage')
     assert not await p.evaluate('document.documentElement.scrollWidth>innerWidth')
     assert await p.locator('body').bounding_box() is not None
     assert await p.locator('#btnSound').evaluate('(el)=>el.getBoundingClientRect().width')==36

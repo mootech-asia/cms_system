@@ -160,8 +160,11 @@
 
   // Hook coordinates in the 680 × 800 tree art. The bottom centre hook is
   // painted separately so its loop sits in front of the LED cable.
-  var hooks = [[230,289], [339,291], [441,289], [167,450], [280,473], [405,473], [511,450],
-    [109,645], [249,675], [340,687], [451,675], [576,645]];
+  var hooks = [[199,311], [294,313], [380,311], [99,478], [280,473], [405,473], [191,478],
+    [60,670], [249,675], [340,687], [451,675], [158,670]];
+  // Each relocated ornament has a short gold tie from the painted ring to its hanging loop.
+  var tieAnchors = { 0: [230,289], 1: [339,291], 2: [441,289], 3: [167,450],
+    6: [167,450], 7: [109,645], 11: [109,645] };
   var hanging = [];
   var prizePool = prizes.slice();
   function tierOf(slot) { return slot < 3 ? 0 : slot < 7 ? 1 : 2; }
@@ -220,13 +223,22 @@
   function renderTree() { renderGiftLabels(); }
   function renderGiftLabels() {
     var groups = [[], [], []];
+    var ties = [];
     $('wheelLabels').classList.toggle('is-dense', n > 9);
     hanging.forEach(function (gift, index) {
       var name = String(pick(prizes[index].name));
       var hook = hooks[gift.slot];
+      var anchor = tieAnchors[gift.slot];
+      if (anchor) {
+        var d = 'M' + anchor.join(' ') + ' Q' + (anchor[0] + hook[0]) / 2 + ' ' +
+          (hook[1] - 5) + ' ' + hook[0] + ' ' + hook[1];
+        ties.push('<path d="' + d + '" stroke="#8f5714" stroke-width="5"/><path d="' +
+          d + '" stroke="#f8d389" stroke-width="2.5"/>');
+      }
       var x = hook[0] / 680 * 100, y = hook[1] / 800 * 100;
       groups[tierOf(gift.slot)].push('<li class="cs-gift" data-prize="' + index + '" data-hook="' + hook.join(',') + '" style="left:' + x + '%;top:' + y + '%;--gift-size:15%" title="' + esc(name) + '"><button type="button" class="cs-gift-button" data-prize="' + index + '" aria-label="' + esc(name) + '"><img src="' + esc(cfg.images.gift) + '" alt=""/><span class="cs-gift-number">' + (gift.id + 1) + '</span></button><span class="cs-gift-name">' + esc(name) + '</span></li>');
     });
+    $('giftTies').innerHTML = ties.join('');
     $('wheelLabels').innerHTML = groups.map(function (items, i) { return '<li class="cs-tier" data-tier="' + i + '"><ol>' + items.join('') + '</ol></li>'; }).join('');
     $('extraTreeHook').toggleAttribute('hidden', !hanging.some(function (gift) { return gift.slot === 9; }));
     if (stage.classList.contains('is-result')) finishChase(Number(stage.dataset.winner));
