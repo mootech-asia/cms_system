@@ -15,6 +15,23 @@ async def main():
     p,errors=await setup(b,locale,width,height)
     assert await p.locator('.cs-tier').count()==3
     assert await p.locator('.cs-gift').count()==12
+    straight_drops=await p.locator('#giftTies').evaluate("""ties=>{
+      const paths=Array.from(ties.querySelectorAll('path'));
+      return [[441,289,311],[405,473,490],[451,675,694]].every(([x,start,end])=>{
+        const lines=paths.filter(path=>{
+          const tip=path.getPointAtLength(0);
+          return tip.x===x && tip.y===start;
+        });
+        // The edge and highlight trace a single cord from the ring to the gift.
+        return new Set(lines.map(path=>path.getAttribute('d'))).size===1 &&
+          document.querySelectorAll('.cs-gift[data-hook="'+x+','+end+'"]').length===1 &&
+          lines.every(path=>{
+            const len=path.getTotalLength(), tip=path.getPointAtLength(len);
+            return Math.abs(len-(end-start))<.01 && tip.x===x && tip.y===end;
+          });
+      });
+    }""")
+    assert straight_drops,(locale,width,'right-side gift cord is missing, forked or angled')
     center_error=await p.locator('#stage').evaluate('''stage=>{
       const center=el=>{const r=el.getBoundingClientRect();return r.left+r.width/2;};
       return Math.abs(center(stage)-center(stage.querySelector('.cs-tree')));
