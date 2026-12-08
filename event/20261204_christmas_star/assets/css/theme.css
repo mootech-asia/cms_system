@@ -140,6 +140,8 @@ body[data-event-controls="christmas"] #btnShare > svg {
   color: var(--ev-control-ink);
 }
 
+/* The background artwork includes a transparent margin and a rounded gold cap. */
+.ev-ticker-track { margin-inline-end: 6%; }
 .ev-ticker-items { gap: 0; }
 .cs-ticker-group { display: inline-flex; flex: none; gap: var(--ev-space-8); padding-inline-end: var(--ev-space-8); }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {

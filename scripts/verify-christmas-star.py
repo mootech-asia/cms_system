@@ -15,6 +15,12 @@ async def main():
     p,errors=await setup(b,locale,width,height)
     assert await p.locator('.cs-tier').count()==3
     assert await p.locator('.cs-gift').count()==12
+    ticker_safe=await p.locator('#ticker').evaluate("""bar=>{
+     const frame=bar.getBoundingClientRect(), track=bar.querySelector('.ev-ticker-track');
+     // The green interior at text height ends around x=645 on the 690px artwork.
+     return getComputedStyle(track).overflowX==='hidden' && track.getBoundingClientRect().right<=frame.left+frame.width*645/690;
+    }""")
+    assert ticker_safe,(locale,width,'winner text extends onto the right gold cap')
     # Include the whole host canvas in hit-testing, even transparent pixels and later celebration poses.
     gifts_visible=await p.evaluate("""()=>{const host=document.querySelector('.cs-host');host.style.pointerEvents='auto';
      try{return Array.from(document.querySelectorAll('.cs-gift-button')).every(gift=>{
