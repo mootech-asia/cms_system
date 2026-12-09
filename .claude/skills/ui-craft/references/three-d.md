@@ -77,3 +77,8 @@ Three.js**。真的要新場景，照它的既有模式做（下面幾條就是�
 - CSS 3D 只動 transform/opacity？`will-change` 用完有拿掉？
 - 3D 互動有鍵盤替代？離屏有暫停 render？
 - 賠率/金額/活動內容逐字保留（3D 再炫也不改內容/數字格式，接第五、十二層）？
+
+## 補充：three.js 官方手冊效能做法
+
+按需渲染、像素比上限、`dispose()` 記憶體估算、合併幾何／instancing 的細節見
+`references/inspiration-sources.md` §4。
