@@ -17,8 +17,8 @@
 
 | 提交 | # | 項目 | 尺寸 | 交付路徑 | commit | 審核 | 優先 |
 |---|---|---|---|---|---|---|---|
-| ☑ | C01 | 兔比宇宙兔女郎設定圖（四視圖、比例、表情 ×4、材質、色票） | 2400×1350 | `source/images/card_pack_SRC001_character/cosmic-bunny-sheet.png` | afcb737 | ☐ | P0 |
-| ☑ | C02 | 角色說明（服裝構成、色碼） | （人工） | `source/images/card_pack_SRC001_character/README.md` | afcb737 | ☐ | P0 |
+| ☑ | C01 | 兔比宇宙兔女郎設定圖（四視圖、比例、表情 ×4、材質、色票） | 2400×1350 | `source/images/card_pack_SRC001_character/cosmic-bunny-sheet.png` | da32350 | ☐ | P0 |
+| ☑ | C02 | 角色說明（服裝構成、色碼） | （人工） | `source/images/card_pack_SRC001_character/README.md` | da32350 | ☐ | P0 |
 
 ## A. 靜態圖（30）
 
@@ -67,7 +67,7 @@
 | ☐ | C38 | 音效 reveal：揭曉提示音（約 0.6 秒，程式依稀有度提高音高） | 已淘汰（暫緩：歷史見 Git 00789f8） | `git:00789f8` | | ☐ | P3 |
 | ☑ | C39 | 音效 reward：全部揭曉（約 1 秒） | 選配 | `assets/sounds/card_pack_SFX009_reward.mp3` | afcb737 | ☐ | P3 |
 | ☑ | C40 | 主標可編輯原始檔（三語）連結或檔案說明 | （人工） | `source/images/card_pack_SRC006_title/README.md` | afcb737 | ☐ | P3 |
-| ☑ | C41 | `assets/js/config.js` 圖片路徑改成實際交付的檔名，頁面無破圖 | — | `assets/js/config.js` | afcb737 | ☐ | P2 |
+| ☑ | C41 | `assets/js/config.js` 圖片路徑改成實際交付的檔名，頁面無破圖 | — | `assets/js/config.js` | 9b4af9e | ☐ | P2 |
 
 ## C. 吉祥物動態（暫緩：目前頁面不放，先不要做）
 

@@ -31,73 +31,73 @@
 
 | 提交 | # | 檔名 | 尺寸 | 交付路徑 | commit | 審核 | 優先 |
 |---|---|---|---|---|---|---|---|
-| ☑ | A01 | turnaround-sheet | 1536×1024 | `01_character/turnaround-sheet.png` | 219d4e8 | ☐ | P0 |
-| ☑ | A02 | view-front | 1024×1536 | `01_character/views/01-front.png` | 219d4e8 | ☐ | P0 |
-| ☑ | A03 | view-three-quarter | 1024×1536 | `01_character/views/02-three-quarter.png` | 219d4e8 | ☐ | P0 |
-| ☑ | A04 | view-side | 1024×1536 | `01_character/views/03-side.png` | 219d4e8 | ☐ | P0 |
+| ☑ | A01 | turnaround-sheet | 1536×1024 | `01_character/turnaround-sheet.png` | da32350 | ☐ | P0 |
+| ☑ | A02 | view-front | 1024×1536 | `01_character/views/01-front.png` | da32350 | ☐ | P0 |
+| ☑ | A03 | view-three-quarter | 1024×1536 | `01_character/views/02-three-quarter.png` | da32350 | ☐ | P0 |
+| ☑ | A04 | view-side | 1024×1536 | `01_character/views/03-side.png` | da32350 | ☐ | P0 |
 | ☑ | A05 | view-back | 1024×1536 | `01_character/views/04-back.png` | 219d4e8 | ☐ | P0 |
 
 ## B. 全身姿勢（10）
 
 | 提交 | # | 檔名 | 尺寸 | 交付路徑 | commit | 審核 | 優先 |
 |---|---|---|---|---|---|---|---|
-| ☑ | B01 | intro | 1024×1536 | `02_poses/p01-intro.png` | a77c1a3 | ☐ | P2 |
-| ☑ | B02 | templates | 1024×1536 | `02_poses/p02-templates.png` | a77c1a3 | ☐ | P2 |
-| ☑ | B03 | globe-languages | 1024×1536 | `02_poses/p03-globe-languages.png` | a77c1a3 | ☐ | P2 |
-| ☑ | B04 | tablet-thumbsup | 1024×1536 | `02_poses/p04-tablet-thumbsup.png` | a77c1a3 | ☐ | P2 |
-| ☑ | B05 | call-wave | 1024×1536 | `02_poses/p05-call-wave.png` | a77c1a3 | ☐ | P2 |
-| ☑ | B06 | wave | 1024×1536 | `02_poses/p06-wave.png` | a77c1a3 | ☐ | P2 |
-| ☑ | B07 | thinking | 1024×1536 | `02_poses/p07-thinking.png` | a77c1a3 | ☐ | P2 |
-| ☑ | B08 | wink-thumbsup | 1024×1536 | `02_poses/p08-wink-thumbsup.png` | a77c1a3 | ☐ | P2 |
-| ☑ | B09 | handshake | 1024×1536 | `02_poses/p09-handshake.png` | a77c1a3 | ☐ | P2 |
-| ☑ | B10 | heart-hands | 1024×1536 | `02_poses/p10-heart-hands.png` | a77c1a3 | ☐ | P2 |
+| ☑ | B01 | intro | 1024×1536 | `02_poses/p01-intro.png` | da32350 | ☐ | P2 |
+| ☑ | B02 | templates | 1024×1536 | `02_poses/p02-templates.png` | da32350 | ☐ | P2 |
+| ☑ | B03 | globe-languages | 1024×1536 | `02_poses/p03-globe-languages.png` | da32350 | ☐ | P2 |
+| ☑ | B04 | tablet-thumbsup | 1024×1536 | `02_poses/p04-tablet-thumbsup.png` | da32350 | ☐ | P2 |
+| ☑ | B05 | call-wave | 1024×1536 | `02_poses/p05-call-wave.png` | da32350 | ☐ | P2 |
+| ☑ | B06 | wave | 1024×1536 | `02_poses/p06-wave.png` | da32350 | ☐ | P2 |
+| ☑ | B07 | thinking | 1024×1536 | `02_poses/p07-thinking.png` | da32350 | ☐ | P2 |
+| ☑ | B08 | wink-thumbsup | 1024×1536 | `02_poses/p08-wink-thumbsup.png` | da32350 | ☐ | P2 |
+| ☑ | B09 | handshake | 1024×1536 | `02_poses/p09-handshake.png` | da32350 | ☐ | P2 |
+| ☑ | B10 | heart-hands | 1024×1536 | `02_poses/p10-heart-hands.png` | da32350 | ☐ | P2 |
 
 ## C. 半身貼圖（11）
 
 | 提交 | # | 檔名 | 尺寸 | 交付路徑 | commit | 審核 | 優先 |
 |---|---|---|---|---|---|---|---|
-| ☑ | C01 | intro | 1024×1024 | `03_stickers/s01-intro.png` | d2890a9 | ☐ | P1 |
-| ☑ | C02 | templates | 1024×1024 | `03_stickers/s02-templates.png` | d2890a9 | ☐ | P1 |
-| ☑ | C03 | globe-languages | 1024×1024 | `03_stickers/s03-globe-languages.png` | d2890a9 | ☐ | P1 |
-| ☑ | C04 | tablet-thumbsup | 1024×1024 | `03_stickers/s04-tablet-thumbsup.png` | d2890a9 | ☐ | P1 |
-| ☑ | C05 | call-wave | 1024×1024 | `03_stickers/s05-call-wave.png` | d2890a9 | ☐ | P1 |
-| ☑ | C06 | wave | 1024×1024 | `03_stickers/s06-wave.png` | d2890a9 | ☐ | P1 |
-| ☑ | C07 | wink-thumbsup | 1024×1024 | `03_stickers/s07-wink-thumbsup.png` | d2890a9 | ☐ | P1 |
-| ☑ | C08 | thinking | 1024×1024 | `03_stickers/s08-thinking.png` | d2890a9 | ☐ | P1 |
-| ☑ | C09 | handshake | 1024×1024 | `03_stickers/s09-handshake.png` | d2890a9 | ☐ | P1 |
-| ☑ | C10 | heart-hands | 1024×1024 | `03_stickers/s10-heart-hands.png` | d2890a9 | ☐ | P1 |
-| ☑ | C11 | hug-palette | 1024×1024 | `03_stickers/s11-hug-palette.png` | d2890a9 | ☐ | P1 |
+| ☑ | C01 | intro | 1024×1024 | `03_stickers/s01-intro.png` | da32350 | ☐ | P1 |
+| ☑ | C02 | templates | 1024×1024 | `03_stickers/s02-templates.png` | da32350 | ☐ | P1 |
+| ☑ | C03 | globe-languages | 1024×1024 | `03_stickers/s03-globe-languages.png` | da32350 | ☐ | P1 |
+| ☑ | C04 | tablet-thumbsup | 1024×1024 | `03_stickers/s04-tablet-thumbsup.png` | da32350 | ☐ | P1 |
+| ☑ | C05 | call-wave | 1024×1024 | `03_stickers/s05-call-wave.png` | da32350 | ☐ | P1 |
+| ☑ | C06 | wave | 1024×1024 | `03_stickers/s06-wave.png` | da32350 | ☐ | P1 |
+| ☑ | C07 | wink-thumbsup | 1024×1024 | `03_stickers/s07-wink-thumbsup.png` | da32350 | ☐ | P1 |
+| ☑ | C08 | thinking | 1024×1024 | `03_stickers/s08-thinking.png` | da32350 | ☐ | P1 |
+| ☑ | C09 | handshake | 1024×1024 | `03_stickers/s09-handshake.png` | da32350 | ☐ | P1 |
+| ☑ | C10 | heart-hands | 1024×1024 | `03_stickers/s10-heart-hands.png` | da32350 | ☐ | P1 |
+| ☑ | C11 | hug-palette | 1024×1024 | `03_stickers/s11-hug-palette.png` | da32350 | ☐ | P1 |
 
 ## D. 事業部主視覺（2）
 
 | 提交 | # | 檔名 | 尺寸 | 交付路徑 | commit | 審核 | 優先 |
 |---|---|---|---|---|---|---|---|
-| ☑ | D01 | key-visual | 1280×720 | `04_key-visual/k01-key-visual.jpg` | 7a0faf0 | ☐ | P2 |
+| ☑ | D01 | key-visual | 1280×720 | `04_key-visual/k01-key-visual.jpg` | da32350 | ☐ | P2 |
 | ☐ | D02 | loop-15s | 1280×720 15 秒（暫緩：目前忽略不做，不列待辦） | `04_key-visual/k02-loop-15s.mp4` | | ☐ | P3 |
 
 ## E. 客服介面（3）
 
 | 提交 | # | 檔名 | 尺寸 | 交付路徑 | commit | 審核 | 優先 |
 |---|---|---|---|---|---|---|---|
-| ☑ | E01 | avatar-round | 512×512 | `05_support/c01-avatar-round.png` | d2890a9 | ☐ | P1 |
-| ☑ | E02 | support-portrait | 1280×1280 | `05_support/c02-support-portrait.png` | 7a0faf0 | ☐ | P2 |
-| ☑ | E03 | video-call-vertical | 720×960 | `05_support/c03-video-call-vertical.png` | 7a0faf0 | ☐ | P3 |
+| ☑ | E01 | avatar-round | 512×512 | `05_support/c01-avatar-round.png` | da32350 | ☐ | P1 |
+| ☑ | E02 | support-portrait | 1280×1280 | `05_support/c02-support-portrait.png` | da32350 | ☐ | P2 |
+| ☑ | E03 | video-call-vertical | 720×960 | `05_support/c03-video-call-vertical.png` | da32350 | ☐ | P3 |
 
 ## F. 社群分享（3）
 
 | 提交 | # | 檔名 | 尺寸 | 交付路徑 | commit | 審核 | 優先 |
 |---|---|---|---|---|---|---|---|
-| ☑ | F01 | banner-long | 1575×300 | `06_social/m01-banner-long.png` | 7a0faf0 | ☐ | P2 |
-| ☑ | F02 | banner-copyspace | 1920×1008 | `06_social/m02-banner-copyspace.png` | 7a0faf0 | ☐ | P2 |
-| ☑ | F03 | share-preview | 1200×630 | `06_social/m03-share-preview.jpg` | 7a0faf0 | ☐ | P2 |
+| ☑ | F01 | banner-long | 1575×300 | `06_social/m01-banner-long.png` | da32350 | ☐ | P2 |
+| ☑ | F02 | banner-copyspace | 1920×1008 | `06_social/m02-banner-copyspace.png` | da32350 | ☐ | P2 |
+| ☑ | F03 | share-preview | 1200×630 | `06_social/m03-share-preview.jpg` | da32350 | ☐ | P2 |
 
 ## G. 根目錄代表素材（3，比照熊北：主要形象、視訊連線動畫、profile）
 
 | 提交 | # | 檔名 | 尺寸 | 交付路徑 | commit | 審核 | 優先 |
 |---|---|---|---|---|---|---|---|
-| ☑ | G01 | main-image | 1024×1536 | `main-image.png` | 7431d9f | ☐ | P0 |
-| ☑ | G02 | video-call | 720×720 gif≥24 | `video-call.gif` | 7a0faf0 | ☐ | P3 |
-| ☑ | G03 | profile | 2000×2000 | `profile.jpg` | d2890a9 | ☐ | P1 |
+| ☑ | G01 | main-image | 1024×1536 | `main-image.png` | da32350 | ☐ | P0 |
+| ☑ | G02 | video-call | 720×720 gif≥24 | `video-call.gif` | da32350 | ☐ | P3 |
+| ☑ | G03 | profile | 2000×2000 | `profile.jpg` | da32350 | ☐ | P1 |
 
 ## 備註
 
