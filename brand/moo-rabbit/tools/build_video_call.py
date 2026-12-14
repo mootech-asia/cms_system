@@ -7,8 +7,12 @@ from PIL import Image, ImageDraw, ImageFont, GifImagePlugin
 
 R=Path(__file__).resolve().parents[1]
 O=R/'source/video-call';O.mkdir(parents=True,exist_ok=True)
-shutil.copy2(sys.argv[1],O/'keyposes-original.png')
-sheet=Image.open(sys.argv[1]).convert('RGBA');assert sheet.size==(1536,1024)
+master=O/'keyposes-original.png'
+if len(sys.argv)>1:
+    incoming=Path(sys.argv[1])
+    if incoming.resolve()!=master.resolve():
+        shutil.copy2(incoming,master)
+sheet=Image.open(master).convert('RGBA');assert sheet.size==(1536,1024)
 keys=[]
 for i in range(6):
     p=sheet.crop((i%3*512,i//3*512,i%3*512+512,i//3*512+512))
@@ -38,7 +42,7 @@ base=Image.fromarray(bg).convert('RGBA');d=ImageDraw.Draw(base)
 d.rounded_rectangle((12,12,707,707),radius=28,outline='#276584',width=2)
 d.line((35,98,685,98),fill='#28506b',width=1)
 d.line((35,624,685,624),fill='#28506b',width=1)
-logo=Image.open(R.parents[1]/'event/20261111_lucky_wheel/reference/mootech-logo-horizontal-white.png').convert('RGBA')
+logo=Image.open(R.parents[1]/'event/20261111_lucky_wheel/source/images/lucky_wheel_SRC005_reference/mootech-logo-horizontal-white.png').convert('RGBA')
 logo.thumbnail((155,40),Image.Resampling.LANCZOS);base.alpha_composite(logo,(37,39))
 d=ImageDraw.Draw(base);d.ellipse((222,45,231,54),fill='#73e3b3');d.text((243,35),'Video Call',font=f22,fill='#edf9ff')
 for j in range(4):d.rounded_rectangle((594+j*7,63-j*6,598+j*7,66),radius=1,fill='#78dce9')

@@ -1,6 +1,6 @@
 # Event 活動與素材總覽
 
-五款活動使用相同素材分類與命名規格。正式交付、可編輯原稿和共用資源分開存放；不保留淘汰版本、快取及舊測試輸出，歷史版本由 Git 回溯。
+六款活動使用相同素材分類與命名規格。正式交付、可編輯原稿和共用資源分開存放；不保留淘汰版本、快取及舊測試輸出，歷史版本由 Git 回溯。
 
 | 活動 | 入口 | 素材編號／用途／規格 |
 |---|---|---|
@@ -13,6 +13,23 @@
 | Shared 共用素材 | 按鈕、耗盡狀態徽章、批次計數提示音 | [共用清單](shared/docs/ASSETS.md) |
 
 正式站的獎項、次數與紀錄仍使用 mock 資料，尚未串接正式後台。美術交付和人工審核狀態另見各活動 docs/DELIVERY_CHECKLIST.md；歷史淘汰列不再當成現行交付需求。
+
+## 兔比素面背心影響範圍
+
+排查基準為 `cms_system` 的 `main@2cf3aaa`。逐一對照六個活動入口、設定檔、執行時圖片／3D 貼圖、分享圖、原稿與共用引擎。兔比露出的背心須保留布紋、原配色、拉鍊與縫線，移除公司圖形及 MOOTECH 字樣。
+
+| 活動 | 檢查結果 | 修改與證據 |
+|---|---|---|
+| 幸運轉盤 Lucky Wheel | 玩家會看見改動。載入海報及待機、轉動、揭曉、未中獎四種狀態均使用有胸繡的兔比。 | 替換 [IMG017–021 播放素材](20261111_lucky_wheel/assets/images/mascot/)。[播放設定](20261111_lucky_wheel/assets/js/config.js)沿用原路徑。已同步 SRC003 動畫複本、[SRC004 姿勢與序列](20261111_lucky_wheel/source/images/lucky_wheel_SRC004_rabbit-fullpose-v4/)、SRC005 角色設定板與 SRC007 舊分享原稿。現行 IMG025 分享圖只有輪盤。 |
+| 宇宙卡包 Cosmic Magic Card Pack | 宇宙幻術師是同一隻兔比。[兩份 SRC001 設定圖](20261118_card_pack/source/images/card_pack_SRC001_character/)的角色視角、表情胸緣及身高對照需補布。 | 更新兩份設定圖與製作指引。檢視[卡包 3D 貼圖](20261118_card_pack/assets/3d/textures/)，3D004、005、008 的角色胸前已是素面，3D006 使用抽象星圖。商城、分享圖及卡包外包裝上的獨立品牌識別已分別核對。 |
+| 生存輪盤 Survival Spin | 紅衣蒙面守衛。幸運轉盤舊入口 `survival.html` 及 `?skin=survival` 會轉到此活動。 | [角色設定與資源](20261111_survival_spin/assets/js/config.js)、分享圖、舊皮膚與動作原稿均已核對。 |
+| 沙漠寶箱 Desert Treasure Blind Box | 主持角色是精靈；箱體、燈與其貼圖屬道具。 | [活動設定](20261118_blind_box/assets/js/config.js)指定 IMG003 精靈海報。共用拆盒引擎依各活動設定取圖。 |
+| 彩虹慶典 Sweet Kingdom Drop | 畫面使用糖果角色；與卡包共用引擎，載入自己的包材與場景。 | 依[活動設定](20261202_sweet_kingdom/assets/js/config.js)對照素材與分享圖。 |
+| 聖誕星願 Christmas Star | 主持人是穿紅裙的聖誕女孩。原稿、預覽與工具中的 `rabbit` 指借用兔比全姿勢補間工法。 | 核對[主持人播放程式](20261204_christmas_star/assets/js/actor.js)、海報、動畫圖集與[原稿工法](20261204_christmas_star/source/images/christmas_star_SRC011_rabbit-anticipation/)。 |
+
+**共用層與後續製作。** [shared](shared/) 與 [_template](_template/) 已核對。共用拆盒引擎的模型使用各活動傳入的貼圖，共用按鈕、音效、模板均未發現兔比衣物。已同步[品牌設定圖](../brand/moo-rabbit/01_character/turnaround-sheet.png)、29 張靜態母稿與交付圖、品牌通話動畫、[A9 校樣和提案](../docs/art-requests/v7-a9-tubi-mascot-icons.md)及生成／驗收指引。網站歸檔工具另指向 `mootech_website/brand/moo-rabbit` 與其 ZIP，本次交付範圍為 `cms_system`。
+
+**驗證。** 以 390 px 寬的 Chromium 載入六個本機入口，均回應 HTTP 200。Lucky Wheel 的基準姿勢、24 張原生姿勢與 192 個序列幀已比對；四段正式 WebP 各為 400×500、47 幀、總長 2,000 ms。獨立檢查逐幀比對 50% 透明度輪廓與循環接點，並放大檢查兩份活動設定板中的側身、表情小格與比例兔。熊北、版頭公司識別與包裝商標按各自原設定保留。這次檢查涵蓋本機素材與入口，正式部署及社群平台既有快取另計。
 
 ## 統一資料夾結構
 

@@ -1,7 +1,7 @@
 """Package generated masters at delivery dimensions; preserve alpha during resampling."""
 from pathlib import Path
 from PIL import Image, ImageOps
-import json, shutil
+import json
 root=Path(__file__).resolve().parents[1]
 manifest=json.loads((root/'source/static-manifest.json').read_text())
 checks=[]

@@ -31,7 +31,7 @@
 |---|---|
 | `event/20261111_lucky_wheel/reference/bear-view-1-front.png`～`bear-view-4-back.png` | 熊北四視圖（官方唯一依據） |
 | `event/20261111_lucky_wheel/reference/bear-sticker-*.webp`、`bear-pose-intro.webp` | 熊北貼圖與全身姿勢的構圖、動作幅度、渲染質感 |
-| `event/20261111_lucky_wheel/reference/mootech-logo-*.png` | 背心左胸的官方 MOOTECH 標誌 |
+| 官方公司標誌原檔 | 僅用於另有品牌識別需求的版面。兔比背心為素面。 |
 | 兔比定稿後：`01_character/views/*.png` | 之後所有兔比素材都改附兔比自己的四視圖 |
 
 公開連結前綴：`https://mootech-asia.github.io/cms_system/event/20261111_lucky_wheel/reference/`
@@ -61,7 +61,7 @@
 |---|---|
 | 科技墨鏡 | 漸層鏡片 橘 → 洋紅 → 紫藍，鏡片上有 HUD 數位圖形；深灰金屬鏡框 |
 | 耳機 | 深色耳罩式，耳罩外側有青藍與橘色發光圓環；**角色自己的左側**有細長麥克風臂到嘴邊；頭帶與長耳朵合理共存（耳朵從頭帶兩側穿出） |
-| 背心 | 深海軍藍 `#1A2233` 泡泡羽絨背心（一格一格鼓起）、正面拉鍊、**左胸官方 MOOTECH 標誌**（「不可能 M」藍綠 → 黃綠漸層圖形＋白色字標；不是橘色 M）；背面無標誌 |
+| 背心 | 深海軍藍 `#1A2233` 泡泡羽絨背心（一格一格鼓起）、正面拉鍊、前後均為素面布料，胸前無公司圖形、字標、刺繡章或替代徽記 |
 | 內搭 | 深灰色連帽衣，帽子在背後自然垂下 |
 
 ### 配色
@@ -92,7 +92,7 @@
 
 | # | 檔名 | 尺寸 | 內容 |
 |---|---|---|---|
-| 01 | `01_character/turnaround-sheet.png` | 1536×1024 | 角色設定圖：左側角色資料＋色票；上排五視圖（Front / 3/4 View / Side / Back / 3/4 Rear）；中排六表情（Smile / Laugh / Focused / Listening / Thinking / Thumbs Up）；下排六細節（HUD Glasses / Headphones Glow Ring / Embroidered Logo / Zipper / Fur Texture / Paw Pad）；右下比例（兔比 150 cm、熊北 200 cm、成人 175 cm）。**標註全英文**，深藍科技背景 |
+| 01 | `01_character/turnaround-sheet.png` | 1536×1024 | 角色設定圖：左側角色資料＋色票；上排五視圖（Front / 3/4 View / Side / Back / 3/4 Rear）；中排六表情（Smile / Laugh / Focused / Listening / Thinking / Thumbs Up）；下排六細節（HUD Glasses / Headphones Glow Ring / Plain Vest Fabric / Zipper / Fur Texture / Paw Pad）；右下比例（兔比 150 cm、熊北 200 cm、成人 175 cm）。**標註全英文**，深藍科技背景 |
 | 02 | `01_character/views/01-front.png` | 1024×1536 | 正面全身，標準 A 字站姿，透明背景 |
 | 03 | `01_character/views/02-three-quarter.png` | 1024×1536 | 四分之三側面 |
 | 04 | `01_character/views/03-side.png` | 1024×1536 | 側面 |
@@ -166,7 +166,7 @@
 |---|---|---|---|
 | R1 | `main-image.png` | 1024×1536 | **主要形象**：兔比的代表全身圖，正面站姿、雙手自然下垂、自信微笑，透明背景（真正的 alpha 透明，**不可把棋盤格畫進圖裡**）。構圖比照熊北主要形象（全身正面、四周少量留白） |
 | R2 | `video-call.gif` | 720×720，≥24 幀循環 | **視訊連線動畫**：方形視訊通話畫面。外框為發光藍色科技 UI：左上 MOOTECH 標誌＋「● Video Call」、右上訊號與攝影機圖示、左側「Connecting...」面板（耳機圖示＋進度條動畫）、底部通話按鈕列（麥克風、攝影機、更多、紅色掛斷）；兔比在右側半身入鏡，一手扶耳機、耳朵輕晃、眨眼。**UI 文字只能是上述英文**。頭尾無縫循環（製作方式同轉盤 GIF：sprite sheet＋組 GIF 腳本，`size=(720, 720)`） |
-| R3 | `profile.jpg` | 2000×2000 | **profile 主圖**：深藍科技背景，漂浮全像網站版面卡片與發光地球（地球旁可有 EN／KO／TH 標籤），兔比在右側半身、一手朝畫面左上揮手招呼，背心左胸官方 MOOTECH 標誌清楚可見；構圖比照熊北 `profile.jpg`。GPT 先生成 1024×1024，再用 Code Interpreter 以 LANCZOS 放大到 2000×2000 |
+| R3 | `profile.jpg` | 2000×2000 | **profile 主圖**：深藍科技背景，漂浮全像網站版面卡片與發光地球（地球旁可有 EN／KO／TH 標籤），兔比在右側半身、一手朝畫面左上揮手招呼，背心左胸保留自然的素面布料紋理；構圖比照熊北 `profile.jpg`。GPT 先生成 1024×1024，再用 Code Interpreter 以 LANCZOS 放大到 2000×2000 |
 
 ### 07_motion 活動動態
 
@@ -179,7 +179,7 @@
 ## 3. 驗收（每張都要過）
 
 - [ ] 與熊北四視圖並排，渲染品質、光線、毛髮質感像同一系列
-- [ ] 配件四項（墨鏡、耳機＋左側麥克風、背心＋官方標誌、深灰連帽內搭）都在且沒換色
+- [ ] 配件四項（墨鏡、耳機＋左側麥克風、素面背心、深灰連帽內搭）都在且沒換色
 - [ ] 頭身比約 1：3、耳朵與頭帶關係正確
 - [ ] 沒有中文、沒有多餘文字、沒有其他公司標誌
 - [ ] 尺寸與檔名和本表一致；透明背景真的透明（不是白底或棋盤格圖案）
@@ -205,8 +205,7 @@ Use subtle eyebrow lifts, knowing asymmetric smiles and precise playful gestures
 Accessories identical to the bear, never omitted or recolored:
 - tech sunglasses: dark grey metal frame, gradient lenses orange -> magenta -> purple-blue, HUD graphics on the lenses
 - dark over-ear headphones with glowing cyan-blue and orange rings, thin mic boom on the CHARACTER'S OWN LEFT side
-- deep navy #1A2233 quilted puffer vest, front zipper, the official MOOTECH logo on the left chest
-  (attached logo: "impossible M" line mark with a cyan-to-lime gradient + white MOOTECH wordmark; never an orange M); no logo on the back
+- deep navy #1A2233 quilted puffer vest, front zipper, continuous plain fabric across the entire chest and back, with natural stitching and lighting; no brand marks, letters or patches on the vest
 - dark grey hoodie worn under the vest, hood hanging at the back
 
 Never: Chinese characters, any text not explicitly given, national flags or emblems, other companies' logos,
@@ -224,7 +223,7 @@ ALL LABELS IN ENGLISH ONLY.
 - Left panel "Color Palette": #E9EDF2, #1A2233, #3DA8FF, #FF9A3C and the pink you chose (write its hex).
 - Top row: Front / 3/4 View / Side / Back / 3/4 Rear, full body, same size, feet aligned, A-pose.
 - Middle row "Expression Set": Smile / Laugh / Focused / Listening / Thinking / Thumbs Up.
-- Bottom row "Details": HUD Glasses / Headphones Glow Ring / Embroidered Logo / Zipper / Fur Texture / Paw Pad.
+- Bottom row "Details": HUD Glasses / Headphones Glow Ring / Plain Vest Fabric / Zipper / Fur Texture / Paw Pad.
 - Bottom-right "Scale": Moo Rabbit 150 cm (ears excluded) next to Mootech Bear 200 cm and a 175 cm human silhouette.
 The same character in every view, not different characters.
 ```
@@ -295,7 +294,7 @@ full body front view, arms relaxed at the sides, confident smile, ears upright, 
   Assemble with the GIF script in event/20261111_lucky_wheel/docs/GPT_ASSET_BRIEF.md 4.3 using size=(720, 720).
 (CHARACTER LOCK) [R3 profile.jpg] 1024x1024 then upscale to 2000x2000: deep blue tech background with floating holographic website
   layout cards and a glowing globe with small "EN" "KO" "TH" tags; Moo Rabbit upper body on the right, waving toward the upper left,
-  the official MOOTECH logo on the vest clearly visible. No other text.
+  the plain unmarked navy vest clearly visible. No other text.
 ```
 
 ### 4.7 客服介面（05）與社群分享（06）

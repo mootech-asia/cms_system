@@ -21,7 +21,7 @@
   {
     "id": "C03",
     "target": "03_stickers/s03-globe-languages.png",
-    "pose": "S03 LANGUAGES: one paw holds a small luminous blue-green globe; rabbit looks up at it with a delighted smile. Three discrete glowing tags EN, KO, TH orbit the globe. Exact tags only. Globe to viewer right, unobscured face and logo.",
+    "pose": "S03 LANGUAGES: one paw holds a small luminous blue-green globe; rabbit looks up at it with a delighted smile. Three discrete glowing tags EN, KO, TH orbit the globe. Exact tags only. Globe to viewer right, unobscured face and plain vest.",
     "source": "/workspace/generated_images/exec-a47173cd-3084-47da-b445-5ce5cf1ec192.png",
     "size": [
       1024,
@@ -91,7 +91,7 @@
   {
     "id": "C10",
     "target": "03_stickers/s10-heart-hands.png",
-    "pose": "S10 HEART HANDS: BOTH white rabbit paws form a readable heart outline in front of chest, warm closed-eye smile through translucent glasses, ears slightly angled joyfully. Keep logo visible above or beside hands. No extra floating hearts or props.",
+    "pose": "S10 HEART HANDS: BOTH white rabbit paws form a readable heart outline in front of chest, warm closed-eye smile through translucent glasses, ears slightly angled joyfully. Keep exposed vest fabric plain. No extra floating hearts or props.",
     "source": "/workspace/generated_images/exec-0e095140-5890-4c81-84b2-62cfb978bd31.png",
     "size": [
       1024,
@@ -101,7 +101,7 @@
   {
     "id": "C11",
     "target": "03_stickers/s11-hug-palette.png",
-    "pose": "S11 HUG PALETTE: rabbit lovingly hugs a softly glowing cyan artist color-palette board containing four colored circular swatches (blue, lime, orange, purple), both arms around palette, happy closed-eye smile. Friendly soft ears, no text except chest logo.",
+    "pose": "S11 HUG PALETTE: rabbit lovingly hugs a softly glowing cyan artist color-palette board containing four colored circular swatches (blue, lime, orange, purple), both arms around palette, happy closed-eye smile. Friendly soft ears, no text.",
     "source": "/workspace/generated_images/exec-191d0831-5ef8-4cd3-8021-8b1e1831b390.png",
     "size": [
       1024,
@@ -234,7 +234,7 @@
       1280,
       720
     ],
-    "pose": "Wide cinematic 16:9 key visual. Rabbit full body on right third, tapping elegant translucent cyan website layout cards, exactly two arms. Left 45 percent uncluttered dark navy copy space. Premium entertainment-platform official support visual, subtle teal orbital lines, no words except chest logo. Entire ears and feet within central 80 percent height, safe for 16:9 crop.",
+    "pose": "Wide cinematic 16:9 key visual. Rabbit full body on right third, tapping elegant translucent cyan website layout cards, exactly two arms. Left 45 percent uncluttered dark navy copy space. Premium entertainment-platform official support visual, subtle teal orbital lines, no words. Entire ears and feet within central 80 percent height, safe for 16:9 crop.",
     "source": "/workspace/generated_images/exec-5e0f7828-e32a-4bb6-923a-456d56bf67a3.png"
   },
   {
@@ -264,7 +264,7 @@
       1575,
       300
     ],
-    "pose": "EXTREMELY WIDE 5.25:1 horizontal web banner, output 1575x300. Navy teal gradient, subtle flowing cyan lines, left 70 percent empty copy space. Small complete rabbit on far right, clever introducing palm-up pose. IMPORTANT composition: all character including ear tips and feet fits inside central horizontal strip from 40 percent to 60 percent image height if canvas is taller than 5.25:1, so it survives an extreme panoramic center crop. No text except chest logo.",
+    "pose": "EXTREMELY WIDE 5.25:1 horizontal web banner, output 1575x300. Navy teal gradient, subtle flowing cyan lines, left 70 percent empty copy space. Small complete rabbit on far right, clever introducing palm-up pose. IMPORTANT composition: all character including ear tips and feet fits inside central horizontal strip from 40 percent to 60 percent image height if canvas is taller than 5.25:1, so it survives an extreme panoramic center crop. No text.",
     "source": "/workspace/generated_images/exec-50b132c5-6166-4d94-9f4c-6063f67069f1.png"
   },
   {
@@ -274,7 +274,7 @@
       1920,
       1008
     ],
-    "pose": "Wide 1.905:1 premium social banner. Rabbit on right third, holds luminous cyan lime globe, intelligent cheeky smile. Full ears and feet safe within central 80 percent height. Left 55 percent blank elegant navy gradient copy space, subtle teal particle arcs, precise high resolution fur. No text except chest logo.",
+    "pose": "Wide 1.905:1 premium social banner. Rabbit on right third, holds luminous cyan lime globe, intelligent cheeky smile. Full ears and feet safe within central 80 percent height. Left 55 percent blank elegant navy gradient copy space, subtle teal particle arcs, precise high resolution fur. No text.",
     "source": "/workspace/generated_images/exec-1f41e3a3-ca77-4678-9475-5f490ac3e9a6.png"
   },
   {
