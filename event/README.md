@@ -21,7 +21,7 @@
 | 活動 | 檢查結果 | 修改與證據 |
 |---|---|---|
 | 幸運轉盤 Lucky Wheel | 玩家會看見改動。載入海報及待機、轉動、揭曉、未中獎四種狀態均使用有胸繡的兔比。 | 替換 [IMG017–021 播放素材](20261111_lucky_wheel/assets/images/mascot/)。[播放設定](20261111_lucky_wheel/assets/js/config.js)沿用原路徑。已同步 SRC003 動畫複本、[SRC004 姿勢與序列](20261111_lucky_wheel/source/images/lucky_wheel_SRC004_rabbit-fullpose-v4/)、SRC005 角色設定板與 SRC007 舊分享原稿。現行 IMG025 分享圖只有輪盤。 |
-| 宇宙卡包 Cosmic Magic Card Pack | 宇宙幻術師是同一隻兔比。[兩份 SRC001 設定圖](20261118_card_pack/source/images/card_pack_SRC001_character/)的角色視角、表情胸緣及身高對照需補布。 | 更新兩份設定圖與製作指引。檢視[卡包 3D 貼圖](20261118_card_pack/assets/3d/textures/)，3D004、005、008 的角色胸前已是素面，3D006 使用抽象星圖。商城、分享圖及卡包外包裝上的獨立品牌識別已分別核對。 |
+| 宇宙卡包 Cosmic Magic Card Pack | 宇宙幻術師是同一隻兔比。[兩份 SRC001 設定圖](20261118_card_pack/source/images/card_pack_SRC001_character/)的角色視角、表情胸緣及身高對照需補布。 | 更新兩份設定圖與製作指引。檢視[卡包 3D 貼圖](20261118_card_pack/assets/3d/textures/)，3D004、005、008 的角色胸前已是素面，3D006 使用抽象星圖。3D004 一般包與 3D008 隱藏包封口下方的公司標與光暈已去除；四款商城商品圖及分享預覽已核對。 |
 | 生存輪盤 Survival Spin | 紅衣蒙面守衛。幸運轉盤舊入口 `survival.html` 及 `?skin=survival` 會轉到此活動。 | [角色設定與資源](20261111_survival_spin/assets/js/config.js)、分享圖、舊皮膚與動作原稿均已核對。 |
 | 沙漠寶箱 Desert Treasure Blind Box | 主持角色是精靈；箱體、燈與其貼圖屬道具。 | [活動設定](20261118_blind_box/assets/js/config.js)指定 IMG003 精靈海報。共用拆盒引擎依各活動設定取圖。 |
 | 彩虹慶典 Sweet Kingdom Drop | 畫面使用糖果角色；與卡包共用引擎，載入自己的包材與場景。 | 依[活動設定](20261202_sweet_kingdom/assets/js/config.js)對照素材與分享圖。 |
@@ -29,7 +29,7 @@
 
 **共用層與後續製作。** [shared](shared/) 與 [_template](_template/) 已核對。共用拆盒引擎的模型使用各活動傳入的貼圖，共用按鈕、音效、模板均未發現兔比衣物。已同步[品牌設定圖](../brand/moo-rabbit/01_character/turnaround-sheet.png)、29 張靜態母稿與交付圖、品牌通話動畫、[A9 校樣和提案](../docs/art-requests/v7-a9-tubi-mascot-icons.md)及生成／驗收指引。另查[官網品牌鏡像](https://github.com/mootech-asia/mootech_website/tree/main/brand/moo-rabbit)：其正面原圖的 Git blob（`9bc7c83`）仍與本次修正前完全相同。鏡像的 `07_motion/` 只有 README，動畫指回本專案；官網目前的 `brand/` 目錄沒有另存兔比 ZIP。下游同步時應使用此版品牌圖，並由現有歸檔工具重建下載包。
 
-**驗證。** 以 390 px 寬的 Chromium 載入六個本機入口，均回應 HTTP 200。Lucky Wheel 的基準姿勢、24 張原生姿勢與 192 個序列幀已比對；四段正式 WebP 各為 400×500、47 幀、總長 2,000 ms。獨立檢查逐幀比對 50% 透明度輪廓與循環接點，並放大檢查兩份活動設定板中的側身、表情小格與比例兔。熊北、版頭公司識別與包裝商標按各自原設定保留。這次檢查涵蓋本機素材與入口，正式部署及社群平台既有快取另計。
+**驗證。** 以 390 px 寬的 Chromium 載入六個本機入口，均回應 HTTP 200。Lucky Wheel 的基準姿勢、24 張原生姿勢與 192 個序列幀已比對；四段正式 WebP 各為 400×500、47 幀、總長 2,000 ms。獨立檢查逐幀比對 50% 透明度輪廓與循環接點，並放大檢查兩份活動設定板中的側身、表情小格與比例兔。熊北及版頭公司識別沿用原設定。這次檢查涵蓋本機素材與入口，正式部署及社群平台既有快取另計。
 
 ## 統一資料夾結構
 
