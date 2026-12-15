@@ -3,15 +3,15 @@
 
 # cms_system — Codex／Claude 交接
 
+## A9 五張代表樣
+
+首批兩張封面 Diamond Vault、Royal Roulette 已獲使用者核可，v7 於 `437544ed` 換圖。本輪補齊素面背心兔比的「熱門」、「真人」、「沒有紀錄」三張透明原稿與五張 WebP。三張供使用者審圖，餘 24 張待首批核可。設計、檔案與實尺寸套版範圍見[工單交件紀錄](docs/art-requests/v7-a9-tubi-mascot-icons.md#分類與空狀態代表樣交件)。
+
 ## v7 A10 十項角色套版
 
 使用者已核可八張頭像、登入及 VIP 的第二版。總監派②版面工程由中央承辦。整合提交 `5bcb9f64` 基於 `c05650e4`，在實際首頁大獎表、共用登入對話框及 ≥1880 px 的 VIP 側欄套用角色。榜單為展示八張頭像而新增三筆示意紀錄。詳見[實際元件規格](docs/art-requests/v7-a10-tubi-costume-system.md#第二版接入-v7-實際元件)。
 
 總監審過 390／1440 px 的榜單、登入以及 1920 px VIP。⑥在 Pages 打包預覽獨立驗證 12 張圖逐位元符合核可版，另檢查中、英、韓、泰文版面、短視窗側欄捲動、登入／註冊切換、錯誤提示與取消／關閉。此次交付在 `integrate/v7-a10-portraits`，等候使用者預覽，未從此分支部署正式站。
-## A9 首批遊戲封面收件
-
-[工單內有兩張 PNG 原稿與 WebP](docs/art-requests/v7-a9-tubi-mascot-icons.md#兩張遊戲封面原稿補交)。分支 `art/v7-a9-cover-masters`，原稿提交 `deb1a912`。Diamond Vault 與 Royal Roulette 已交由總監審過，兩款均採素面背心兔比與漂流宇宙設定。本輪只交兩封面待使用者認可；熱門、真人及沒有紀錄另依 A9 工單追蹤。當前頁面仍沿用既有封面引用。
-
 ## v7 A10 兔比美術交付
 
 使用者已核可獎池與聖誕星願首批 2 張，委製其餘 15 張並要求改善按鈕與背景。④已交付五張活動、八張頭像、登入及 VIP 各一張；總監視覺審核、⑥獨立驗收通過。15 PNG 與 15 WebP 皆已登錄於素材清單。中央交付 [互動審圖頁](docs/art-requests/previews/a10/index.html) 與[需求單、各圖尺寸和壓縮交付對照](docs/art-requests/v7-a10-tubi-costume-system.md)。390 與 1440 px 套版和 1920 px VIP 右欄已於本機 Chromium 檢視。本批待使用者驗收，正式首頁尚未套用。A9 仍依原單追蹤。

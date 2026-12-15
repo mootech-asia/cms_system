@@ -1,6 +1,6 @@
 # A9 兔比全站吉祥物：遊戲封面、分類圖示、功能圖示、空狀態
 
-- 狀態：**首批兩張封面原稿已交，總監審過，待使用者驗收。其餘三張代表樣另列。**
+- 狀態：**首批 5 張已出稿。使用者已核可 04、06 兩張封面，v7 已套用。熱門、真人、沒有紀錄三張供本輪驗收；其餘 24 張待首批全數核可再製作。**
 - 生圖提示詞：[v7-prompt-pack.md](v7-prompt-pack.md)（2026-12-15 起，封面與分類圖示依此生圖；舊版金色雕刻風格作廢）
 - 負責：GPT 美術製作（2026-12-14）
 - 依據：v7 方向 A「深色產品型」首頁設計稿 `v7/site/lab/app/`；角色依據 [兔比設定](../../brand/moo-rabbit/README.md)、[素面背心四視圖](https://github.com/mootech-asia/cms_system/blob/1ac9b4d/brand/moo-rabbit/01_character/turnaround-sheet.png)、[性格與表演](../../brand/moo-rabbit/01_character/personality.md)；交付規則見 [GPT 接手指南](../GPT_TAKEOVER.md)
@@ -46,11 +46,11 @@
 |---|---|---|
 | 封面 04 Diamond Vault | 只有介面原型內嵌的 860×1147 WebP，沒有 1024×1365 原稿 | 造型、表情、構圖可用；**缺原稿**，暫不輸出正式檔 |
 | 封面 06 Royal Roulette | 同上 | 同上；下方 30% 壓暗不足，需再確認疊 DOM 標題後的可讀性 |
-| 分類圖示「熱門」 | `v7/source/images/icons/cms_v7_IMG1325_icon-hot_v2.png`（1024 透明） | 角色正確，48 px 先看到火、再看到兔比；屬漂流宇宙設定前的校樣，需重交漂流版 |
+| 分類圖示「熱門」 | [舊版 IMG1325](https://github.com/mootech-asia/cms_system/blob/608dcae/v7/source/images/icons/cms_v7_IMG1325_icon-hot_v2.png)（1024 透明） | 角色正確，48 px 先看到火、再看到兔比；屬漂流宇宙設定前的校樣，需重交漂流版 |
 | 分類圖示「真人」 | 未交 | 待交 |
 | 空狀態「沒有紀錄」 | 未交 | 待交 |
 
-另收到「選擇目的地」介面提案（`previews/a9-voyage/`），屬介面設計，交 ② 版面頁面評估，不計入本單美術張數。首批通過使用者驗收 0/5；量產仍須等 5 張都交齊並經使用者認可。
+另收到「選擇目的地」介面提案（`previews/a9-voyage/`），屬介面設計，交 ② 版面頁面評估，不計入本單美術張數。在這次初收時，使用者驗收為 0/5。最新狀態見本頁開頭。
 
 ## 先交代表樣，通過後才量產
 
@@ -115,7 +115,7 @@
 
 | 分類 | 兔比與道具 | 原稿 | 正式 96 | 正式 192 |
 |---|---|---|---|---|
-| 熱門 hot | 雙手捧著一團火焰，被火光照亮的得意臉 | IMG1325 `cms_v7_IMG1325_icon-hot.png` | IMG1333 `…_icon-hot-96.webp` | IMG1341 `…_icon-hot-192.webp` |
+| 熱門 hot | 雙手捧著一團火焰，被火光照亮的得意臉 | IMG1325 `cms_v7_IMG1325_icon-hot_v2.png` | IMG1333 `…_icon-hot-96.webp` | IMG1341 `…_icon-hot-192.webp` |
 | 電子 slots | 抱著一台迷你拉霸機（轉輪是櫻桃、鈴鐺、星星） | IMG1326 | IMG1334 | IMG1342 |
 | 真人 live | 舉起兩張扇開的撲克牌遮住半張臉，露出一隻眼眨眼 | IMG1327 | IMG1335 | IMG1343 |
 | 體育 sports | 用頭頂著足球保持平衡 | IMG1328 | IMG1336 | IMG1344 |
@@ -183,6 +183,22 @@
 | Diamond Vault | [IMG1304](../../v7/source/images/games/cms_v7_IMG1304_game-cover-04.png) | [IMG1316](../../v7/site/assets/images/games/cms_v7_IMG1316_game-cover-04.webp) | 43,142 bytes |
 | Royal Roulette | [IMG1306](../../v7/source/images/games/cms_v7_IMG1306_game-cover-06.png) | [IMG1318](../../v7/site/assets/images/games/cms_v7_IMG1318_game-cover-06.webp) | 41,796 bytes |
 
-兩張原稿與 WebP 已隨 `deb1a912` 提交。總監在兩張原稿、160 px 縮圖及 360／390／1440 px 視窗的 v7、lab 卡片套圖上核對。轉門手、鑽石托座、撥輪手與白球都可辨認。遊戲名稱及供應商由介面疊加。兩張 WebP 的路徑已備妥，頁面引用待定案。其餘三張代表樣為熱門、真人與沒有紀錄。
+兩張原稿與 WebP 已隨 `deb1a912` 提交。總監在兩張原稿、160 px 縮圖及 360／390／1440 px 視窗的 v7、lab 卡片套圖上核對。轉門手、鑽石托座、撥輪手與白球都可辨認。遊戲名稱及供應商由介面疊加。兩張 WebP 後經使用者核可，v7 在 `437544ed` 改用這兩張封面。
 
 ⑥獨立複核確認四個圖檔的尺寸、容量、指紋與 ZIP 完整性。總監准予兩項審樣例外：04 的角色由耳尖到可見背心下緣估算約佔畫高 74%，略超過 70% 目標；兩張最底的取樣中位色分別是深藍 #040B18 與深綠 #020C0A。各寬度下兩行文字和前景道具仍可辨，本輪保留近景與場景色供使用者審閱。
+
+## 分類與空狀態代表樣交件
+
+中央交總監派④美術。design_scope 承辦熱門、event_art 承辦真人、中央代④承辦沒有紀錄。分支為 `art/v7-a9-remaining-samples`。三項均以素面背心設定圖作為 ImageGen 角色參考，保留漸層眼鏡、耳機、麥克風與絎縫。圖上的失重線索分別是懸於掌心的能源火種、由短索相連的錯位雙牌，以及向上飄的日誌書帶。
+
+| 樣稿 | 1024 px 透明原稿 | 透明 WebP 交付圖 |
+|---|---|---|
+| 熱門 | [IMG1325](../../v7/source/images/icons/cms_v7_IMG1325_icon-hot_v2.png) | [96 px](../../v7/site/assets/images/icons/cms_v7_IMG1333_icon-hot-96.webp)（7,426 bytes）、[192 px](../../v7/site/assets/images/icons/cms_v7_IMG1341_icon-hot-192.webp)（19,370 bytes） |
+| 真人 | [IMG1327](../../v7/source/images/icons/cms_v7_IMG1327_icon-live.png) | [96 px](../../v7/site/assets/images/icons/cms_v7_IMG1335_icon-live-96.webp)（4,008 bytes）、[192 px](../../v7/site/assets/images/icons/cms_v7_IMG1343_icon-live-192.webp)（9,782 bytes） |
+| 沒有紀錄 | [IMG1361](../../v7/source/images/empty/cms_v7_IMG1361_empty-no-records.png) | [400 px](../../v7/site/assets/images/empty/cms_v7_IMG1364_empty-no-records-400.webp)（34,734 bytes） |
+
+套版採本機 Chromium。在 360、390、1440 px 視窗的 v7 與 lab 首頁以 48 px 檢查兩個分類圖示；在 v7 儲值紀錄頁以無結果的日期區間觸發空狀態，以 160 px 檢查表情、手勢與空白帳頁。這些尺寸與圖檔僅於審稿時替換。兩張已核可封面的 v7 套用基準為 `437544ed`。
+
+總監通過三項表演與素面背心造型。⑥首驗發現真人圖示露出的眼睛仍半睜，④局部修正鏡片內眼皮，總監再次核對眨眼及小尺寸牌形。48 px 的辨識依據為雙牌與花色，眼線與繫索細節以原稿核對。
+
+⑥複驗確認眨眼修正，八個圖檔的尺寸、容量、SHA-256 與素材清單、交付 ZIP 一致。九張元件套圖和總覽亦已驗證。代表樣交由使用者驗收。

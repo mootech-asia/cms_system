@@ -1253,7 +1253,14 @@
 | IMG1306 | A9 Royal Roulette 兔比遊戲封面原稿（source） | [v7/source/images/games/cms_v7_IMG1306_game-cover-06.png](../v7/source/images/games/cms_v7_IMG1306_game-cover-06.png) | 1024×1365；不透明 | 標準前綴編號 |
 | IMG1316 | A9 Diamond Vault 兔比遊戲封面交付檔（runtime） | [v7/site/assets/images/games/cms_v7_IMG1316_game-cover-04.webp](../v7/site/assets/images/games/cms_v7_IMG1316_game-cover-04.webp) | 480×640；不透明 | 標準前綴編號 |
 | IMG1318 | A9 Royal Roulette 兔比遊戲封面交付檔（runtime） | [v7/site/assets/images/games/cms_v7_IMG1318_game-cover-06.webp](../v7/site/assets/images/games/cms_v7_IMG1318_game-cover-06.webp) | 480×640；不透明 | 標準前綴編號 |
-| IMG1325 | 兔比熱門分類火焰造型校樣，漂流版待審（source） | [v7/source/images/icons/cms_v7_IMG1325_icon-hot_v2.png](../v7/source/images/icons/cms_v7_IMG1325_icon-hot_v2.png) | 1024×1024；透明 | 標準前綴編號 |
+| IMG1325 | A9 兔比漂流宇宙，熱門・能源火種原稿（source） | [v7/source/images/icons/cms_v7_IMG1325_icon-hot_v2.png](../v7/source/images/icons/cms_v7_IMG1325_icon-hot_v2.png) | 1024×1024；透明 | 標準前綴編號 |
+| IMG1327 | A9 兔比漂流宇宙，真人・失重撲克牌原稿（source） | [v7/source/images/icons/cms_v7_IMG1327_icon-live.png](../v7/source/images/icons/cms_v7_IMG1327_icon-live.png) | 1024×1024；透明 | 標準前綴編號 |
+| IMG1333 | A9 兔比漂流宇宙，熱門・能源火種 96 px 交付圖（runtime） | [v7/site/assets/images/icons/cms_v7_IMG1333_icon-hot-96.webp](../v7/site/assets/images/icons/cms_v7_IMG1333_icon-hot-96.webp) | 96×96；透明 | 標準前綴編號 |
+| IMG1335 | A9 兔比漂流宇宙，真人・失重撲克牌 96 px 交付圖（runtime） | [v7/site/assets/images/icons/cms_v7_IMG1335_icon-live-96.webp](../v7/site/assets/images/icons/cms_v7_IMG1335_icon-live-96.webp) | 96×96；透明 | 標準前綴編號 |
+| IMG1341 | A9 兔比漂流宇宙，熱門・能源火種 192 px 交付圖（runtime） | [v7/site/assets/images/icons/cms_v7_IMG1341_icon-hot-192.webp](../v7/site/assets/images/icons/cms_v7_IMG1341_icon-hot-192.webp) | 192×192；透明 | 標準前綴編號 |
+| IMG1343 | A9 兔比漂流宇宙，真人・失重撲克牌 192 px 交付圖（runtime） | [v7/site/assets/images/icons/cms_v7_IMG1343_icon-live-192.webp](../v7/site/assets/images/icons/cms_v7_IMG1343_icon-live-192.webp) | 192×192；透明 | 標準前綴編號 |
+| IMG1361 | A9 兔比漂流宇宙，沒有紀錄・空白航行日誌原稿（source） | [v7/source/images/empty/cms_v7_IMG1361_empty-no-records.png](../v7/source/images/empty/cms_v7_IMG1361_empty-no-records.png) | 1024×1024；透明 | 標準前綴編號 |
+| IMG1364 | A9 兔比漂流宇宙，沒有紀錄・空白航行日誌 400 px 交付圖（runtime） | [v7/site/assets/images/empty/cms_v7_IMG1364_empty-no-records-400.webp](../v7/site/assets/images/empty/cms_v7_IMG1364_empty-no-records-400.webp) | 400×400；透明 | 標準前綴編號 |
 | IMG1369 | 兔比漂流宇宙 A9 航線選擇提案，390 px 手機參考圖（reference） | [docs/art-requests/previews/a9-voyage/select-390.jpg](../docs/art-requests/previews/a9-voyage/select-390.jpg) | 390×844；不透明 | 相容路徑：已提交審議的文件與原型以此路徑連結介面稿。 |
 | IMG1368 | 兔比漂流宇宙 A9 航線選擇提案，1440 px 桌機參考圖（reference） | [docs/art-requests/previews/a9-voyage/select-1440.jpg](../docs/art-requests/previews/a9-voyage/select-1440.jpg) | 1440×810；不透明 | 相容路徑：已提交審議的文件與原型以此路徑連結介面稿。 |
 | IMG1401 | A10 累積獎池兔比代表樣，手搭 GRAND 牌緣（source） | [v7/source/images/jackpot/cms_v7_IMG1401_jackpot.png](../v7/source/images/jackpot/cms_v7_IMG1401_jackpot.png) | 1200×1500；透明 | 標準前綴編號 |
