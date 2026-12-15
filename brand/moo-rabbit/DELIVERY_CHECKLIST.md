@@ -4,6 +4,8 @@
 
 **提交狀態以這份表為準；是否屬實以檢查腳本的結果為準。** 規格與提示詞見 [`ART_REQUIREMENTS.md`](ART_REQUIREMENTS.md)。
 
+2026-12-15 素面版更新 A01–A04；A05 背面原已符合。B–G 為既有交付紀錄，未來排產逐項依[新版規格](PRODUCTION_SCOPE.md)。
+
 ## 打勾規則（GPT 必讀）
 
 1. 檔案**已放到「交付路徑」並 commit** 之後，才能把「提交」欄的 `☐` 改成 `☑`，並在「commit」欄填 commit hash（前 7 碼）。
@@ -31,10 +33,10 @@
 
 | 提交 | # | 檔名 | 尺寸 | 交付路徑 | commit | 審核 | 優先 |
 |---|---|---|---|---|---|---|---|
-| ☑ | A01 | turnaround-sheet | 1536×1024 | `01_character/turnaround-sheet.png` | 219d4e8 | ☐ | P0 |
-| ☑ | A02 | view-front | 1024×1536 | `01_character/views/01-front.png` | 219d4e8 | ☐ | P0 |
-| ☑ | A03 | view-three-quarter | 1024×1536 | `01_character/views/02-three-quarter.png` | 219d4e8 | ☐ | P0 |
-| ☑ | A04 | view-side | 1024×1536 | `01_character/views/03-side.png` | 219d4e8 | ☐ | P0 |
+| ☑ | A01 | turnaround-sheet | 1536×1024 | `01_character/turnaround-sheet.png` | 1ac9b4d | ☐ | P0 |
+| ☑ | A02 | view-front | 1024×1536 | `01_character/views/01-front.png` | 1ac9b4d | ☐ | P0 |
+| ☑ | A03 | view-three-quarter | 1024×1536 | `01_character/views/02-three-quarter.png` | 1ac9b4d | ☐ | P0 |
+| ☑ | A04 | view-side | 1024×1536 | `01_character/views/03-side.png` | 1ac9b4d | ☐ | P0 |
 | ☑ | A05 | view-back | 1024×1536 | `01_character/views/04-back.png` | 219d4e8 | ☐ | P0 |
 
 ## B. 全身姿勢（10）

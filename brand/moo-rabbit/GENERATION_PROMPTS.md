@@ -1,18 +1,20 @@
 # Moo Rabbit — 生成提示詞
 
+套用範圍見[逐項新版規格](PRODUCTION_SCOPE.md)。兔比的場景與道具沿用漂流宇宙設定。
+
 這是依現有設定整理的可重用提示詞，不冒稱為每張既有素材的原始生成紀錄。既有素材保留，不需因文件更新而重生。
 
 ## 參考素材與使用方式
 
-每次附上 `01_character/turnaround-sheet.png`、`01_character/views/` 對應角度，以及官方 MOOTECH logo 原檔。外觀以四視圖為準，性格以 `01_character/personality.md` 為準。使用「角色鎖定＋用途／動作＋輸出條件＋避免項目」組合；只改動用途段。
-Logo 必須使用提供的官方圖形與字標，不能依文字提示猜畫。生成後若有字形或圖形偏差，應以官方向量／透明原檔精準合成並人工核對，不將錯誤 logo 視為定稿。
+每次附上 `01_character/turnaround-sheet.png`、`01_character/views/` 對應角度。外觀以四視圖為準，性格以 `01_character/personality.md` 為準。使用「角色鎖定＋用途／動作＋輸出條件＋避免項目」組合；只改動用途段。
+兔比背心的胸前與背面均保留深藍素面布料。驗收須同時檢查公司圖形、MOOTECH 字樣與刺繡輪廓。
 
 ## 共用角色鎖定（英文）
 
 ```text
 Use the attached approved Moo Rabbit turnaround and view references as the visual source of truth. Create the SAME character, not a redesign. Moo Rabbit is the intelligent official customer-support mascot of MOOTECH's CMS business: exceptionally clever, witty, nimble, playfully mischievous, a little smug but trustworthy and approachable. He seems to know the answer before you finish asking. Express this through a subtle asymmetric smile, one raised eyebrow, readable eyes and confident, economical gestures; never malicious or threatening.
 
-Chibi-realistic premium 3D white rabbit, approximately 1:3 head-to-body proportion excluding ears. Preserve the approved face, muzzle, pink nose, ear length, body volume and paws. Fine soft white fur with visible strand detail. Translucent technology glasses: warm orange/red on the viewer-left lens and cool blue/cyan on the viewer-right lens, following the reference exactly. Dark over-ear headset with colored illuminated accents and a small boom microphone. Dark navy padded sleeveless vest, dark charcoal hooded inner layer, zipper and the exact official MOOTECH chest logo from the supplied asset. Preserve accessory placement and colors across views.
+Chibi-realistic premium 3D white rabbit, approximately 1:3 head-to-body proportion excluding ears. Preserve the approved face, muzzle, pink nose, ear length, body volume and paws. Fine soft white fur with visible strand detail. Translucent technology glasses: warm orange/red on the viewer-left lens and cool blue/cyan on the viewer-right lens, following the reference exactly. Dark over-ear headset with colored illuminated accents and a small boom microphone. Dark navy padded sleeveless vest, dark charcoal hooded inner layer, zipper and uninterrupted navy fabric across chest and back; no emblem, badge, wordmark or lettering on the vest. Preserve accessory placement and colors across views.
 
 He is more agile, knowing and mischievous than Moo Bear, whose personality is steady and protective. Keep professional customer-support credibility beneath the playful attitude. High-quality material definition, soft studio illumination, sharp clean contours, consistent camera perspective and physically coherent anatomy.
 ```
@@ -20,14 +22,14 @@ He is more agile, knowing and mischievous than Moo Bear, whose personality is st
 ## 人物設定圖
 
 ```text
-Create a clear professional character reference sheet for the SAME approved Moo Rabbit. Include full-body front, three-quarter, side and back views at one consistent scale, with aligned ground line. Add close-up details of glasses, headset, chest logo, fur and vest materials, plus a concise palette. Include subtle knowing-smile, thoughtful eyebrow raise and friendly wink expression studies. Do not invent new costume elements. Keep every ear and foot fully visible.
+Create a clear professional character reference sheet for the SAME approved Moo Rabbit. Include full-body front, three-quarter, side and back views at one consistent scale, with aligned ground line. Add close-up details of glasses, headset, plain quilted vest, fur and vest materials, plus a concise palette. Include subtle knowing-smile, thoughtful eyebrow raise and friendly wink expression studies. Do not invent new costume elements. Keep every ear and foot fully visible.
 Use these exact English profile fields:
 Name: Moo Rabbit
 Style: Chibi-realistic 3D
 Proportion: 1:3 (ears excluded)
 Personality: Clever / Witty / Nimble / Mischievous
 Usage: Official support mascot
-Use a readable editorial layout with accurate English spelling. Verify all text and the official logo before delivery.
+Use a readable editorial layout with accurate English spelling. Check the sheet header separately; inspect the exposed vest on each figure, including the scale inset, for continuous plain fabric.
 ```
 
 ## 四段活動動態
@@ -69,13 +71,13 @@ A brief disappointed head dip and softened shoulders, followed by a quick recove
 
 ```text
 For standalone character assets, output true transparent alpha, not a checkerboard painted into the image and not a colored background for chroma-key removal. Keep the entire character visible with at least 8–12 percent motion-safe space around the most extended pose. No cropped ears, hands or feet. Preserve fine fur edges without white/black halos or background color spill. Request the highest available native resolution; do not describe an enlarged low-resolution source as native HD.
-For pose sequences, use consistent full-body framing and identical character scale, lens, lighting and ground position in every key pose. Keep the logo and costume details stable. Use genuine intermediate poses and check motion continuity, not merely a higher frame count. Deliver transparent PNG frames and animated WebP for production; GIF preview may use a clearly stated matte background.
+For pose sequences, use consistent full-body framing and identical character scale, lens, lighting and ground position in every key pose. Keep the plain chest fabric and costume details stable. Use genuine intermediate poses and check motion continuity, not merely a higher frame count. Deliver transparent PNG frames and animated WebP for production; GIF preview may use a clearly stated matte background.
 ```
 
 ## 避免項目
 
 ```text
-No extra limbs, detached paws, duplicated ears, warped glasses, floating microphone, mirrored or misspelled logo, costume redesign, changing body proportions, whole-body breathing scale, stiff paper-cutout motion, crossfade double images, motion smearing, clipped silhouette, jagged fur edges, background remnants, aggressive villain expression, generic innocent baby-rabbit personality, weapons, Chinese text or watermark.
+No extra limbs, detached paws, duplicated ears, warped glasses, floating microphone, chest lettering or logo, costume redesign, changing body proportions, whole-body breathing scale, stiff paper-cutout motion, crossfade double images, motion smearing, clipped silhouette, jagged fur edges, background remnants, aggressive villain expression, generic innocent baby-rabbit personality, weapons, Chinese text or watermark.
 ```
 
-15 秒品牌影片不在目前製作範圍。生成後仍需核對 logo、解剖、透明邊緣與真實播放效果；提示詞不是品質驗收結果。
+15 秒品牌影片不在目前製作範圍。生成後仍需核對素面胸口、解剖、透明邊緣與真實播放效果；提示詞不是品質驗收結果。

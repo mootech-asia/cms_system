@@ -1,5 +1,7 @@
 # Moo Rabbit（兔比）｜MOOTECH cms_system 事業部吉祥物
 
+2026-12-15 素面背心設計版收錄[設定板與四視圖](01_character/README.md)。後續製作請逐件查閱[新版規格與驗收條件](PRODUCTION_SCOPE.md)。
+
 > **排程：兔比完整設定排在轉盤活動（`event/20261111_lucky_wheel/`）完成之後。** 轉盤要用的兔比動態在活動勾選表追蹤，不等本包。
 
 兔比是 MOOTECH **cms_system 事業部**的吉祥物，和集團吉祥物「熊北（Mootech Bear）」同一個世界觀、同一套配件與渲染質感。
@@ -9,7 +11,7 @@
 - 角色設定與高清四視圖：[`01_character/`](01_character/README.md)（已製作，待審）
 - 美術需求（規格＋GPT 提示詞）：[`ART_REQUIREMENTS.md`](ART_REQUIREMENTS.md)
 - 交付勾選表：[`DELIVERY_CHECKLIST.md`](DELIVERY_CHECKLIST.md)，核對：`python3 scripts/check_delivery.py brand/moo-rabbit/DELIVERY_CHECKLIST.md`
-- 熊北參考圖：[`../../event/20261111_lucky_wheel/reference/`](../../event/20261111_lucky_wheel/reference/)（來源：官網 repo `mootech-asia/mootech_website` 的 `brand/moo-bear/`）
+- 熊北參考圖：[熊北新版設定與四視圖](https://github.com/mootech-asia/mootech_website/tree/design/mascot-plain-vests/brand/moo-bear/01_character)（來源：官網 repo `mootech-asia/mootech_website` 的 `brand/moo-bear/`）
 
 ## 資料夾分類（比照熊北）
 
@@ -35,7 +37,7 @@
 | 風格 | 科技 × 親和 × 專業（同熊北） |
 | 比例 | Q 版偏寫實，頭身比約 1：3；身高約 150 cm（不含耳朵） |
 | 性格 | 聰明、機智、靈活、狡黠幽默（Clever / Witty / Nimble / Mischievous） |
-| 配件 | 與熊北相同：科技墨鏡、發光耳機、深藍泡泡背心＋MOOTECH 標誌、深灰連帽內搭 |
+| 配件 | 與熊北相同：科技墨鏡、發光耳機、深藍素面泡泡背心、正面拉鍊、深灰連帽內搭 |
 
 ## 使用原則（沿用熊北）
 
@@ -47,6 +49,6 @@
 
 ## 交付與下載
 
-36 項素材的提交狀態與審核欄以交付勾選表為準。[分類歸檔](https://github.com/mootech-asia/mootech_website/tree/claude/inspiring-hypatia-rpjq0j/brand/moo-rabbit) · [素材 ZIP](https://github.com/mootech-asia/mootech_website/raw/refs/heads/claude/inspiring-hypatia-rpjq0j/brand/moo-rabbit.zip) · [來源與尺寸紀錄](source/README.md)。
+36 項素材的提交狀態與審核欄以交付勾選表為準。[新版設計歸檔](https://github.com/mootech-asia/mootech_website/tree/design/mascot-plain-vests/brand/moo-rabbit) · [來源與尺寸紀錄](source/README.md)。
 
 - [生成提示詞：角色鎖定、設定圖、四段動態與各類素材](GENERATION_PROMPTS.md)

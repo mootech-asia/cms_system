@@ -3,6 +3,13 @@
 
 # cms_system — Codex／Claude 交接
 
+## 2026-12-15｜兔比與熊北素面背心設計版
+
+- 交付在 `design/mascot-plain-vests`。中央統整兩個品牌資料夾，總監指派④製作角色設定與四視圖、⑤盤點後續製作、⑥獨立核對。使用者指定衍生素材待未來製作，本輪不部署。
+- 每角一份設定板及四個獨立角度。深海軍藍背心保留縫線、布紋與正面拉鍊，兩角在比例小圖中同樣素面。兔比的英文性格與漂流宇宙設定同步到製作說明。
+- ④／⑤自檢、總監審核與⑥獨立複核通過。核對兩張板、八視角、透明邊緣、布料特寫、比例欄及兩庫兔比鏡像。製作表包含兔比品牌 37 項、轉盤 5 個圖槽、A9 29 個圖槽；熊北 37 份品牌檔、24 個網站輸出。
+- 交接入口：[兔比逐項規格與驗收](brand/moo-rabbit/PRODUCTION_SCOPE.md)、[熊北設計分支與規格](https://github.com/mootech-asia/mootech_website/blob/design/mascot-plain-vests/brand/moo-bear/PRODUCTION_SCOPE.md)。
+
 ## 2026-12-14｜Lucky Wheel 正式入口的兔比背心
 
 - 使用者提供 Skip 旁胸口仍有公司標的實景。總監指定④複用已審五份原圖，②／③由中央承辦入口套用與版本更新，⑥獨立驗收。依 event-workflow 追實際圖槽，依 character-motion-rabbit 核對四段全姿勢動畫。

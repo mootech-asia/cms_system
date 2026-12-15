@@ -108,8 +108,7 @@ description: "在 cms_system 的 event/ 底下新增或修改任何活動頁（�
    **共用基準幀**：所有吉祥物 GIF 第一幀＝最後一幀＝同一張 `base-frame.png`，每段可不同長度，依各自metadata在共同接點切換（秒數依演出，不固定2／3秒）→
    無縫循環、可隨時換動作；程式（`showMascot`）在一輪結束時才切換，`check_delivery.py` 會驗證頭尾與基準幀。
 3. 吉祥物形象一律以品牌包為準：Moo Rabbit `brand/moo-rabbit/`（cms_system 事業部）、熊北官方
-   `mootech-asia/mootech_website` 的 `brand/moo-bear/`。生成時附四視圖＋官方 MOOTECH logo
-   （藍綠→黃綠漸層的「不可能 M」，不是橘色 M）。驗收時放大檢查**背心字樣拼字**（AI 常拼錯）。
+   `mootech-asia/mootech_website` 的 `brand/moo-bear/`。生成時附兩隻角色各自的新版四視圖。正側面、背面、特寫與動畫逐幀核對背心，保留絎縫與原配色，胸前布面保持素面。
 4. `docs/DELIVERY_CHECKLIST.md`：路徑以活動根目錄為基準；每個交付物一列（提交☐/☑、尺寸、交付路徑、commit、審核）。GPT 只能打「提交」勾並填
    commit；「審核」欄由我們填。進度與真偽一律用腳本：
    `python3 scripts/check_delivery.py <勾選表>`（`--all` 看全部）。腳本會擋：仍是佔位圖（sha256 指紋，
@@ -149,7 +148,7 @@ description: "在 cms_system 的 event/ 底下新增或修改任何活動頁（�
 - 主標只是系統字打在招牌上 → 要做成客製 Logo 字（字形、立體、融入活動主題元素），見範本需求單「主視覺文字」
 - GPT 交付時順手改了版面（例：把吉祥物縮小）→ 收檔時 `git diff` 檢查 css/js/html，違反使用者已定案的版面要改回並在回報說明
 
-- 背心字樣拼錯、logo 顏色不是官方漸層
+- 兩隻角色背心仍有刺繡、圖標、字樣或去標殘影
 - 角色在畫布裡太小（應佔畫布寬八成）
 - 動態「忽大忽小」：整隻角色在縮放（用逐幀外框寬度量測，沒有手部動作卻變化 >10% 就退回）；鏡頭要固定
 - 「透明」其實是畫上去的棋盤格
