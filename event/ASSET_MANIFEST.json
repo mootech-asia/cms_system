@@ -9764,6 +9764,13 @@
       "path": "source/3d/meow_palm_SRC047_mouse",
       "purpose": "R2 核定修復銀灰鼠高品質 GLB、形變及骨架雙工程、透明結算圖",
       "files": 6
+    },
+    {
+      "event": "20261222_porters_surprise",
+      "category": "3d",
+      "path": "source/3d/porters_surprise_SRC001_paw_bark",
+      "purpose": "原骨架加四掌肉球、原叫聲嘴部形變、實際點擊與音訊同步驗證",
+      "files": 10
     }
   ],
   "cleanup": {
@@ -9910,6 +9917,12 @@
       "id": "CODE004",
       "path": "assets/js/world/world.js",
       "purpose": "三場景的風、流水、植栽、浮塵與飛鳥（SRC033／036）"
+    },
+    {
+      "event": "20261222_porters_surprise",
+      "id": "CODE007",
+      "path": "assets/js/porter-details.js",
+      "purpose": "現有皮膚四掌肉球幾何及原叫聲音量包絡"
     }
   ]
 }
