@@ -204,6 +204,7 @@
 | 3D036 | [meow_palm_3D036_item-score.glb](../assets/3d/models/meow_palm_3D036_item-score.glb) | 加分數道具：星形向上箭頭，打到加 20 分（SRC048） | 依原交付規格 | 音訊依音量配置；不得削波 · glb | `items.list.2.glb` |
 | 3D037 | [meow_palm_3D037_item-lady.glb](../assets/3d/models/meow_palm_3D037_item-lady.glb) | 白色美女貓，擺姿勢與受驚動畫，誤打扣 20 分（SRC046 R2） | 依原交付規格 | 音訊依音量配置；不得削波 · glb | `items.list.3.glb` |
 | 3D038 | [meow_palm_3D038_prop-material-atlas.webp](../assets/3d/textures/meow_palm_3D038_prop-material-atlas.webp) | 三場景細節貼圖：皮革、拉絲金屬、消光金屬與帆布（SRC051 R2） | 1024×1024 | 不透明 · webp | `world.maps.prop_material_atlas` |
+| 3D039 | [meow_palm_3D039_material-detail-r3.webp](../assets/3d/textures/meow_palm_3D039_material-detail-r3.webp) | R3 專用金屬反射、皮面褶皺、葉脈及菌菇材質（保留 SRC051 R2 木紋） | 1024×1024 | 不透明 · webp | `world.maps.material_detail_r3` |
 
 ## 程式生成的動態／3D 物件
 
@@ -216,6 +217,7 @@
 | CODE003 | [assets/js/overlay.js](../assets/js/overlay.js) | 第三人稱特效與喵喵的前後遮擋 |
 | CODE004 | [assets/js/world/world.js](../assets/js/world/world.js) | 三場景的風、流水、植栽、浮塵與飛鳥（SRC033／036） |
 | CODE005 | [assets/js/world/detail-textures.js](../assets/js/world/detail-textures.js) | 54 個場景材質表面真實位圖投影細節（SRC051） |
+| CODE006 | [assets/js/world/refine-materials.js](../assets/js/world/refine-materials.js) | R3 原獎盃平滑法線與反射材質、椅墊、籃球、植被表面精修 |
 
 ## 製作原稿
 
@@ -275,7 +277,7 @@
 | 3D 物件與貼圖 | [source/3d/meow_palm_SRC047_mouse](../source/3d/meow_palm_SRC047_mouse) | R2 核定修復銀灰鼠高品質 GLB、形變及骨架雙工程、透明結算圖 | 6 |
 | 圖片 | [source/images/meow_palm_SRC049_menu_result](../source/images/meow_palm_SRC049_menu_result) | 主選單頂端延伸及結算五列深藍織紋／紅金底板、來源與三尺寸實際試接 | 11 |
 | 圖片 | [source/images/meow_palm_SRC050_full_screen](../source/images/meow_palm_SRC050_full_screen) | 核准全畫面主選單及結算背景母稿、連續布局及實際繁中試接 | 7 |
-| 3D 物件與貼圖 | [source/3d/meow_palm_SRC051_surface_detail](../source/3d/meow_palm_SRC051_surface_detail) | 三場景細緻貼圖母稿、138 primitive 全量盤點及 54 個 runtime mesh 遊戲驗證 | 10 |
+| 3D 物件與貼圖 | [source/3d/meow_palm_SRC051_surface_detail](../source/3d/meow_palm_SRC051_surface_detail) | 三場景表面盤點、R2 木紋與 R3 金屬法線／皮革／植被返工，母稿與同視角驗證 | 24 |
 
 ## 製作／替換驗收
 

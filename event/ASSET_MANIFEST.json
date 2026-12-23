@@ -8647,6 +8647,21 @@
     },
     {
       "event": "20261223_meow_palm",
+      "id": "3D039",
+      "category": "3d",
+      "path": "assets/3d/textures/meow_palm_3D039_material-detail-r3.webp",
+      "purpose": "R3 專用金屬反射、皮面褶皺、葉脈及菌菇材質（保留 SRC051 R2 木紋）",
+      "bytes": 440546,
+      "sha256": "455850a63c34f2c933197f16e97f26324e25e5f38eefdb95aec7526be9a7281e",
+      "width": 1024,
+      "height": 1024,
+      "transparency": "不透明",
+      "slots": [
+        "world.maps.material_detail_r3"
+      ]
+    },
+    {
+      "event": "20261223_meow_palm",
       "id": "IMG076",
       "category": "images",
       "path": "assets/images/ui/meow_palm_IMG076_load-gym.webp",
@@ -9861,8 +9876,8 @@
       "event": "20261223_meow_palm",
       "category": "3d",
       "path": "source/3d/meow_palm_SRC051_surface_detail",
-      "purpose": "三場景細緻貼圖母稿、138 primitive 全量盤點及 54 個 runtime mesh 遊戲驗證",
-      "files": 10
+      "purpose": "三場景表面盤點、R2 木紋與 R3 金屬法線／皮革／植被返工，母稿與同視角驗證",
+      "files": 24
     },
     {
       "event": "20261222_porters_surprise",
@@ -10022,6 +10037,12 @@
       "id": "CODE005",
       "path": "assets/js/world/detail-textures.js",
       "purpose": "54 個場景材質表面真實位圖投影細節（SRC051）"
+    },
+    {
+      "event": "20261223_meow_palm",
+      "id": "CODE006",
+      "path": "assets/js/world/refine-materials.js",
+      "purpose": "R3 原獎盃平滑法線與反射材質及椅墊、籃球、植被表面精修"
     },
     {
       "event": "20261222_porters_surprise",
