@@ -210,3 +210,8 @@
 | IMG105 | [meow_palm_IMG105_tally-carry.webp](../assets/images/ui/meow_palm_IMG105_tally-carry.webp) | 結算保留分數深藍金邊底板 | 656×88 alpha | `art.tally-carry.file` |
 | IMG008 | [meow_palm_IMG008_count-rat.webp](../assets/images/ui/meow_palm_IMG008_count-rat.webp) | R2 核定銀灰鼠結算透明小圖 | 260×260 alpha | `art.count-rat.file` |
 主選單只補頂端既有藍色速度線，未改標題與主畫面原構圖。
+
+## SRC050 全畫面主視覺 R4 已核定
+- IMG001 全畫面連續機台主選單主視覺：780×1560，`art.keyart.file`， [WebP](../assets/images/ui/meow_palm_IMG001_keyart.webp)。
+- IMG106 全畫面連續結算得分舞台主視覺：780×1482，`art.result-full.file`， [WebP](../assets/images/ui/meow_palm_IMG106_result-full.webp)。
+SRC049 計數列底板保留。取消分段結果舊橫幅與舞台槽，紀錄／抽寶使用原圖未變。

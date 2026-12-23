@@ -74,3 +74,7 @@
 - `IMG104` — `meow_palm_IMG104_tally-draws.webp`：結算獲得抽數紅漆金邊底板；656×88。
 - `IMG105` — `meow_palm_IMG105_tally-carry.webp`：結算保留分數深藍金邊底板；656×88。
 - `IMG008` — `meow_palm_IMG008_count-rat.webp`：R2 核定銀灰鼠結算透明小圖；260×260。
+
+
+- `IMG001` — `meow_palm_IMG001_keyart.webp`：全畫面連續機台主選單主視覺；780×1560。
+- `IMG106` — `meow_palm_IMG106_result-full.webp`：全畫面連續結算得分舞台主視覺；780×1482。
