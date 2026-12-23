@@ -68,3 +68,9 @@
 - `IMG066` — `meow_palm_IMG066_mall-value.webp`：CMS 商城方案 30 枚（p12 左右延伸底色）；768×512。
 - `IMG067` — `meow_palm_IMG067_mall-vip.webp`：CMS 商城方案 50 枚（SRC014 原稿右上櫃台區原寸裁切）；768×512。
 - `IMG068` — `meow_palm_IMG068_cover.webp`：CMS 活動卡與活動頁主圖（主視覺原稿裁切）；1280×832。
+
+
+- `IMG103` — `meow_palm_IMG103_tally-count.webp`：結算計數列深藍織紋金屬底板；656×148。
+- `IMG104` — `meow_palm_IMG104_tally-draws.webp`：結算獲得抽數紅漆金邊底板；656×88。
+- `IMG105` — `meow_palm_IMG105_tally-carry.webp`：結算保留分數深藍金邊底板；656×88。
+- `IMG008` — `meow_palm_IMG008_count-rat.webp`：R2 核定銀灰鼠結算透明小圖；260×260。

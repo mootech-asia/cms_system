@@ -200,3 +200,13 @@
 
 | 槽位 | 所屬素材 |
 |---|---|
+
+
+## SRC049 主選單與結算列補美術
+| IMG | 檔案 | 用途 | 尺寸 | 槽位 |
+|---|---|---|---|---|
+| IMG103 | [meow_palm_IMG103_tally-count.webp](../assets/images/ui/meow_palm_IMG103_tally-count.webp) | 結算計數列深藍織紋金屬底板 | 656×148 alpha | `art.tally-count.file` |
+| IMG104 | [meow_palm_IMG104_tally-draws.webp](../assets/images/ui/meow_palm_IMG104_tally-draws.webp) | 結算獲得抽數紅漆金邊底板 | 656×88 alpha | `art.tally-draws.file` |
+| IMG105 | [meow_palm_IMG105_tally-carry.webp](../assets/images/ui/meow_palm_IMG105_tally-carry.webp) | 結算保留分數深藍金邊底板 | 656×88 alpha | `art.tally-carry.file` |
+| IMG008 | [meow_palm_IMG008_count-rat.webp](../assets/images/ui/meow_palm_IMG008_count-rat.webp) | R2 核定銀灰鼠結算透明小圖 | 260×260 alpha | `art.count-rat.file` |
+主選單只補頂端既有藍色速度線，未改標題與主畫面原構圖。
