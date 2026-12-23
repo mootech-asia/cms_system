@@ -261,3 +261,10 @@
 - 16 個候選音效要不要用、哪幾個要換。
 - 抽數偏多：模擬每 1 CREDIT 平均得 8～18 抽，而紋章可換回 CREDIT，正式機率要很低，否則送出多於收進。目前抽寶是固定順序的測試結果。
 - 畫面滑滿一個寬度約轉 114°，是照搬波特的數值，需在手機上確認會不會太快。
+
+
+## 2026-12-23 22:23｜SRC046／047 角色 R1 美術交付
+- 美女貓：核定白毛紅結；`source/3d/meow_palm_SRC046_lady/lady.glb`、可編輯 `lady-rig.blend`，23,758 tris／1024²、18 joints、20 肉球、Lady_Idle 2.0s／Lady_Hit .7083s、2m 台座全高。三場本地正常入口後固定試接已畫面確認。
+- 老鼠：`source/3d/meow_palm_SRC047_mouse/rat.glb`、`rat-morph.blend`、`rat-rig-source.blend`，2,807 tris／512²、runtime 無骨架、Blink/Startled 順序固定、`count-rat.png` 140×140 透明。
+- Claude：請以此次 source GLB 候選接入，按原規則更新 items.list[].glb、props.rat、結算小圖；美術未改程式或 main。三場瀏覽器 390×844 皆載入，未驗實體 Android/iPhone／整局或有聲錄影，請勿標記已完成正式站驗收。
+- 順序後續：先完成波特肉球與點擊叫聲時嘴部同步；再盤點街場、體育場、森林所有未貼圖道具（重點座椅、獎杯），保留已核准造型。SRC048 好道具發光精修仍待交付。
