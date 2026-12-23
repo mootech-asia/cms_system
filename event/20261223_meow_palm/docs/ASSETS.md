@@ -155,6 +155,7 @@
 | 3D 物件與貼圖 | [source/3d/meow_palm_SRC005_targets](../source/3d/meow_palm_SRC005_targets) | 木箱、金箱、老鼠與碎裂原稿及模型 | 7 |
 | 音效 | [source/sounds/meow_palm_SRC006_skills](../source/sounds/meow_palm_SRC006_skills) | 三招立體聲 WAV 母帶，與試播工程同版 | 3 |
 | 音效 | [source/sounds/meow_palm_SRC041_bell](../source/sounds/meow_palm_SRC041_bell) | 開局倒數與開戰雙鐘 | 4 |
+| 圖片 | [source/images/meow_palm_SRC043_viewkey](../source/images/meow_palm_SRC043_viewkey) | 視角切換雙態光學鏡頭、準心及實測證據；未發布 | 7 |
 | 圖片 | [source/images/meow_palm_SRC008_controls](../source/images/meow_palm_SRC008_controls) | 第 07 批機台元件、無字主圖、新版立體肉球字標與四語試套 | 43 |
 | 圖片 | [source/images/meow_palm_SRC009_arcade](../source/images/meow_palm_SRC009_arcade) | 機台金屬件、音效開關、選關圖、招式、紋章、四語試套與介面對照 | 58 |
 | 3D 物件與貼圖 | [source/3d/meow_palm_SRC010_fit](../source/3d/meow_palm_SRC010_fit) | 練武場與老鼠座標試接副本、三視角及檢查結果 | 7 |

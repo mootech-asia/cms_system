@@ -8629,6 +8629,13 @@
       "path": "source/sounds/meow_palm_SRC041_bell",
       "purpose": "開局倒數與開戰雙鐘",
       "files": 4
+    },
+    {
+      "event": "20261223_meow_palm",
+      "category": "images",
+      "path": "source/images/meow_palm_SRC043_viewkey",
+      "purpose": "視角切換雙態光學鏡頭及第一人稱準心、可編輯 SVG 與實測證據；本機 trial43",
+      "files": 7
     }
   ],
   "cleanup": {
