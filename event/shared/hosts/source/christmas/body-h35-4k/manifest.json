@@ -1,0 +1,32 @@
+{
+  "original": "Christmas_Jiyoon_Body_H35_4K.glb",
+  "bytes": 188176700,
+  "sha256": "ddef545503c02459d51211778943fa5abd741c48477adac3ea035edfd3e06032",
+  "triangles": 4924594,
+  "vertices": 2558463,
+  "parts": [
+    {
+      "file": "Christmas_Jiyoon_Body_H35_4K.glb.part01",
+      "bytes": 48000000,
+      "sha256": "aa7465de31c890a62bd1f3af2df76b7d5c6909ecd264696d5c00a4074db777a9"
+    },
+    {
+      "file": "Christmas_Jiyoon_Body_H35_4K.glb.part02",
+      "bytes": 48000000,
+      "sha256": "0d9b0c51d67b6b559b8ca1ab9fabd518721e2442066e6f64fe9cce662ae12b12"
+    },
+    {
+      "file": "Christmas_Jiyoon_Body_H35_4K.glb.part03",
+      "bytes": 48000000,
+      "sha256": "49a6f48876a3a96e1664de501cdb00bed422eef1e151548bac2af45c2525b0f7"
+    },
+    {
+      "file": "Christmas_Jiyoon_Body_H35_4K.glb.part04",
+      "bytes": 44176700,
+      "sha256": "23fdbfc2cd7f48968fda6922317f6ac2a2b9f15a1a204d44a1fb1b019192917e"
+    }
+  ],
+  "tripoTask": "ae5a4396-d2f6-4f29-962c-f3e716da793a",
+  "texture": "4K basecolor, metallic-roughness, normal; original GLB no rig",
+  "credits": 70
+}

@@ -1,0 +1,37 @@
+{
+  "original": "Rabbit_Body_H35_4K.glb",
+  "bytes": 192500996,
+  "sha256": "a51beaedd6991ab12f05ba188f0a1272cde6f469eaa02c1ac0bc4cad5e68347a",
+  "triangles": 4997004,
+  "vertices": 2637753,
+  "parts": [
+    {
+      "file": "Rabbit_Body_H35_4K.glb.part01",
+      "bytes": 48000000,
+      "sha256": "bf590e64fc36e21d1f87647a3dc0fc8845beae0500a570d64731b4ab8fb7a7c9"
+    },
+    {
+      "file": "Rabbit_Body_H35_4K.glb.part02",
+      "bytes": 48000000,
+      "sha256": "d43a5fcecf6ce6c8b060a092989733dfa79972301f659eed7adc22e398bba588"
+    },
+    {
+      "file": "Rabbit_Body_H35_4K.glb.part03",
+      "bytes": 48000000,
+      "sha256": "bda058a95d1d95b165286c1b977a27a8829a263b6d29001102d17b7cb6e8c0c0"
+    },
+    {
+      "file": "Rabbit_Body_H35_4K.glb.part04",
+      "bytes": 48000000,
+      "sha256": "2c63d9af1f68b0c1119bcf1d64b2389a5a96ae10e10d74abc033be280c6178f3"
+    },
+    {
+      "file": "Rabbit_Body_H35_4K.glb.part05",
+      "bytes": 500996,
+      "sha256": "aa3b283a4fc2894aef1d88804c68dec92b3c895c72edd3ad5a9b15bfb673de2c"
+    }
+  ],
+  "tripoTask": "4bea5b1f-f287-4795-ac87-4bed87dfe015",
+  "texture": "4K basecolor, metallic-roughness, normal; original GLB no rig",
+  "credits": 70
+}
