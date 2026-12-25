@@ -1,0 +1,86 @@
+{
+  "note": "Stage positions preserved; gift labels adjusted; native 03 alternative stage excluded.",
+  "status": "candidate only",
+  "protected_regions": [
+    {
+      "equal": true,
+      "final": "SHA256=40ace20b7d1a73462a444c230d6318fcfe48f799950f78b4d8eabba0ffd01701",
+      "source": "SHA256=40ace20b7d1a73462a444c230d6318fcfe48f799950f78b4d8eabba0ffd01701",
+      "crop": "crop=200:570:580:550,format=rgb24",
+      "page": "01"
+    },
+    {
+      "equal": true,
+      "final": "SHA256=2034704295a04417ae65bc649c8df0a88d9a8aa4e4aa67e045697bafa8406f81",
+      "source": "SHA256=2034704295a04417ae65bc649c8df0a88d9a8aa4e4aa67e045697bafa8406f81",
+      "crop": "crop=380:206:193:96,format=rgb24",
+      "page": "01"
+    },
+    {
+      "equal": true,
+      "final": "SHA256=9e24bc0d7a419e210fdb5b8f95e2d8dd8ba1e5e834054c5b46f33a53d5e80259",
+      "source": "SHA256=9e24bc0d7a419e210fdb5b8f95e2d8dd8ba1e5e834054c5b46f33a53d5e80259",
+      "crop": "crop=200:570:580:550,format=rgb24",
+      "page": "02"
+    },
+    {
+      "equal": true,
+      "final": "SHA256=2dfeceb4da554cedf24edefa69198a7490f2822ec8508d8ec61eb831fa96cd98",
+      "source": "SHA256=2dfeceb4da554cedf24edefa69198a7490f2822ec8508d8ec61eb831fa96cd98",
+      "crop": "crop=380:206:193:96,format=rgb24",
+      "page": "02"
+    }
+  ],
+  "gift_slots": 12,
+  "board": "3 columns",
+  "outputs": [
+    {
+      "width": 3000,
+      "height": 1138,
+      "file": "event/20261204_christmas_star/assets/source/gui_v2/AR083_before_after.png",
+      "sha256": "30F8DC170CBD4E14A3E94D97792D4112755267C60B3F20705156D81C6DE5B657"
+    },
+    {
+      "width": 780,
+      "height": 1688,
+      "file": "event/20261204_christmas_star/assets/source/gui_v2/christmas-star_gui_01.png",
+      "sha256": "B17FED38F26D2BC751385D20AF75011D7FBB565089739A02EC3DF16D3CDDE262"
+    },
+    {
+      "width": 780,
+      "height": 1688,
+      "file": "event/20261204_christmas_star/assets/source/gui_v2/christmas-star_gui_02.png",
+      "sha256": "AAD9181778558424366FC18EAA25504C5D2BA0171B618EB3D7EC48D5DB1A6E51"
+    },
+    {
+      "width": 780,
+      "height": 1688,
+      "file": "event/20261204_christmas_star/assets/source/gui_v2/christmas-star_gui_03.png",
+      "sha256": "592BB3E054431F415B6C19F7A540B070370E38E94A541C58C606B49395EAB2B1"
+    },
+    {
+      "width": 1500,
+      "height": 1138,
+      "file": "event/20261204_christmas_star/assets/source/gui_v2/christmas-star_gui_board_v1.png",
+      "sha256": "A94D35D5CB587228A54159BE346B3547278AECD5B5726715BA16C0707105CB1F"
+    },
+    {
+      "width": 977,
+      "height": 1610,
+      "file": "event/20261204_christmas_star/assets/source/gui_v2/ar083-native/christmas-star_gui_01_native.png",
+      "sha256": "52D090DE071FE02469E9AA6547BAEF88815DADA6B8F0AF8AB40A652A7AC33544"
+    },
+    {
+      "width": 977,
+      "height": 1610,
+      "file": "event/20261204_christmas_star/assets/source/gui_v2/ar083-native/christmas-star_gui_02_native.png",
+      "sha256": "B6E43CBBBB08BD869218A8CC803154A71CE388B54F59E7A8A4FA80650842FA1E"
+    },
+    {
+      "width": 977,
+      "height": 1610,
+      "file": "event/20261204_christmas_star/assets/source/gui_v2/ar083-native/christmas-star_gui_03_native.png",
+      "sha256": "4F094041EE89A4836D87EE4F26C0B946BE3BF040B99A5FF1AA51F7B0EB3A3265"
+    }
+  ]
+}
