@@ -1,0 +1,46 @@
+{
+  "clips": [
+    {
+      "name": "idle",
+      "duration": 4,
+      "tracks": 70
+    },
+    {
+      "name": "joy_big",
+      "duration": 3,
+      "tracks": 70
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Rabbit_Body",
+      "material": "Rabbit white fur, navy vest and paws",
+      "tris": 19907
+    },
+    {
+      "name": "Rabbit_Ear_L",
+      "material": "Rabbit_Ear_Left",
+      "tris": 1156
+    },
+    {
+      "name": "Rabbit_Ear_R",
+      "material": "Rabbit_Ear_Right",
+      "tris": 1114
+    },
+    {
+      "name": "Rabbit_Headset",
+      "material": "Rabbit_Headset_Metal_and_Plastic",
+      "tris": 871
+    },
+    {
+      "name": "Rabbit_Lenses",
+      "material": "Rabbit_Lenses_Gradient",
+      "tris": 263
+    },
+    {
+      "name": "Rabbit_Zipper",
+      "material": "Rabbit_Zipper_Metal",
+      "tris": 1286
+    }
+  ]
+}

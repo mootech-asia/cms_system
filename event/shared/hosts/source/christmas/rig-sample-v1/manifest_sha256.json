@@ -1,0 +1,130 @@
+{
+  "source": "AR066 Christmas 3D candidate only, not runtime or user approved",
+  "files": [
+    {
+      "path": "Christmas_Jiyoon_Rig_Candidate.glb",
+      "bytes": 1693268,
+      "sha256": "11b08cfefb0137f10ddc549bd6d5d59db7df24911004110073ae273767814b41"
+    },
+    {
+      "path": "Christmas_Jiyoon_Rig_Sample.blend",
+      "bytes": 24564070,
+      "sha256": "a8b48a1e2961929d31321c873543e7d03b65838688538700d406aec8ff7680b5"
+    },
+    {
+      "path": "Christmas_Jiyoon_Rig_Sample.glb",
+      "bytes": 18278508,
+      "sha256": "a13f3e59592d1cfc61cf035a7627809af3b81678155e95e949be8ab105969786"
+    },
+    {
+      "path": "Christmas_idle_front_side.mp4",
+      "bytes": 410119,
+      "sha256": "85cf50010cc58f6d7c83bd8a982a19279bededd09a5fd130b134e349ad1296f8"
+    },
+    {
+      "path": "Christmas_joy_big_front_side.mp4",
+      "bytes": 502513,
+      "sha256": "93bd43ba58353351fb89c72d3b388397f56b4f7d533e0af52883d7110d2c799e"
+    },
+    {
+      "path": "Christmas_motion_contact_sheet.jpg",
+      "bytes": 337300,
+      "sha256": "7f0e2e25423924ebb5bc445f03eca0a22a56f50562c122e64b36091e8f19df25"
+    },
+    {
+      "path": "Christmas_motion_review.mp4",
+      "bytes": 828155,
+      "sha256": "dfa3a3e46fd347234fac4928236f0cbd1892e962815ed511dead5c2a5581c0dd"
+    },
+    {
+      "path": "Christmas_mouth_morph_review.jpg",
+      "bytes": 183339,
+      "sha256": "6b082449c1d737bcf82bb66fde0648ba5e384de8cd780320a553c28b80f35a3d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6203,
+      "sha256": "3c1e5137bd2e17ec5f0d6fba15e6f18277b88cd965b83de995e2dc4263ed1b90"
+    },
+    {
+      "path": "build.py",
+      "bytes": 19260,
+      "sha256": "d13045680b055fa16ef6b2cb761997d042baf29eeca0881b6e61c3654df91ab5"
+    },
+    {
+      "path": "check_deformation.py",
+      "bytes": 1316,
+      "sha256": "9e72f83864bdc5730403e6295a357066c267a3908ca7a2ef1eab44ca7c8000ba"
+    },
+    {
+      "path": "christmas-lod.mjs",
+      "bytes": 698,
+      "sha256": "c4be5d022916232931ea42ebd89c271c4c95cef942978a856a9046470fd9bc67"
+    },
+    {
+      "path": "deformation_check.json",
+      "bytes": 8919,
+      "sha256": "24b71e452d95a6ed6ad7656783f4051d6f9713ebac7293c3fa304da5142efaf2"
+    },
+    {
+      "path": "face_blink_1.png",
+      "bytes": 485610,
+      "sha256": "94cfc41a95148f47ee83628d296d7fa65d5daa9f78ad8cb5e872572aeeca0592"
+    },
+    {
+      "path": "game_idle_0.042.png",
+      "bytes": 81846,
+      "sha256": "02b1bf61aee4f446eead932433e71ba76ec415f1254b78adc19079015bbd637e"
+    },
+    {
+      "path": "game_joy_big_1.042.png",
+      "bytes": 79619,
+      "sha256": "7af5c5c8de67227159f3b730f06f250cc915c2bd3ba61cbcc93a022f17bf1147"
+    },
+    {
+      "path": "measure_geometry.py",
+      "bytes": 1752,
+      "sha256": "17d91c4313a1b858805b6b525f4947aecc06b18e97372bb02a6530d2ed2681b0"
+    },
+    {
+      "path": "pack_runtime.mjs",
+      "bytes": 3131,
+      "sha256": "86b62bc847cd27ef3b6b6a03a0fde6090f2c370a68440a1bb131b22cc4a9b240"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 26606,
+      "sha256": "83ae5bbf9fab599831a1bd5e5e860079f98d9760842955c1dea3d6a074ef56c7"
+    },
+    {
+      "path": "package.json",
+      "bytes": 222,
+      "sha256": "7a91539d44821a688ec5c31d127d0d4344bbbd2d28ead4be1901b289a8978b35"
+    },
+    {
+      "path": "rig_metrics.json",
+      "bytes": 252837,
+      "sha256": "9e53a79fefd990fec141e176b4e91d5e6c96d5cb393f50acb11ae22ee9252bf0"
+    },
+    {
+      "path": "textures4k/Christmas_Jiyoon_Body_H35_4K_basecolor.jpg",
+      "bytes": 3096100,
+      "sha256": "d82c4d9edef924ef5c1a7fa6d44691231ba3822afd314011dd28b517c20024d1"
+    },
+    {
+      "path": "textures4k/Christmas_Jiyoon_Body_H35_4K_normal.png",
+      "bytes": 11239405,
+      "sha256": "9e4f3fd2874287a3d84d6cb17b85ec1343e53ce859cad827172feeab9ab3a440"
+    },
+    {
+      "path": "textures4k/Christmas_Jiyoon_Body_H35_4K_rm.jpg",
+      "bytes": 2171452,
+      "sha256": "38768eaabf1fa6e9777d433ec4ddc9b5179ea7f299023117a3fc2212852332f4"
+    },
+    {
+      "path": "video_review.json",
+      "bytes": 715,
+      "sha256": "8d590b7fd0ba682fb99687e548e09ee84140ed5d26c21b09f57813bacf8fec65"
+    }
+  ]
+}

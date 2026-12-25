@@ -1,0 +1,32 @@
+{
+  "idle": {
+    "capture_frames": 96,
+    "unique_encoded_jpeg_hashes": 96,
+    "video": {
+      "width": 480,
+      "height": 400,
+      "r_frame_rate": "24/1",
+      "duration": "4.000000",
+      "nb_frames": "96",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "sha256": "85cf50010cc58f6d7c83bd8a982a19279bededd09a5fd130b134e349ad1296f8"
+  },
+  "joy_big": {
+    "capture_frames": 72,
+    "unique_encoded_jpeg_hashes": 72,
+    "video": {
+      "width": 480,
+      "height": 400,
+      "r_frame_rate": "24/1",
+      "duration": "3.000000",
+      "nb_frames": "72",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "sha256": "93bd43ba58353351fb89c72d3b388397f56b4f7d533e0af52883d7110d2c799e"
+  }
+}

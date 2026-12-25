@@ -1,0 +1,130 @@
+{
+  "source_sha256": "a51beaedd6991ab12f05ba188f0a1272cde6f469eaa02c1ac0bc4cad5e68347a",
+  "candidate": "V5 source only, pending user acceptance",
+  "files": {
+    "README.md": {
+      "bytes": 4797,
+      "sha256": "6f76bbd52311dda95dae8769049c45d1863340b05d319181454c79087f42f235"
+    },
+    "Rabbit_Rig_Sample.blend": {
+      "bytes": 40014858,
+      "sha256": "c50ddfb0e802a12115f981a2d431952412301f66b3ab3ee00b80d4ae636624bd"
+    },
+    "Rabbit_Rig_Sample.glb": {
+      "bytes": 18386356,
+      "sha256": "7d368bea6be03f1fb4d68c481b298a5b28965b3f7bd527775f285c20f92d4147"
+    },
+    "build_rabbit.py": {
+      "bytes": 21465,
+      "sha256": "d02152d23c250c4bfe1eb986f764b5431c207b03c2082e69b716ed8922b66d6a"
+    },
+    "qa.py": {
+      "bytes": 2560,
+      "sha256": "51881623756f69f1674a931cd8f761e19171e89a1d7053e0b4fe7b9b51676296"
+    },
+    "qa_reimport.json": {
+      "bytes": 118959,
+      "sha256": "808dd6638f792b2d50f13b7fcc22c4948bd1693aad1fadb33f03dbce61c3c3f5"
+    },
+    "review/capture_final.py": {
+      "bytes": 1937,
+      "sha256": "462d053376c192d9c77e50fcc286f0be4b972f3712e8d7d4f100c07e2262aef7"
+    },
+    "review/face_0.5.png": {
+      "bytes": 933383,
+      "sha256": "a3adc2ad9d65723f6bd92a94a053bb179d5fd2bc98123e7fd0bf098fec14f097"
+    },
+    "review/face_0.png": {
+      "bytes": 924814,
+      "sha256": "1d7627280227c106f27bb7e3a3cde1facf316d4a61ba1af36cc81b1dfe65258a"
+    },
+    "review/face_1.png": {
+      "bytes": 937759,
+      "sha256": "e6b7b4252544abd9acf9c61927d1fc669c08d467ac498db78a10ee8405de54d2"
+    },
+    "review/final.html": {
+      "bytes": 4300,
+      "sha256": "79c5764f057f23dc0e2187c86094adc605dc661b189f5ef3e8f1b3b6ba7bda3a"
+    },
+    "review/game_idle_0.00.png": {
+      "bytes": 77906,
+      "sha256": "8089c92709a38d30f6959a26b5c5daa76c044764f1f2134610cfe390bc5c9701"
+    },
+    "review/game_idle_0.00_390x844.png": {
+      "bytes": 34562,
+      "sha256": "13f98147c8692c12e31a1e0b309efa4ad6db9496f96e5acedd69965a0b9136c8"
+    },
+    "review/game_joy_big_0.50.png": {
+      "bytes": 74137,
+      "sha256": "04e62d4ab67725d0ff5a3c67bccb93cdda06495735d290c5d6947cff3f123600"
+    },
+    "review/game_joy_big_0.50_390x844.png": {
+      "bytes": 31983,
+      "sha256": "3ef818355b502f1be20ecc20b7ce9d85d748f7964bfccae1ec04f051909158d7"
+    },
+    "review/game_joy_big_0.96.png": {
+      "bytes": 75407,
+      "sha256": "b63ac510896103187d4245b77611cbc2bb86d4f8af48996974101616080f4b39"
+    },
+    "review/game_joy_big_0.96_390x844.png": {
+      "bytes": 32902,
+      "sha256": "6650ac25e17465143c5b9068122f78b270bec305b211444e91a396483a5ad2fc"
+    },
+    "review/game_joy_big_1.40.png": {
+      "bytes": 75442,
+      "sha256": "e5018b119194d4bfd3fb98955ef0888c2cc8ec07f0665c07048f4e11975e9555"
+    },
+    "review/game_joy_big_1.40_390x844.png": {
+      "bytes": 32562,
+      "sha256": "21c54543d7cf9dadc64d6720a145b263e842e828c1c595086447e3339afd8dd3"
+    },
+    "review/glb_meta.json": {
+      "bytes": 836,
+      "sha256": "7e7886e675eb9ee6317ce5d9459c033ece097cc6dcc7b2a4522898fb92b04689"
+    },
+    "review/rabbit_idle_front.mp4": {
+      "bytes": 294740,
+      "sha256": "0190720bdc3743394f24d924b9f131aa654cfc869bf74542bf041aba10313a68"
+    },
+    "review/rabbit_idle_front_side.mp4": {
+      "bytes": 519948,
+      "sha256": "0819d298504fe113ee8dce0d0480265dd58c177b819b16d65cf05fd96e5e0826"
+    },
+    "review/rabbit_idle_side.mp4": {
+      "bytes": 194199,
+      "sha256": "92b189c6688ed6d4c730c875a676220abadf922c58be019d7ac941ce36fe3014"
+    },
+    "review/rabbit_joy_big_front.mp4": {
+      "bytes": 290044,
+      "sha256": "47b57f1288cd968d71df3b6e78a31a44df645a35ab68384d0522ce563cf6829a"
+    },
+    "review/rabbit_joy_big_front_side.mp4": {
+      "bytes": 528616,
+      "sha256": "b304f2897fa0dc41e6708db1c4abba12df107e898add0109112456906fb510ff"
+    },
+    "review/rabbit_joy_big_side.mp4": {
+      "bytes": 219639,
+      "sha256": "c128d88b53703754ae68815065bf61581cc146aacbddc9b27e08adc5a21a0958"
+    },
+    "review/rabbit_mouth_geometry_compare.jpg": {
+      "bytes": 131463,
+      "sha256": "8034608aa9df025ed0082a62a8baf68be91ffccd345aab3219a4459ab1123c06"
+    },
+    "review/rabbit_mouth_topology_before_after.jpg": {
+      "bytes": 82323,
+      "sha256": "21c039bef94a048024c3626da0aa0652cfaf012641abb82e74b381898f31e404"
+    },
+    "review/video_qa.json": {
+      "bytes": 759,
+      "sha256": "6ec10a0a44c75de75e59c7f9719f27fb61f154757678a4372be60ca3dc855b9d"
+    },
+    "rig_manifest.json": {
+      "bytes": 73894,
+      "sha256": "bc85bad349f79dc72032eaca08c71b88ffb29eeff4512d512dd719106b09bba1"
+    },
+    "simplify.mjs": {
+      "bytes": 694,
+      "sha256": "656db589869811166620d7704f97b73518882ebe9a5568311bae3a21fb9a4dcf"
+    }
+  }
+}

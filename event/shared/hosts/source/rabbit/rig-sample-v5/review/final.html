@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="UTF-8"><style>html,body{margin:0;background:#151d2d;overflow:hidden}canvas{display:block}</style><script type="importmap">{"imports":{"three":"./three/three.module.min.js","three/addons/":"./three/addons/"}}</script></head><body><script type="module">
+import * as THREE from 'three';import {MeshoptDecoder} from './meshopt_decoder.mjs';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+let mode='game',w=390,h=844;
+const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true,alpha:false});renderer.setSize(w*2,h,false);renderer.setPixelRatio(1);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;renderer.shadowMap.enabled=true;renderer.shadowMap.autoUpdate=false;renderer.shadowMap.type=THREE.PCFSoftShadowMap;document.body.appendChild(renderer.domElement);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x111b2c);
+const environment=new THREE.Scene();environment.background=new THREE.Color(0x526478);
+function panel(x,y,z,sx,sy,col,intensity){let m=new THREE.Mesh(new THREE.PlaneGeometry(sx,sy),new THREE.MeshBasicMaterial({color:col,side:THREE.DoubleSide}));m.material.color.multiplyScalar(intensity);m.position.set(x,y,z);m.lookAt(0,0,0);environment.add(m);}
+panel(-3,3,3,2.3,5,0xffe3bc,3);panel(3,1,3,2,4,0xb7d9ff,2.5);panel(0,4,-2,3.8,1.2,0xc4dcff,3.2);panel(0,0,-5,3,3,0x7693b7,1.4);
+const pmrem=new THREE.PMREMGenerator(renderer);scene.environment=pmrem.fromScene(environment,.035).texture;scene.add(new THREE.HemisphereLight(0xcce6ff,0x534739,1.3));
+const key=new THREE.DirectionalLight(0xffead0,2.0);key.position.set(-3.2,5,4.2);key.castShadow=true;key.shadow.mapSize.set(512,512);key.shadow.camera.left=-2;key.shadow.camera.right=2;key.shadow.camera.top=3;key.shadow.camera.bottom=-2;key.shadow.bias=-.0001;key.shadow.normalBias=.003;scene.add(key);
+const fill=new THREE.DirectionalLight(0xb7d8ff,1.7);fill.position.set(4.4,2.8,4.1);scene.add(fill);const rim=new THREE.DirectionalLight(0xa4c5ff,2.4);rim.position.set(.8,4,-4);scene.add(rim);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(200,200),new THREE.MeshStandardMaterial({color:0x223046,roughness:.65,metalness:.1}));floor.rotation.x=-Math.PI/2;floor.position.y=-.004;floor.receiveShadow=true;scene.add(floor);
+const loader=new GLTFLoader();loader.setMeshoptDecoder(MeshoptDecoder);let g=await loader.loadAsync('../Rabbit_Rig_Sample.glb');scene.add(g.scene);g.scene.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true;}});
+const mixer=new THREE.AnimationMixer(g.scene);
+let cameras=[];function resetCams(){cameras=[0,Math.PI/2].map(a=>{const size=mode==='face'?.74:mode==='game'?8.7:mode==='video'?3.0:3.9;let c=new THREE.OrthographicCamera(-size*w/h/2,size*w/h/2,size/2,-size/2,.1,220);let z=mode==='face'?1.27:1.1;c.position.set(4.4*Math.sin(a),z+(mode==='face'?0:.2),4.4*Math.cos(a));c.lookAt(0,z,mode==='face'?.06:0);return c});}
+window.setMode=(m)=>{mode=m;w=m==='video'?288:390;h=m==='video'?432:844;renderer.setSize(w*2,h,false);resetCams()};window.setMode(mode);
+let active=null,activeName='';function render(){scene.updateMatrixWorld(true);renderer.shadowMap.needsUpdate=true;renderer.setScissorTest(true);for(let i=0;i<2;i++){renderer.setViewport(i*w,0,w,h);renderer.setScissor(i*w,0,w,h);renderer.render(scene,cameras[i]);}renderer.setScissorTest(false);}
+window.draw=(clip,t)=>{if(clip!==activeName){mixer.stopAllAction();active=mixer.clipAction(g.animations.find(a=>a.name===clip));active.setLoop(THREE.LoopOnce,1);active.clampWhenFinished=true;active.play();activeName=clip}active.paused=false;mixer.setTime(t);render();return {clip,time:t,triangles:renderer.info.render.triangles};};
+window.expression=(value)=>{mixer.stopAllAction();activeName='';g.scene.traverse(o=>{if(o.morphTargetDictionary){for(const [n,i] of Object.entries(o.morphTargetDictionary))o.morphTargetInfluences[i]=n==='mouthOpen'?value:0}});render();}
+window.meta={clips:g.animations.map(x=>({name:x.name,duration:x.duration,tracks:x.tracks.length})),meshes:[]};g.scene.traverse(o=>{if(o.isMesh){window.meta.meshes.push({name:o.name,material:o.material.name,tris:o.geometry.index?.count/3})}});window.draw('idle',0);window.ready=true;
+</script></body></html>
