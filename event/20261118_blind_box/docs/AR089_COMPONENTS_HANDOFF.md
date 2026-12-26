@@ -1,0 +1,9 @@
+# AR-089 Claude 接入交接｜沙漠寶箱
+熊隊長已認可 V1。先 fetch CMS 最新，不可 force push，原始素材分支 art/gui-2026。原稿 event/20261118_blind_box/assets/source/gui_v2/components/ar089-v1/，README_AR089_COMPONENTS_v1.md、AR089_COMPONENTS_METRICS_v1.json、QA、PROMPTS、原生母圖及三張審稿圖同一上層。
+1. 保留原 3D 六箱、環形手勢、精靈與場景、正式 Logo、金箱/綠松石、現有 SVG 獎品及商城車圖示、原音、獎率/抽取邏輯。沙漠是 CMS 獨立活動，不得套入遊戲中心每日補充新規。原 IMG017 主要鍵仍同一尺寸／材質，#btnAction/#btnReveal/#btnShop 依頁面尺度同660×198可見原圖比例；原 SHOP 連結、i18n 與左側購物車 DOM 保留。原 #status/#chances、單/批次、取消、Skip、零次判斷不動。
+2. 新外觀 #pickHint 放原 period 空間、避免精靈腰帶/煙尾及箱子，不再壓角色。仍是原 role=status 和 tapHint/實際提示文案；主頁原 6 箱 carousel、#btnPrev/#btnNext 的熱區、拖動/開蓋保持。圖示可用 icon_left/right 等；僅在本活動 opt-in scoped skin，不改 shared PNG 或其它 unbox 活動。
+3. Reveal #treasureDisplay/#revealGrid 使用 vault_alcove / closed / header / floor、plinth/caption/light_* 。#revealGrid 每頁 slice(start,start+resultPageSize) 10 筆；依 actual r、Store.isEmpty(r)、Store.rarityRank(r) / rarityOf(r) 與 edition 逐項對應，不能用 index 猜 rank；保持順序。四級色和標籤用現有翻譯。Try Again 是 Store.isEmpty 的原重抽語義：用中性 plate、無獎圖、無 rarity、無 spotlight；全 retry 時不要造出 highest prize。只對當頁實際最高的第一個非空結果增亮，其他如級別相同保留順序。兩個封閉拱門只作裝飾，aria-hidden，不能添加假 li、假獎、互動或朗讀項。單/少於10/其它分頁可用各模組重新排列；不要把固定十格 backdrop 當唯一布局，也不改 reveal count、btnPrevPage、btnRevealAll、領取/下一頁。保留揭曉前隱藏及 fallback。
+4. .ev-card--rules/#rulesList、#recordList/#recordEmpty 使用暖紙規則與紀錄面板，原三條規則、次數、稀有度、record pager、真實日期與紀錄保持；空記錄不造假。規則數字由 CSS/DOM，不烘進圖片；不要疊兩個空皇冠。日期/跑馬燈及語言依需求單新外觀規則，保留實際語系變更可用，不改獎項或發送行為。generic close 僅套既有 dialog，不新增。
+5. 所有槽位真 alpha；metrics 給九宮格 px；主鍵中央有珠寶，保持固定比例（所有同尺寸）。保留原 native focus 和 disabled semantics、最小44px熱區、主鍵56px優先，字體正文14px/鍵16px，4.5:1，三語長名可換行或增大 cell，不裁獎名。
+6. 先做獨立 ?ui=new 預覽（如果現有已做先核對，不重複）。Chrome 320/390、短屏、en/ko/th/zh（實際開放 locale）、實際模擬單抽、十連／全retry、各等級測試資料、多頁或部分最後頁、領取、Skip、次數耗盡、記錄空/有資料、長獎名、音效、reduced motion、3D形象和滑動、缺圖回退；shared 單元回歸魔幻卡包及甜點王國。實體手機另驗，貼實機畫面，熊隊長認可才切正式。不可新增扣費或修改正式玩法。
+完成：45 PNG、6 原生，靜態圖、metrics/SHA、提示詞，沒有實際操作/真機或程式改動。以現行 source、最新使用者決議及各活動保存資料為權威。

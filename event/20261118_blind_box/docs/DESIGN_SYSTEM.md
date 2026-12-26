@@ -58,3 +58,9 @@ CMS en/ko/th，zh 內部，缺譯 en；本活動沒有遊戲中心每日補充�
 ### 貼到新對話
 
 > 接手 沙漠寶箱｜Desert Treasure Blind Box，先更新 CMS 最新分支，讀 AGENTS.md、CLAUDE.md、HANDOFF.md、event/DESIGN_SYSTEMS.md、此文件及其來源（若新版本有變先核對差異）。依共用技能庫選技能。保留已定案造型與資料/玩法邊界；先按任務做實際代表狀態的前後對比，分開記錄功能模擬、真機視覺驗收、使用者認可與發布。不自行扣點、不把候選改正式版。
+
+## 8. AR-089 V1 核准獨立元件（2026-12-26）
+- 砂岩拱門、綠松石、深綠絨布與暖紙；稀有度四級保持 common #C99A4F／rare #2BB5A7／epic #C2334D／legendary #FFD36B。原精靈、金箱、手勢、獎品 SVG 及玩法不變。
+- 四級底座、空 outcome 中性 plate、四級透明 light（Screen、僅真正揭曉獎品）、標籤、寶庫模組、提示、規則紀錄暖紙框、共用主次鍵與箭頭。固定十格背景兩封閉拱門為裝飾而非獎品，其他結果數量用模組；實際獎品及 rarity 由 Store 與 DOM；原 IMG017 主鍵 660×198 可見同尺度，Shop/Open/Collect 共用。無文字或數字素材。所有獨立圖 RGBA、10px 外緣，192px glyph；可伸展件依 metrics 九宮格；中心飾珠採固定比例。
+- 320/390 靜態縮圖與 24/44px 檢查完成，不是 Chrome 實測。實裝必驗 44px hit、4.5:1、14/16px 字級、安全區、多語與實際長獎名、retry/empty/多頁、原3D、其他共享活動回歸。
+- [Claude 接入交接](AR089_COMPONENTS_HANDOFF.md) · [原稿及規格](../assets/source/gui_v2/README_AR089_COMPONENTS_v1.md)。45 PNG＋6 母圖，待預覽與使用者認可後上線。

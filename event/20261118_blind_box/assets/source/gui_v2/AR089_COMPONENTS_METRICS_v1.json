@@ -1,0 +1,852 @@
+{
+  "plinth_common": {
+    "file": "plinth_common.png",
+    "group": "rarity",
+    "size": [
+      340,
+      148
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      330,
+      138
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "actual result rarity; same silhouette and center; overlay original official icon",
+    "source": "GPT ImageGen"
+  },
+  "caption_common": {
+    "file": "caption_common.png",
+    "group": "rarity",
+    "size": [
+      260,
+      118
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      250,
+      108
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      31,
+      66,
+      31,
+      66
+    ],
+    "note": "blank two-line plate; label & reward name DOM, no baked values",
+    "source": "GPT ImageGen"
+  },
+  "plinth_empty": {
+    "file": "plinth_empty.png",
+    "group": "rarity",
+    "size": [
+      340,
+      148
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      330,
+      138
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "Store.isEmpty only; no rank, no object or prize glow",
+    "source": "GPT ImageGen"
+  },
+  "caption_empty": {
+    "file": "caption_empty.png",
+    "group": "rarity",
+    "size": [
+      260,
+      118
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      250,
+      108
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      31,
+      66,
+      31,
+      66
+    ],
+    "note": "Store.isEmpty only; original retry text, no rank",
+    "source": "GPT ImageGen"
+  },
+  "plinth_rare": {
+    "file": "plinth_rare.png",
+    "group": "rarity",
+    "size": [
+      340,
+      148
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      330,
+      138
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "actual result rarity; same silhouette and center; overlay original official icon",
+    "source": "GPT ImageGen"
+  },
+  "caption_rare": {
+    "file": "caption_rare.png",
+    "group": "rarity",
+    "size": [
+      260,
+      118
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      250,
+      108
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      31,
+      66,
+      31,
+      66
+    ],
+    "note": "blank two-line plate; label & reward name DOM, no baked values",
+    "source": "GPT ImageGen"
+  },
+  "plinth_epic": {
+    "file": "plinth_epic.png",
+    "group": "rarity",
+    "size": [
+      340,
+      148
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      330,
+      138
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "actual result rarity; same silhouette and center; overlay original official icon",
+    "source": "GPT ImageGen"
+  },
+  "caption_epic": {
+    "file": "caption_epic.png",
+    "group": "rarity",
+    "size": [
+      260,
+      118
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      250,
+      108
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      31,
+      66,
+      31,
+      66
+    ],
+    "note": "blank two-line plate; label & reward name DOM, no baked values",
+    "source": "GPT ImageGen"
+  },
+  "plinth_legendary": {
+    "file": "plinth_legendary.png",
+    "group": "rarity",
+    "size": [
+      340,
+      148
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      330,
+      138
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "actual result rarity; same silhouette and center; overlay original official icon",
+    "source": "GPT ImageGen"
+  },
+  "caption_legendary": {
+    "file": "caption_legendary.png",
+    "group": "rarity",
+    "size": [
+      260,
+      118
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      250,
+      108
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      31,
+      66,
+      31,
+      66
+    ],
+    "note": "blank two-line plate; label & reward name DOM, no baked values",
+    "source": "GPT ImageGen"
+  },
+  "light_common": {
+    "file": "light_common.png",
+    "group": "light",
+    "size": [
+      260,
+      274
+    ],
+    "alpha_bbox": [
+      45,
+      43,
+      228,
+      256
+    ],
+    "margin_px": 18,
+    "slice_T_R_B_L_px": null,
+    "note": "Screen overlay behind icon only, true winning result grade; never illuminate retry/closed slot",
+    "source": "GPT ImageGen"
+  },
+  "light_rare": {
+    "file": "light_rare.png",
+    "group": "light",
+    "size": [
+      260,
+      274
+    ],
+    "alpha_bbox": [
+      18,
+      42,
+      224,
+      258
+    ],
+    "margin_px": 16,
+    "slice_T_R_B_L_px": null,
+    "note": "Screen overlay behind icon only, true winning result grade; never illuminate retry/closed slot",
+    "source": "GPT ImageGen"
+  },
+  "light_epic": {
+    "file": "light_epic.png",
+    "group": "light",
+    "size": [
+      260,
+      274
+    ],
+    "alpha_bbox": [
+      29,
+      18,
+      244,
+      256
+    ],
+    "margin_px": 16,
+    "slice_T_R_B_L_px": null,
+    "note": "Screen overlay behind icon only, true winning result grade; never illuminate retry/closed slot",
+    "source": "GPT ImageGen"
+  },
+  "light_legendary": {
+    "file": "light_legendary.png",
+    "group": "light",
+    "size": [
+      260,
+      274
+    ],
+    "alpha_bbox": [
+      13,
+      19,
+      231,
+      257
+    ],
+    "margin_px": 13,
+    "slice_T_R_B_L_px": null,
+    "note": "Screen overlay behind icon only, true winning result grade; never illuminate retry/closed slot",
+    "source": "GPT ImageGen"
+  },
+  "vault_alcove": {
+    "file": "vault_alcove.png",
+    "group": "vault",
+    "size": [
+      252,
+      276
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      242,
+      266
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "modular 3-column vault; closed arch is noninteractive decoration only; never fake entries",
+    "source": "GPT ImageGen"
+  },
+  "vault_alcove_closed": {
+    "file": "vault_alcove_closed.png",
+    "group": "vault",
+    "size": [
+      252,
+      276
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      242,
+      266
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "modular 3-column vault; closed arch is noninteractive decoration only; never fake entries",
+    "source": "GPT ImageGen"
+  },
+  "vault_header": {
+    "file": "vault_header.png",
+    "group": "vault",
+    "size": [
+      740,
+      230
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      730,
+      220
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "modular 3-column vault; closed arch is noninteractive decoration only; never fake entries",
+    "source": "GPT ImageGen"
+  },
+  "vault_floor": {
+    "file": "vault_floor.png",
+    "group": "vault",
+    "size": [
+      740,
+      158
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      730,
+      148
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "modular 3-column vault; closed arch is noninteractive decoration only; never fake entries",
+    "source": "GPT ImageGen"
+  },
+  "vault_10_backplate": {
+    "file": "vault_10_backplate.png",
+    "group": "vault",
+    "size": [
+      740,
+      1270
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      730,
+      1260
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "reference 3×4 ten actual result cells + 2 closed decorative arches; no text or reward. Use modules on partial/reflow pages",
+    "source": "GPT ImageGen"
+  },
+  "rules_panel": {
+    "file": "rules_panel.png",
+    "group": "panel",
+    "size": [
+      740,
+      1000
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      730,
+      990
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      174,
+      80,
+      82,
+      80
+    ],
+    "note": "paper interior; title crown already present; responsive vertical 9slice; no text or records",
+    "source": "GPT ImageGen"
+  },
+  "history_panel": {
+    "file": "history_panel.png",
+    "group": "panel",
+    "size": [
+      740,
+      1000
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      730,
+      990
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      174,
+      80,
+      82,
+      80
+    ],
+    "note": "paper interior; title crown already present; responsive vertical 9slice; no text or records",
+    "source": "GPT ImageGen"
+  },
+  "panel_heading": {
+    "file": "panel_heading.png",
+    "group": "panel",
+    "size": [
+      570,
+      146
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      560,
+      136
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "optional independent heading only when panel does not already include crown",
+    "source": "GPT ImageGen"
+  },
+  "rule_number_chip": {
+    "file": "rule_number_chip.png",
+    "group": "panel",
+    "size": [
+      104,
+      104
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      94,
+      94
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "actual rule index programmatic",
+    "source": "GPT ImageGen"
+  },
+  "generic_dialog_panel": {
+    "file": "generic_dialog_panel.png",
+    "group": "panel",
+    "size": [
+      700,
+      680
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      690,
+      670
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      130,
+      72,
+      72,
+      72
+    ],
+    "note": "only existing generic modal, not new feature",
+    "source": "GPT ImageGen"
+  },
+  "button_primary_normal": {
+    "file": "button_primary_normal.png",
+    "group": "button",
+    "size": [
+      680,
+      218
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      670,
+      208
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "authoritative IMG017 visible 660×198; #btnAction/#btnReveal/#btnShop exactly same geometry. Do not draw another logo or shopping-cart glyph",
+    "source": "existing CMS IMG017 (resized whole original + alpha margin)"
+  },
+  "button_primary_pressed": {
+    "file": "button_primary_pressed.png",
+    "group": "button",
+    "size": [
+      680,
+      218
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      670,
+      208
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "authoritative IMG017 visible 660×198; #btnAction/#btnReveal/#btnShop exactly same geometry. Do not draw another logo or shopping-cart glyph",
+    "source": "existing CMS IMG017 (resized whole original + alpha margin)"
+  },
+  "button_primary_disabled": {
+    "file": "button_primary_disabled.png",
+    "group": "button",
+    "size": [
+      680,
+      218
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      670,
+      208
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "authoritative IMG017 visible 660×198; #btnAction/#btnReveal/#btnShop exactly same geometry. Do not draw another logo or shopping-cart glyph",
+    "source": "existing CMS IMG017 (resized whole original + alpha margin)"
+  },
+  "button_secondary_normal": {
+    "file": "button_secondary_normal.png",
+    "group": "button",
+    "size": [
+      580,
+      172
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      570,
+      162
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "secondary existing link/back/skip when actual link shown; primary hierarchy preserved",
+    "source": "GPT ImageGen"
+  },
+  "button_secondary_pressed": {
+    "file": "button_secondary_pressed.png",
+    "group": "button",
+    "size": [
+      580,
+      172
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      570,
+      162
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "secondary existing link/back/skip when actual link shown; primary hierarchy preserved",
+    "source": "GPT ImageGen"
+  },
+  "button_secondary_disabled": {
+    "file": "button_secondary_disabled.png",
+    "group": "button",
+    "size": [
+      580,
+      172
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      570,
+      162
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "secondary existing link/back/skip when actual link shown; primary hierarchy preserved",
+    "source": "GPT ImageGen"
+  },
+  "hint_plaque": {
+    "file": "hint_plaque.png",
+    "group": "hint",
+    "size": [
+      620,
+      134
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      610,
+      124
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "relocate existing #pickHint to original period space, preserve semantics, original tap glyph",
+    "source": "GPT ImageGen"
+  },
+  "glyph_tap": {
+    "file": "glyph_tap.png",
+    "group": "hint",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      21,
+      10,
+      170,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "rasterized exact original DOM SVG icon, use existing SVG preferred",
+    "source": "existing CMS blind_box_IMG002_icon-tap.svg"
+  },
+  "icon_left_normal": {
+    "file": "icon_left_normal.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only existing buttons; left/right use same square hit area, no change to carousel gesture or close behaviour",
+    "source": "GPT ImageGen"
+  },
+  "icon_left_pressed": {
+    "file": "icon_left_pressed.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only existing buttons; left/right use same square hit area, no change to carousel gesture or close behaviour",
+    "source": "GPT ImageGen"
+  },
+  "icon_left_disabled": {
+    "file": "icon_left_disabled.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only existing buttons; left/right use same square hit area, no change to carousel gesture or close behaviour",
+    "source": "GPT ImageGen"
+  },
+  "icon_right_normal": {
+    "file": "icon_right_normal.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only existing buttons; left/right use same square hit area, no change to carousel gesture or close behaviour",
+    "source": "GPT ImageGen"
+  },
+  "icon_right_pressed": {
+    "file": "icon_right_pressed.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only existing buttons; left/right use same square hit area, no change to carousel gesture or close behaviour",
+    "source": "GPT ImageGen"
+  },
+  "icon_right_disabled": {
+    "file": "icon_right_disabled.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only existing buttons; left/right use same square hit area, no change to carousel gesture or close behaviour",
+    "source": "GPT ImageGen"
+  },
+  "icon_up_normal": {
+    "file": "icon_up_normal.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only existing buttons; left/right use same square hit area, no change to carousel gesture or close behaviour",
+    "source": "GPT ImageGen"
+  },
+  "icon_up_pressed": {
+    "file": "icon_up_pressed.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only existing buttons; left/right use same square hit area, no change to carousel gesture or close behaviour",
+    "source": "GPT ImageGen"
+  },
+  "icon_up_disabled": {
+    "file": "icon_up_disabled.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only existing buttons; left/right use same square hit area, no change to carousel gesture or close behaviour",
+    "source": "GPT ImageGen"
+  },
+  "icon_close_normal": {
+    "file": "icon_close_normal.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only existing buttons; left/right use same square hit area, no change to carousel gesture or close behaviour",
+    "source": "GPT ImageGen"
+  },
+  "icon_close_pressed": {
+    "file": "icon_close_pressed.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only existing buttons; left/right use same square hit area, no change to carousel gesture or close behaviour",
+    "source": "GPT ImageGen"
+  },
+  "icon_close_disabled": {
+    "file": "icon_close_disabled.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only existing buttons; left/right use same square hit area, no change to carousel gesture or close behaviour",
+    "source": "GPT ImageGen"
+  },
+  "chance_badge_ref": {
+    "file": "chance_badge_ref.png",
+    "group": "locked_reference",
+    "size": [
+      650,
+      230
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      640,
+      220
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "existing exact badge reference, original formal art unchanged",
+    "source": "existing CMS IMG020"
+  }
+}

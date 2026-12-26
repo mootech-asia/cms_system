@@ -131,3 +131,7 @@
 | `defaultContent.prizes.3.icon` | `../20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG007_icon-bonus.svg` |
 | `defaultContent.prizes.4.icon` | `../20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG010_icon-gift.svg` |
 | `defaultContent.prizes.5.icon` | `../20261111_lucky_wheel/assets/images/icons/lucky_wheel_IMG008_icon-cash.svg` |
+
+
+## AR-089 V1 獨立 GUI 元件（2026-12-26）
+- [45 PNG＋6原生與 QA](../assets/source/gui_v2/README_AR089_COMPONENTS_v1.md)，維持原精靈、箱、SVG獎品與稀有度，未改 runtime。
