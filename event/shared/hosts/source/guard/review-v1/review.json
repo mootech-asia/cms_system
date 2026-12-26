@@ -1,0 +1,26 @@
+{
+  "front": "+Z",
+  "materialCount": 1,
+  "animationCount": 0,
+  "frames": 36,
+  "meshCount": 1,
+  "remainingAccountPoints": 3610,
+  "points": 60,
+  "floorY": 0,
+  "textureSizes": [
+    "2048x2048",
+    "2048x2048",
+    "2048x2048"
+  ],
+  "sha256": "E5CE4145BFC03180053984D62FCA130CD799B0472717AD88C7FD9FD6DCFEEE5A",
+  "vertices": 13011,
+  "rigged": false,
+  "faces": 21768,
+  "glbBytes": 4669080,
+  "knownIssues": [
+    "white circle baked into single material",
+    "separate costume layers required",
+    "far mesh not made",
+    "no armature or animations"
+  ]
+}
