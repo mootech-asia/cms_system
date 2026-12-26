@@ -15,7 +15,7 @@ window.EventI18n = (function () {
   var DEFAULT_LOCALE = 'en';
   var LOCALE_KEY = 'event_' + window.EVENT_CONFIG.eventId + '_locale';
   var ZH_PREVIEW_KEY = 'event-zh-preview';
-  var URL_LOCALE = null;
+  var URL_LOCALE = window.EVENT_CONFIG.previewArt && /[?&]lang=zh(?:-Hant)?(&|$)/i.test(location.search) ? 'zh' : null;
 
   var STRINGS = {
     'navigation.shop': { en: 'Shop Now', ko: '상점에서 구매', th: 'ซื้อที่ร้านค้า', zh: '前往商城購買' },
@@ -115,7 +115,8 @@ window.EventI18n = (function () {
     if (window.EVENT_HUB && window.EVENT_HUB.lang) return window.EVENT_HUB.lang;
     var inherited = parentLocale();
     if (inherited) return inherited;
-    if (zhPreviewOn()) return 'zh';
+    if (window.EVENT_CONFIG.previewArt && URL_LOCALE === 'zh') return 'zh';
+      if (zhPreviewOn()) return 'zh';
     var saved = URL_LOCALE;
     if (!saved) {
       try { saved = localStorage.getItem(LOCALE_KEY); } catch (e) { /* 用預設 */ }

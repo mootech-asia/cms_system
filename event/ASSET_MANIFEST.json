@@ -10180,6 +10180,132 @@
       ],
       "status": "preview",
       "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG211",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG211_icon-cash-ar085-v5.png",
+      "purpose": "AR-085 V5 簡潔3D獎品候選圖",
+      "bytes": 48788,
+      "sha256": "9f83d060ffabfb46ffe968ab91221d2d36bda45668f944de655ed67b26caae7f",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/icons_v5/lucky-wheel_008_icon-cash_v5.png"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG212",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG212_icon-spin-ar085-v5.png",
+      "purpose": "AR-085 V5 簡潔3D獎品候選圖",
+      "bytes": 52938,
+      "sha256": "bc1d0b5d011221806c2d12ac100ff0856226599ee8dbebd5ae4e57403897814a",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/icons_v5/lucky-wheel_013_icon-spin_v5.png"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG213",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG213_icon-bonus-ar085-v5.png",
+      "purpose": "AR-085 V5 簡潔3D獎品候選圖",
+      "bytes": 50024,
+      "sha256": "0545154d764f19b0b5b43259b60e7e7147676eca935edf57034949e44be4e1f3",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/icons_v5/lucky-wheel_007_icon-bonus_v5.png"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG214",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG214_icon-points-ar085-v5.png",
+      "purpose": "AR-085 V5 簡潔3D獎品候選圖",
+      "bytes": 38899,
+      "sha256": "7afa1ff938ca20f585af3eb6ff91972ed868e9545a1d678fbd6003a069b33a6e",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/icons_v5/lucky-wheel_011_icon-points_v5.png"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG215",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG215_icon-coin-ar085-v5.png",
+      "purpose": "AR-085 V5 簡潔3D獎品候選圖",
+      "bytes": 54168,
+      "sha256": "042a7af380ea6c9882b72f18a1560e3699b22f9acabc4f53438e1759b71f5a1a",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/icons_v5/lucky-wheel_009_icon-coin_v5.png"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG216",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG216_icon-gift-ar085-v5.png",
+      "purpose": "AR-085 V5 簡潔3D獎品候選圖",
+      "bytes": 56662,
+      "sha256": "106766b86e5f03ffa5364381f774414a95011e51c125744d95b10b45dc2a7f76",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/icons_v5/lucky-wheel_010_icon-gift_v5.png"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG217",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG217_icon-thanks-ar085-v5.png",
+      "purpose": "AR-085 V5 簡潔3D獎品候選圖",
+      "bytes": 44386,
+      "sha256": "3a0d2c6c6f3747f22f9408126fa0dba7cd603aadf8ae73d4e14e9d503078b608",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/icons_v5/lucky-wheel_014_icon-thanks_v5.png"
     }
   ],
   "sources": [

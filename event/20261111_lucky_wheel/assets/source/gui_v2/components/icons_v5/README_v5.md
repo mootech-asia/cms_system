@@ -1,0 +1,4 @@
+# AR-085 V5｜七款獎品 icon
+熊隊長退回 V4 過度金屬裝飾，要求乾淨整潔。V5 七種原圖的顏色、獎項語意保留，統一柔光、柔圓飽滿簡約 3D、無裝飾金框、無放射光或寶石。GPT ImageGen 1536×1024 透明原稿（包含七個物件），每格取實際有效 alpha 邊界、去除低 alpha 鬼影，以 8px 安全邊界置於 192×192。QA 附 192/48/24px、深底與白底。沒有文字、刪除原檔或新獎項。無付費服務。
+原稿 `lucky-wheel_icons_native_v5.png`；七個 V5 PNG 為正式候選切片。技能：既定 game-ui-art、event-workflow、mobile-viewport 以及本輪使用 ImageGen；原有 V4 保留。
+提示詞：Seven isolated minimalist premium 3D soft clay/satin enamel game icons in 4×2 grid, transparent background, simple shapes, emerald banknote and cream currency symbol, cobalt circular white arrows, red cream plus, golden star, stacked gold coins, red gift with satin ribbon, red heart with unobtrusive white retry arrow. No baroque trim, gems, thick gold, outlines, sparkles, badges or words. Soft top-left light, consistent scale, 24px legibility.
