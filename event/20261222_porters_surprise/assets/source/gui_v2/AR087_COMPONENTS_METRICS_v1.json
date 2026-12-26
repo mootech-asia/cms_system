@@ -1,0 +1,945 @@
+{
+  "book_cover": {
+    "file": "book_cover.png",
+    "group": "book",
+    "size": [
+      740,
+      940
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      730,
+      930
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      120,
+      115,
+      120,
+      132
+    ],
+    "note": "single portrait, safe interior; do not clip 20 entries or create a new cover navigation step"
+  },
+  "book_page": {
+    "file": "book_page.png",
+    "group": "book",
+    "size": [
+      740,
+      940
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      730,
+      930
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      120,
+      115,
+      120,
+      132
+    ],
+    "note": "single portrait, safe interior; do not clip 20 entries or create a new cover navigation step"
+  },
+  "book_heading_plaque": {
+    "file": "book_heading_plaque.png",
+    "group": "book",
+    "size": [
+      540,
+      136
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      530,
+      126
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      32,
+      115,
+      32,
+      115
+    ],
+    "note": "title drawn by program"
+  },
+  "book_empty_wreath": {
+    "file": "book_empty_wreath.png",
+    "group": "book",
+    "size": [
+      360,
+      360
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      350,
+      350
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "decorative transparent wreath under existing IMG035 idx2 gift; no fake prize"
+  },
+  "walk_instruction_sign": {
+    "file": "walk_instruction_sign.png",
+    "group": "walk",
+    "size": [
+      730,
+      276
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      720,
+      266
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "top guidance only; preserve real garden and walk controls"
+  },
+  "walk_return_plaque": {
+    "file": "walk_return_plaque.png",
+    "group": "walk",
+    "size": [
+      690,
+      124
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      680,
+      114
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      32,
+      64,
+      32,
+      64
+    ],
+    "note": "fixed bottom guidance, no new button"
+  },
+  "treasure_direction_arrow": {
+    "file": "treasure_direction_arrow.png",
+    "group": "walk",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      19,
+      10,
+      173,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only if actual treasure target exists; optional HUD sprite, preserve original 3D depth-test and glint"
+  },
+  "walk_paw_icon": {
+    "file": "walk_paw_icon.png",
+    "group": "walk",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      11,
+      10,
+      181,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "optional return plaque glyph; never change actual gold paw world hit point"
+  },
+  "reward_reveal_ordinary": {
+    "file": "reward_reveal_ordinary.png",
+    "group": "reward",
+    "size": [
+      720,
+      184
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      710,
+      174
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "left medallion for original existing prize icon, right name programmatic; do not reveal before actual prize or create rank"
+  },
+  "reward_reveal_grand": {
+    "file": "reward_reveal_grand.png",
+    "group": "reward",
+    "size": [
+      720,
+      184
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      710,
+      174
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "left medallion for original existing prize icon, right name programmatic; do not reveal before actual prize or create rank"
+  },
+  "footer_tag_normal": {
+    "file": "footer_tag_normal.png",
+    "group": "footer",
+    "size": [
+      252,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      242,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      24,
+      40,
+      24,
+      70
+    ],
+    "note": "same blank collar tag for rules, tickets (informational), history; label by program"
+  },
+  "footer_tag_pressed": {
+    "file": "footer_tag_pressed.png",
+    "group": "footer",
+    "size": [
+      252,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      242,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      24,
+      40,
+      24,
+      70
+    ],
+    "note": ""
+  },
+  "footer_tag_disabled": {
+    "file": "footer_tag_disabled.png",
+    "group": "footer",
+    "size": [
+      252,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      242,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      24,
+      40,
+      24,
+      70
+    ],
+    "note": ""
+  },
+  "glyph_rules": {
+    "file": "glyph_rules.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "rasterized exact existing DOM SVG; runtime may keep inline vector"
+  },
+  "footer_rules_normal": {
+    "file": "footer_rules_normal.png",
+    "group": "footer",
+    "size": [
+      252,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      242,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      24,
+      40,
+      24,
+      90
+    ],
+    "note": "fixed original icon and blank text zone; tickets is not button"
+  },
+  "footer_rules_pressed": {
+    "file": "footer_rules_pressed.png",
+    "group": "footer",
+    "size": [
+      252,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      242,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      24,
+      40,
+      24,
+      90
+    ],
+    "note": "fixed original icon and blank text zone; tickets is not button"
+  },
+  "footer_rules_disabled": {
+    "file": "footer_rules_disabled.png",
+    "group": "footer",
+    "size": [
+      252,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      242,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      24,
+      40,
+      24,
+      90
+    ],
+    "note": "fixed original icon and blank text zone; tickets is not button"
+  },
+  "glyph_tickets": {
+    "file": "glyph_tickets.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      26,
+      182,
+      165
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "rasterized exact existing DOM SVG; runtime may keep inline vector"
+  },
+  "footer_tickets_normal": {
+    "file": "footer_tickets_normal.png",
+    "group": "footer",
+    "size": [
+      252,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      242,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      24,
+      40,
+      24,
+      90
+    ],
+    "note": "fixed original icon and blank text zone; tickets is not button"
+  },
+  "glyph_history": {
+    "file": "glyph_history.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      11,
+      10,
+      181,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "rasterized exact existing DOM SVG; runtime may keep inline vector"
+  },
+  "footer_history_normal": {
+    "file": "footer_history_normal.png",
+    "group": "footer",
+    "size": [
+      252,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      242,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      24,
+      40,
+      24,
+      90
+    ],
+    "note": "fixed original icon and blank text zone; tickets is not button"
+  },
+  "footer_history_pressed": {
+    "file": "footer_history_pressed.png",
+    "group": "footer",
+    "size": [
+      252,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      242,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      24,
+      40,
+      24,
+      90
+    ],
+    "note": "fixed original icon and blank text zone; tickets is not button"
+  },
+  "footer_history_disabled": {
+    "file": "footer_history_disabled.png",
+    "group": "footer",
+    "size": [
+      252,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      242,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      24,
+      40,
+      24,
+      90
+    ],
+    "note": "fixed original icon and blank text zone; tickets is not button"
+  },
+  "button_primary_aux_normal": {
+    "file": "button_primary_aux_normal.png",
+    "group": "button",
+    "size": [
+      600,
+      132
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      122
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      30,
+      72,
+      30,
+      72
+    ],
+    "note": "existing auxiliary UI only; NOT Open 1/Open all or BB-30"
+  },
+  "button_primary_aux_pressed": {
+    "file": "button_primary_aux_pressed.png",
+    "group": "button",
+    "size": [
+      600,
+      132
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      122
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      30,
+      72,
+      30,
+      72
+    ],
+    "note": "existing auxiliary UI only; NOT Open 1/Open all or BB-30"
+  },
+  "button_primary_aux_disabled": {
+    "file": "button_primary_aux_disabled.png",
+    "group": "button",
+    "size": [
+      600,
+      132
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      122
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      30,
+      72,
+      30,
+      72
+    ],
+    "note": "existing auxiliary UI only; NOT Open 1/Open all or BB-30"
+  },
+  "button_secondary_aux_normal": {
+    "file": "button_secondary_aux_normal.png",
+    "group": "button",
+    "size": [
+      600,
+      132
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      122
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      30,
+      72,
+      30,
+      72
+    ],
+    "note": "existing auxiliary UI only; NOT Open 1/Open all or BB-30"
+  },
+  "button_secondary_aux_pressed": {
+    "file": "button_secondary_aux_pressed.png",
+    "group": "button",
+    "size": [
+      600,
+      132
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      122
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      30,
+      72,
+      30,
+      72
+    ],
+    "note": "existing auxiliary UI only; NOT Open 1/Open all or BB-30"
+  },
+  "button_secondary_aux_disabled": {
+    "file": "button_secondary_aux_disabled.png",
+    "group": "button",
+    "size": [
+      600,
+      132
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      122
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      30,
+      72,
+      30,
+      72
+    ],
+    "note": "existing auxiliary UI only; NOT Open 1/Open all or BB-30"
+  },
+  "nav_divider_plaque": {
+    "file": "nav_divider_plaque.png",
+    "group": "panel",
+    "size": [
+      620,
+      100
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      610,
+      90
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      23,
+      58,
+      23,
+      58
+    ],
+    "note": "quiet existing section label plate"
+  },
+  "generic_panel": {
+    "file": "generic_panel.png",
+    "group": "panel",
+    "size": [
+      700,
+      420
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      690,
+      410
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      84,
+      84,
+      84,
+      84
+    ],
+    "note": "existing nonzero generic panel only; BB-30 locked unchanged"
+  },
+  "icon_close_normal": {
+    "file": "icon_close_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_close_pressed": {
+    "file": "icon_close_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_close_disabled": {
+    "file": "icon_close_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_up_normal": {
+    "file": "icon_up_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_up_pressed": {
+    "file": "icon_up_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_up_disabled": {
+    "file": "icon_up_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_previous_normal": {
+    "file": "icon_previous_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_previous_pressed": {
+    "file": "icon_previous_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_previous_disabled": {
+    "file": "icon_previous_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_next_normal": {
+    "file": "icon_next_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_next_pressed": {
+    "file": "icon_next_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_next_disabled": {
+    "file": "icon_next_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_sound_on_normal": {
+    "file": "icon_sound_on_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_sound_on_pressed": {
+    "file": "icon_sound_on_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_sound_on_disabled": {
+    "file": "icon_sound_on_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_sound_off_normal": {
+    "file": "icon_sound_off_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_sound_off_pressed": {
+    "file": "icon_sound_off_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  },
+  "icon_sound_off_disabled": {
+    "file": "icon_sound_off_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only use existing controls; old sound art may remain if locked; minimum hit area44px"
+  }
+}

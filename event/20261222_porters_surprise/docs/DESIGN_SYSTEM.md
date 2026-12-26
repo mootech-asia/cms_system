@@ -55,3 +55,10 @@
 ### 貼到新對話
 
 > 接手 狗狗波特的驚喜｜Porter's Surprise，先更新 CMS 最新分支，讀 AGENTS.md、CLAUDE.md、HANDOFF.md、event/DESIGN_SYSTEMS.md、此文件及其來源（若新版本有變先核對差異）。依共用技能庫選技能。保留已定案造型與資料/玩法邊界；先按任務做實際代表狀態的前後對比，分開記錄功能模擬、真機視覺驗收、使用者認可與發布。不自行扣點、不把候選改正式版。
+## 8. AR-087 GUI 升級 V1 候選元件（2026-12-26）
+熊隊長認可四頁方向，49 張獨立 2x 真透明 PNG、5 母圖。來源 assets/source/gui_v2/components/ar087-v1/。尺寸、九切、QA 見 AR087_COMPONENTS_METRICS_v1.json。夜色深藍皮革、柔光金邊、奶油紙與低裝飾紫藤，內文 #222e4b／深牌文字 #fff4cd；文字與數字由程式排。模型與朝向/材質/嘴部、庭園、七泡、Logo、藍單開與橘全開、原 Walk、BB-30 零次框、已認可聲音與 glint 不改。
+- #book 收藏簿使用 book_cover/page、book_heading_plaque、book_empty_wreath 疊原 IMG035 idx2 黃禮物；不新增封面入口、保留原 rules/history/20筆、details展開捲動、現有日期與空態。角飾不遮文字，長語系多留30%。
+- #rules/#tickets/#history 同一 navy tag 與原 glyph、tickets 是資訊。既有按鈕三態 alpha 同形，觸控≥44px。可選獨立 glyph 或含glyph的 footer_*，不要重疊兩次。button_primary_aux/secondary_aux 僅既有輔助鍵，不替換 Open1 / All7，generic_panel 不替換 BB-30。
+- walk_instruction_sign、walk_return_plaque/ walk_paw_icon 是既有提示的裝飾；treasure_direction_arrow 僅已有真實目標時選用 HUD，原3D 深度箭頭/金爪/挖寶光、十個位置與每輪三次/50抽保底都保留。
+- reward_reveal_ordinary/grand 獨立深藍金邊獎牌，左圓章固定放原獎品圖、右側程式排獎名；大獎限真正揭曉後且實際已有星券語意，不創建排序或提示未抽中的獎，不改快照/Skip/紀錄。
+- 真正的 runtime 是 web-preview.py 生成 index.html 的內嵌載入表及現行 3D 場景；不只更新 config，避免覆蓋其他活動或舊 2D fallback。測試用原資料模型的安全測試狀態：Chrome 320/390/桌機/短屏/EN/KO/TH/ZH-Hant，7泡、走路/挖寶、回程、空/20筆記錄、單/全開/Skip、零次、靜音及時間；不得消耗真實資源。使用者驗收後正式更新。
