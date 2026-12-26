@@ -1,0 +1,25 @@
+{
+  "format": "GLB",
+  "rawFloorY": 8.55E-08,
+  "jointCount": 65,
+  "vertices": 13011,
+  "approvedCap": 90,
+  "weightedJoints": 52,
+  "status": "Original rig only; derivative idle / joy_big pending, not final game asset",
+  "source": "Tripo Mixamo, original unmodified download",
+  "maximumInfluences": 4,
+  "cost": 20,
+  "triangles": 21768,
+  "animations": 0,
+  "unweightedTerminalJoints": 13,
+  "sha256": "E94FA2B136458E25C340947E78ECD596286F2376F447809AACC24253DAB934EF",
+  "textures": [
+    "2048x2048 basecolor",
+    "2048x2048 RM",
+    "2048x2048 normal"
+  ],
+  "rawHeightMeters": 0.981018126,
+  "glbBytes": 2051068,
+  "invalidWeightRows": 0,
+  "totalCost": 80
+}
