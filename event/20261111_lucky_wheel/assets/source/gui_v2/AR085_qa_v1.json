@@ -1,0 +1,96 @@
+{
+  "sector_angle_deg": 51.42857142857143,
+  "protected_regions": [
+    {
+      "equal": true,
+      "page": "01",
+      "final": "SHA256=1f3c91988f353a640b738d3b2e1e26e598978fa0a332808a6177869425940b0f",
+      "crop": "crop=564:170:106:146,format=rgb24",
+      "source": "SHA256=1f3c91988f353a640b738d3b2e1e26e598978fa0a332808a6177869425940b0f"
+    },
+    {
+      "equal": true,
+      "page": "01",
+      "final": "SHA256=7f290b144e3812b5d74c92ab26eb2dab06088fc3a3c88ec190a059b4dfa624c1",
+      "crop": "crop=140:174:610:120,format=rgb24",
+      "source": "SHA256=7f290b144e3812b5d74c92ab26eb2dab06088fc3a3c88ec190a059b4dfa624c1"
+    },
+    {
+      "equal": true,
+      "page": "01",
+      "final": "SHA256=80e6cf135290b5dab22dea6592efcda447687f7c4288140c5da9d794e92c6154",
+      "crop": "crop=140:100:10:450,format=rgb24",
+      "source": "SHA256=80e6cf135290b5dab22dea6592efcda447687f7c4288140c5da9d794e92c6154"
+    }
+  ],
+  "prizes": [
+    "Cash 888",
+    "10 Free Spins",
+    "20% Deposit Bonus",
+    "500 Points",
+    "100 Coins",
+    "Mystery Gift",
+    "Try Again"
+  ],
+  "radius": 291,
+  "source_mascot": "lucky_wheel_IMG019_poster.webp",
+  "outputs": [
+    {
+      "height": 1138,
+      "file": "event/20261111_lucky_wheel/assets/source/gui_v2/AR085_before_after.png",
+      "width": 3000,
+      "sha256": "10548B7F94862C618AB1F9E20DE330C6830196D72E02BA4C9EC10D1AEAB15358"
+    },
+    {
+      "height": 1688,
+      "file": "event/20261111_lucky_wheel/assets/source/gui_v2/lucky-wheel_gui_01.png",
+      "width": 780,
+      "sha256": "A01C5D392990BD1EF4AE8AF4F76A7FC3FB362F350C65C8264C89021892B77883"
+    },
+    {
+      "height": 1688,
+      "file": "event/20261111_lucky_wheel/assets/source/gui_v2/lucky-wheel_gui_02.png",
+      "width": 780,
+      "sha256": "CD51324980C091E54D257EAC152AD54490DE9E8CA1C6F4BD389EE0E04A1EA68F"
+    },
+    {
+      "height": 1688,
+      "file": "event/20261111_lucky_wheel/assets/source/gui_v2/lucky-wheel_gui_03.png",
+      "width": 780,
+      "sha256": "01DAE500FE6F92671A98B55E6025A381B11F3CA97E082A4810940B155FBDAAF4"
+    },
+    {
+      "height": 1138,
+      "file": "event/20261111_lucky_wheel/assets/source/gui_v2/lucky-wheel_gui_board_v1.png",
+      "width": 1500,
+      "sha256": "4CB25677108257AA75EEC30C29C44DF68477867677412C1163C62A1CEE648D70"
+    },
+    {
+      "height": 1610,
+      "file": "event/20261111_lucky_wheel/assets/source/gui_v2/ar085-native/lucky-wheel_gui_01_native.png",
+      "width": 977,
+      "sha256": "0355AEB9BAAF0CB7BC22D27A58636B3E74F3F208FC48490549D106EB75680F42"
+    },
+    {
+      "height": 1610,
+      "file": "event/20261111_lucky_wheel/assets/source/gui_v2/ar085-native/lucky-wheel_gui_02_native.png",
+      "width": 977,
+      "sha256": "DCBE16C16125589275FB3E972F0FC4364E2C8665E5B8569FEB04F999562691F7"
+    },
+    {
+      "height": 1610,
+      "file": "event/20261111_lucky_wheel/assets/source/gui_v2/ar085-native/lucky-wheel_gui_03_native.png",
+      "width": 977,
+      "sha256": "7DE197679B541FA0E1E0036E5213AE78A43ED01E1BC7444937F66E883FAC707D"
+    }
+  ],
+  "status": "candidate only",
+  "center": [
+    390,
+    780
+  ],
+  "board": "3 columns",
+  "note": "Original official icons and source poster; no gameplay or runtime changes.",
+  "sectors": 7,
+  "button_same_size": "230x94"
+}
