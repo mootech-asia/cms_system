@@ -1,0 +1,58 @@
+{
+  "renderedViews": [
+    {
+      "view": "idle_front",
+      "sampleCount": 48,
+      "fps": 12,
+      "duration": 4,
+      "minFloorM": -2.3679727429423374E-07,
+      "peakFootClearanceM": 6.459207168477338E-08,
+      "peakVertexY": 1.481651718591416,
+      "invalidVertices": 0.0,
+      "gifBytes": 3224800,
+      "sha256": "FED4FA5C98DAF8E3F13F4B2357597C8B5EAF83AB7956A252D3B86CF622D6D9CB"
+    },
+    {
+      "view": "idle_side",
+      "sampleCount": 48,
+      "fps": 12,
+      "duration": 4,
+      "minFloorM": -2.3679727429423374E-07,
+      "peakFootClearanceM": 6.459207168477338E-08,
+      "peakVertexY": 1.481651718591416,
+      "invalidVertices": 0.0,
+      "gifBytes": 3241060,
+      "sha256": "54091072577B7D47A31CBE6F3325BD977F01C0EF32A6CF484E66C626BA8AE341"
+    },
+    {
+      "view": "joy_big_front",
+      "sampleCount": 36,
+      "fps": 12,
+      "duration": 3,
+      "minFloorM": -1.3431681674995167E-06,
+      "peakFootClearanceM": 0.2705478883225413,
+      "peakVertexY": 1.7378456950063008,
+      "invalidVertices": 0.0,
+      "gifBytes": 2429565,
+      "sha256": "42AA435FE192ACA22E23A1CB9EBEF7CF0DE8972B0A9AAE5893951D54DA5C741C"
+    },
+    {
+      "view": "joy_big_side",
+      "sampleCount": 36,
+      "fps": 12,
+      "duration": 3,
+      "minFloorM": -1.3431681674995167E-06,
+      "peakFootClearanceM": 0.2705478883225413,
+      "peakVertexY": 1.7378456950063008,
+      "invalidVertices": 0.0,
+      "gifBytes": 2392047,
+      "sha256": "3BAF66A4C25B773F9EFEDCE74AAE243AE356AC84B21397AF99002316CD1F4C7C"
+    }
+  ],
+  "animationFps": 24,
+  "glbSha256": "526E6BB7FF1A4488DE7A75B991F574C93206388DE680810937AB3A0028840280",
+  "knownPending": "52 weighted deform joints > 50; separate hood/mask/white circle; LOD; material/compression; mobile stage test; remaining 8 moves",
+  "glbBytes": 2202620,
+  "review": "Actual skin-weight deformation using original GLB inverse bind matrices, CPU skin + WebGL browser rendering",
+  "loopEndpointsExact": true
+}

@@ -1,0 +1,37 @@
+{
+  "format": "glTF 2.0",
+  "fps": 24,
+  "author": "Original procedural keyframes authored for AR-100, no borrowed animation",
+  "scale": 1.529023735880841,
+  "height": 1.5,
+  "triangles": 21768,
+  "vertices": 13011,
+  "joints": 65,
+  "weightedJoints": 52,
+  "notes": [
+    "Raw rig retained. 65 listed joints / 52 weighted still exceed final <=50 deformation requirement.",
+    "Material part separation, independent mask marking, hood follow bones, far LOD and mobile in-game QA are pending.",
+    "No equipment or weapon."
+  ],
+  "clips": [
+    {
+      "name": "idle",
+      "channels": 47,
+      "frames": 97,
+      "duration": 4,
+      "maxHipsY": 0.6877063597709984,
+      "minHipsY": 0.6693580749404283,
+      "endpointsMatch": true
+    },
+    {
+      "name": "joy_big",
+      "channels": 49,
+      "frames": 73,
+      "duration": 3,
+      "maxHipsY": 0.9851444478096671,
+      "minHipsY": 0.5424491048623186,
+      "endpointsMatch": true
+    }
+  ],
+  "peakHipLiftMeters": 0.298159628496764
+}
