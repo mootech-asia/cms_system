@@ -1,0 +1,79 @@
+[
+  {
+    "file": "lucky-wheel_008_icon-cash_v4.png",
+    "qa": "192x192 clear=20871 border8=0",
+    "sourceCrop": [
+      21,
+      129,
+      374,
+      286
+    ],
+    "sha256": "227f1f3d82ede4fb42121487ff78e9744d0149eb80c84d2e09afb06d7f51ff1e"
+  },
+  {
+    "file": "lucky-wheel_013_icon-spin_v4.png",
+    "qa": "192x192 clear=17245 border8=0",
+    "sourceCrop": [
+      411,
+      81,
+      332,
+      360
+    ],
+    "sha256": "be0a6b0be56836ec7135395cb697bd56cf01eef174beb903e3a08b2e3f74a28f"
+  },
+  {
+    "file": "lucky-wheel_007_icon-bonus_v4.png",
+    "qa": "192x192 clear=17176 border8=0",
+    "sourceCrop": [
+      768,
+      70,
+      364,
+      381
+    ],
+    "sha256": "9db82f4e77dc24b48232c839ef7a9c1f0cdbf8152eabb44a5c3ce126d475eeab"
+  },
+  {
+    "file": "lucky-wheel_011_icon-points_v4.png",
+    "qa": "192x192 clear=23409 border8=0",
+    "sourceCrop": [
+      1147,
+      80,
+      365,
+      357
+    ],
+    "sha256": "468cadb822a98b83c9aabc1cdecf3fdbaebb75924ff389204f6591e5fe738ced"
+  },
+  {
+    "file": "lucky-wheel_009_icon-coin_v4.png",
+    "qa": "192x192 clear=16992 border8=0",
+    "sourceCrop": [
+      42,
+      561,
+      311,
+      370
+    ],
+    "sha256": "a48a85a0704a25373864d6173b8f77366a86322fdc830d4f06c9af56add4af98"
+  },
+  {
+    "file": "lucky-wheel_010_icon-gift_v4.png",
+    "qa": "192x192 clear=15194 border8=0",
+    "sourceCrop": [
+      390,
+      545,
+      363,
+      389
+    ],
+    "sha256": "b7c7020751bab97239e425389be71938249d6a1ac5decbf353d67724ec017568"
+  },
+  {
+    "file": "lucky-wheel_014_icon-thanks_v4.png",
+    "qa": "192x192 clear=17690 border8=0",
+    "sourceCrop": [
+      769,
+      557,
+      367,
+      375
+    ],
+    "sha256": "633f827915adf06d28d86db94b8453e4aaaf3ccbddfb816614948b72af79c53e"
+  }
+]
