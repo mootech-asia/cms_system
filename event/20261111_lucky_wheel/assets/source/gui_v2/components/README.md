@@ -1,0 +1,29 @@
+# AR-085 幸運轉盤｜V3 方向定案後的可接入元件
+熊隊長 2026-12-26 08:46 Fast 改橘色；08:47 其他 OK。基準 [V3 4934152](https://github.com/mootech-asia/cms_system/commit/4934152c527b18b002489f7891b970b3313d01fa)。第2步完整交付，未接入、未發布。
+## 素材 25 槽（PNG 真透明，八像素安全區）
+- Auto、Fast、Skip：各 normal/on/disabled，共9張 246×124（實際 art 230×108；外側8px）。原高解析 IMG002 母檔 2172×724 px 作切片，Auto 紅、Skip 炭黑銀邊；Fast 直接採核准 V3 160×110 原圖用不增高九切延展中央、保留圓帽高度，OFF 深橘 ON 亮橘，非新高解析生圖。各組同尺寸/alpha；狀態由程式，Auto ON=目前10次自動狀態（不得新增或改變玩法），Skip ON=pressed（當下手勢，不是 Toggle）。disabled 低亮、程式仍需 disabled。
+- Shop 734×124（有效 718×108），與 Auto/Fast/Skip 全排同寬、54 CSS px 高，使用相同原始紅色金邊家族降亮，不縮窄。主／次鍵 576×166（有效560×150），Close 104×104（有效88×88，24/44px實際圖像/命中依整合）。保留原 Spin 中心按鍵／指針及音量圖，主按鈕語意行為不動。
+- 7個獎品圖 192×192（6種獎品＋再試一次），原SVG 007/008/009/010/011/013/014（直接以瀏覽器向量重新渲染176 px＋8px邊；保留原圖形含$符號，不新造獎品、數值或種類）。原SVG仍權威，可直接繼續引用。7等角扇區與獎項順序不變。
+- Result normal/grand/retry：664×1030（有效648×1014）。GPT ImageGen 原生 1024×1536 三張；原生外部有棕金漸層，已依實際輪廓切成真alpha，對齊頂牌/舞台/按鍵區。Grand 底部替換成普通版無鍵底板，避免烘入按鈕；共用主鍵獨立疊。普通紅絨台×2層、Grand 金色三層和多燈、Retry低亮單層。內容槽：畫布約 [x125..539,y150..245]標題、中心獎品 [x205..459,y360..610]，獎名 [x126..538,y600..695]，底鍵 [x114..550,y875..996]；總覽示意非玩家抽獎結果。正文深棕；英文標題保留 Congratulations!/One more spin! 與 Claim Prize/Got it 語義，不自行新增中獎分類，Grand 由既有資料邏輯決定，不自行指定。
+- Program panel 784×784 有效768×768，建議 CSS 9-slice 92px（包含8px透明邊）角固定，內部 stretch；title 664×112，有效648×96、左右120px 固定片，中段伸縮。規則/紀錄/批次一般窗都共用 panel，並非另複製同檔。長文與獎項走程式。所有新素材本身無字無數值；只有 overview 疊字示意。
+## 自檢
+- 25 PNG 尺寸及 alpha，逐像素邊緣8px非零數為0（manifest.json）；未把原生背景偽裝透明。原生4張保留在 native/；額外原生一張 program 同時切 panel 與 title。零正式圖或程式修改。
+- Chrome 離線 HTML 控制區（不是遊戲）：320/390px × en/zh/ja/ko/th 10/10，按鈕 91.33/114.66px 寬、54px高、Shop 288/358px同整排；長文可自然2行但無溢出，所有7個操作示意標籤均通過。可見 Fast ON/OFF 文字由程式使用本地化較短提示、aria-pressed 控制，保持單一 focusable toggle。中文/日/韓/泰 Fast 新狀態文案是候選示例非正式翻譯。離線 Chrome 實測數據 AR085_control_fit.json、截圖 AR085_control_fit.png；不是正式或手機實體 QA。
+- 對比測試 AR085_contrast.json：中心 x25–75%、y43–63% 每3px 抽樣最小 5.09:1（亮橘以 #321A0C；其他以 #FFF8EB），9個啟用狀態≥4.5。實際長文字及所有其他頁面仍要現頁QA，disabled不適用對比判定。
+- 7個獎品、色、順序沿用現役，輪盤內容/機率及所有正式資產未動。
+## 使用技能
+先讀 AR091、AR085 V3、CMS DS01/config/i18n/正式圖源；共用 skill-library game-ui-art、event-workflow、mobile-viewport：先以定案來源、資料保護、形狀/材質、對比/操作大小、九切/可變字、可見與互動狀態區分；ImageGen 新增舞台及節目單框，現有原始高解析母檔/核准橘圖9切延展、SVG瀏覽器向量重新渲染、切出真透明，無額外付費生成服務。原生提示詞如下。
+
+### Normal
+Extract and recreate the exact central proscenium reward panel from this approved image as a standalone high-resolution game interface sprite. Preserve its beautiful gilded Broadway art-deco fan crest, ruby velvet blank marquee header, polished gold bulb rim, red velvet tied-back curtains, cream illuminated empty stage and low ruby/gold round podium. Keep the lower ivory action area EMPTY, no button, no icon, no logo, remove all letters including Congratulations and Claim Prize, remove entire gift box and Mystery Gift. Empty space for dynamic icon and labels. EXACT front-facing symmetrical silhouette of original; frame must fit whole canvas, generous transparent padding, true alpha outside the silhouette. Only isolated panel, no rabbit, no wheel, no backdrop, no writing. 1024x1536 portrait, refined game-ready PBR artwork. Standard win version.
+
+### Grand
+Same approved Lucky Wheel central Broadway art-deco reward proscenium frame as reference, isolated transparent background; create GRAND PRIZE tier. Preserve exact panel shape and proportions, prominent fan crest, cream lower footer, ruby drapes, same empty marquee and empty center for program reward icon and text; make the enlarged radiant triple-tier fan crest and stage podium gold, warm burst of gold spotlights inside, extra engraved golden sunray trim, extra bulbs but stay readable. No text, no props, gift, button, letters, logo or character. Transparent exterior and eight pixels clear margin, centered, front-facing. Match actual ruby/gold theatrical mood, no fantasy motif. 1024x1536 portrait.
+
+### Retry
+Same approved central Lucky Wheel Broadway art-deco proscenium frame, isolated transparent background, neutral TRY AGAIN version. Same outer dimensions, silhouette and content slots as standard win, same ruby fabric and antique gold metal, lights are subdued amber fewer bulbs, central stage quiet pearl-cream with gentle warm neutral light, no confetti, smaller low podium and quiet blank marquee. Still elegant not gloomy, no negative symbols, no text or numbers, no button, logo, icons, gift or mascot. 1024x1536 portrait, true transparent outside, centered and straight-on.
+### Program
+Extract the two approved art-deco UI components from the lower half of the reference, as two separate standalone sprites on one transparent 1024x1536 canvas. Top: ONLY the frame, a square 860x860 empty warm cream parchment program panel with fine straight gilded edges and geometric stepped ruby enamel inlay corners precisely matching the original Event Rules and My Prizes frames; no title attached, no words, no text, no numbers, no shadows outside. Bottom: separate wide blank ruby lacquer, gold trim, symmetric art-deco flared gold fan ornaments at each end, same header as reference, NO letters. Generous separation and margins so can crop both. No rabbit, logo, wheel, buttons, stage, typography, or props. Exact shape style of reference, center blank, front orthographic, luxury Broadway 3D metal and satin texture. True alpha outside silhouettes, no checkerboard.
+## Claude 交接
+> 先拉 CMS art/gui-2026 與 Games claude/fervent-ride-4h0vjm 最新；讀 event/20261111_lucky_wheel/docs/DESIGN_SYSTEM.md V2 候選附錄、assets/source/gui_v2/components/README.md、manifest.json、V3 方向總覽、Games AR-085。將已認可形狀與本批無字透明元件接入獨立預覽，不覆蓋舊版。保留七等角扇區、既有兔比、Logo、指針與中央 Spin，獎品程式資料、機率及名稱一字不改。Shop 全排同寬54px；Fast 深橘/亮橘＋可見本地化 ON/OFF 來自 aria-pressed，保持單一 focusable toggle、原切換邏輯；正常／快速、按下／暫停、停止/略過、零次、單抽/批次、開關焦點、領獎及紀錄回歸，320/390與長語系、44px熱區；直接測兩款轉盤 from=game-center ja 模式，已有共享日文文案，若確認才針對兩款修 hub route，不改全部外部活動。CMS 與 hub 獎池/紀錄分開。用隱藏預覽與實際截圖送隊長驗收後才上線；未允許發布。 
+

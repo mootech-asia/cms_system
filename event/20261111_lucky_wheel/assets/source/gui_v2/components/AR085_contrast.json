@@ -1,0 +1,56 @@
+[
+  {
+    "asset": "auto_normal",
+    "minimum": 15.72,
+    "pass": true,
+    "region": "x25-75% y43-63% every3px"
+  },
+  {
+    "asset": "auto_on",
+    "minimum": 12.19,
+    "pass": true,
+    "region": "x25-75% y43-63% every3px"
+  },
+  {
+    "asset": "fast_normal",
+    "minimum": 9.32,
+    "pass": true,
+    "region": "x25-75% y43-63% every3px"
+  },
+  {
+    "asset": "fast_on",
+    "minimum": 5.09,
+    "pass": true,
+    "region": "x25-75% y43-63% every3px"
+  },
+  {
+    "asset": "skip_normal",
+    "minimum": 16.97,
+    "pass": true,
+    "region": "x25-75% y43-63% every3px"
+  },
+  {
+    "asset": "skip_on",
+    "minimum": 13.96,
+    "pass": true,
+    "region": "x25-75% y43-63% every3px"
+  },
+  {
+    "asset": "shop",
+    "minimum": 18.11,
+    "pass": true,
+    "region": "x25-75% y43-63% every3px"
+  },
+  {
+    "asset": "primary",
+    "minimum": 16.37,
+    "pass": true,
+    "region": "x25-75% y43-63% every3px"
+  },
+  {
+    "asset": "secondary",
+    "minimum": 17.06,
+    "pass": true,
+    "region": "x25-75% y43-63% every3px"
+  }
+]

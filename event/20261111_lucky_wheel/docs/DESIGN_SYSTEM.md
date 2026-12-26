@@ -56,3 +56,12 @@ CMS 公開 en/ko/th、內部 zh；遊戲中心版另有 ja 文案（`shared/stri
 ### 貼到新對話
 
 > 接手 幸運轉盤｜Lucky Wheel，先更新 CMS 最新分支，讀 AGENTS.md、CLAUDE.md、HANDOFF.md、event/DESIGN_SYSTEMS.md、此文件及其來源（若新版本有變先核對差異）。依共用技能庫選技能。保留已定案造型與資料/玩法邊界；先按任務做實際代表狀態的前後對比，分開記錄功能模擬、真機視覺驗收、使用者認可與發布。不自行扣點、不把候選改正式版。
+
+
+## 8. AR-085 V2 候選｜2026-12-26
+
+方向經使用者認可（Fast OFF 深橘、ON 亮橘 V3；其他 OK）。美術元件另歸檔在 [assets/source/gui_v2/components/README.md](../assets/source/gui_v2/components/README.md)，25 個真透明元件與尺寸/狀態總表、QA 檔案、原生檔。此附錄是接入候選契約，**不變更前述正式基準、不宣稱上線**。
+- 百老匯舞台簽名：金色扇形冠、紅絨幕、金色燈泡嵌框、深棕文字、暖白左上主光。三態結果共定位、直式舞台 664×1030，正文/獎品/CTA獨立。
+- 控制一排三等寬、54 CSS px，Shop 與整排同寬且同高，降低亮度。Auto 紅、Fast OFF 深橘/ON亮橘（必須可見文字 cue，本地化、aria-pressed），Skip炭黑銀邊，所有狀態同形同坐標，disabled降亮並不可觸發。啟用文字 #FFF8EB，Fast ON #321A0C，按鍵中心採樣最低5.09:1；離線 Chrome 320/390px五語十組fit通過，不是遊戲已實測。
+- 規則與紀錄節目單/共用窗底板採一張 784×784 9-slice 92px，題牌664×112左右120px固定（含安全邊）；保持原內容。7個既有獎品圖192透明重渲染，選擇獎項來源仍既有config/後台，不改獎池或機率。詳素材README及Claude交接提示。
+

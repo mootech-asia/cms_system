@@ -1,0 +1,202 @@
+[
+  {
+    "file": "lucky-wheel_auto_normal.png",
+    "width": 246,
+    "height": 124,
+    "clear_pixels": 8146,
+    "border8Nonzero": 0,
+    "sha256": "d01d3cac593b5b63976c9b6b76e62619e155c11fb607e2d3bd4475d51eb971f8"
+  },
+  {
+    "file": "lucky-wheel_auto_on.png",
+    "width": 246,
+    "height": 124,
+    "clear_pixels": 8146,
+    "border8Nonzero": 0,
+    "sha256": "6129372458b5bcc2e409b5366d1ad9725a0edc131ba9815e8a272a2bbc14061a"
+  },
+  {
+    "file": "lucky-wheel_auto_disabled.png",
+    "width": 246,
+    "height": 124,
+    "clear_pixels": 8146,
+    "border8Nonzero": 0,
+    "sha256": "9e3457e444dc0d1d01b1e48f72e77205e980516b3ec6a1f97dbc9946d5cd8c1b"
+  },
+  {
+    "file": "lucky-wheel_fast_normal.png",
+    "width": 246,
+    "height": 124,
+    "clear_pixels": 8522,
+    "border8Nonzero": 0,
+    "sha256": "07df3515b83941d8337644d6fe8cbd1d11122102c565486fa63a84af65079233"
+  },
+  {
+    "file": "lucky-wheel_fast_on.png",
+    "width": 246,
+    "height": 124,
+    "clear_pixels": 8522,
+    "border8Nonzero": 0,
+    "sha256": "eb16b229d0a2a5f1419bf051859a994838f9c1f6653ffdc2ee2e165f60885532"
+  },
+  {
+    "file": "lucky-wheel_fast_disabled.png",
+    "width": 246,
+    "height": 124,
+    "clear_pixels": 8522,
+    "border8Nonzero": 0,
+    "sha256": "40a54cf661ebc3d457eac9dfecffba42b98d5ded80a383a6d3b6fb5b9e625436"
+  },
+  {
+    "file": "lucky-wheel_skip_normal.png",
+    "width": 246,
+    "height": 124,
+    "clear_pixels": 8146,
+    "border8Nonzero": 0,
+    "sha256": "57f048d614a8a52f4f4a7a07678888a1e843c80b29e606c873274a829af0a3e3"
+  },
+  {
+    "file": "lucky-wheel_skip_on.png",
+    "width": 246,
+    "height": 124,
+    "clear_pixels": 8146,
+    "border8Nonzero": 0,
+    "sha256": "9788139281085ba16db27241896ee8122c62f33010b277fbf81e709c8ff75632"
+  },
+  {
+    "file": "lucky-wheel_skip_disabled.png",
+    "width": 246,
+    "height": 124,
+    "clear_pixels": 8146,
+    "border8Nonzero": 0,
+    "sha256": "e2b750c03f35078a2429a0d67fd4cf2c2e4facc638705c9134e1bc49a9b556da"
+  },
+  {
+    "file": "lucky-wheel_shop.png",
+    "width": 734,
+    "height": 124,
+    "clear_pixels": 15954,
+    "border8Nonzero": 0,
+    "sha256": "2137eaeacf00601039a635d5228ded85b443885b561bfa9b685f9526a96baec8"
+  },
+  {
+    "file": "lucky-wheel_primary.png",
+    "width": 576,
+    "height": 166,
+    "clear_pixels": 16713,
+    "border8Nonzero": 0,
+    "sha256": "c0ee0d4e53b3c8fe50f42bc16f91a7f4e59a78a02708a95cd05935b25013b0a3"
+  },
+  {
+    "file": "lucky-wheel_secondary.png",
+    "width": 576,
+    "height": 166,
+    "clear_pixels": 16713,
+    "border8Nonzero": 0,
+    "sha256": "6d5949afe19fdc3ac975846e573812f07f5d49ded1d1908a19b7372c77cd1ce1"
+  },
+  {
+    "file": "lucky-wheel_close.png",
+    "width": 104,
+    "height": 104,
+    "clear_pixels": 4622,
+    "border8Nonzero": 0,
+    "sha256": "eec3c7dee589b1882147d90aa04492e812316110100c4e3e62fe1c0f37d46eff"
+  },
+  {
+    "file": "lucky-wheel_007_icon-bonus.png",
+    "width": 192,
+    "height": 192,
+    "clear_pixels": 24038,
+    "border8Nonzero": 0,
+    "sha256": "56904099a403767e5b2cfa86c535c5448c5ae8acdb0f17b51373673ada1444e2"
+  },
+  {
+    "file": "lucky-wheel_008_icon-cash.png",
+    "width": 192,
+    "height": 192,
+    "clear_pixels": 22169,
+    "border8Nonzero": 0,
+    "sha256": "e485e9e99ee3df8260ff1188c4bff2d9d8ab58871e078c028e878be8ea34c4fd"
+  },
+  {
+    "file": "lucky-wheel_009_icon-coin.png",
+    "width": 192,
+    "height": 192,
+    "clear_pixels": 22466,
+    "border8Nonzero": 0,
+    "sha256": "cc95fa6d36432f0559f0005886329d43d73b43eb609db89dd8ea89202c54f24c"
+  },
+  {
+    "file": "lucky-wheel_010_icon-gift.png",
+    "width": 192,
+    "height": 192,
+    "clear_pixels": 22557,
+    "border8Nonzero": 0,
+    "sha256": "435552f51fad257e52e4c4253d9c03132ef6dbc0a4ef55dd4249594cb5d29ee5"
+  },
+  {
+    "file": "lucky-wheel_011_icon-points.png",
+    "width": 192,
+    "height": 192,
+    "clear_pixels": 26845,
+    "border8Nonzero": 0,
+    "sha256": "3c134e5ebe7cccf9c867e79d4ecb30a93873f78163160aa68eefdddf71ae7bc7"
+  },
+  {
+    "file": "lucky-wheel_013_icon-spin.png",
+    "width": 192,
+    "height": 192,
+    "clear_pixels": 24700,
+    "border8Nonzero": 0,
+    "sha256": "0df5ba0fa264f8c024a090027c355d5de5bbb357d159bd3fd9439870b8ef4371"
+  },
+  {
+    "file": "lucky-wheel_014_icon-thanks.png",
+    "width": 192,
+    "height": 192,
+    "clear_pixels": 25456,
+    "border8Nonzero": 0,
+    "sha256": "eb7494cbcb5acc7c57e3861d06e52a1faea0083d34987a4d692a50f3d151cfad"
+  },
+  {
+    "file": "lucky-wheel_result_normal.png",
+    "width": 664,
+    "height": 1030,
+    "clear_pixels": 107841,
+    "border8Nonzero": 0,
+    "sha256": "c042a1d0a6b16dd13f29888ea9cf53617bf20319d3c0691ba540ffbc34e5faa3"
+  },
+  {
+    "file": "lucky-wheel_result_grand.png",
+    "width": 664,
+    "height": 1030,
+    "clear_pixels": 104386,
+    "border8Nonzero": 0,
+    "sha256": "e915301507b2fe254cd9b1d11cd9a414836098e23886d53b20d7b7bd529af65e"
+  },
+  {
+    "file": "lucky-wheel_result_retry.png",
+    "width": 664,
+    "height": 1030,
+    "clear_pixels": 107382,
+    "border8Nonzero": 0,
+    "sha256": "783462ea4adee2c5bc2ae0c49d60e4b299b1d0c1a0213d7a6c2311e8d39c8a9a"
+  },
+  {
+    "file": "lucky-wheel_program_panel.png",
+    "width": 784,
+    "height": 784,
+    "clear_pixels": 33780,
+    "border8Nonzero": 0,
+    "sha256": "5a68112fe5b5971c0beee82c0aef9f1e7ec633b090a4a2e2bb7190e34c43ef5e"
+  },
+  {
+    "file": "lucky-wheel_program_title.png",
+    "width": 664,
+    "height": 112,
+    "clear_pixels": 19464,
+    "border8Nonzero": 0,
+    "sha256": "6bddc670096355fe0f070f879bea4fe1ab8f538910add685cc196de57f4c902a"
+  }
+]
