@@ -1,0 +1,109 @@
+{
+  "format": "glTF 2.0",
+  "fps": 24,
+  "author": "Original AR-100 10 authored clips; approved idle and joy_big unchanged; no borrowed animation",
+  "scale": 1.529023735880841,
+  "height": 1.5,
+  "triangles": 21768,
+  "vertices": 13011,
+  "joints": 65,
+  "weightedJoints": 52,
+  "notes": [
+    "Raw rig retained. 65 listed joints / 52 weighted still exceed final <=50 deformation requirement.",
+    "Material part separation, independent mask marking, hood follow bones, far LOD and mobile in-game QA are pending.",
+    "No equipment or weapon."
+  ],
+  "clips": [
+    {
+      "name": "idle",
+      "channels": 47,
+      "frames": 97,
+      "duration": 4,
+      "maxHipsY": 0.6877063597709984,
+      "minHipsY": 0.6693580749404283,
+      "endpointsMatch": true
+    },
+    {
+      "name": "joy_big",
+      "channels": 49,
+      "frames": 73,
+      "duration": 3,
+      "maxHipsY": 0.9851444478096671,
+      "minHipsY": 0.5424491048623186,
+      "endpointsMatch": true
+    },
+    {
+      "name": "idle_look",
+      "channels": 47,
+      "frames": 73,
+      "duration": 3,
+      "maxHipsY": 0.6877063597709984,
+      "minHipsY": 0.6785322173557133,
+      "endpointsMatch": true
+    },
+    {
+      "name": "anticipate",
+      "channels": 47,
+      "frames": 49,
+      "duration": 2,
+      "maxHipsY": 0.6877063597709984,
+      "minHipsY": 0.5362460970802044,
+      "endpointsMatch": true
+    },
+    {
+      "name": "point",
+      "channels": 47,
+      "frames": 30,
+      "duration": 1.2,
+      "maxHipsY": 0.6877063597709984,
+      "minHipsY": 0.6678290512045475,
+      "endpointsMatch": true
+    },
+    {
+      "name": "joy_small",
+      "channels": 47,
+      "frames": 37,
+      "duration": 1.5,
+      "maxHipsY": 0.6877063597709984,
+      "minHipsY": 0.5873088574864879,
+      "endpointsMatch": true
+    },
+    {
+      "name": "sad",
+      "channels": 47,
+      "frames": 49,
+      "duration": 2,
+      "maxHipsY": 0.6877063597709984,
+      "minHipsY": 0.6082203528622936,
+      "endpointsMatch": true
+    },
+    {
+      "name": "wave",
+      "channels": 47,
+      "frames": 49,
+      "duration": 2,
+      "maxHipsY": 0.6877063597709984,
+      "minHipsY": 0.6754741698839517,
+      "endpointsMatch": true
+    },
+    {
+      "name": "salute",
+      "channels": 47,
+      "frames": 40,
+      "duration": 1.6,
+      "maxHipsY": 0.6938224547145218,
+      "minHipsY": 0.6877063597709984,
+      "endpointsMatch": true
+    },
+    {
+      "name": "dance",
+      "channels": 47,
+      "frames": 97,
+      "duration": 4,
+      "maxHipsY": 0.6877063597709984,
+      "minHipsY": 0.6496084115158475,
+      "endpointsMatch": true
+    }
+  ],
+  "peakHipLiftMeters": 0.298159628496764
+}

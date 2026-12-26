@@ -1,0 +1,92 @@
+[
+  {
+    "name": "idle",
+    "frames": 97,
+    "duration": 4,
+    "minFloor": -0.0009013873864849279,
+    "maxFeetClearance": 0.0007204546249193753,
+    "maxTop": 1.4816925792524038,
+    "invalid": 0
+  },
+  {
+    "name": "joy_big",
+    "frames": 73,
+    "duration": 3,
+    "minFloor": -0.0016682903497526333,
+    "maxFeetClearance": 0.28061251002250515,
+    "maxTop": 1.7418778499605736,
+    "invalid": 0
+  },
+  {
+    "name": "idle_look",
+    "frames": 73,
+    "duration": 3,
+    "minFloor": -0.0007301610737090444,
+    "maxFeetClearance": 0.0006130349706794672,
+    "maxTop": 1.4823040541437782,
+    "invalid": 0
+  },
+  {
+    "name": "anticipate",
+    "frames": 49,
+    "duration": 2,
+    "minFloor": -0.0022038570172321064,
+    "maxFeetClearance": 0.0014219917620190239,
+    "maxTop": 1.481651674300557,
+    "invalid": 0
+  },
+  {
+    "name": "point",
+    "frames": 30,
+    "duration": 1.2000000476837158,
+    "minFloor": -0.001117655511957874,
+    "maxFeetClearance": 0.0005990011165017171,
+    "maxTop": 1.481651674300557,
+    "invalid": 0
+  },
+  {
+    "name": "joy_small",
+    "frames": 37,
+    "duration": 1.5,
+    "minFloor": -0.0022155406621548676,
+    "maxFeetClearance": 0.0014048703528172226,
+    "maxTop": 1.481651674300557,
+    "invalid": 0
+  },
+  {
+    "name": "sad",
+    "frames": 49,
+    "duration": 2,
+    "minFloor": -0.0014554823550069463,
+    "maxFeetClearance": 0.0015434117966564177,
+    "maxTop": 1.481651674300557,
+    "invalid": 0
+  },
+  {
+    "name": "wave",
+    "frames": 49,
+    "duration": 2,
+    "minFloor": -0.0014012214719353981,
+    "maxFeetClearance": 0.0007795900149156296,
+    "maxTop": 1.481651674300557,
+    "invalid": 0
+  },
+  {
+    "name": "salute",
+    "frames": 40,
+    "duration": 1.600000023841858,
+    "minFloor": -0.0007624492712434965,
+    "maxFeetClearance": 0.00016846408962786275,
+    "maxTop": 1.4861697350238467,
+    "invalid": 0
+  },
+  {
+    "name": "dance",
+    "frames": 97,
+    "duration": 4,
+    "minFloor": -0.0018814610230462254,
+    "maxFeetClearance": 0.01365511147333823,
+    "maxTop": 1.481651674300557,
+    "invalid": 0
+  }
+]

@@ -1,0 +1,184 @@
+{
+  "near": {
+    "file": "guard-near-v2.glb",
+    "bytes": 1142392,
+    "triangles": 22786,
+    "groupTriangles": [
+      10839,
+      2686,
+      6527,
+      1716,
+      1018
+    ],
+    "vertices": 13601,
+    "meshObjects": 3,
+    "materials": [
+      "Fabric",
+      "HoodFabric",
+      "Leather_Gloves_Belt_Boots",
+      "FaceMask",
+      "WhiteCircle_Independent"
+    ],
+    "jointCount": 31,
+    "weightedJoints": 31,
+    "maximumInfluences": 4,
+    "weightInvalid": 0,
+    "hoodWeightedVertices": 1072,
+    "fingersPerHand": 4,
+    "remappedFingerInfluences": 1542,
+    "heightMeters": 1.499999869207622,
+    "floorY": 1.3079237797416213e-7,
+    "simplifyErrorRelative": 0,
+    "animationClips": [
+      {
+        "name": "idle",
+        "channels": 26,
+        "duration": 4
+      },
+      {
+        "name": "joy_big",
+        "channels": 28,
+        "duration": 3
+      },
+      {
+        "name": "idle_look",
+        "channels": 26,
+        "duration": 3
+      },
+      {
+        "name": "anticipate",
+        "channels": 26,
+        "duration": 2
+      },
+      {
+        "name": "point",
+        "channels": 26,
+        "duration": 1.2000000476837158
+      },
+      {
+        "name": "joy_small",
+        "channels": 26,
+        "duration": 1.5
+      },
+      {
+        "name": "sad",
+        "channels": 26,
+        "duration": 2
+      },
+      {
+        "name": "wave",
+        "channels": 26,
+        "duration": 2
+      },
+      {
+        "name": "salute",
+        "channels": 26,
+        "duration": 1.600000023841858
+      },
+      {
+        "name": "dance",
+        "channels": 26,
+        "duration": 4
+      }
+    ],
+    "animationKeys": 15590,
+    "verifiedDecodedViews": 283,
+    "mismatch": 0,
+    "compressedAttributes": 575498,
+    "compressedIndices": 32215
+  },
+  "far": {
+    "file": "guard-far-v2.glb",
+    "bytes": 497620,
+    "triangles": 5103,
+    "groupTriangles": [
+      2282,
+      561,
+      1969,
+      188,
+      103
+    ],
+    "vertices": 3821,
+    "meshObjects": 3,
+    "materials": [
+      "Fabric",
+      "HoodFabric",
+      "Leather_Gloves_Belt_Boots",
+      "FaceMask",
+      "WhiteCircle_Independent"
+    ],
+    "jointCount": 31,
+    "weightedJoints": 31,
+    "maximumInfluences": 4,
+    "weightInvalid": 0,
+    "hoodWeightedVertices": 1072,
+    "fingersPerHand": 4,
+    "remappedFingerInfluences": 1542,
+    "heightMeters": 1.499999869207622,
+    "floorY": 1.3079237797416213e-7,
+    "simplifyErrorRelative": 0.003701672423630953,
+    "animationClips": [
+      {
+        "name": "idle",
+        "channels": 26,
+        "duration": 4
+      },
+      {
+        "name": "joy_big",
+        "channels": 28,
+        "duration": 3
+      },
+      {
+        "name": "idle_look",
+        "channels": 26,
+        "duration": 3
+      },
+      {
+        "name": "anticipate",
+        "channels": 26,
+        "duration": 2
+      },
+      {
+        "name": "point",
+        "channels": 26,
+        "duration": 1.2000000476837158
+      },
+      {
+        "name": "joy_small",
+        "channels": 26,
+        "duration": 1.5
+      },
+      {
+        "name": "sad",
+        "channels": 26,
+        "duration": 2
+      },
+      {
+        "name": "wave",
+        "channels": 26,
+        "duration": 2
+      },
+      {
+        "name": "salute",
+        "channels": 26,
+        "duration": 1.600000023841858
+      },
+      {
+        "name": "dance",
+        "channels": 26,
+        "duration": 4
+      }
+    ],
+    "animationKeys": 3946,
+    "verifiedDecodedViews": 439,
+    "mismatch": 0,
+    "compressedAttributes": 214867,
+    "compressedIndices": 8691
+  },
+  "notes": [
+    "Only candidate, independent visual material mask and hood bone; no equipment added.",
+    "Original approved source/rig preserved. Far index-only meshoptimizer simplification, all retained vertices keep remapped normalized weights.",
+    "Decoded QA files are direct official decoder output, not substitute model.",
+    "Near keeps all 24fps source samples; far reduction tolerance 0.55deg/0.28mm."
+  ]
+}
