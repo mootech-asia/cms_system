@@ -1,0 +1,94 @@
+{
+  "reward_inventory": {
+    "spin3": 2,
+    "empty": 2,
+    "points50": 5,
+    "coins20": 1
+  },
+  "status": "candidate only",
+  "outputs": [
+    {
+      "file": "event/20261118_card_pack/assets/source/gui_v2/AR084_before_after.png",
+      "width": 3000,
+      "sha256": "744D2166C1798986CAC872FD63178F215C6D319E086C39343863D0470AA0CB74",
+      "height": 1138
+    },
+    {
+      "file": "event/20261118_card_pack/assets/source/gui_v2/card-pack_gui_01.png",
+      "width": 780,
+      "sha256": "D325464B647FEE8BCCE7AF90CA460D6E3AF7C3C0F50C651DBF9E374538BC733F",
+      "height": 1688
+    },
+    {
+      "file": "event/20261118_card_pack/assets/source/gui_v2/card-pack_gui_02.png",
+      "width": 780,
+      "sha256": "6E226285BA4370D1A165EB3C0845F81F94444A349A4B52C4E5023653BB494EA7",
+      "height": 1688
+    },
+    {
+      "file": "event/20261118_card_pack/assets/source/gui_v2/card-pack_gui_03.png",
+      "width": 780,
+      "sha256": "07D6AAD0B9DAD1DB3D0C8D47EBD987DAF82DD1F4ED8254CDC34F69C5D4731D65",
+      "height": 1688
+    },
+    {
+      "file": "event/20261118_card_pack/assets/source/gui_v2/card-pack_gui_board_v1.png",
+      "width": 1500,
+      "sha256": "E6C948B5EFC681623639C72EAF14576EFDC860E604A1F1D54CE4953D1DA07458",
+      "height": 1138
+    },
+    {
+      "file": "event/20261118_card_pack/assets/source/gui_v2/ar084-native/card-pack_gui_01_native.png",
+      "width": 977,
+      "sha256": "8B4E9B96EE02F71E901AC2EF4BBE4905A805395762251467A45E931153DE651C",
+      "height": 1610
+    },
+    {
+      "file": "event/20261118_card_pack/assets/source/gui_v2/ar084-native/card-pack_gui_02_native.png",
+      "width": 977,
+      "sha256": "EA20620BCE31F7B5683463892ABD382577D651014253C6CC260F31CA46EF66F9",
+      "height": 1610
+    },
+    {
+      "file": "event/20261118_card_pack/assets/source/gui_v2/ar084-native/card-pack_gui_03_native.png",
+      "width": 977,
+      "sha256": "7DFDADBD9D673361B8A204904D6A206044AB1A761BF20546F631519887E73067",
+      "height": 1610
+    }
+  ],
+  "note": "Official texture mapped onto original pack, original SVG symbols reused. No runtime changes.",
+  "collect_visible": true,
+  "reward_count": 10,
+  "board": "3 columns",
+  "protected_regions": [
+    {
+      "page": "01",
+      "final": "SHA256=a8051ee8e27ca64c9d49a1f9a06507465079bf973089e138d215c5f322ee4bb2",
+      "source": "SHA256=a8051ee8e27ca64c9d49a1f9a06507465079bf973089e138d215c5f322ee4bb2",
+      "equal": true,
+      "crop": "crop=620:212:80:116,format=rgb24"
+    },
+    {
+      "page": "01",
+      "final": "SHA256=a24f82e5fd1368945e02aca185cc34216cf8b10ed7cd45db49164c1aa7654267",
+      "source": "SHA256=a24f82e5fd1368945e02aca185cc34216cf8b10ed7cd45db49164c1aa7654267",
+      "equal": true,
+      "crop": "crop=160:580:0:620,format=rgb24"
+    },
+    {
+      "page": "01",
+      "final": "SHA256=99a6200cccd5c5c539b87431194a332dfa8a4e1ad193aabb940e0205afc266ba",
+      "source": "SHA256=99a6200cccd5c5c539b87431194a332dfa8a4e1ad193aabb940e0205afc266ba",
+      "equal": true,
+      "crop": "crop=160:580:620:620,format=rgb24"
+    },
+    {
+      "page": "01",
+      "final": "SHA256=afbfa1bd277a0c7b815f0021bd6e6ca2de8ee304d1d3626ab642473ab63cceaf",
+      "source": "SHA256=afbfa1bd277a0c7b815f0021bd6e6ca2de8ee304d1d3626ab642473ab63cceaf",
+      "equal": true,
+      "crop": "crop=780:195:0:468,format=rgb24"
+    }
+  ],
+  "best": "RARE 3 Free Spins"
+}
