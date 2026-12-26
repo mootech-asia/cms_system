@@ -351,3 +351,7 @@
 |---|---|
 | `sounds.step.files.0` | `../20261222_porters_surprise/assets/sounds/porters_surprise_SFX021_aim.wav` |
 | `sounds.jelly.files.0` | `../20261222_porters_surprise/assets/sounds/porters_surprise_SFX021_aim.wav` |
+
+
+## AR-088 V1 獨立 GUI 元件（2026-12-26）
+- [40 張元件及原生、QA](../source/images/meow_palm_SRC069_gui_v2/README_AR088_COMPONENTS.md)，含原音效鍵參考2張；本批不改 runtime。

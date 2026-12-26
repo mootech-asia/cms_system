@@ -1,0 +1,867 @@
+{
+  "modal_panel": {
+    "file": "modal_panel.png",
+    "group": "panel",
+    "size": [
+      720,
+      550
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      710,
+      540
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      70,
+      70,
+      70,
+      70
+    ],
+    "note": "shared pause/generic modal; 9slice; no new dialog or close on pause",
+    "source": "ImageGen"
+  },
+  "settings_panel": {
+    "file": "settings_panel.png",
+    "group": "panel",
+    "size": [
+      720,
+      450
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      710,
+      440
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      70,
+      70,
+      70,
+      70
+    ],
+    "note": "existing settings content container only; preserve settings controls",
+    "source": "ImageGen"
+  },
+  "modal_title": {
+    "file": "modal_title.png",
+    "group": "panel",
+    "size": [
+      620,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      610,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      90,
+      26,
+      90
+    ],
+    "note": "program title",
+    "source": "ImageGen"
+  },
+  "setting_row": {
+    "file": "setting_row.png",
+    "group": "panel",
+    "size": [
+      620,
+      120
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      610,
+      110
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      28,
+      66,
+      28,
+      66
+    ],
+    "note": "existing sound and reduced-motion rows only",
+    "source": "ImageGen"
+  },
+  "button_primary_normal": {
+    "file": "button_primary_normal.png",
+    "group": "button",
+    "size": [
+      640,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      630,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      30,
+      60,
+      30,
+      60
+    ],
+    "note": "auxiliary only; preserve coin/skill/mode/start full art",
+    "source": "ImageGen"
+  },
+  "button_primary_pressed": {
+    "file": "button_primary_pressed.png",
+    "group": "button",
+    "size": [
+      640,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      630,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      30,
+      60,
+      30,
+      60
+    ],
+    "note": "auxiliary only; preserve coin/skill/mode/start full art",
+    "source": "ImageGen"
+  },
+  "button_primary_disabled": {
+    "file": "button_primary_disabled.png",
+    "group": "button",
+    "size": [
+      640,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      630,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      30,
+      60,
+      30,
+      60
+    ],
+    "note": "auxiliary only; preserve coin/skill/mode/start full art",
+    "source": "ImageGen"
+  },
+  "button_secondary_normal": {
+    "file": "button_secondary_normal.png",
+    "group": "button",
+    "size": [
+      640,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      630,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      30,
+      60,
+      30,
+      60
+    ],
+    "note": "auxiliary only; preserve coin/skill/mode/start full art",
+    "source": "ImageGen"
+  },
+  "button_secondary_pressed": {
+    "file": "button_secondary_pressed.png",
+    "group": "button",
+    "size": [
+      640,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      630,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      30,
+      60,
+      30,
+      60
+    ],
+    "note": "auxiliary only; preserve coin/skill/mode/start full art",
+    "source": "ImageGen"
+  },
+  "button_secondary_disabled": {
+    "file": "button_secondary_disabled.png",
+    "group": "button",
+    "size": [
+      640,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      630,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      30,
+      60,
+      30,
+      60
+    ],
+    "note": "auxiliary only; preserve coin/skill/mode/start full art",
+    "source": "ImageGen"
+  },
+  "button_quiet_normal": {
+    "file": "button_quiet_normal.png",
+    "group": "button",
+    "size": [
+      208,
+      108
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      198,
+      98
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      44,
+      26,
+      44
+    ],
+    "note": "auxiliary only; preserve coin/skill/mode/start full art",
+    "source": "ImageGen"
+  },
+  "button_quiet_pressed": {
+    "file": "button_quiet_pressed.png",
+    "group": "button",
+    "size": [
+      208,
+      108
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      198,
+      98
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      44,
+      26,
+      44
+    ],
+    "note": "auxiliary only; preserve coin/skill/mode/start full art",
+    "source": "ImageGen"
+  },
+  "button_quiet_disabled": {
+    "file": "button_quiet_disabled.png",
+    "group": "button",
+    "size": [
+      208,
+      108
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      198,
+      98
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      44,
+      26,
+      44
+    ],
+    "note": "auxiliary only; preserve coin/skill/mode/start full art",
+    "source": "ImageGen"
+  },
+  "tab_selected": {
+    "file": "tab_selected.png",
+    "group": "tabs",
+    "size": [
+      232,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      222,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      66,
+      26,
+      66
+    ],
+    "note": "Rounds/Badges/CREDIT only; aria-pressed and selected program indicator, no text",
+    "source": "ImageGen"
+  },
+  "tab_unselected": {
+    "file": "tab_unselected.png",
+    "group": "tabs",
+    "size": [
+      232,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      222,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      66,
+      26,
+      66
+    ],
+    "note": "Rounds/Badges/CREDIT only; aria-pressed and selected program indicator, no text",
+    "source": "ImageGen"
+  },
+  "tab_disabled": {
+    "file": "tab_disabled.png",
+    "group": "tabs",
+    "size": [
+      232,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      222,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      66,
+      26,
+      66
+    ],
+    "note": "Rounds/Badges/CREDIT only; aria-pressed and selected program indicator, no text",
+    "source": "ImageGen"
+  },
+  "field_select_normal": {
+    "file": "field_select_normal.png",
+    "group": "filter",
+    "size": [
+      340,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      330,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      64,
+      26,
+      64
+    ],
+    "note": "native field retained; use separate chevron or calendar once",
+    "source": "ImageGen"
+  },
+  "field_select_focus": {
+    "file": "field_select_focus.png",
+    "group": "filter",
+    "size": [
+      340,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      330,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      64,
+      26,
+      64
+    ],
+    "note": "native field retained; use separate chevron or calendar once",
+    "source": "ImageGen"
+  },
+  "field_select_disabled": {
+    "file": "field_select_disabled.png",
+    "group": "filter",
+    "size": [
+      340,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      330,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      64,
+      26,
+      64
+    ],
+    "note": "native field retained; use separate chevron or calendar once",
+    "source": "ImageGen"
+  },
+  "field_text_normal": {
+    "file": "field_text_normal.png",
+    "group": "filter",
+    "size": [
+      340,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      330,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      64,
+      26,
+      64
+    ],
+    "note": "native field retained; use separate chevron or calendar once",
+    "source": "ImageGen"
+  },
+  "field_text_focus": {
+    "file": "field_text_focus.png",
+    "group": "filter",
+    "size": [
+      340,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      330,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      64,
+      26,
+      64
+    ],
+    "note": "native field retained; use separate chevron or calendar once",
+    "source": "ImageGen"
+  },
+  "field_text_disabled": {
+    "file": "field_text_disabled.png",
+    "group": "filter",
+    "size": [
+      340,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      330,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      64,
+      26,
+      64
+    ],
+    "note": "native field retained; use separate chevron or calendar once",
+    "source": "ImageGen"
+  },
+  "field_date_normal": {
+    "file": "field_date_normal.png",
+    "group": "filter",
+    "size": [
+      340,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      330,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      64,
+      26,
+      64
+    ],
+    "note": "native field retained; use separate chevron or calendar once",
+    "source": "ImageGen"
+  },
+  "field_date_focus": {
+    "file": "field_date_focus.png",
+    "group": "filter",
+    "size": [
+      340,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      330,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      64,
+      26,
+      64
+    ],
+    "note": "native field retained; use separate chevron or calendar once",
+    "source": "ImageGen"
+  },
+  "field_date_disabled": {
+    "file": "field_date_disabled.png",
+    "group": "filter",
+    "size": [
+      340,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      330,
+      102
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      26,
+      64,
+      26,
+      64
+    ],
+    "note": "native field retained; use separate chevron or calendar once",
+    "source": "ImageGen"
+  },
+  "record_score_row_normal": {
+    "file": "record_score_row_normal.png",
+    "group": "record",
+    "size": [
+      700,
+      180
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      690,
+      170
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      42,
+      88,
+      42,
+      88
+    ],
+    "note": "actual record .mp-row; no baked fake score or prize",
+    "source": "ImageGen"
+  },
+  "record_score_row_pressed": {
+    "file": "record_score_row_pressed.png",
+    "group": "record",
+    "size": [
+      700,
+      180
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      690,
+      170
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      42,
+      88,
+      42,
+      88
+    ],
+    "note": "actual record .mp-row; no baked fake score or prize",
+    "source": "ImageGen"
+  },
+  "record_score_row_disabled": {
+    "file": "record_score_row_disabled.png",
+    "group": "record",
+    "size": [
+      700,
+      180
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      690,
+      170
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      42,
+      88,
+      42,
+      88
+    ],
+    "note": "actual record .mp-row; no baked fake score or prize",
+    "source": "ImageGen"
+  },
+  "record_score_track": {
+    "file": "record_score_track.png",
+    "group": "record",
+    "size": [
+      560,
+      72
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      550,
+      62
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      20,
+      44,
+      20,
+      44
+    ],
+    "note": "optional score background only if existing numerical bar; do not create new progress semantics",
+    "source": "ImageGen"
+  },
+  "history_no_records": {
+    "file": "history_no_records.png",
+    "group": "empty",
+    "size": [
+      440,
+      320
+    ],
+    "alpha_bbox": [
+      10,
+      12,
+      430,
+      307
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "only true empty store, not failed/filtered/loading; no fabricated award",
+    "source": "ImageGen"
+  },
+  "glyph_chevron": {
+    "file": "glyph_chevron.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      40,
+      182,
+      151
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "decorative icon; existing control semantics retained",
+    "source": "ImageGen"
+  },
+  "glyph_calendar": {
+    "file": "glyph_calendar.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      12,
+      182,
+      179
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "decorative icon; existing control semantics retained",
+    "source": "ImageGen"
+  },
+  "glyph_reset": {
+    "file": "glyph_reset.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      11,
+      182,
+      180
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "decorative icon; existing control semantics retained",
+    "source": "ImageGen"
+  },
+  "icon_close_normal": {
+    "file": "icon_close_normal.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "existing close button only; no new close for pause",
+    "source": "ImageGen"
+  },
+  "icon_close_pressed": {
+    "file": "icon_close_pressed.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "existing close button only; no new close for pause",
+    "source": "ImageGen"
+  },
+  "icon_close_disabled": {
+    "file": "icon_close_disabled.png",
+    "group": "glyph",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "existing close button only; no new close for pause",
+    "source": "ImageGen"
+  },
+  "sound_on": {
+    "file": "sound_on.png",
+    "group": "locked_reference",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      12,
+      10,
+      179,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "exact existing sound artwork, original button + SVG preferred when configured",
+    "source": "existing CMS IMG032"
+  },
+  "sound_off": {
+    "file": "sound_off.png",
+    "group": "locked_reference",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      11,
+      10,
+      180,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "exact existing sound artwork, original button + SVG preferred when configured",
+    "source": "existing CMS IMG033"
+  },
+  "switch_off": {
+    "file": "switch_off.png",
+    "group": "switch",
+    "size": [
+      240,
+      98
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      230,
+      88
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "reduced-motion #calmSwitch role=switch; visual knob position and program ON/OFF",
+    "source": "ImageGen"
+  },
+  "switch_on": {
+    "file": "switch_on.png",
+    "group": "switch",
+    "size": [
+      240,
+      98
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      230,
+      88
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "reduced-motion #calmSwitch role=switch; visual knob position and program ON/OFF",
+    "source": "ImageGen"
+  }
+}
