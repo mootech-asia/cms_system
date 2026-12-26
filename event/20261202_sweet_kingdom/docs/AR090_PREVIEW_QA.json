@@ -1,0 +1,55 @@
+{
+  "status": {
+    "title": "Sweet Kingdom Drop — Rainbow Festival",
+    "loading": true,
+    "action": "Open 10 packs",
+    "chances": "20",
+    "cta": "rgb(255, 255, 255)",
+    "shop": "rgb(255, 255, 255)",
+    "rules": 3,
+    "rule": "url(\"http://127.0.0.1:18993/event/20261202_sweet_kingdom/assets/images/ui/sweet_kingdom_IMG039_ar090-rule-medallion.png\")",
+    "scrollWidth": 390,
+    "width": 390
+  },
+  "reveal": {
+    "hidden": false,
+    "grid": 10,
+    "gridHidden": false,
+    "allHidden": true,
+    "button": "Collect",
+    "colour": "rgb(255, 255, 255)",
+    "frame": [
+      "url(\"http://127.0.0.1:18993/event/20261202_sweet_kingdom/assets/images/ui/sweet_kingdom_IMG041_ar090-frame-common.png\")",
+      "url(\"http://127.0.0.1:18993/event/20261202_sweet_kingdom/assets/images/ui/sweet_kingdom_IMG041_ar090-frame-common.png\")",
+      "url(\"http://127.0.0.1:18993/event/20261202_sweet_kingdom/assets/images/ui/sweet_kingdom_IMG041_ar090-frame-common.png\")",
+      "url(\"http://127.0.0.1:18993/event/20261202_sweet_kingdom/assets/images/ui/sweet_kingdom_IMG041_ar090-frame-common.png\")",
+      "url(\"http://127.0.0.1:18993/event/20261202_sweet_kingdom/assets/images/ui/sweet_kingdom_IMG041_ar090-frame-common.png\")",
+      "url(\"http://127.0.0.1:18993/event/20261202_sweet_kingdom/assets/images/ui/sweet_kingdom_IMG041_ar090-frame-common.png\")",
+      "url(\"http://127.0.0.1:18993/event/20261202_sweet_kingdom/assets/images/ui/sweet_kingdom_IMG041_ar090-frame-common.png\")",
+      "url(\"http://127.0.0.1:18993/event/20261202_sweet_kingdom/assets/images/ui/sweet_kingdom_IMG041_ar090-frame-common.png\")",
+      "url(\"http://127.0.0.1:18993/event/20261202_sweet_kingdom/assets/images/ui/sweet_kingdom_IMG041_ar090-frame-common.png\")",
+      "url(\"http://127.0.0.1:18993/event/20261202_sweet_kingdom/assets/images/ui/sweet_kingdom_IMG041_ar090-frame-common.png\")"
+    ],
+    "clientHeight": 844,
+    "scrollHeight": 858
+  },
+  "small": {
+    "width": 320,
+    "scrollWidth": 320,
+    "gridWidth": 302,
+    "button": {
+      "x": 10,
+      "y": 608.59375,
+      "width": 300,
+      "height": 72,
+      "top": 608.59375,
+      "right": 310,
+      "bottom": 680.59375,
+      "left": 10
+    }
+  },
+  "errors": [],
+  "missing": [
+    "/favicon.ico"
+  ]
+}

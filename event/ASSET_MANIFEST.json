@@ -10,6 +10,96 @@
   },
   "assets": [
     {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG039",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG039_ar090-rule-medallion.png",
+      "purpose": "AR-090 V2 preview: CSS rule counters",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.ar090RuleMedallion"
+      ],
+      "status": "已交付",
+      "bytes": 58099,
+      "sha256": "ed54046b0567b93777d154e572cef1f89059317d4ac0a176a2027f781106670f",
+      "source": "assets/source/gui_v2/sweet-kingdom_rule_badge_v2.png"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG040",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG040_ar090-reveal-display.png",
+      "purpose": "AR-090 V2 preview: CSS batch reveal background",
+      "width": 1024,
+      "height": 1536,
+      "frames": 1,
+      "transparency": "不透明",
+      "slots": [
+        "images.ar090RevealDisplay"
+      ],
+      "status": "已交付",
+      "bytes": 3032467,
+      "sha256": "187247d2c350119f15fc2d919a53ad9e062a32a2086080f654018838714f6231",
+      "source": "assets/source/gui_v2/sweet-kingdom_gui_native_display.png"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG041",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG041_ar090-frame-common.png",
+      "purpose": "AR-090 V2 preview: CSS common reward front",
+      "width": 323,
+      "height": 459,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.ar090FrameCommon"
+      ],
+      "status": "已交付",
+      "bytes": 242176,
+      "sha256": "a022b7b938dbf7f5d1ade860e7c051b5c9977e36ef497de5e3dc4e88712dc43e",
+      "source": "assets/source/gui_v2/sweet-kingdom_gui_native_frames.png"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG042",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG042_ar090-frame-rare.png",
+      "purpose": "AR-090 V2 preview: CSS rare reward front",
+      "width": 313,
+      "height": 493,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.ar090FrameRare"
+      ],
+      "status": "已交付",
+      "bytes": 293627,
+      "sha256": "10f1729de407d2cad196e15ecb2a7a98e20a912a106d97efd9ed6df996b27d24",
+      "source": "assets/source/gui_v2/sweet-kingdom_gui_native_frames.png"
+    },
+    {
+      "event": "20261202_sweet_kingdom",
+      "id": "IMG043",
+      "category": "images",
+      "path": "assets/images/ui/sweet_kingdom_IMG043_ar090-frame-epic.png",
+      "purpose": "AR-090 V2 preview: CSS epic reward front",
+      "width": 325,
+      "height": 535,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "images.ar090FrameEpic"
+      ],
+      "status": "已交付",
+      "bytes": 347819,
+      "sha256": "ff4e3cb95a04bc693d4f1ef92979a5b6e12ba5a748bc9e2ea36c6643cdf2021d",
+      "source": "assets/source/gui_v2/sweet-kingdom_gui_native_frames.png"
+    },
+    {
       "event": "20261111_lucky_wheel",
       "id": "SFX001",
       "category": "sounds",

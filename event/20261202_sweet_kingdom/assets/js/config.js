@@ -41,6 +41,11 @@ window.EVENT_CONFIG = {
   },
   "foil": "candy",
   "images": {
+    "ar090RuleMedallion": "assets/images/ui/sweet_kingdom_IMG039_ar090-rule-medallion.png",
+    "ar090RevealDisplay": "assets/images/ui/sweet_kingdom_IMG040_ar090-reveal-display.png",
+    "ar090FrameCommon": "assets/images/ui/sweet_kingdom_IMG041_ar090-frame-common.png",
+    "ar090FrameRare": "assets/images/ui/sweet_kingdom_IMG042_ar090-frame-rare.png",
+    "ar090FrameEpic": "assets/images/ui/sweet_kingdom_IMG043_ar090-frame-epic.png",
     "secretPack": "assets/3d/textures/sweet_kingdom_3D008_secret-gold.webp?v=20261202-hug12-spacing",
     "secretSide": "assets/3d/textures/sweet_kingdom_3D009_secret-side.webp?v=20261202-hug12-spacing",
     "secretBack": "assets/images/reveal/sweet_kingdom_IMG005_secret-back.webp?v=crownback1",
