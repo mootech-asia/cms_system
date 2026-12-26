@@ -1,0 +1,1045 @@
+{
+  "ticket_win": {
+    "file": "ticket_win.png",
+    "group": "ticket",
+    "size": [
+      600,
+      760
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      750
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "same canvas; header/cream body/bottom blank CTA; place actual button inside bottom inset; no new prize logic"
+  },
+  "ticket_retry": {
+    "file": "ticket_retry.png",
+    "group": "ticket",
+    "size": [
+      600,
+      760
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      750
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "same canvas; header/cream body/bottom blank CTA; place actual button inside bottom inset; no new prize logic"
+  },
+  "ticket_grand": {
+    "file": "ticket_grand.png",
+    "group": "ticket",
+    "size": [
+      600,
+      760
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      750
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "same canvas; header/cream body/bottom blank CTA; place actual button inside bottom inset; no new prize logic"
+  },
+  "ticket_general": {
+    "file": "ticket_general.png",
+    "group": "ticket",
+    "size": [
+      600,
+      760
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      750
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "same canvas; header/cream body/bottom blank CTA; place actual button inside bottom inset; no new prize logic"
+  },
+  "button_spin_normal": {
+    "file": "button_spin_normal.png",
+    "group": "button",
+    "size": [
+      200,
+      200
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      190,
+      190
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "center of existing wheel unchanged"
+  },
+  "button_spin_pressed": {
+    "file": "button_spin_pressed.png",
+    "group": "button",
+    "size": [
+      200,
+      200
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      190,
+      190
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "center of existing wheel unchanged"
+  },
+  "button_spin_disabled": {
+    "file": "button_spin_disabled.png",
+    "group": "button",
+    "size": [
+      200,
+      200
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      190,
+      190
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "center of existing wheel unchanged"
+  },
+  "button_auto_normal": {
+    "file": "button_auto_normal.png",
+    "group": "button",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "Auto row equal 54 CSS px visible, nine-slice caps"
+  },
+  "button_auto_pressed": {
+    "file": "button_auto_pressed.png",
+    "group": "button",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "Auto row equal 54 CSS px visible, nine-slice caps"
+  },
+  "button_auto_disabled": {
+    "file": "button_auto_disabled.png",
+    "group": "button",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "Auto row equal 54 CSS px visible, nine-slice caps"
+  },
+  "button_skip_normal": {
+    "file": "button_skip_normal.png",
+    "group": "button",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "same row, charcoal quiet"
+  },
+  "button_skip_pressed": {
+    "file": "button_skip_pressed.png",
+    "group": "button",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "same row, charcoal quiet"
+  },
+  "button_skip_disabled": {
+    "file": "button_skip_disabled.png",
+    "group": "button",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "same row, charcoal quiet"
+  },
+  "button_shop_normal": {
+    "file": "button_shop_normal.png",
+    "group": "button",
+    "size": [
+      740,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      730,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "same width as entire control row, 54 CSS px visible; lower brightness"
+  },
+  "button_shop_pressed": {
+    "file": "button_shop_pressed.png",
+    "group": "button",
+    "size": [
+      740,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      730,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "same width as entire control row, 54 CSS px visible; lower brightness"
+  },
+  "button_shop_disabled": {
+    "file": "button_shop_disabled.png",
+    "group": "button",
+    "size": [
+      740,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      730,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "same width as entire control row, 54 CSS px visible; lower brightness"
+  },
+  "button_collect_normal": {
+    "file": "button_collect_normal.png",
+    "group": "button",
+    "size": [
+      480,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      470,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "real interactive primary result button over ticket inset"
+  },
+  "button_collect_pressed": {
+    "file": "button_collect_pressed.png",
+    "group": "button",
+    "size": [
+      480,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      470,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "real interactive primary result button over ticket inset"
+  },
+  "button_collect_disabled": {
+    "file": "button_collect_disabled.png",
+    "group": "button",
+    "size": [
+      480,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      470,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "real interactive primary result button over ticket inset"
+  },
+  "button_secondary_normal": {
+    "file": "button_secondary_normal.png",
+    "group": "button",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "existing secondary control only"
+  },
+  "button_secondary_pressed": {
+    "file": "button_secondary_pressed.png",
+    "group": "button",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "existing secondary control only"
+  },
+  "button_secondary_disabled": {
+    "file": "button_secondary_disabled.png",
+    "group": "button",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "existing secondary control only"
+  },
+  "fast_off_normal": {
+    "file": "fast_off_normal.png",
+    "group": "fast",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "approved survival_spin_IMG037_btn-quick.webp transformed using cap-preserving nine-slice; no redraw; base original remain, variants optional"
+  },
+  "fast_off_pressed": {
+    "file": "fast_off_pressed.png",
+    "group": "fast",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "approved survival_spin_IMG037_btn-quick.webp transformed using cap-preserving nine-slice; no redraw; base original remain, variants optional"
+  },
+  "fast_off_disabled": {
+    "file": "fast_off_disabled.png",
+    "group": "fast",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "approved survival_spin_IMG037_btn-quick.webp transformed using cap-preserving nine-slice; no redraw; base original remain, variants optional"
+  },
+  "fast_on_normal": {
+    "file": "fast_on_normal.png",
+    "group": "fast",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "approved survival_spin_IMG038_btn-quick-on.webp transformed using cap-preserving nine-slice; no redraw; base original remain, variants optional"
+  },
+  "fast_on_pressed": {
+    "file": "fast_on_pressed.png",
+    "group": "fast",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "approved survival_spin_IMG038_btn-quick-on.webp transformed using cap-preserving nine-slice; no redraw; base original remain, variants optional"
+  },
+  "fast_on_disabled": {
+    "file": "fast_on_disabled.png",
+    "group": "fast",
+    "size": [
+      256,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      246,
+      118
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      36,
+      64,
+      36,
+      64
+    ],
+    "note": "approved survival_spin_IMG038_btn-quick-on.webp transformed using cap-preserving nine-slice; no redraw; base original remain, variants optional"
+  },
+  "floor_ticket": {
+    "file": "floor_ticket.png",
+    "group": "badge",
+    "size": [
+      720,
+      132
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      710,
+      122
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "floor status only where current #floors shown; use original data"
+  },
+  "spins_left_ticket": {
+    "file": "spins_left_ticket.png",
+    "group": "badge",
+    "size": [
+      520,
+      136
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      510,
+      126
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "retain dynamic #chances"
+  },
+  "rules_records_ticket": {
+    "file": "rules_records_ticket.png",
+    "group": "panel",
+    "size": [
+      720,
+      456
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      710,
+      446
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      95,
+      96,
+      95,
+      96
+    ],
+    "note": "shared paper card; stretch center only, no new record"
+  },
+  "section_heading": {
+    "file": "section_heading.png",
+    "group": "panel",
+    "size": [
+      560,
+      154
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      550,
+      144
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "separate heading badge"
+  },
+  "icon_sound_on_normal": {
+    "file": "icon_sound_on_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_sound_on_pressed": {
+    "file": "icon_sound_on_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_sound_on_disabled": {
+    "file": "icon_sound_on_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_sound_off_normal": {
+    "file": "icon_sound_off_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_sound_off_pressed": {
+    "file": "icon_sound_off_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_sound_off_disabled": {
+    "file": "icon_sound_off_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_close_normal": {
+    "file": "icon_close_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_close_pressed": {
+    "file": "icon_close_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_close_disabled": {
+    "file": "icon_close_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_up_normal": {
+    "file": "icon_up_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_up_pressed": {
+    "file": "icon_up_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_up_disabled": {
+    "file": "icon_up_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_previous_normal": {
+    "file": "icon_previous_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_previous_pressed": {
+    "file": "icon_previous_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_previous_disabled": {
+    "file": "icon_previous_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_next_normal": {
+    "file": "icon_next_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_next_pressed": {
+    "file": "icon_next_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "icon_next_disabled": {
+    "file": "icon_next_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": null,
+    "note": "36px visual, hit area >=44px"
+  },
+  "floor_stairs_icon": {
+    "file": "floor_stairs_icon.png",
+    "group": "floor",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      11,
+      32,
+      181,
+      160
+    ],
+    "margin_px": 11,
+    "slice_T_R_B_L_px": null,
+    "note": "pure staircase; no letters"
+  },
+  "floor_progress_housing": {
+    "file": "floor_progress_housing.png",
+    "group": "floor",
+    "size": [
+      520,
+      84
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      510,
+      74
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      20,
+      50,
+      20,
+      50
+    ],
+    "note": "optional graphic for existing floor progress; do not add logic"
+  },
+  "floor_progress_fill": {
+    "file": "floor_progress_fill.png",
+    "group": "floor",
+    "size": [
+      488,
+      46
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      478,
+      36
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      0,
+      24,
+      0,
+      24
+    ],
+    "note": "clip only by existing progress fraction; no new feature"
+  },
+  "stage_section_divider": {
+    "file": "stage_section_divider.png",
+    "group": "floor",
+    "size": [
+      780,
+      124
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      770,
+      114
+    ],
+    "margin_px": 10,
+    "slice_T_R_B_L_px": [
+      28,
+      96,
+      28,
+      96
+    ],
+    "note": "optional existing stage footer separation; does not replace current stage background"
+  }
+}

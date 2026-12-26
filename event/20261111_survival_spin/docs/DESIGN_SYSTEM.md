@@ -57,3 +57,10 @@ CMS en/ko/th、zh 內部；survival skin strings 已含 ja，Games hub 目前日
 ### 貼到新對話
 
 > 接手 生存轉盤｜Survival Spin，先更新 CMS 最新分支，讀 AGENTS.md、CLAUDE.md、HANDOFF.md、event/DESIGN_SYSTEMS.md、此文件及其來源（若新版本有變先核對差異）。依共用技能庫選技能。保留已定案造型與資料/玩法邊界；先按任務做實際代表狀態的前後對比，分開記錄功能模擬、真機視覺驗收、使用者認可與發布。不自行扣點、不把候選改正式版。
+## 8. AR-086 GUI 升級 v1 候選元件（2026-12-26）
+熊隊長已認可 V1 三頁方向。54 張獨立 2x 真透明 PNG、5 張母圖，來源 assets/source/gui_v2/components/ar086-v1/；各尺寸、九切、QA 見 AR086_COMPONENTS_METRICS_v1.json/QA。原創桃紅 #e8327c、墨綠 #06231f、黑粗邊、米白 #fffaf2 票根，維持粉綠舞台、原 Logo、七扇區（360/7）、指針/中心及獎品結果。不修改程式。
+- #btnSpin 200×200 桃紅圓鍵仍為唯一主要動作；Auto、Fast、Skip 三等寬，Shop 與整列同寬，四者可見高度54 CSS px。Shop 深桃紅降亮度不縮小。三態 alpha 形狀固定；既有 Fast IMG037/038 **不重畫**，本批衍生只是原素材九切與狀態，原圖保留。Fast OFF 白字中心對比不足，建議深色/深描邊並驗實際對比；Fast ON 深字。
+- ticket_win/retry/grand 600×760 同畫布；依既有 isLose／獎品明確大獎語意選擇，不創建新門檻或機率。頂部標題、獎品、數字、CTA 仍程式排；底部預留互動層與獨立 button_collect_*，勿重疊出雙框。ticket_general 僅既有共用視窗。
+- floor_ticket＋floor_stairs_icon 僅在現有 Game Center #floors 顯示，floorSize=10 不變；spins_left_ticket 對應 #chances；floor_progress* 僅既有資料支持才用，不新增機制；rules_records_ticket＋section_heading 共用規則、紀錄，stage_section_divider 備選。圓角控制 icon_* 36px，觸控≥44px。文字由程式多語排版，保留30%餘裕。
+- 守衛不畫進任一新元件，3D 另接：AR-100 art/ar100-guard-model 23d7fb80b3766caa2cb88906cff48db7b9869588，event/shared/hosts/source/guard/final-review-v2 近遠模型與十段候選；有更新以模型交付 manifest 為準。不重扣點，維持舊角色回退。
+- 320/390 靜態 QA 已做，須 Chrome 用測試資料驗短屏、EN/KO/TH/適用 zh/ja、9→10→11 樓層、七扇區、結果、領取、快速/自動/略過、真停用、焦點及動態模型，CMS/Games 獎池/資料入口分離；使用者認可正式上線。
