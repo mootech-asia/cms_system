@@ -15,7 +15,7 @@
   var SAVE = 'event_' + cfg.eventId;
   var PLAYER_KEY = SAVE + '_player' + (HUB ? HUB.saveSuffix : '');
   // Saves from before the two wheels, and the game centre, kept their own.
-  var OLD_PLAYER_KEYS = [SAVE + '_player', 'event_20261111_lucky_wheel_player'];
+  var OLD_PLAYER_KEYS = cfg.previewArt ? [] : [SAVE + '_player', 'event_20261111_lucky_wheel_player'];
   var LABELS_KEY = SAVE + '_labels';
   var QUICK_KEY = SAVE + '_quick';
 
@@ -75,10 +75,15 @@
     return entry.promise;
   }
 
+  function resultFrame(prize) {
+    if (!cfg.previewArt) return pick(cfg.images.modalBg);
+    return cfg.previewArt[!prize || autoResults ? 'result_normal' : prize.isLose ? 'result_retry' : glowTier(prize) >= 3 ? 'result_grand' : 'result_normal'];
+  }
+
   function prepareResultArt(priority, prize) {
     if (prize && prize.icon) loadResultArt(prize.icon, priority);
     return Promise.all([
-      loadResultArt(pick(cfg.images.modalBg), priority),
+      loadResultArt(resultFrame(prize), priority),
       loadResultArt(pick(cfg.images.btnPrimary), priority)
     ]).then(function (ready) { return ready.every(Boolean); });
   }
@@ -103,6 +108,11 @@
     $('btnSkipSpin').hidden = false;
     $('btnSkipSpin').disabled = !spinning || celebrating;
     $('btnQuick').setAttribute('aria-pressed', String(quick));
+    if(cfg.previewArt){
+      var status={en:['Fast · OFF','Fast · ON'],zh:['快速・關','快速・開'],ja:['高速・OFF','高速・ON'],ko:['빠르게 · OFF','빠르게 · ON'],th:['เร็ว · ปิด','เร็ว · เปิด']}[I18n.getLocale()] || ['Fast · OFF','Fast · ON'];
+      $('btnQuick').textContent=status[quick?1:0];
+      auto.classList.toggle('ar085-active',running);
+    }
   }
 
   function stopAuto() {
@@ -619,6 +629,11 @@
     var ready = await waitForResultArt(prize);
     modal.querySelector('.ev-modal-box').classList.toggle('is-art-fallback', !ready);
     lastPrize = prize;
+    if(cfg.previewArt){
+      var box=modal.querySelector('.ev-modal-box');
+      box.style.backgroundImage='url("'+resultFrame(prize)+'")';
+      box.classList.toggle('ar085-batch',!!autoResults);
+    }
     var icon = $('resultIcon');
     icon.hidden = !!autoResults || !prize.icon;
     if (prize.icon) icon.src = prize.icon;
@@ -654,6 +669,7 @@
   function renderLocale() {
     document.title = t('title.alt');
     applyImages();
+    if(cfg.previewArt && lastPrize && !modal.hidden) modal.querySelector('.ev-modal-box').style.backgroundImage='url("'+resultFrame(lastPrize)+'")';
     if (n) renderWheelLabels();
     renderContent();
     renderTicker();

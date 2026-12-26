@@ -9730,6 +9730,456 @@
       "slots": [
         "party.dancers.far.lady"
       ]
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG201",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG201_icon-cash-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（icon-cash-ar085-v4.png）",
+      "bytes": 56570,
+      "sha256": "227f1f3d82ede4fb42121487ff78e9744d0149eb80c84d2e09afb06d7f51ff1e",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG202",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG202_icon-spin-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（icon-spin-ar085-v4.png）",
+      "bytes": 68561,
+      "sha256": "be0a6b0be56836ec7135395cb697bd56cf01eef174beb903e3a08b2e3f74a28f",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG203",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG203_icon-bonus-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（icon-bonus-ar085-v4.png）",
+      "bytes": 64444,
+      "sha256": "9db82f4e77dc24b48232c839ef7a9c1f0cdbf8152eabb44a5c3ce126d475eeab",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG204",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG204_icon-points-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（icon-points-ar085-v4.png）",
+      "bytes": 47069,
+      "sha256": "468cadb822a98b83c9aabc1cdecf3fdbaebb75924ff389204f6591e5fe738ced",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG205",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG205_icon-coin-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（icon-coin-ar085-v4.png）",
+      "bytes": 68907,
+      "sha256": "a48a85a0704a25373864d6173b8f77366a86322fdc830d4f06c9af56add4af98",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG206",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG206_icon-gift-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（icon-gift-ar085-v4.png）",
+      "bytes": 72287,
+      "sha256": "b7c7020751bab97239e425389be71938249d6a1ac5decbf353d67724ec017568",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG207",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG207_icon-thanks-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（icon-thanks-ar085-v4.png）",
+      "bytes": 61048,
+      "sha256": "633f827915adf06d28d86db94b8453e4aaaf3ccbddfb816614948b72af79c53e",
+      "width": 192,
+      "height": 192,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG101",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG101_auto-normal-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（auto-normal-ar085-v4.png）",
+      "bytes": 50265,
+      "sha256": "d01d3cac593b5b63976c9b6b76e62619e155c11fb607e2d3bd4475d51eb971f8",
+      "width": 246,
+      "height": 124,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG102",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG102_auto-on-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（auto-on-ar085-v4.png）",
+      "bytes": 49651,
+      "sha256": "6129372458b5bcc2e409b5366d1ad9725a0edc131ba9815e8a272a2bbc14061a",
+      "width": 246,
+      "height": 124,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG103",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG103_auto-disabled-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（auto-disabled-ar085-v4.png）",
+      "bytes": 36234,
+      "sha256": "9e3457e444dc0d1d01b1e48f72e77205e980516b3ec6a1f97dbc9946d5cd8c1b",
+      "width": 246,
+      "height": 124,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG104",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG104_fast-normal-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（fast-normal-ar085-v4.png）",
+      "bytes": 45893,
+      "sha256": "07df3515b83941d8337644d6fe8cbd1d11122102c565486fa63a84af65079233",
+      "width": 246,
+      "height": 124,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG105",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG105_fast-on-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（fast-on-ar085-v4.png）",
+      "bytes": 43169,
+      "sha256": "eb16b229d0a2a5f1419bf051859a994838f9c1f6653ffdc2ee2e165f60885532",
+      "width": 246,
+      "height": 124,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG106",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG106_fast-disabled-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（fast-disabled-ar085-v4.png）",
+      "bytes": 38241,
+      "sha256": "40a54cf661ebc3d457eac9dfecffba42b98d5ded80a383a6d3b6fb5b9e625436",
+      "width": 246,
+      "height": 124,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG107",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG107_skip-normal-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（skip-normal-ar085-v4.png）",
+      "bytes": 24264,
+      "sha256": "57f048d614a8a52f4f4a7a07678888a1e843c80b29e606c873274a829af0a3e3",
+      "width": 246,
+      "height": 124,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG108",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG108_skip-on-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（skip-on-ar085-v4.png）",
+      "bytes": 24531,
+      "sha256": "9788139281085ba16db27241896ee8122c62f33010b277fbf81e709c8ff75632",
+      "width": 246,
+      "height": 124,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG109",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG109_skip-disabled-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（skip-disabled-ar085-v4.png）",
+      "bytes": 19999,
+      "sha256": "e2b750c03f35078a2429a0d67fd4cf2c2e4facc638705c9134e1bc49a9b556da",
+      "width": 246,
+      "height": 124,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG110",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG110_shop-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（shop-ar085-v4.png）",
+      "bytes": 95881,
+      "sha256": "2137eaeacf00601039a635d5228ded85b443885b561bfa9b685f9526a96baec8",
+      "width": 734,
+      "height": 124,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG111",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG111_primary-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（primary-ar085-v4.png）",
+      "bytes": 142292,
+      "sha256": "c0ee0d4e53b3c8fe50f42bc16f91a7f4e59a78a02708a95cd05935b25013b0a3",
+      "width": 576,
+      "height": 166,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG112",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG112_program-panel-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（program-panel-ar085-v4.png）",
+      "bytes": 1011602,
+      "sha256": "5a68112fe5b5971c0beee82c0aef9f1e7ec633b090a4a2e2bb7190e34c43ef5e",
+      "width": 784,
+      "height": 784,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG113",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG113_program-title-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（program-title-ar085-v4.png）",
+      "bytes": 129094,
+      "sha256": "6bddc670096355fe0f070f879bea4fe1ab8f538910add685cc196de57f4c902a",
+      "width": 664,
+      "height": 112,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG114",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG114_result-normal-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（result-normal-ar085-v4.png）",
+      "bytes": 1254359,
+      "sha256": "c042a1d0a6b16dd13f29888ea9cf53617bf20319d3c0691ba540ffbc34e5faa3",
+      "width": 664,
+      "height": 1030,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG115",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG115_result-grand-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（result-grand-ar085-v4.png）",
+      "bytes": 1381205,
+      "sha256": "e915301507b2fe254cd9b1d11cd9a414836098e23886d53b20d7b7bd529af65e",
+      "width": 664,
+      "height": 1030,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG116",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG116_result-retry-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（result-retry-ar085-v4.png）",
+      "bytes": 1281261,
+      "sha256": "783462ea4adee2c5bc2ae0c49d60e4b299b1d0c1a0213d7a6c2311e8d39c8a9a",
+      "width": 664,
+      "height": 1030,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG117",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG117_secondary-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（secondary-ar085-v4.png）",
+      "bytes": 111409,
+      "sha256": "6d5949afe19fdc3ac975846e573812f07f5d49ded1d1908a19b7372c77cd1ce1",
+      "width": 576,
+      "height": 166,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
+    },
+    {
+      "event": "20261111_lucky_wheel",
+      "id": "IMG118",
+      "category": "images",
+      "path": "assets/images/preview_ar085/lucky_wheel_IMG118_close-ar085-v4.png",
+      "purpose": "AR-085 獨立 GUI 預覽候選圖（close-ar085-v4.png）",
+      "bytes": 18149,
+      "sha256": "eec3c7dee589b1882147d90aa04492e812316110100c4e3e62fe1c0f37d46eff",
+      "width": 104,
+      "height": 104,
+      "frames": 1,
+      "transparency": "保留 alpha",
+      "slots": [
+        "preview-ar085.js / preview-ar085.css"
+      ],
+      "status": "preview",
+      "source": "art/gui-2026: event/20261111_lucky_wheel/assets/source/gui_v2/components/"
     }
   ],
   "sources": [
