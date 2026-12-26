@@ -65,3 +65,6 @@ CMS 公開 en/ko/th、內部 zh；遊戲中心版另有 ja 文案（`shared/stri
 - 控制一排三等寬、54 CSS px，Shop 與整排同寬且同高，降低亮度。Auto 紅、Fast OFF 深橘/ON亮橘（必須可見文字 cue，本地化、aria-pressed），Skip炭黑銀邊，所有狀態同形同坐標，disabled降亮並不可觸發。啟用文字 #FFF8EB，Fast ON #321A0C，按鍵中心採樣最低5.09:1；離線 Chrome 320/390px五語十組fit通過，不是遊戲已實測。
 - 規則與紀錄節目單/共用窗底板採一張 784×784 9-slice 92px，題牌664×112左右120px固定（含安全邊）；保持原內容。7個既有獎品圖192透明重渲染，選擇獎項來源仍既有config/後台，不改獎池或機率。詳素材README及Claude交接提示。
 
+
+## 9. AR-085 V5 完整候選狀態｜2026-12-26
+已核准七獎品 V5 簡潔柔光 192px 圖示（components/icons_v5）；不採 V4 繁金。既有25槽補齊4個主／次／Shop／關閉鍵按下及停用共8張，全部33槽（原7圖示按用途被V5取代）。三態同尺寸同alpha、不僅靠顏色；主／次鍵576×166、Shop734×124、關閉104×104。按下亮度 .79、停用去色 .35亮度 .68；焦點由 CSS，Fast深橘/亮橘＋ON/OFF。詳 [交接](AR085_V5_FINAL_HANDOFF.md)、[素材](../assets/source/gui_v2/README_AR085_STATES_V5.md)。原正式盤與玩法不動，待新版預覽。

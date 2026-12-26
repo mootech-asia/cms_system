@@ -1,0 +1,8 @@
+{
+  "alpha_states_identical": true,
+  "supplemental_states": 8,
+  "existing_approved_slots": 25,
+  "existing_v5_icons_replace_7_legacy_slots": true,
+  "active_slots": 33,
+  "static_asset_only": true
+}

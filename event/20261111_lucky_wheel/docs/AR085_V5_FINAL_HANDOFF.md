@@ -1,0 +1,2 @@
+# Claude 接入｜AR-085 幸運轉盤
+先 fetch CMS 最新 main、art/gui-2026，逐項核對正式素材/預覽差異，不 force push。讀 DESIGN_SYSTEM、ASSETS 與原 components/README.md，再讀本批 README_AR085_STATES_V5.md。使用 25 原槽＋8 新狀態；七圖示採 components/icons_v5（f6c8de1），禁止採 V4。接入既有 preview/ar085-gui-v4 的 V5（c0e23ee），不要直接套正式。Fast 橘色與可見 ON/OFF、Shop 54px同整排寬，保留七等角與原獎池機率、兔比、盤面及原聲；新三態、focus/disabled、結果模式、規則紀錄驗 zh/en/ko/th 與 hub ja，320/390/桌機。CMS 預覽與遊戲中心入口資料隔離。交同頁前後實機板，熊隊長認可後才正式上線。

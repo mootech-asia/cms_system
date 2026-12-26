@@ -1,0 +1,2 @@
+# Claude 接入｜AR-090 甜點王國
+先 fetch CMS 最新 main、art/gui-2026，勿 force push。讀 DESIGN_SYSTEM、SPEC_LOCK、ASSETS 與 README_AR090_COMPONENTS_V2.md；使用 components/ar090-v2，前一版 preview/ar090-sweet-gui-v2（b62c773）仍可回退。正式卡包三色、UV、撕包、獎卡背面、最高稀有/隱藏金色、原Logo/角色與原音全鎖定；新 common/rare/epic 各600×900獎框，legendary 原正式保留。新櫥窗底板不含獎卡，十連由程式排，原獎池/價格/機率不動。Open 10 / Collect / Shop 白字同一主鍵，保留局部暗化與文字安全區；糖霜規則章數字由程式。3語、320/390/桌機，mock 十連（原3皇冠5星1騎士1派對）、單包、retry、長獎名、歷史、規則與Collect均完整、原3D不變；檢查 44px熱區及4.5:1對比。發隔離預覽與前後實機板等熊隊長確認才發布，未授權正式上線。

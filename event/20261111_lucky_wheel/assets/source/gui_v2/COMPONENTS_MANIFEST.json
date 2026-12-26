@@ -1,0 +1,138 @@
+[
+  {
+    "file": "lucky-wheel_primary_pressed.png",
+    "width": 576,
+    "height": 166,
+    "source": "lucky-wheel_primary.png SHA256 c0ee0d4e53b3c8fe50f42bc16f91a7f4e59a78a02708a95cd05935b25013b0a3",
+    "role": "primary",
+    "state": "pressed",
+    "sha256": "93d8cbf86944b7c28173d861f0b6341d6eddd812ab0ba9e012d7071a1d2895b1",
+    "bbox": [
+      8,
+      8,
+      568,
+      158
+    ],
+    "transparent_pixels": 16713,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "lucky-wheel_primary_disabled.png",
+    "width": 576,
+    "height": 166,
+    "source": "lucky-wheel_primary.png SHA256 c0ee0d4e53b3c8fe50f42bc16f91a7f4e59a78a02708a95cd05935b25013b0a3",
+    "role": "primary",
+    "state": "disabled",
+    "sha256": "bfbd2e79cbecf87e8a2c20c57e1d479a8e8e7d69bc811e9bde6574be73a7e036",
+    "bbox": [
+      8,
+      8,
+      568,
+      158
+    ],
+    "transparent_pixels": 16713,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "lucky-wheel_secondary_pressed.png",
+    "width": 576,
+    "height": 166,
+    "source": "lucky-wheel_secondary.png SHA256 6d5949afe19fdc3ac975846e573812f07f5d49ded1d1908a19b7372c77cd1ce1",
+    "role": "secondary",
+    "state": "pressed",
+    "sha256": "f6a2cb04f4f90cc4c8a331384996709600dea117fd4abbc04ab238886dccc00e",
+    "bbox": [
+      8,
+      8,
+      568,
+      158
+    ],
+    "transparent_pixels": 16713,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "lucky-wheel_secondary_disabled.png",
+    "width": 576,
+    "height": 166,
+    "source": "lucky-wheel_secondary.png SHA256 6d5949afe19fdc3ac975846e573812f07f5d49ded1d1908a19b7372c77cd1ce1",
+    "role": "secondary",
+    "state": "disabled",
+    "sha256": "3fe9536c7d728c6621a609710b1a5d56e7c4ad7f677f450e46ebf362d5971e25",
+    "bbox": [
+      8,
+      8,
+      568,
+      158
+    ],
+    "transparent_pixels": 16713,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "lucky-wheel_shop_pressed.png",
+    "width": 734,
+    "height": 124,
+    "source": "lucky-wheel_shop.png SHA256 2137eaeacf00601039a635d5228ded85b443885b561bfa9b685f9526a96baec8",
+    "role": "shop",
+    "state": "pressed",
+    "sha256": "b1dd839b7c40395a70ac648702df52fd2175acd667e440ce990ff03b12369464",
+    "bbox": [
+      8,
+      8,
+      726,
+      116
+    ],
+    "transparent_pixels": 15954,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "lucky-wheel_shop_disabled.png",
+    "width": 734,
+    "height": 124,
+    "source": "lucky-wheel_shop.png SHA256 2137eaeacf00601039a635d5228ded85b443885b561bfa9b685f9526a96baec8",
+    "role": "shop",
+    "state": "disabled",
+    "sha256": "6eb9b69109684fb840ed5d68ab27f8a9116ebb2ddf1c78503c6fa761662252bb",
+    "bbox": [
+      8,
+      8,
+      726,
+      116
+    ],
+    "transparent_pixels": 15954,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "lucky-wheel_close_pressed.png",
+    "width": 104,
+    "height": 104,
+    "source": "lucky-wheel_close.png SHA256 eec3c7dee589b1882147d90aa04492e812316110100c4e3e62fe1c0f37d46eff",
+    "role": "close",
+    "state": "pressed",
+    "sha256": "51b567cbb78c429655bc745f1caac2370c1f4bac5a7439609572eff9ed2e5a9a",
+    "bbox": [
+      8,
+      8,
+      96,
+      96
+    ],
+    "transparent_pixels": 4622,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "lucky-wheel_close_disabled.png",
+    "width": 104,
+    "height": 104,
+    "source": "lucky-wheel_close.png SHA256 eec3c7dee589b1882147d90aa04492e812316110100c4e3e62fe1c0f37d46eff",
+    "role": "close",
+    "state": "disabled",
+    "sha256": "045af97e174b4e356ea54a90f9dfa683e970cef338a475612665200e8bc71387",
+    "bbox": [
+      8,
+      8,
+      96,
+      96
+    ],
+    "transparent_pixels": 4622,
+    "border8Nonzero": 0
+  }
+]

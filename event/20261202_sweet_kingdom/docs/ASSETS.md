@@ -137,3 +137,6 @@
 | `sounds.tear` | `../20261118_card_pack/assets/sounds/card_pack_SFX012_tear.wav` |
 | `assetSpecs.btnArrow` | `../shared/assets/images/shared_IMG001_arrow-frame.webp` |
 | `assetSpecs.share` | `../shared/assets/images/shared_IMG002_icon-share.webp` |
+
+## AR-090 V2 完整元件候選（2026-12-26）
+25 獨立元件 PNG 與 3 張新原生母稿，見 [README](../assets/source/gui_v2/README_AR090_COMPONENTS_V2.md)、[交接](AR090_COMPONENTS_HANDOFF.md)。保留鎖規與正式圖。

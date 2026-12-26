@@ -1,0 +1,419 @@
+[
+  {
+    "file": "button_primary_normal.png",
+    "width": 680,
+    "height": 218,
+    "source": "sweet_kingdom_IMG015_btn-primary.webp SHA256 ad02d29cad19a7ce32c46dd56ac040517bf63ee231a5d7e5a57836da01678246",
+    "role": "Open 10 packs / Collect / Shop",
+    "state": "normal",
+    "sha256": "f1bdd5bfdb0eb51f8c49fe05314310a48926c1e865a192d497ba7a178eec1743",
+    "bbox": [
+      10,
+      20,
+      670,
+      197
+    ],
+    "transparent_pixels": 45543,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "button_primary_pressed.png",
+    "width": 680,
+    "height": 218,
+    "source": "sweet_kingdom_IMG015_btn-primary.webp SHA256 ad02d29cad19a7ce32c46dd56ac040517bf63ee231a5d7e5a57836da01678246",
+    "role": "Open 10 packs / Collect / Shop",
+    "state": "pressed",
+    "sha256": "e97895a6be10cbd29ff6d376d67e3feefca323707814b134ac6334a8f8c0f711",
+    "bbox": [
+      10,
+      20,
+      670,
+      197
+    ],
+    "transparent_pixels": 45543,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "button_primary_disabled.png",
+    "width": 680,
+    "height": 218,
+    "source": "sweet_kingdom_IMG015_btn-primary.webp SHA256 ad02d29cad19a7ce32c46dd56ac040517bf63ee231a5d7e5a57836da01678246",
+    "role": "Open 10 packs / Collect / Shop",
+    "state": "disabled",
+    "sha256": "ad432a4368f4b0a3fd640436ede01e63be4f168ab9ca0945d090f443c6be35a5",
+    "bbox": [
+      10,
+      20,
+      670,
+      197
+    ],
+    "transparent_pixels": 45543,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "button_secondary_normal.png",
+    "width": 648,
+    "height": 228,
+    "source": "sweet_kingdom_IMG018_chances-badge.webp SHA256 bc5c40d1306e15d5bb1a374be8780f93435032fe1de1ebc3bc301cb6d3de7104",
+    "role": "secondary optional; existing text-only links remain unchanged unless approved",
+    "state": "normal",
+    "sha256": "43d2a91f0431a45d7dbc4f5b6cb702c4b8af8152c886abb4019ef4134a980604",
+    "bbox": [
+      16,
+      9,
+      631,
+      219
+    ],
+    "transparent_pixels": 39866,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "button_secondary_pressed.png",
+    "width": 648,
+    "height": 228,
+    "source": "sweet_kingdom_IMG018_chances-badge.webp SHA256 bc5c40d1306e15d5bb1a374be8780f93435032fe1de1ebc3bc301cb6d3de7104",
+    "role": "secondary optional; existing text-only links remain unchanged unless approved",
+    "state": "pressed",
+    "sha256": "dd98dc76d416f835931384a620348175cd754e8221310e91ae2f0bea9538676e",
+    "bbox": [
+      16,
+      9,
+      631,
+      219
+    ],
+    "transparent_pixels": 39866,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "button_secondary_disabled.png",
+    "width": 648,
+    "height": 228,
+    "source": "sweet_kingdom_IMG018_chances-badge.webp SHA256 bc5c40d1306e15d5bb1a374be8780f93435032fe1de1ebc3bc301cb6d3de7104",
+    "role": "secondary optional; existing text-only links remain unchanged unless approved",
+    "state": "disabled",
+    "sha256": "d52422b4469c5c2eb3119723681da5d29bc68bf282b3f69f0a59f7724fce6efb",
+    "bbox": [
+      16,
+      9,
+      631,
+      219
+    ],
+    "transparent_pixels": 39866,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "button_utility_normal.png",
+    "width": 192,
+    "height": 192,
+    "source": "sweet_kingdom_IMG037_utilityCandy.webp SHA256 bacb82302afd8a4df57247775715e7c9cad2d152556611ff792e0fb55317e610",
+    "role": "utility/close base, existing DOM glyph",
+    "state": "normal",
+    "sha256": "23bf1072f927836b1d7765f4c7d3ddfa5fd7bd3977815f1272fc7a5567a0bc86",
+    "bbox": [
+      8,
+      9,
+      184,
+      182
+    ],
+    "transparent_pixels": 8191,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "button_utility_pressed.png",
+    "width": 192,
+    "height": 192,
+    "source": "sweet_kingdom_IMG037_utilityCandy.webp SHA256 bacb82302afd8a4df57247775715e7c9cad2d152556611ff792e0fb55317e610",
+    "role": "utility/close base, existing DOM glyph",
+    "state": "pressed",
+    "sha256": "f23362473a89147f2816724433d3487084fa87f6ef610004fb520f646920524c",
+    "bbox": [
+      8,
+      9,
+      184,
+      182
+    ],
+    "transparent_pixels": 8191,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "button_utility_disabled.png",
+    "width": 192,
+    "height": 192,
+    "source": "sweet_kingdom_IMG037_utilityCandy.webp SHA256 bacb82302afd8a4df57247775715e7c9cad2d152556611ff792e0fb55317e610",
+    "role": "utility/close base, existing DOM glyph",
+    "state": "disabled",
+    "sha256": "95b6741571ca7829e9e7300fabe2ffa2bad14b68aa3e70e61a4ea75f21a25a65",
+    "bbox": [
+      8,
+      9,
+      184,
+      182
+    ],
+    "transparent_pixels": 8191,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "arrow_left_normal.png",
+    "width": 192,
+    "height": 192,
+    "source": "sweet_kingdom_IMG032_arrowPrev.webp SHA256 6702189e00516d1d667b2ba80cbc95fe15027606718f9a208472ce1f1f8ae7e9",
+    "role": "locked directional candy arrow; exact source raster",
+    "state": "normal",
+    "sha256": "0987ac40ea09ae9812fba917c2e7a4ac05ea7af0356bf512d655600374c8cecc",
+    "bbox": [
+      8,
+      9,
+      184,
+      182
+    ],
+    "transparent_pixels": 7980,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "arrow_left_pressed.png",
+    "width": 192,
+    "height": 192,
+    "source": "sweet_kingdom_IMG032_arrowPrev.webp SHA256 6702189e00516d1d667b2ba80cbc95fe15027606718f9a208472ce1f1f8ae7e9",
+    "role": "locked directional candy arrow; exact source raster",
+    "state": "pressed",
+    "sha256": "ed574dd68db315b399e900cc61d4edf484355ac67802c38589f3eff04a681765",
+    "bbox": [
+      8,
+      9,
+      184,
+      182
+    ],
+    "transparent_pixels": 7980,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "arrow_left_disabled.png",
+    "width": 192,
+    "height": 192,
+    "source": "sweet_kingdom_IMG032_arrowPrev.webp SHA256 6702189e00516d1d667b2ba80cbc95fe15027606718f9a208472ce1f1f8ae7e9",
+    "role": "locked directional candy arrow; exact source raster",
+    "state": "disabled",
+    "sha256": "f83a85fc9c4fdebc586bad56158de6889f09ead478135390490189da69713051",
+    "bbox": [
+      8,
+      9,
+      184,
+      182
+    ],
+    "transparent_pixels": 7980,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "arrow_right_normal.png",
+    "width": 192,
+    "height": 192,
+    "source": "sweet_kingdom_IMG033_arrowNext.webp SHA256 d085556815e62543f836b4bdeb7ade3a824abf7844426abf6894e4314fc5d988",
+    "role": "locked directional candy arrow; exact source raster",
+    "state": "normal",
+    "sha256": "92513f132043b446ed3feb2c054f6f78c7254b55a3a3a546e53131818988e2e4",
+    "bbox": [
+      8,
+      9,
+      184,
+      182
+    ],
+    "transparent_pixels": 7971,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "arrow_right_pressed.png",
+    "width": 192,
+    "height": 192,
+    "source": "sweet_kingdom_IMG033_arrowNext.webp SHA256 d085556815e62543f836b4bdeb7ade3a824abf7844426abf6894e4314fc5d988",
+    "role": "locked directional candy arrow; exact source raster",
+    "state": "pressed",
+    "sha256": "6e2d0e40bb40b92752cda0b784af686d30b0125022432453afcb2607d0587094",
+    "bbox": [
+      8,
+      9,
+      184,
+      182
+    ],
+    "transparent_pixels": 7971,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "arrow_right_disabled.png",
+    "width": 192,
+    "height": 192,
+    "source": "sweet_kingdom_IMG033_arrowNext.webp SHA256 d085556815e62543f836b4bdeb7ade3a824abf7844426abf6894e4314fc5d988",
+    "role": "locked directional candy arrow; exact source raster",
+    "state": "disabled",
+    "sha256": "2cfa9bc6779d409649a32c10a828b773bf8d233bdf3cf0ac75a50585e7dbbebd",
+    "bbox": [
+      8,
+      9,
+      184,
+      182
+    ],
+    "transparent_pixels": 7971,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "frosting_panel.png",
+    "width": 784,
+    "height": 784,
+    "source": "sweet_kingdom_IMG021_panel-frame.webp SHA256 39a8cb981d230fd47ac23d8d68a04c81ae7deaaf59950f80663b7d56b5e00288",
+    "role": "rules/prizes/history/window; 150px source slice +8 safety",
+    "state": null,
+    "sha256": "1fbdaba081a01dd103cb7b01b98ce9711d98fd6717d16dd06d951cfded499937",
+    "bbox": [
+      8,
+      8,
+      776,
+      776
+    ],
+    "transparent_pixels": 316693,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "rule_medallion.png",
+    "width": 208,
+    "height": 208,
+    "source": "sweet_kingdom_IMG039_ar090-rule-medallion.png SHA256 ed54046b0567b93777d154e572cef1f89059317d4ac0a176a2027f781106670f",
+    "role": "rule index; number rendered by program",
+    "state": null,
+    "sha256": "22b21dd94c2b4d86e148be4d89d1861bbc617eb6294ce386e79401f91feab88c",
+    "bbox": [
+      9,
+      8,
+      199,
+      200
+    ],
+    "transparent_pixels": 14167,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "rules_lollipop.png",
+    "width": 192,
+    "height": 192,
+    "source": "sweet_kingdom_IMG036_rulesCandy.webp SHA256 66d41816b8af918b4a8770fed69cae0ba3a7bfb4e2b7cd55d7b338dfd66b6001",
+    "role": "existing header glyph",
+    "state": null,
+    "sha256": "1ef2968b9082a0be9c15760ca74e94eda8e30fc5c4e73d0ae8d1b604933aa106",
+    "bbox": [
+      31,
+      8,
+      160,
+      184
+    ],
+    "transparent_pixels": 21517,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "tool_medallion.png",
+    "width": 192,
+    "height": 192,
+    "source": "sweet_kingdom_IMG024_tool-medallion.webp SHA256 8bc051d9017ca230149d3b64139b007da750464991d5fd950b3a2134543b7235",
+    "role": "existing gold candy medallion",
+    "state": null,
+    "sha256": "aac725a1366fda7be3caee1e9513210572827293284cddf9f240488ee12a43c8",
+    "bbox": [
+      8,
+      8,
+      184,
+      184
+    ],
+    "transparent_pixels": 12115,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "rules_wreath.png",
+    "width": 192,
+    "height": 192,
+    "source": "sweet_kingdom_IMG038_rules-wreath.webp SHA256 2c72969c30e40ac3786f0de233385040caa288e809a736d7f746545fb0fd4f03",
+    "role": "existing decorative wreath",
+    "state": null,
+    "sha256": "57cd3cbd92f4ca4cddfbf4620db7f527c61a1881b82f20e76ab7c3faefb8deea",
+    "bbox": [
+      8,
+      8,
+      184,
+      184
+    ],
+    "transparent_pixels": 7352,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "reveal_display.png",
+    "width": 1024,
+    "height": 1536,
+    "source": "sweet_kingdom_IMG040_ar090-reveal-display.png SHA256 187247d2c350119f15fc2d919a53ad9e062a32a2086080f654018838714f6231",
+    "role": "approved ten-card blank showcase, no cards baked",
+    "state": null,
+    "sha256": "5d91c3301055a7d839e40e1d5a403c8769e91b89902b33063f0cf7210bf4f466"
+  },
+  {
+    "file": "frame_legendary.png",
+    "width": 600,
+    "height": 900,
+    "source": "sweet_kingdom_IMG004_reward-front.webp SHA256 a1ff2336f0669950d08d0494ef53c5abd17c64156de5aa8e60a4e8b594f5dd51",
+    "role": "locked existing legend, padded candidate reference; keep exact official front for runtime",
+    "state": null,
+    "sha256": "d5474e283d96b85953253ce89fc4de1218a33da531aeb1f66efb687cdd50d84a",
+    "bbox": [
+      8,
+      12,
+      592,
+      888
+    ],
+    "transparent_pixels": 28416,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "frame_common.png",
+    "width": 600,
+    "height": 900,
+    "source": "exec-df068421-ea8f-405e-a435-fc0c523a9b81.png SHA256 3a7288333428e7172ac0e11199a6e7bdf09ba5616338215377c4a4719c573070",
+    "role": "new native master; blank interior; rarity common",
+    "state": null,
+    "sha256": "a7127944d83323609db744610d435d41e327f02f98a7ecef678f54c50d74b785",
+    "bbox": [
+      8,
+      28,
+      592,
+      871
+    ],
+    "transparent_pixels": 52387,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "frame_rare.png",
+    "width": 600,
+    "height": 900,
+    "source": "exec-29003b32-8515-4a3c-8965-99e2d1abfe54.png SHA256 abd9ed6399af9a51b2a27762e9279e2f1bd709379d880c6acfbfef50c73327b4",
+    "role": "new native master; blank interior; rarity rare",
+    "state": null,
+    "sha256": "116a79b067492b3a943c4a15d1283a738f0cf0660a4623898eb63215991b0bee",
+    "bbox": [
+      16,
+      8,
+      584,
+      892
+    ],
+    "transparent_pixels": 70991,
+    "border8Nonzero": 0
+  },
+  {
+    "file": "frame_epic.png",
+    "width": 600,
+    "height": 900,
+    "source": "exec-fc3a4302-bc26-4859-943d-9a5e7a94820b.png SHA256 aee243a4b1b3c34d1fb30f807b981b80cc5979329ec80e570f28f6fe8afb3170",
+    "role": "new native master; blank interior; rarity epic",
+    "state": null,
+    "sha256": "5fa132729e52e0758eeebeb2d68d8ed2c51ee9573bfdaf6401b868b1884c6c75",
+    "bbox": [
+      19,
+      8,
+      581,
+      892
+    ],
+    "transparent_pixels": 105848,
+    "border8Nonzero": 0
+  }
+]

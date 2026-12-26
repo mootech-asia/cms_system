@@ -126,3 +126,6 @@
 | `sounds.click` | `../20261111_survival_spin/assets/sounds/survival_spin_SFX001_click.mp3` |
 | `sounds.rewardLose` | `../20261111_survival_spin/assets/sounds/survival_spin_SFX003_reward-lose.mp3` |
 | `assetSpecs.share` | `../shared/assets/images/shared_IMG002_icon-share.webp` |
+
+## AR-085 V5 補充元件（2026-12-26）
+既有 25 槽與七個 V5 圖示保留；新增 8 個按下／停用候選，合計 33 槽。原件與新增狀態見 [README](../assets/source/gui_v2/README_AR085_STATES_V5.md)、[交接](AR085_V5_FINAL_HANDOFF.md)。不覆蓋正式素材。
