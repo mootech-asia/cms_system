@@ -1,0 +1,7 @@
+# AR-084 魔幻卡包 / AR-083 聖誕星願｜GUI + 角色 3D 接入交接
+使用者已認可兩款 V1 視覺方向並要求將已完成的兔比、聖誕妹模型同步接入。先 fetch 最新 CMS 候選分支，另建預覽，不 force push、不覆蓋正式資產。
+1. 魔幻卡包 48 張候選獨立元件：event/20261118_card_pack/assets/source/gui_v2/，讀 AR084_COMPONENTS_README_v1.md、AR084_TEN_REVEAL_LAYOUT_v1.json 與 DESIGN_SYSTEM.md 第8節。4 階卡框銀、藍、紫、金，獎卡正背獨立；十連最高階展示放大，其他9張原順序，10個原索引各一次；Collect 不裁切；提示移至卡包下方。六包可見、20 個環形配置、兔比造型及原卡包貼圖保留。
+2. 聖誕星願 48 張候選（CMS 60958a5）：event/20261204_christmas_star/assets/source/gui_v2/，讀 event/20261204_christmas_star/docs/AR083_COMPONENTS_HANDOFF.md；保留聖誕樹、12 禮物點位、Logo、雙繩左掛結果及原聲音。保留 syncRewardRopes() 掌緣動態安全邊界，普通/大獎選當前分頁實際獎品語意、非樹上 slot tier。
+3. 模型：熊隊長說兔比與聖誕妹均已完成。請拿模型工作對話的**最終交付 commit/manifest、近遠版 GLB、骨架和完整動畫**，先核對 SHA/動畫清單，不重新建模、不可再扣 Tripo 點。舊 art/ar066-rabbit-christmas 的 d716c7869acfcd4a6b4f0767bb793413212e1755 只含 rig-sample-v5 / rig-sample-v1，不能當作最終版。若新模型尚未入庫，由製作對話先推正式交付，再接入，不能猜路徑。兩位真實嘴部開合、眨眼、待機、期待、歡呼、失落與使用者核准完整動作，按現有事件映射；參考波特成功案例。保持 2D fallback、3D 近/遠 LOD、主題角色尺寸與地面／光源／遮擋，不能遮卡包、女孩掌心結果牌、禮物或控件。
+4. 在獨立預覽用測試資料驗證 Chrome 320/390px/桌機與 EN/KO/TH/適用多語，含動態等待、抽獎/開包、批次、翻卡/Skip、領取、零次/錯誤、聲音。不可觸發正式獎池或消耗真實資源。檢查兩模型真實嘴部、動作切換、2D fallback、台面角色原錨點、模型效能（實體手機另測）。不改任何機率、次數、價格、玩法、原素材，不影響共用引擎其他活動。提供兩套預覽網址／實機截圖／動作短片、實際 GLB 與版本資訊。熊隊長確認之後再上正式版。
+圖像製作工具：GPT ImageGen 5 真透明母圖，Pillow/NumPy/SciPy 技術切圖及狀態衍生；未使用外部付費服務，無實機驗證。

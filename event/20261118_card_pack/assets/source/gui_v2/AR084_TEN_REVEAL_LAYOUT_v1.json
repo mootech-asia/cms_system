@@ -1,0 +1,84 @@
+{
+  "reference_only": true,
+  "source": "approved AR-084 V1, 1 hero + 9",
+  "viewport": [
+    {
+      "css_width": 390,
+      "hero_w": 120,
+      "grid_w": 94,
+      "gap": 6
+    },
+    {
+      "css_width": 320,
+      "hero_w": 108,
+      "grid_w": 88,
+      "gap": 6
+    }
+  ],
+  "hero_selection": "presentation only: among revealed ten existing result entries, select first maximum rarity (common<rare<epic<legendary) or stable original order if same. Do not sort or mutate underlying results, award data, reveal sequence, provider payload, count or claimed state.",
+  "layout": "one hero, remaining 9 in original relative order below in 3x3, Collect remains visible and reachable; use scroll if short viewport rather than clip or shrink below legible size; 10 total unique result indices, no duplication.",
+  "sample_existing_results": [
+    [
+      "rare",
+      "spin",
+      "3 Free Spins",
+      2
+    ],
+    [
+      "common",
+      "points",
+      "50 Points",
+      1
+    ],
+    [
+      "common",
+      "points",
+      "50 Points",
+      1
+    ],
+    [
+      "common",
+      null,
+      "Try Again",
+      0
+    ],
+    [
+      "common",
+      "points",
+      "50 Points",
+      1
+    ],
+    [
+      "common",
+      "points",
+      "50 Points",
+      1
+    ],
+    [
+      "common",
+      "coins",
+      "20 Coins",
+      1
+    ],
+    [
+      "common",
+      "points",
+      "50 Points",
+      1
+    ],
+    [
+      "common",
+      null,
+      "Try Again",
+      0
+    ],
+    [
+      "rare",
+      "spin",
+      "3 Free Spins",
+      2
+    ]
+  ],
+  "minimum_touch_css_px": 44,
+  "minimum_result_label_css_px": 12
+}

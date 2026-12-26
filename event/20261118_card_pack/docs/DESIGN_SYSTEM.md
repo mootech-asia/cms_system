@@ -58,3 +58,10 @@ CMS en/ko/th；zh 僅內部、預設/缺譯 en。遊戲中心版的入口三語 
 ### 貼到新對話
 
 > 接手 宇宙卡包（魔幻卡包）｜Cosmic Magic Card Pack，先更新 CMS 最新分支，讀 AGENTS.md、CLAUDE.md、HANDOFF.md、event/DESIGN_SYSTEMS.md、此文件及其來源（若新版本有變先核對差異）。依共用技能庫選技能。保留已定案造型與資料/玩法邊界；先按任務做實際代表狀態的前後對比，分開記錄功能模擬、真機視覺驗收、使用者認可與發布。不自行扣點、不把候選改正式版。
+## 8. AR-084 GUI 升級 v1 候選元件（2026-12-26）
+熊隊長認可三頁方向；48 張獨立透明候選原稿，未接入。來源 assets/source/gui_v2/components/ar084-v1/，2x PNG 邊緣≥10px，尺寸/九切見 AR084_COMPONENTS_METRICS_v1.json。風格深空靛紫 #0D0B2E、銀 #BFCBDE、藍 #3FD8FF、紫 #B56AFF、金 #FFD36B；四級獎卡有不同材質和角飾，但文字/星數/名稱仍由程式，非只靠顏色識別。
+- 600×900 reward_frame_* 中央真透明；獨立 reward_face_background，或使用 reward_front_* 合成備選，不重複畫框。reward_back 只用獎卡翻面，不改正式卡包貼圖或封邊。保留原獎品圖、獎池、數據和原 6 可見/20 環形卡包。
+- #reveal 原流程，reveal_stage_side_left/right 或 reveal_stage_sides，加 reveal_halo 僅作裝飾。十連揭曉完成後展示層選第一個最高稀有度卡片放大，剩下九張原相對順序 3×3；十個不同原索引各一次，不能排序修改原陣列、重抽、重新領取。短屏可捲動，Collect 不裁掉；至少 12px 小標、44px 觸控，主要≥56px。
+- button_primary/secondary 三態同 alpha；pick_hint_plate 配 icon_tap 放卡包下方；packs_left_plate 保持原計數，folio_panel 與 folio_heading 深空規則/紀錄共用；共通 modal_panel、icon_*、tab_* 僅供現有控制，禁止新增功能。長韓泰文與適用語系預留30%。
+- 用本主題覆寫，不影響 shared/unbox-3d 其他活動。先做 320/390/桌機 Chrome 測試資料預覽，回歸拖轉/撕包、翻卡、10 結果、領取、失敗、音效與無障礙。
+- 使用者另要求納入兔比及聖誕女孩已完成的模型：以模型工作對話交付的最新已認可 manifest、GLB、骨架與完整動作為準，不能以過去代表樣或高模代替，不額外扣點。預覽保持舊 2D fallback，角色不覆蓋卡包/文字或抽獎點位，審核通過才正式替換。

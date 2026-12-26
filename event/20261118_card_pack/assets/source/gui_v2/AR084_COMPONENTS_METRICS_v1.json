@@ -1,0 +1,883 @@
+{
+  "reward_face_background": {
+    "filename": "reward_face_background.png",
+    "group": "card",
+    "size": [
+      600,
+      900
+    ],
+    "alpha_bbox": [
+      20,
+      20,
+      580,
+      880
+    ],
+    "alpha_margin_min_px": 20,
+    "slice_px_T_R_B_L": null,
+    "note": "Nebula base; lay under four independent frames; dark top/bottom text zones"
+  },
+  "reward_back": {
+    "filename": "reward_back.png",
+    "group": "card",
+    "size": [
+      600,
+      900
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      890
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "reward flip back ONLY; not pack front/back textures"
+  },
+  "reward_frame_common": {
+    "filename": "reward_frame_common.png",
+    "group": "frame",
+    "size": [
+      600,
+      900
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      890
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "true transparent center, same 600x900 size; runtime name/icon/stars"
+  },
+  "reward_front_common": {
+    "filename": "reward_front_common.png",
+    "group": "card_front",
+    "size": [
+      600,
+      900
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      890
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "optional precomposed background + frame, no icon/rarity/text/stars"
+  },
+  "reward_frame_rare": {
+    "filename": "reward_frame_rare.png",
+    "group": "frame",
+    "size": [
+      600,
+      900
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      890
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "true transparent center, same 600x900 size; runtime name/icon/stars"
+  },
+  "reward_front_rare": {
+    "filename": "reward_front_rare.png",
+    "group": "card_front",
+    "size": [
+      600,
+      900
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      890
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "optional precomposed background + frame, no icon/rarity/text/stars"
+  },
+  "reward_frame_epic": {
+    "filename": "reward_frame_epic.png",
+    "group": "frame",
+    "size": [
+      600,
+      900
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      890
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "true transparent center, same 600x900 size; runtime name/icon/stars"
+  },
+  "reward_front_epic": {
+    "filename": "reward_front_epic.png",
+    "group": "card_front",
+    "size": [
+      600,
+      900
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      890
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "optional precomposed background + frame, no icon/rarity/text/stars"
+  },
+  "reward_frame_legendary": {
+    "filename": "reward_frame_legendary.png",
+    "group": "frame",
+    "size": [
+      600,
+      900
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      890
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "true transparent center, same 600x900 size; runtime name/icon/stars"
+  },
+  "reward_front_legendary": {
+    "filename": "reward_front_legendary.png",
+    "group": "card_front",
+    "size": [
+      600,
+      900
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      890
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "optional precomposed background + frame, no icon/rarity/text/stars"
+  },
+  "reveal_stage_side_left": {
+    "filename": "reveal_stage_side_left.png",
+    "group": "stage",
+    "size": [
+      64,
+      1480
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      54,
+      1470
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "edge trim only; overlay noninteractive, no cards"
+  },
+  "reveal_stage_side_right": {
+    "filename": "reveal_stage_side_right.png",
+    "group": "stage",
+    "size": [
+      64,
+      1480
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      54,
+      1470
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "edge trim only; overlay noninteractive, no cards"
+  },
+  "reveal_stage_sides": {
+    "filename": "reveal_stage_sides.png",
+    "group": "stage",
+    "size": [
+      780,
+      1688
+    ],
+    "alpha_bbox": [
+      20,
+      114,
+      760,
+      1574
+    ],
+    "alpha_margin_min_px": 20,
+    "slice_px_T_R_B_L": null,
+    "note": "optional full-stage sides combined, center true transparent"
+  },
+  "reveal_halo": {
+    "filename": "reveal_halo.png",
+    "group": "stage",
+    "size": [
+      740,
+      130
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      730,
+      120
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "independent stage base glow; no cards"
+  },
+  "folio_panel": {
+    "filename": "folio_panel.png",
+    "group": "panel",
+    "size": [
+      700,
+      960
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      690,
+      950
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "note": "night star-map rules and records, central quiet text"
+  },
+  "modal_panel": {
+    "filename": "modal_panel.png",
+    "group": "panel",
+    "size": [
+      700,
+      360
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      690,
+      350
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      70,
+      70,
+      70,
+      70
+    ],
+    "note": "existing modal only, not new dialog"
+  },
+  "button_primary_normal": {
+    "filename": "button_primary_normal.png",
+    "group": "button",
+    "size": [
+      720,
+      208
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      710,
+      198
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      59,
+      155,
+      59,
+      155
+    ],
+    "note": "Open / Tear / Collect primary, leave text zone; preserve gem and endcap"
+  },
+  "button_primary_pressed": {
+    "filename": "button_primary_pressed.png",
+    "group": "button",
+    "size": [
+      720,
+      208
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      710,
+      198
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      59,
+      155,
+      59,
+      155
+    ],
+    "note": "Open / Tear / Collect primary, leave text zone; preserve gem and endcap"
+  },
+  "button_primary_disabled": {
+    "filename": "button_primary_disabled.png",
+    "group": "button",
+    "size": [
+      720,
+      208
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      710,
+      198
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      59,
+      155,
+      59,
+      155
+    ],
+    "note": "Open / Tear / Collect primary, leave text zone; preserve gem and endcap"
+  },
+  "button_secondary_normal": {
+    "filename": "button_secondary_normal.png",
+    "group": "button",
+    "size": [
+      608,
+      124
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      598,
+      114
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      32,
+      82,
+      32,
+      82
+    ],
+    "note": "Shop / Back / Skip as existing, do not duplicate actions"
+  },
+  "button_secondary_pressed": {
+    "filename": "button_secondary_pressed.png",
+    "group": "button",
+    "size": [
+      608,
+      124
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      598,
+      114
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      32,
+      82,
+      32,
+      82
+    ],
+    "note": "Shop / Back / Skip as existing, do not duplicate actions"
+  },
+  "button_secondary_disabled": {
+    "filename": "button_secondary_disabled.png",
+    "group": "button",
+    "size": [
+      608,
+      124
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      598,
+      114
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      32,
+      82,
+      32,
+      82
+    ],
+    "note": "Shop / Back / Skip as existing, do not duplicate actions"
+  },
+  "pick_hint_plate": {
+    "filename": "pick_hint_plate.png",
+    "group": "badge",
+    "size": [
+      640,
+      100
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      630,
+      90
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      23,
+      64,
+      23,
+      64
+    ],
+    "note": "under selected pack, never cover mascot; tap glyph separate"
+  },
+  "packs_left_plate": {
+    "filename": "packs_left_plate.png",
+    "group": "badge",
+    "size": [
+      560,
+      136
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      550,
+      126
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "left star ornament; existing count + text from runtime"
+  },
+  "folio_heading": {
+    "filename": "folio_heading.png",
+    "group": "badge",
+    "size": [
+      600,
+      128
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      118
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      30,
+      107,
+      30,
+      107
+    ],
+    "note": "section heading, no text"
+  },
+  "tab_selected": {
+    "filename": "tab_selected.png",
+    "group": "tab",
+    "size": [
+      336,
+      96
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      326,
+      86
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      22,
+      55,
+      22,
+      55
+    ],
+    "note": "existing pagination/section control only; no new feature"
+  },
+  "tab_unselected": {
+    "filename": "tab_unselected.png",
+    "group": "tab",
+    "size": [
+      336,
+      96
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      326,
+      86
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      22,
+      55,
+      22,
+      55
+    ],
+    "note": "existing pagination/section control only; no new feature"
+  },
+  "tab_disabled": {
+    "filename": "tab_disabled.png",
+    "group": "tab",
+    "size": [
+      336,
+      96
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      326,
+      86
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      22,
+      55,
+      22,
+      55
+    ],
+    "note": "existing pagination/section control only; no new feature"
+  },
+  "icon_previous_normal": {
+    "filename": "icon_previous_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_previous_pressed": {
+    "filename": "icon_previous_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_previous_disabled": {
+    "filename": "icon_previous_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_next_normal": {
+    "filename": "icon_next_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_next_pressed": {
+    "filename": "icon_next_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_next_disabled": {
+    "filename": "icon_next_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_close_normal": {
+    "filename": "icon_close_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_close_pressed": {
+    "filename": "icon_close_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_close_disabled": {
+    "filename": "icon_close_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_up_normal": {
+    "filename": "icon_up_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_up_pressed": {
+    "filename": "icon_up_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_up_disabled": {
+    "filename": "icon_up_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_sound_on_normal": {
+    "filename": "icon_sound_on_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_sound_on_pressed": {
+    "filename": "icon_sound_on_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_sound_on_disabled": {
+    "filename": "icon_sound_on_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_sound_off_normal": {
+    "filename": "icon_sound_off_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_sound_off_pressed": {
+    "filename": "icon_sound_off_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_sound_off_disabled": {
+    "filename": "icon_sound_off_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "visible 36px, interaction >=44px"
+  },
+  "icon_tap": {
+    "filename": "icon_tap.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "pure glyph/blank number base; text via program"
+  },
+  "icon_step_medallion": {
+    "filename": "icon_step_medallion.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "pure glyph/blank number base; text via program"
+  }
+}
