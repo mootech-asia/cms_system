@@ -1,0 +1,121 @@
+[
+  {
+    "outerEightPixels": 0,
+    "nonzero": 19000,
+    "renderedSize": [
+      176,
+      131
+    ],
+    "removedEdgeSamples": 0,
+    "canvas": "192x192",
+    "name": "lucky-wheel_008_icon-cash_v5.png",
+    "bounds": [
+      39,
+      155,
+      358,
+      393
+    ]
+  },
+  {
+    "outerEightPixels": 0,
+    "nonzero": 23306,
+    "renderedSize": [
+      171,
+      176
+    ],
+    "removedEdgeSamples": 0,
+    "canvas": "192x192",
+    "name": "lucky-wheel_013_icon-spin_v5.png",
+    "bounds": [
+      46,
+      130,
+      344,
+      435
+    ]
+  },
+  {
+    "outerEightPixels": 0,
+    "nonzero": 23614,
+    "renderedSize": [
+      173,
+      176
+    ],
+    "removedEdgeSamples": 0,
+    "canvas": "192x192",
+    "name": "lucky-wheel_007_icon-bonus_v5.png",
+    "bounds": [
+      34,
+      130,
+      335,
+      436
+    ]
+  },
+  {
+    "outerEightPixels": 0,
+    "nonzero": 16928,
+    "renderedSize": [
+      176,
+      168
+    ],
+    "removedEdgeSamples": 0,
+    "canvas": "192x192",
+    "name": "lucky-wheel_011_icon-points_v5.png",
+    "bounds": [
+      26,
+      128,
+      339,
+      428
+    ]
+  },
+  {
+    "outerEightPixels": 0,
+    "nonzero": 21382,
+    "renderedSize": [
+      148,
+      176
+    ],
+    "removedEdgeSamples": 0,
+    "canvas": "192x192",
+    "name": "lucky-wheel_009_icon-coin_v5.png",
+    "bounds": [
+      62,
+      99,
+      325,
+      411
+    ]
+  },
+  {
+    "outerEightPixels": 0,
+    "nonzero": 23756,
+    "renderedSize": [
+      166,
+      176
+    ],
+    "removedEdgeSamples": 0,
+    "canvas": "192x192",
+    "name": "lucky-wheel_010_icon-gift_v5.png",
+    "bounds": [
+      39,
+      89,
+      340,
+      408
+    ]
+  },
+  {
+    "outerEightPixels": 0,
+    "nonzero": 19776,
+    "renderedSize": [
+      176,
+      156
+    ],
+    "removedEdgeSamples": 0,
+    "canvas": "192x192",
+    "name": "lucky-wheel_014_icon-thanks_v5.png",
+    "bounds": [
+      27,
+      113,
+      350,
+      400
+    ]
+  }
+]
