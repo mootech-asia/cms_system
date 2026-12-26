@@ -1,0 +1,151 @@
+{
+  "asset_count": 48,
+  "all_png_rgba": true,
+  "min_transparent_margin_px": 10,
+  "button_and_icon_state_alpha_equal": true,
+  "prize_count": 7,
+  "preview": "static 390/320, 24px icon proof; not game runtime",
+  "contrast_center_sample_not_browser": {
+    "button_draw_normal": {
+      "median_center_rgb": [
+        74,
+        0,
+        4
+      ],
+      "foreground_rgb": [
+        255,
+        245,
+        216
+      ],
+      "sample_contrast": 14.93
+    },
+    "button_secondary_normal": {
+      "median_center_rgb": [
+        0,
+        28,
+        11
+      ],
+      "foreground_rgb": [
+        255,
+        245,
+        216
+      ],
+      "sample_contrast": 16.49
+    },
+    "button_skip_normal": {
+      "median_center_rgb": [
+        71,
+        53,
+        40
+      ],
+      "foreground_rgb": [
+        255,
+        245,
+        216
+      ],
+      "sample_contrast": 10.68
+    },
+    "button_collect_normal": {
+      "median_center_rgb": [
+        74,
+        0,
+        4
+      ],
+      "foreground_rgb": [
+        255,
+        245,
+        216
+      ],
+      "sample_contrast": 14.93
+    },
+    "rules_records_parchment": {
+      "median_center_rgb": [
+        245,
+        230,
+        209
+      ],
+      "foreground_rgb": [
+        71,
+        38,
+        30
+      ],
+      "sample_contrast": 10.95
+    },
+    "hanging_reward_ordinary": {
+      "median_center_rgb": [
+        244,
+        227,
+        202
+      ],
+      "foreground_rgb": [
+        71,
+        38,
+        30
+      ],
+      "sample_contrast": 10.67
+    },
+    "draws_left_plate": {
+      "median_center_rgb": [
+        237,
+        217,
+        192
+      ],
+      "foreground_rgb": [
+        71,
+        38,
+        30
+      ],
+      "sample_contrast": 9.77
+    }
+  },
+  "sha256": {
+    "button_collect_normal.png": "09f0fbf53752b8424c137951e80d62670b01c874039ccaaa01e45cced0173791",
+    "hanging_rope.png": "db16e10fabef972980af915104f1afe0f0facdfc5ca077d8935495b361ada644",
+    "icon_previous_disabled.png": "c6396318df87678ca3e38155bae00813d9fdc2e415dfdf71c280fe301e654b3a",
+    "icon_sound_on_pressed.png": "2fbe83caf1b13d8098dd11723db4055db7879332a7590b30cc54a7c3e1d5ee3b",
+    "icon_previous_pressed.png": "15adabb70d4c5547989c22ec3e6c64a32aa478d4b82ae16a1a4de5f0303a9718",
+    "gift_number_medallion.png": "4aad89cb8389102aec5dcba09b57c22d416f72742170c861d88a85c1802d57d7",
+    "icon_up_pressed.png": "2dfdecf6b9fba869d62412db77ed13d96a1edb7ae0f8a2a97e154b967bc61d60",
+    "button_secondary_disabled.png": "c677575bcfb739f79615b0a02bae84f0a760f208841dd2d7da12d01397482359",
+    "button_secondary_normal.png": "9dec9c0893febd4d18d40e237847db72ccf50329fe310a6ed423330d75c0aa8e",
+    "button_collect_disabled.png": "032207170417f0f8582c9be10d54659c1d80124ebef07c062cb2b763eb3a4969",
+    "icon_sound_on_disabled.png": "5dbff815833211f5e0e9b8f57b13df2d20826897f8857a2c15c992cca2c5806a",
+    "icon_up_normal.png": "1a81b8360206a89d43d73c6a4e0866ee115edcd06fd8300eeb036885cf1ad536",
+    "button_skip_disabled.png": "e43b6e14395692c0c667b3e0a1cb4cd047a8ac7bf6c13bb95024f05d4a048bdf",
+    "button_skip_normal.png": "e9cc30d27ba3e0ff3c5ded36a998f3798f8ca86f8d1f8795494007e54035d3b5",
+    "prize_points.png": "0a9c7ebd876e21029539d68b611d01c2f4f347927ec621352ac73d8d88f7268f",
+    "tab_disabled.png": "fa844290cd535d976f07a99094bced1eac0dafd859f3821dfb2287cc8d78dad8",
+    "prize_coins.png": "eed9327830076dd9eecba3ff9813474fae71ec443d1da1864e31b2e08a9f2631",
+    "section_heading_ribbon.png": "fe157344e901f5893b6993735b0781dee53178ded6dbcc3d294776a87132dd6a",
+    "icon_next_disabled.png": "aedb5b4eca15dc9185a6ac05021241546b738aaa36d2e3af02776196f9e7ac1d",
+    "icon_up_disabled.png": "c50aee04e56799da46ee8853c11d3f91efdb3898f2ac5edaa9a91aa316fb6563",
+    "button_draw_disabled.png": "6ea52b656b2039a53c1b8d42de66b29b439e97d6d955eb00815c24dd9625ff3e",
+    "rules_records_parchment.png": "080f3a5ffc86802a58f748f2753c8a243d88878865657d1824ce84c03d94bbf8",
+    "icon_next_pressed.png": "0d66bcaabbb00cbcd317fcf317651a68182dc844e65c4113093f99848d463bb6",
+    "icon_close_disabled.png": "0966c374decf021c99a8cd87c600cc98811b974b7736576fc835f94cfd558ef7",
+    "hanging_reward_ordinary.png": "1fd18739d8e9bff7e4fb09c9bf2d770e1d15f867272a01bec59e287e3ed0fa61",
+    "button_draw_normal.png": "5d66ff4d8e146dd0872b59763277f2e3341ae39b7e04a896715d64375b8948a9",
+    "button_collect_pressed.png": "97eca82fa94bb672fd3d4b3d5018ac290811b2928003ab95fb42f2acf9be27c8",
+    "button_draw_pressed.png": "1ecf5b2186782607f16c888f4053bb760f50fed2c3e1ab6a87d8f9fe9b0d0dbb",
+    "icon_close_pressed.png": "f3203a56961ddd03b39c38fd0447ca6c0e520bc0a4344cc1601929777e69e814",
+    "icon_next_normal.png": "76ee72b05e232f9513c1471b15a91a769e12b38205e17994f9534d9027fba569",
+    "icon_sound_off_pressed.png": "f07a71f6c2f9b6a46dafe2940764316a91e8f6c66681b2956b6cd7df4281e64f",
+    "icon_previous_normal.png": "0bcc5305380e69d0418217f07272ee76e8a7e4408b958d97c2a433feb5bffa76",
+    "prize_cash.png": "dea6cfd7ea6860b37d1b5974b9d181de316b3e687b8cca029e1194122b372e3e",
+    "draws_left_plate.png": "263f99132996d5986bc32656c600c051fc308feba67819b7835479e978bd54fd",
+    "tab_unselected.png": "e8fc364ef242c2b3e8ad68fc4fe5196640a875c1fdf0c49b7f173f79cfb3d1f9",
+    "prize_mystery_gift.png": "1c768c43d94e5a9b1adcd088385062d611a01aea8e3148f946778fc566d8ecc8",
+    "button_skip_pressed.png": "d0ae59bd6ef22cb17d22a12294f5caae70c2bfea6d4f6284e26f1984ea502575",
+    "prize_retry.png": "57a976626976ed88bbf6e05272ec092d12038280808a12736d734c9d3573e150",
+    "icon_close_normal.png": "636fb097dacde4a306ef074ae9be8c270728871406a5101ace5daf8cf9d5c094",
+    "icon_sound_off_normal.png": "af8cf9c5a334f38b56f65a5747e0db144356821f60d73472f46bbabbf0d69fcf",
+    "tab_selected.png": "f4eee49742a8e4c3dd326957f74ca9682d6787530e484869adbddd4baab46175",
+    "button_secondary_pressed.png": "ff6c50d81a49b6b8bdba143d010ae282be1f5e189351fffc609f1054c31f524b",
+    "icon_sound_on_normal.png": "2f41973311ffc2a64d1f7a7681a0e8818532e2dc95f3e761ebc264e0d17ef9c9",
+    "hanging_reward_grand.png": "04a00e45a791c951e1d471a8788429d05032772ff33e9e57a66c35448d2a1876",
+    "icon_sound_off_disabled.png": "0fcae4ec93d528a700b1527cb2b3904d29e81b96a9eff2d0aa161ebff3a645d6",
+    "prize_deposit_bonus.png": "491fd3a3ab7c0d1e9093d2e7da5878c7ad4e3f36bb6279312e170fb7070dea11",
+    "prize_free_spin.png": "b11236334fdabd3025cf376b94d8404a1ade5c6e9c3414665c19a2fd989adca4",
+    "modal_parchment.png": "6e4d950cc462f05061c4d361a774ed2057c277069943ecbe797673efce650388"
+  }
+}

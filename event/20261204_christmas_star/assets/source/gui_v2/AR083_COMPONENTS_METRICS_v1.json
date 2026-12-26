@@ -1,0 +1,913 @@
+{
+  "button_draw_normal": {
+    "filename": "button_draw_normal.png",
+    "group": "button",
+    "size": [
+      720,
+      160
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      710,
+      150
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      48,
+      157,
+      48,
+      157
+    ],
+    "note": "primary DRAW only; center blank"
+  },
+  "button_draw_pressed": {
+    "filename": "button_draw_pressed.png",
+    "group": "button",
+    "size": [
+      720,
+      160
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      710,
+      150
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      48,
+      157,
+      48,
+      157
+    ],
+    "note": "primary DRAW only; center blank"
+  },
+  "button_draw_disabled": {
+    "filename": "button_draw_disabled.png",
+    "group": "button",
+    "size": [
+      720,
+      160
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      710,
+      150
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      48,
+      157,
+      48,
+      157
+    ],
+    "note": "primary DRAW only; center blank"
+  },
+  "button_secondary_normal": {
+    "filename": "button_secondary_normal.png",
+    "group": "button",
+    "size": [
+      320,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      310,
+      102
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      34,
+      75,
+      34,
+      75
+    ],
+    "note": "Auto ×10 / Shop Now share asset; runtime text and glyph"
+  },
+  "button_secondary_pressed": {
+    "filename": "button_secondary_pressed.png",
+    "group": "button",
+    "size": [
+      320,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      310,
+      102
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      34,
+      75,
+      34,
+      75
+    ],
+    "note": "Auto ×10 / Shop Now share asset; runtime text and glyph"
+  },
+  "button_secondary_disabled": {
+    "filename": "button_secondary_disabled.png",
+    "group": "button",
+    "size": [
+      320,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      310,
+      102
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      34,
+      75,
+      34,
+      75
+    ],
+    "note": "Auto ×10 / Shop Now share asset; runtime text and glyph"
+  },
+  "button_skip_normal": {
+    "filename": "button_skip_normal.png",
+    "group": "button",
+    "size": [
+      320,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      310,
+      102
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      34,
+      75,
+      34,
+      75
+    ],
+    "note": "quiet skip; true disabled state when unavailable"
+  },
+  "button_skip_pressed": {
+    "filename": "button_skip_pressed.png",
+    "group": "button",
+    "size": [
+      320,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      310,
+      102
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      34,
+      75,
+      34,
+      75
+    ],
+    "note": "quiet skip; true disabled state when unavailable"
+  },
+  "button_skip_disabled": {
+    "filename": "button_skip_disabled.png",
+    "group": "button",
+    "size": [
+      320,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      310,
+      102
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      34,
+      75,
+      34,
+      75
+    ],
+    "note": "quiet skip; true disabled state when unavailable"
+  },
+  "button_collect_normal": {
+    "filename": "button_collect_normal.png",
+    "group": "button",
+    "size": [
+      464,
+      116
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      454,
+      106
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      36,
+      80,
+      36,
+      80
+    ],
+    "note": "result collect, not primary draw"
+  },
+  "button_collect_pressed": {
+    "filename": "button_collect_pressed.png",
+    "group": "button",
+    "size": [
+      464,
+      116
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      454,
+      106
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      36,
+      80,
+      36,
+      80
+    ],
+    "note": "result collect, not primary draw"
+  },
+  "button_collect_disabled": {
+    "filename": "button_collect_disabled.png",
+    "group": "button",
+    "size": [
+      464,
+      116
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      454,
+      106
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      36,
+      80,
+      36,
+      80
+    ],
+    "note": "result collect, not primary draw"
+  },
+  "tab_selected": {
+    "filename": "tab_selected.png",
+    "group": "tab",
+    "size": [
+      320,
+      96
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      310,
+      86
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      24,
+      60,
+      24,
+      60
+    ],
+    "note": "Only if existing rules/record paging requires; no new tab/function"
+  },
+  "tab_unselected": {
+    "filename": "tab_unselected.png",
+    "group": "tab",
+    "size": [
+      320,
+      96
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      310,
+      86
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      24,
+      60,
+      24,
+      60
+    ],
+    "note": "Only if existing rules/record paging requires; no new tab/function"
+  },
+  "tab_disabled": {
+    "filename": "tab_disabled.png",
+    "group": "tab",
+    "size": [
+      320,
+      96
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      310,
+      86
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      24,
+      60,
+      24,
+      60
+    ],
+    "note": "Only if existing rules/record paging requires; no new tab/function"
+  },
+  "hanging_reward_ordinary": {
+    "filename": "hanging_reward_ordinary.png",
+    "group": "result",
+    "size": [
+      536,
+      700
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      526,
+      690
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "left stage only; wood plate, large blank text area; ropes separate; fixed same pixel size"
+  },
+  "hanging_reward_grand": {
+    "filename": "hanging_reward_grand.png",
+    "group": "result",
+    "size": [
+      536,
+      700
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      526,
+      690
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "left stage only; wood plate, large blank text area; ropes separate; fixed same pixel size"
+  },
+  "hanging_rope": {
+    "filename": "hanging_rope.png",
+    "group": "result",
+    "size": [
+      48,
+      560
+    ],
+    "alpha_bbox": [
+      11,
+      10,
+      36,
+      550
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      24,
+      0,
+      24,
+      0
+    ],
+    "note": "duplicate twice, tile central segment vertically; preserve bottom/top"
+  },
+  "gift_number_medallion": {
+    "filename": "gift_number_medallion.png",
+    "group": "badge",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "overlay at existing gifts positions, number drawn by runtime"
+  },
+  "draws_left_plate": {
+    "filename": "draws_left_plate.png",
+    "group": "badge",
+    "size": [
+      700,
+      144
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      690,
+      134
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "fixed ribbon, no text; central cream area"
+  },
+  "section_heading_ribbon": {
+    "filename": "section_heading_ribbon.png",
+    "group": "panel",
+    "size": [
+      520,
+      112
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      510,
+      102
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      26,
+      100,
+      26,
+      100
+    ],
+    "note": "blank Event Rules / My Prizes heading"
+  },
+  "rules_records_parchment": {
+    "filename": "rules_records_parchment.png",
+    "group": "panel",
+    "size": [
+      700,
+      450
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      690,
+      440
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      82,
+      82,
+      82,
+      82
+    ],
+    "note": "cream paper, use 9-slice; same panel rules and record lists"
+  },
+  "modal_parchment": {
+    "filename": "modal_parchment.png",
+    "group": "panel",
+    "size": [
+      600,
+      750
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      590,
+      740
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": [
+      90,
+      90,
+      90,
+      90
+    ],
+    "note": "general popup only; NOT reward modal footprint"
+  },
+  "prize_cash": {
+    "filename": "prize_cash.png",
+    "group": "prize",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      33,
+      182,
+      159
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "one of seven existing reward types, no value or denomination"
+  },
+  "prize_free_spin": {
+    "filename": "prize_free_spin.png",
+    "group": "prize",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "one of seven existing reward types, no value or denomination"
+  },
+  "prize_deposit_bonus": {
+    "filename": "prize_deposit_bonus.png",
+    "group": "prize",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      181,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "one of seven existing reward types, no value or denomination"
+  },
+  "prize_points": {
+    "filename": "prize_points.png",
+    "group": "prize",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      15,
+      182,
+      177
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "one of seven existing reward types, no value or denomination"
+  },
+  "prize_coins": {
+    "filename": "prize_coins.png",
+    "group": "prize",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      11,
+      10,
+      180,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "one of seven existing reward types, no value or denomination"
+  },
+  "prize_mystery_gift": {
+    "filename": "prize_mystery_gift.png",
+    "group": "prize",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      11,
+      10,
+      181,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "one of seven existing reward types, no value or denomination"
+  },
+  "prize_retry": {
+    "filename": "prize_retry.png",
+    "group": "prize",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      22,
+      182,
+      170
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "one of seven existing reward types, no value or denomination"
+  },
+  "icon_sound_on_normal": {
+    "filename": "icon_sound_on_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_sound_on_pressed": {
+    "filename": "icon_sound_on_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_sound_on_disabled": {
+    "filename": "icon_sound_on_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_sound_off_normal": {
+    "filename": "icon_sound_off_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_sound_off_pressed": {
+    "filename": "icon_sound_off_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_sound_off_disabled": {
+    "filename": "icon_sound_off_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_close_normal": {
+    "filename": "icon_close_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_close_pressed": {
+    "filename": "icon_close_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_close_disabled": {
+    "filename": "icon_close_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_up_normal": {
+    "filename": "icon_up_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_up_pressed": {
+    "filename": "icon_up_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_up_disabled": {
+    "filename": "icon_up_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_previous_normal": {
+    "filename": "icon_previous_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_previous_pressed": {
+    "filename": "icon_previous_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_previous_disabled": {
+    "filename": "icon_previous_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_next_normal": {
+    "filename": "icon_next_normal.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_next_pressed": {
+    "filename": "icon_next_pressed.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  },
+  "icon_next_disabled": {
+    "filename": "icon_next_disabled.png",
+    "group": "icon",
+    "size": [
+      192,
+      192
+    ],
+    "alpha_bbox": [
+      10,
+      10,
+      182,
+      182
+    ],
+    "alpha_margin_min_px": 10,
+    "slice_px_T_R_B_L": null,
+    "note": "36px visual (≥44px interaction), no new functions"
+  }
+}
