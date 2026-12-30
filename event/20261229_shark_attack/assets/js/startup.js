@@ -6,7 +6,7 @@ window.SharkAssets=(()=>{
   const {images,logos,thumbs,models,packedCoast}=EVENT_CONFIG
   const art=new Map(),buffers=new Map()
   const translated=()=>logos[SharkText.lang]||logos.zh
-  const pictureKeys=['greeting','underwater','chaseLoading','bonusLoading',
+  const pictureKeys=['greeting','greetingWide','underwater','chaseLoading','bonusLoading',
     'chase','reef','stills','rescue']
   // Only the location badges are rendered in play. Artwork from the external
   // design gallery is never required for a game.
@@ -74,6 +74,18 @@ window.SharkAssets=(()=>{
     }
     await Promise.all(Array.from({length:Math.min(8,urls.length)},worker))
     if(token!==generation)return
+    // A failed <picture> request can remain broken even after a detached
+    // retry succeeds. Re-select its decoded source before opening the menu.
+    if(opening&&!missed){
+      const poster=lobby.querySelector?.('.greeting')
+      if(poster?.complete&&!poster.naturalWidth){
+        poster.src=images.greeting
+        const source=lobby.querySelector('.wave-cover source')
+        if(source)source.srcset=images.greetingWide
+        try{await poster.decode?.()}catch{missed=!poster.naturalWidth}
+        if(token!==generation)return
+      }
+    }
     if(missed){
       if(opening){progress(Math.floor(count*100/urls.length),true);return}
       // A deep link into Chase has no lobby. Use the race's own retry screen.

@@ -80,14 +80,16 @@ for(const lang of ['zh','en','ja','ko','th'])for(const art of [false,true])for(c
   const {api,cfg,nodes,urls}=launch('en',false,false,opt)
   await settle()
   assert.ok(!api.complete&&!nodes.artretry.hidden&&!nodes.opening.hidden)
-  assert.equal(nodes.artbar['aria-valuenow'],'88')
+  assert.equal(urls.length,10)
+  assert.ok(urls.includes(cfg.images.greeting)&&urls.includes(cfg.images.greetingWide))
+  assert.equal(nodes.artbar['aria-valuenow'],'90')
   opt.fail=null
   nodes.artretry.onclick()
   assert.ok(await api.ready)
   assert.ok(!nodes.opening.hidden)
   api.attachMenu()
   assert.ok(nodes.opening.hidden)
-  assert.equal(urls.length,10)
+  assert.equal(urls.length,11)
   assert.equal(urls.at(-1),cfg.images.rescue)
   cases++
 }
@@ -102,7 +104,7 @@ for(const lang of ['zh','en','ja','ko','th'])for(const art of [false,true])for(c
   pending[0]()
   await settle()
   assert.equal(nodes.artbar['aria-valuenow'],'100')
-  assert.equal(urls.length,40)
+  assert.equal(urls.length,41)
   cases++
 }
 {

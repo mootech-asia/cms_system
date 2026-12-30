@@ -78,3 +78,5 @@
 - `shark_attack_SRC077_menu-run.png`：FX-04 主選單・環島追逐，1592×580，V2 取景 PNG 原稿。
 - `shark_attack_SRC078_landfall.png`：FX-05 地區登場・航海名牌，1672×941，美術預覽 PNG 原稿。
 - `shark_attack_SRC079_fin-only.png`：FX-06 獎金模式・背鰭待機，1672×941，美術預覽 PNG 原稿。
+- `shark_attack_SRC080_menu-portrait.png`：陽光島追逐與珊瑚海床，主選單直式全景，841×1870，PNG 原稿。
+- `shark_attack_SRC081_menu-landscape.png`：陽光島環灣追逐、瀑布與碼頭，主選單橫式全景，1914×822，PNG 原稿。

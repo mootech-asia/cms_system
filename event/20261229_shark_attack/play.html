@@ -20,10 +20,11 @@
   }
 </script>
 <link rel="icon" href="data:,">
-<link rel="preload" as="image" fetchpriority="high" href="assets/images/shark_attack_IMG012_greeting.webp?v=sr14">
+<link rel="preload" as="image" media="(aspect-ratio < 6/5)" fetchpriority="high" href="assets/images/shark_attack_IMG141_menu-portrait.webp?v=sr31">
+<link rel="preload" as="image" media="(min-aspect-ratio:6/5)" fetchpriority="high" href="assets/images/shark_attack_IMG142_menu-landscape.webp?v=sr31">
 <link rel="stylesheet" href="assets/css/flow.css">
 <link rel="stylesheet" href="assets/css/play.css?v=sr27">
-<link rel="stylesheet" href="assets/css/lobby.css?v=sr30">
+<link rel="stylesheet" href="assets/css/lobby.css?v=sr31">
 <link rel="stylesheet" href="assets/css/arrival.css?v=sr30">
 <link rel="stylesheet" href="assets/css/loading.css?v=sr25">
 </head>
@@ -35,9 +36,10 @@
   <button type="button" id="artretry" data-text="artworkRetry" hidden>重新載入</button>
 </div>
 <main id="lobby" inert aria-busy="true" data-label="menu" aria-label="主選單">
-  <div class="wave-cover" aria-hidden="true">
-    <img class="greeting" alt="" width="1440" height="900" fetchpriority="high" src="assets/images/shark_attack_IMG012_greeting.webp?v=sr14">
-  </div>
+  <picture class="wave-cover" aria-hidden="true">
+    <source media="(min-aspect-ratio:6/5)" width="1914" height="822" srcset="assets/images/shark_attack_IMG142_menu-landscape.webp?v=sr31">
+    <img class="greeting" alt="" width="841" height="1870" fetchpriority="high" src="assets/images/shark_attack_IMG141_menu-portrait.webp?v=sr31">
+  </picture>
   <div id="viewTools"><span class="purse"><i class="coin">◆</i><output id="menuCoins" data-label="balance">0</output></span></div>
   <div id="choices">
     <img class="brand" alt="巨鯊狂襲">
@@ -122,9 +124,9 @@
 <dialog id="panel" aria-labelledby="heading"></dialog>
 <noscript>請啟用 JavaScript 以開始遊戲。</noscript>
 <script src="../shared/fullscreen.js" data-from="game-center"></script>
-<script src="assets/js/config.js?v=sr22"></script>
+<script src="assets/js/config.js?v=sr31"></script>
 <script src="assets/js/locale.js?v=sr28"></script>
-<script src="assets/js/startup.js?v=sr30" onerror="document.getElementById('artstatus').textContent=SharkText.t('artworkError');const b=document.getElementById('artretry');b.hidden=false;b.onclick=()=>location.reload()"></script>
+<script src="assets/js/startup.js?v=sr31" onerror="document.getElementById('artstatus').textContent=SharkText.t('artworkError');const b=document.getElementById('artretry');b.hidden=false;b.onclick=()=>location.reload()"></script>
 <script src="assets/js/text-chase.js?v=sr16"></script>
 <script src="assets/js/text-bonus.js?v=sr16"></script>
 <script>SharkText.paint()</script>

@@ -1,3 +1,7 @@
+## MENU-31-QA　巨鯊狂襲｜直式海底與橫式海灣主選單
+
+[遊戲](v4/site/shark-rush.html) · [工單與驗收](event/20261229_shark_attack/docs/DESIGN_TASKS.md) · [即時取景](event/20261229_shark_attack/lookbook.html?view=3d&lang=zh#sun)。依要求固定為直式、橫式各一張，移除重複的天空及背鰭。原稿、網站 WebP 及活動素材登錄同批交付。遊戲中心與 CMS 以活動目錄內容一致為準。維持現有模式、判定與讀取圖，後續另處理第 9 至 30 區和撞擊。
+
 ## ENV-30　巨鯊狂襲｜固定主視覺、清晰地名、極光鯨灣與松林峽灣
 
 [遊戲](v4/site/shark-rush.html) · [工單與驗收](event/20261229_shark_attack/docs/DESIGN_TASKS.md) · [即時取景](event/20261229_shark_attack/lookbook.html?view=3d&lang=zh#sun)。選單固定一張 IMG012、語系字標保留。修正地區深藍字與尺寸，移動情緒顯示。追逐、獎金和圖鑑精修至第 08 區。地名 600 組、主場景 8 區、五語開場與建置已測。09 至 30、過渡岸線、快艇爆炸、實機及玩家確認待續。
