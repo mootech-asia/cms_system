@@ -1,3 +1,7 @@
+## ENV-28　巨鯊狂襲｜第一批實景精修，陽光島、珊瑚灣與火山區
+
+[遊戲](v4/site/shark-rush.html) · [工單與驗收](event/20261229_shark_attack/docs/DESIGN_TASKS.md) · [即時取景](event/20261229_shark_attack/lookbook.html?view=3d&lang=zh#sun)。依玩家「目前做好的能上先上」分批正式發布。④③⑥ 在 event/shark-ports-loading 首批替換前三區的 3D 地標，保留鯊 B、橘艇和玩法。主選單、追逐、獎金、重播和圖鑑共用。其餘 27 區延續可玩版本，持續精修。建置與瀏覽器模擬已測，待實機、整圈和玩家驗收。
+
 ## SL05、SL06　巔峰極限｜左右吹偏、雪崩退層、隨機說明、日照飛鳥
 
 - 程式 f0583ffe。[單一活動](event/20261230_summit_limit/index.html?lang=zh) 由 [v4 Events](v4/site/events.html) 等九個活動頁與 [遊戲中心](https://littlebow11549.github.io/games/?game=summit-limit&lang=zh-Hant) 載入。保留 54675a3e 移除總控台試玩卡的決定。本次沒有異動商城外觀或原上架圖。
