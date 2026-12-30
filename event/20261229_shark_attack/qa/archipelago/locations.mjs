@@ -17,16 +17,6 @@ try{
     await p.goto(base+'play.html?standalone=1&lang=zh')
     await p.waitForSelector('#lobby:not([inert])')
     assert.equal(await p.locator('#lobby .wave-cover img').count(),1)
-    const poster=await p.evaluate(async()=>{
-      const el=document.querySelector('.wave-cover img')
-      await el.decode()
-      const url=innerWidth/innerHeight>=1.2?EVENT_CONFIG.images.greetingWide:EVENT_CONFIG.images.greeting
-      const wrap=el.closest('.wave-cover')
-      const clean=[getComputedStyle(wrap,'::before'),getComputedStyle(wrap,'::after'),getComputedStyle(wrap)]
-        .every(s=>s.backgroundImage==='none')
-      return [el.currentSrc===new URL(url,document.baseURI).href,clean]
-    })
-    assert.deepEqual(poster,[true,true])
     assert.equal(await p.locator('#lobby video,#lobby canvas,#lobby .landfall').count(),0)
     assert.equal(await p.locator('#lobby').evaluate(el=>el.getAnimations({subtree:true}).filter(a=>a.effect.getTiming().iterations===Infinity).length),0)
     assert.ok(!requests.some(x=>/live\.js|parade\.js|\.mp4|IMG013_|worker\.js|world\.js/.test(x)))

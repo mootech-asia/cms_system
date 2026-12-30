@@ -14773,14 +14773,14 @@
       "id": "IMG012",
       "category": "images",
       "path": "assets/images/shark_attack_IMG012_greeting.webp",
-      "purpose": "VID001 相容首幀，原靜態笑鯊與陽光島",
+      "purpose": "主選單胖鯊與陽光島首幀，減少動態效果、載入中與無法播放時使用",
       "bytes": 170162,
       "sha256": "0eacfc14354f2ceddee838e79b370005b00613d9633c848d012ae98be5b7159a",
       "width": 1440,
       "height": 900,
       "transparency": "不透明",
       "slots": [
-        "posters.greeting"
+        "images.greeting"
       ]
     },
     {
@@ -16706,36 +16706,6 @@
     },
     {
       "event": "20261229_shark_attack",
-      "id": "IMG141",
-      "category": "images",
-      "path": "assets/images/shark_attack_IMG141_menu-portrait.webp",
-      "purpose": "陽光島追逐與珊瑚海床，主選單直式全景",
-      "bytes": 348222,
-      "sha256": "45d272e6236ae245b3b079d0020a283c808fae2249d4f04627d73ecccfc32e97",
-      "width": 841,
-      "height": 1870,
-      "transparency": "不透明",
-      "slots": [
-        "images.greeting"
-      ]
-    },
-    {
-      "event": "20261229_shark_attack",
-      "id": "IMG142",
-      "category": "images",
-      "path": "assets/images/shark_attack_IMG142_menu-landscape.webp",
-      "purpose": "陽光島環灣追逐、瀑布與碼頭，主選單橫式全景",
-      "bytes": 576880,
-      "sha256": "4538cb7b7484361930df766b9b7912fcbcc36b1387e6120abb19c5e852bcdbb5",
-      "width": 1914,
-      "height": 822,
-      "transparency": "不透明",
-      "slots": [
-        "images.greetingWide"
-      ]
-    },
-    {
-      "event": "20261229_shark_attack",
       "id": "VID001",
       "category": "videos",
       "path": "assets/videos/shark_attack_VID001_greeting.mp4",
@@ -18639,20 +18609,6 @@
       "category": "images",
       "path": "source/images/lookbook/shark_attack_SRC079_fin-only.png",
       "purpose": "FX-06 獎金模式・背鰭待機，1672×941，美術預覽 PNG 原稿",
-      "files": 1
-    },
-    {
-      "event": "20261229_shark_attack",
-      "category": "images",
-      "path": "source/images/shark_attack_SRC080_menu-portrait.png",
-      "purpose": "陽光島追逐與珊瑚海床，主選單直式全景，841×1870，PNG 原稿",
-      "files": 1
-    },
-    {
-      "event": "20261229_shark_attack",
-      "category": "images",
-      "path": "source/images/shark_attack_SRC081_menu-landscape.png",
-      "purpose": "陽光島環灣追逐、瀑布與碼頭，主選單橫式全景，1914×822，PNG 原稿",
       "files": 1
     },
     {

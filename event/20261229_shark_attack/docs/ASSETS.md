@@ -21,7 +21,7 @@
 | IMG009 | [shark_attack_IMG009_crest-ko.webp](../assets/images/title/shark_attack_IMG009_crest-ko.webp) | 韓文笑鯊字標 | 1024×512 | 保留 alpha · webp | `logos.ko` |
 | IMG010 | [shark_attack_IMG010_crest-th.webp](../assets/images/title/shark_attack_IMG010_crest-th.webp) | 泰文笑鯊字標 | 1024×512 | 保留 alpha · webp | `logos.th` |
 | IMG011 | [shark_attack_IMG011_race-bay.webp](../assets/images/shark_attack_IMG011_race-bay.webp) | 陽光島構圖與色彩參考，追逐場景不載入 | 1942×809 | 不透明 · webp | `bay` |
-| IMG012 | [shark_attack_IMG012_greeting.webp](../assets/images/shark_attack_IMG012_greeting.webp) | VID001 相容首幀，原靜態笑鯊與陽光島 | 1440×900 | 不透明 · webp | `posters.greeting` |
+| IMG012 | [shark_attack_IMG012_greeting.webp](../assets/images/shark_attack_IMG012_greeting.webp) | 主選單胖鯊與陽光島首幀，減少動態效果、載入中與無法播放時使用 | 1440×900 | 不透明 · webp | `images.greeting` |
 | IMG013 | [shark_attack_IMG013_harbor.webp](../assets/images/shark_attack_IMG013_harbor.webp) | 主選單陽光島寬景，沿相同機位延伸桌機與橫式畫面兩側 | 3600×1120 | 不透明 · webp | `images.harbor` |
 | IMG014 | [shark_attack_IMG014_chase-loading.jpg](../assets/images/shark_attack_IMG014_chase-loading.jpg) | 追逐模式讀取圖，胖鯊與快艇衝出陽光島，底部保留語系與進度條空間 | 1024×1536 | 不透明 · jpg | `images.chaseLoading` |
 | IMG015 | [shark_attack_IMG015_bonus-loading.jpg](../assets/images/shark_attack_IMG015_bonus-loading.jpg) | 獎金模式讀取圖，夕陽寶藏洞與胖鯊，底部保留語系與進度條空間 | 1024×1536 | 不透明 · jpg | `images.bonusLoading` |
@@ -150,8 +150,6 @@
 | IMG138 | [shark_attack_IMG138_menu-run-sm.jpg](../assets/images/lookbook/thumbs/shark_attack_IMG138_menu-run-sm.jpg) | FX-04 演出設計・主選單・環島追逐 縮圖 | 398×145 | 不透明 · jpg | `thumbs.menu-run` |
 | IMG139 | [shark_attack_IMG139_landfall-sm.jpg](../assets/images/lookbook/thumbs/shark_attack_IMG139_landfall-sm.jpg) | FX-05 演出設計・地區登場・航海名牌 縮圖 | 418×235 | 不透明 · jpg | `thumbs.landfall` |
 | IMG140 | [shark_attack_IMG140_fin-only-sm.jpg](../assets/images/lookbook/thumbs/shark_attack_IMG140_fin-only-sm.jpg) | FX-06 演出設計・獎金模式・背鰭待機 縮圖 | 418×235 | 不透明 · jpg | `thumbs.fin-only` |
-| IMG141 | [shark_attack_IMG141_menu-portrait.webp](../assets/images/shark_attack_IMG141_menu-portrait.webp) | 陽光島追逐與珊瑚海床，主選單直式全景 | 841×1870 | 不透明 · webp | `images.greeting` |
-| IMG142 | [shark_attack_IMG142_menu-landscape.webp](../assets/images/shark_attack_IMG142_menu-landscape.webp) | 陽光島環灣追逐、瀑布與碼頭，主選單橫式全景 | 1914×822 | 不透明 · webp | `images.greetingWide` |
 
 ### 背景音樂 — `assets/music/`
 
@@ -298,8 +296,6 @@
 | 圖片 | [source/images/lookbook/shark_attack_SRC077_menu-run.png](../source/images/lookbook/shark_attack_SRC077_menu-run.png) | FX-04 主選單・環島追逐，1592×580，V2 取景 PNG 原稿 | 1 |
 | 圖片 | [source/images/lookbook/shark_attack_SRC078_landfall.png](../source/images/lookbook/shark_attack_SRC078_landfall.png) | FX-05 地區登場・航海名牌，1672×941，美術預覽 PNG 原稿 | 1 |
 | 圖片 | [source/images/lookbook/shark_attack_SRC079_fin-only.png](../source/images/lookbook/shark_attack_SRC079_fin-only.png) | FX-06 獎金模式・背鰭待機，1672×941，美術預覽 PNG 原稿 | 1 |
-| 圖片 | [source/images/shark_attack_SRC080_menu-portrait.png](../source/images/shark_attack_SRC080_menu-portrait.png) | 陽光島追逐與珊瑚海床，主選單直式全景，841×1870，PNG 原稿 | 1 |
-| 圖片 | [source/images/shark_attack_SRC081_menu-landscape.png](../source/images/shark_attack_SRC081_menu-landscape.png) | 陽光島環灣追逐、瀑布與碼頭，主選單橫式全景，1914×822，PNG 原稿 | 1 |
 
 ## 製作／替換驗收
 
