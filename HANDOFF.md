@@ -2,6 +2,12 @@
 
 [遊戲](v4/site/shark-rush.html) · [工單與驗收](event/20261229_shark_attack/docs/DESIGN_TASKS.md) · [即時取景](event/20261229_shark_attack/lookbook.html?view=3d&lang=zh#sun)。依本次範圍收在 20 區。第 18 區赤岩峽谷、第 19 區仙人掌鐵橋，再接原第 30 區彩虹帆船節為最後一站，一圈 15 公里。[追逐終點](event/20261229_shark_attack/replay.html?lang=zh&at=regatta) · [獎金終點](event/20261229_shark_attack/replay.html?lang=zh&mode=bonus&at=regatta)。已驗本機遊戲、場景幾何、航道、雙模式 21 個回放節點、五語、載入與建置。基準為 CMS c867a23、遊戲中心鏡像 053af7c。依既有雙站流程發布，保留同時進行的其他活動修改。實機與玩家確認待驗。
 
+## SL09 · 巔峰極限自動連玩 20 局
+
+[活動](event/20261230_summit_limit/index.html?lang=zh) · [工單](event/20261230_summit_limit/docs/DESIGN_TASKS.md#sl09--自動模式連玩-20-局) · [20 局測試](event/20261230_summit_limit/qa/auto.py)。開局前選「自動」，預設 20 局，第 3 層收取。每局沿用原有選格和事件判定。停止後交回手動，局間不再續開。只保留原本存檔，重整不再開新局。
+
+本機 Chromium 觸控模擬以第 1 層收取，完整連玩 20 局，收取 1,680、餘額 9,680，無第 21 局。已驗證五語、三配色、單局、餘額不足、局間停止、暴風雪期間手動接手和雪崩。發布從 CMS main 同步至遊戲中心使用的 11549 主線。實體手機和玩家驗收待確認。
+
 ## ENV-35-QA　巨鯊狂襲｜第 15 至 17 區的運河、山城與沙漠河岸
 
 [遊戲](v4/site/shark-rush.html) · [工單與驗收](event/20261229_shark_attack/docs/DESIGN_TASKS.md) · [即時取景](event/20261229_shark_attack/lookbook.html?view=3d&lang=zh#sun)。上一版 sr34 已在 CMS f7c7547 及遊戲中心 ab657a4 驗證，這版 sr35 補上風車海岸、藍頂山城及金字塔沙海，17 區主景已作本機鏡頭與航線檢查。選單維持直式，手機進入遊玩才隨裝置旋轉。後續第 18 至 20 區接赤岩、鐵橋和海神遺跡，實體手機與玩家視覺驗收待辦。
